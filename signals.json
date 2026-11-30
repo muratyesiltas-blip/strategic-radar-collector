@@ -1,0 +1,2274 @@
+{
+ "generatedAt": "2026-11-30T00:21:16+00:00",
+ "version": 1,
+ "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
+ "thermal": {
+  "hormuz": {
+   "label": "Strait of Hormuz and approaches",
+   "files": [
+    "iran",
+    "gulf"
+   ],
+   "points": 36,
+   "persistentDropped": 32,
+   "newPoints": 4,
+   "newCells": 3,
+   "frpNew": 38.1,
+   "top": [
+    {
+     "lat": 27.27889,
+     "lon": 56.12627,
+     "frp": 18.79,
+     "sensor": "modis",
+     "time": "2026-11-28 11:38Z",
+     "cell": "27.3,56.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.12627,27.27889,11z"
+    },
+    {
+     "lat": 27.06802,
+     "lon": 57.18091,
+     "frp": 8.44,
+     "sensor": "modis",
+     "time": "2026-11-28 11:38Z",
+     "cell": "27.1,57.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.18091,27.06802,11z"
+    },
+    {
+     "lat": 27.28072,
+     "lon": 56.13739,
+     "frp": 6.21,
+     "sensor": "modis",
+     "time": "2026-11-28 11:38Z",
+     "cell": "27.3,56.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.13739,27.28072,11z"
+    },
+    {
+     "lat": 24.7583,
+     "lon": 55.49885,
+     "frp": 4.65,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 08:45Z",
+     "cell": "24.8,55.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.49885,24.7583,11z"
+    }
+   ]
+  },
+  "gulf_north": {
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "points": 609,
+   "persistentDropped": 487,
+   "newPoints": 122,
+   "newCells": 28,
+   "frpNew": 3632.8,
+   "top": [
+    {
+     "lat": 25.03672,
+     "lon": 49.27588,
+     "frp": 158.28,
+     "sensor": "modis",
+     "time": "2026-11-29 01:21Z",
+     "cell": "25.0,49.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.27588,25.03672,11z"
+    },
+    {
+     "lat": 24.79459,
+     "lon": 49.17768,
+     "frp": 137.08,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "24.8,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.17768,24.79459,11z"
+    },
+    {
+     "lat": 24.65773,
+     "lon": 49.14031,
+     "frp": 120.69,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "24.7,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.14031,24.65773,11z"
+    },
+    {
+     "lat": 25.00169,
+     "lon": 49.1442,
+     "frp": 119.84,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "25.0,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.1442,25.00169,11z"
+    },
+    {
+     "lat": 24.50682,
+     "lon": 49.10634,
+     "frp": 106.1,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "24.5,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.10634,24.50682,11z"
+    },
+    {
+     "lat": 24.79793,
+     "lon": 49.17076,
+     "frp": 100.5,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "24.8,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.17076,24.79793,11z"
+    },
+    {
+     "lat": 24.50068,
+     "lon": 49.08496,
+     "frp": 96.96,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "24.5,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.08496,24.50068,11z"
+    },
+    {
+     "lat": 25.03087,
+     "lon": 49.27917,
+     "frp": 94.82,
+     "sensor": "modis",
+     "time": "2026-11-29 17:34Z",
+     "cell": "25.0,49.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.27917,25.03087,11z"
+    }
+   ]
+  },
+  "iran_south": {
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "points": 324,
+   "persistentDropped": 311,
+   "newPoints": 13,
+   "newCells": 9,
+   "frpNew": 56.5,
+   "top": [
+    {
+     "lat": 28.67955,
+     "lon": 54.50505,
+     "frp": 10.38,
+     "sensor": "modis",
+     "time": "2026-11-28 11:40Z",
+     "cell": "28.7,54.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.50505,28.67955,11z"
+    },
+    {
+     "lat": 29.99388,
+     "lon": 52.68721,
+     "frp": 10.12,
+     "sensor": "modis",
+     "time": "2026-11-28 11:40Z",
+     "cell": "30.0,52.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.68721,29.99388,11z"
+    },
+    {
+     "lat": 28.67691,
+     "lon": 54.49891,
+     "frp": 8.87,
+     "sensor": "modis",
+     "time": "2026-11-28 11:40Z",
+     "cell": "28.7,54.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.49891,28.67691,11z"
+    },
+    {
+     "lat": 27.89005,
+     "lon": 53.06482,
+     "frp": 4.91,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 08:47Z",
+     "cell": "27.9,53.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@53.06482,27.89005,11z"
+    },
+    {
+     "lat": 31.13067,
+     "lon": 48.55183,
+     "frp": 4.28,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 10:30Z",
+     "cell": "31.1,48.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.55183,31.13067,11z"
+    },
+    {
+     "lat": 29.99574,
+     "lon": 55.84778,
+     "frp": 3.54,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 23:11Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84778,29.99574,11z"
+    },
+    {
+     "lat": 28.14713,
+     "lon": 53.21264,
+     "frp": 2.7,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 10:28Z",
+     "cell": "28.1,53.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@53.21264,28.14713,11z"
+    },
+    {
+     "lat": 29.99585,
+     "lon": 55.84986,
+     "frp": 2.45,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 21:31Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84986,29.99585,11z"
+    }
+   ]
+  },
+  "red_sea_yemen": {
+   "label": "Hodeidah, the Yemeni Red Sea coast and Bab al-Mandeb",
+   "files": [
+    "mideast",
+    "gulf"
+   ],
+   "points": 4,
+   "persistentDropped": 1,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 6.2,
+   "top": [
+    {
+     "lat": 13.42112,
+     "lon": 44.24661,
+     "frp": 3.35,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 10:23Z",
+     "cell": "13.4,44.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.24661,13.42112,11z"
+    },
+    {
+     "lat": 16.80216,
+     "lon": 42.79029,
+     "frp": 2.75,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 10:25Z",
+     "cell": "16.8,42.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.79029,16.80216,11z"
+    },
+    {
+     "lat": 14.53392,
+     "lon": 43.45809,
+     "frp": 0.06,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 23:16Z",
+     "cell": "14.5,43.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.45809,14.53392,11z"
+    }
+   ]
+  },
+  "iraq_kurdistan": {
+   "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
+   "files": [
+    "pkk",
+    "mideast"
+   ],
+   "points": 5,
+   "persistentDropped": 2,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 14.2,
+   "top": [
+    {
+     "lat": 36.31338,
+     "lon": 43.87069,
+     "frp": 10.16,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:49Z",
+     "cell": "36.3,43.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.87069,36.31338,11z"
+    },
+    {
+     "lat": 36.14899,
+     "lon": 43.83372,
+     "frp": 2.82,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 09:11Z",
+     "cell": "36.1,43.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.83372,36.14899,11z"
+    },
+    {
+     "lat": 35.84233,
+     "lon": 44.92815,
+     "frp": 1.27,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:49Z",
+     "cell": "35.8,44.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.92815,35.84233,11z"
+    }
+   ]
+  },
+  "syria_ne": {
+   "label": "Northeast Syria",
+   "files": [
+    "syria",
+    "pkk"
+   ],
+   "points": 2,
+   "persistentDropped": 2,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
+  },
+  "levant": {
+   "label": "Gaza, Israel, Lebanon and southwest Syria",
+   "files": [
+    "israel",
+    "mideast",
+    "syria"
+   ],
+   "points": 6,
+   "persistentDropped": 0,
+   "newPoints": 6,
+   "newCells": 5,
+   "frpNew": 39.1,
+   "top": [
+    {
+     "lat": 32.52532,
+     "lon": 35.1379,
+     "frp": 11.51,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:49Z",
+     "cell": "32.5,35.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.1379,32.52532,11z"
+    },
+    {
+     "lat": 32.5286,
+     "lon": 35.1372,
+     "frp": 11.51,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:49Z",
+     "cell": "32.5,35.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.1372,32.5286,11z"
+    },
+    {
+     "lat": 31.78085,
+     "lon": 35.27546,
+     "frp": 7.48,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:47Z",
+     "cell": "31.8,35.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.27546,31.78085,11z"
+    },
+    {
+     "lat": 33.04191,
+     "lon": 35.63288,
+     "frp": 4.41,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 10:30Z",
+     "cell": "33.0,35.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.63288,33.04191,11z"
+    },
+    {
+     "lat": 32.39456,
+     "lon": 35.01852,
+     "frp": 2.25,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:49Z",
+     "cell": "32.4,35.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.01852,32.39456,11z"
+    },
+    {
+     "lat": 32.16354,
+     "lon": 35.55411,
+     "frp": 1.95,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:49Z",
+     "cell": "32.2,35.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.55411,32.16354,11z"
+    }
+   ]
+  },
+  "black_sea_crimea": {
+   "label": "Crimea, Novorossiysk and the Kerch Strait",
+   "files": [
+    "russia"
+   ],
+   "points": 0,
+   "persistentDropped": 0,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
+  },
+  "ukraine_east": {
+   "label": "The front line in eastern and southern Ukraine",
+   "files": [
+    "russia"
+   ],
+   "points": 3,
+   "persistentDropped": 1,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 3.9,
+   "top": [
+    {
+     "lat": 48.79443,
+     "lon": 37.56962,
+     "frp": 2.77,
+     "sensor": "viirs_n20",
+     "time": "2026-11-28 10:53Z",
+     "cell": "48.8,37.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.56962,48.79443,11z"
+    },
+    {
+     "lat": 47.87139,
+     "lon": 35.15034,
+     "frp": 1.16,
+     "sensor": "viirs_n20",
+     "time": "2026-11-29 00:47Z",
+     "cell": "47.9,35.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.15034,47.87139,11z"
+    }
+   ]
+  }
+ },
+ "alerts": [
+  {
+   "id": "T-177bc32284cd",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 153.74 MW near 31.00, 48.15 (modis, 2026-11-27 01:43Z)",
+   "lat": 31.00321,
+   "lon": 48.15302,
+   "frp": 153.74,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.15302,31.00321,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-28T07:54:50+00:00"
+  },
+  {
+   "id": "T-2ba777400d3a",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 78.67 MW near 30.86, 48.21 (modis, 2026-11-27 12:40Z)",
+   "lat": 30.86392,
+   "lon": 48.21222,
+   "frp": 78.67,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.21222,30.86392,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-28T07:54:50+00:00"
+  },
+  {
+   "id": "T-ef3b764fc6a2",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 52.62 MW near 30.94, 48.49 (modis, 2026-11-28 11:40Z)",
+   "lat": 30.9444,
+   "lon": 48.4907,
+   "frp": 52.62,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.4907,30.9444,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-28T16:59:19+00:00"
+  },
+  {
+   "id": "T-28145df4d71f",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 51.27 MW near 30.88, 48.22 (modis, 2026-11-28 11:40Z)",
+   "lat": 30.88364,
+   "lon": 48.22459,
+   "frp": 51.27,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.22459,30.88364,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-28T16:59:19+00:00"
+  },
+  {
+   "id": "T-8ea2aa86c59b",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 158.28 MW near 25.04, 49.28 (modis, 2026-11-29 01:21Z)",
+   "lat": 25.03672,
+   "lon": 49.27588,
+   "frp": 158.28,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.27588,25.03672,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-29T07:33:24+00:00"
+  },
+  {
+   "id": "T-a9b9950ae80a",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 90.34 MW near 24.79, 49.19 (modis, 2026-11-29 01:21Z)",
+   "lat": 24.78851,
+   "lon": 49.19404,
+   "frp": 90.34,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.19404,24.78851,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-29T07:33:24+00:00"
+  },
+  {
+   "id": "T-b545d0c624c8",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 86.64 MW near 24.67, 49.15 (modis, 2026-11-29 01:21Z)",
+   "lat": 24.66736,
+   "lon": 49.15134,
+   "frp": 86.64,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.15134,24.66736,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-29T07:33:24+00:00"
+  },
+  {
+   "id": "T-219865d90483",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 82.78 MW near 24.51, 49.11 (modis, 2026-11-29 01:21Z)",
+   "lat": 24.5118,
+   "lon": 49.10745,
+   "frp": 82.78,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.10745,24.5118,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-29T07:33:24+00:00"
+  },
+  {
+   "id": "T-83ba4d9d34e2",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 74.0 MW near 25.45, 49.38 (modis, 2026-11-29 01:21Z)",
+   "lat": 25.44565,
+   "lon": 49.37694,
+   "frp": 74.0,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.37694,25.44565,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-29T07:33:24+00:00"
+  },
+  {
+   "id": "T-7b22711872bd",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 70.91 MW near 25.43, 49.24 (modis, 2026-11-29 01:21Z)",
+   "lat": 25.43117,
+   "lon": 49.24301,
+   "frp": 70.91,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.24301,25.43117,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-29T07:33:24+00:00"
+  },
+  {
+   "id": "T-3aa14599b66d",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 120.69 MW near 24.66, 49.14 (modis, 2026-11-29 17:34Z)",
+   "lat": 24.65773,
+   "lon": 49.14031,
+   "frp": 120.69,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.14031,24.65773,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-30T00:21:16+00:00"
+  },
+  {
+   "id": "T-0985a6ff3ae4",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 119.84 MW near 25.00, 49.14 (modis, 2026-11-29 17:34Z)",
+   "lat": 25.00169,
+   "lon": 49.1442,
+   "frp": 119.84,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.1442,25.00169,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-11-30T00:21:16+00:00"
+  }
+ ],
+ "newAlerts": 2,
+ "official": [
+  {
+   "id": "O-f89d99f7988f",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for November 20, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4659055/secretary-of-war-general-officer-announcements-for-november-20-2026/",
+   "published": "Fri, 20 Nov 2026 14:39:00 GMT",
+   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-abd818e3817f",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Publishes Eighth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4655441/department-of-war-publishes-eighth-release-of-unidentified-anomalous-phenomena/",
+   "published": "Fri, 20 Nov 2026 13:00:08 GMT",
+   "summary": "The War Department published the eighth release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a7a4b7c17d56",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Advances Orchestration for Unmanned Vehicle Fleets",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4655108/department-of-war-advances-orchestration-for-unmanned-vehicle-fleets/",
+   "published": "Thu, 19 Nov 2026 21:30:00 GMT",
+   "summary": "The War Department advanced its Autonomous Vehicle Orchestrator, the software development program designed to enable a single operator to command a mixed fleet of unmanned vehicles across multiple domains.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ff643c590e0e",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Ecuadorian President Daniel Noboa",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4653714/readout-of-secretary-of-war-pete-hegseths-meeting-with-ecuadorian-president-dan/",
+   "published": "Thu, 19 Nov 2026 18:56:00 GMT",
+   "summary": "Secretary of War Pete Hegseth met with Ecuadorian President Daniel Noboa in Quito in their third bilateral engagement, reaffirming the United States' steadfast support for Ecuador's fight against violent narco-terrorist networks.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e9c861d1427b",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Venezuela's President Delcy Rodriguez",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4652907/readout-of-secretary-of-war-pete-hegseths-meeting-with-venezuelas-president-del/",
+   "published": "Wed, 18 Nov 2026 22:29:00 GMT",
+   "summary": "Secretary of War Pete Hegseth met with Venezuelan President Delcy Rodriguez at the Miraflores Palace in Caracas, where he reiterated his support of President Trump's three-phase plan for the country.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-201361127c76",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Colombia's Minister of National Defense Jorge Mora",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4653417/readout-of-secretary-of-war-pete-hegseths-meeting-with-colombias-minister-of-na/",
+   "published": "Wed, 18 Nov 2026 15:46:00 GMT",
+   "summary": "Secretary of War Pete Hegseth met with his Colombian counterpart, Minister of National Defense Jorge Mora, and the Colombian Minister of Foreign Affairs Omar Bula Escobar in Bogotá, Colombia.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52dd153df3e0",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for November 18, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4653294/secretary-of-war-general-officer-announcements-for-november-18-2026/",
+   "published": "Wed, 18 Nov 2026 14:53:00 GMT",
+   "summary": "Secretary of War Pete Hegseth announced general officer nominations made by the president.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-74bd0813ba6d",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War Flag Officer Announcement for November 18, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4653285/secretary-of-war-flag-officer-announcement-for-november-18-2026/",
+   "published": "Wed, 18 Nov 2026 14:48:00 GMT",
+   "summary": "Secretary of War Pete Hegseth announced a flag officer nomination made by the president.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8afe5050ad24",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Launch Of Nationwide Assessment To Dismantle Barriers To Additive Manufacturing In Defense Production",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4649497/launch-of-nationwide-assessment-to-dismantle-barriers-to-additive-manufacturing/",
+   "published": "Mon, 16 Nov 2026 22:10:12 GMT",
+   "summary": "The War Department, in partnership with the Commerce Department's Bureau of Industry and Security, announced a national assessment to identify and dismantle the qualification cost and timeline barriers hindering the scaling of additive manufacturing across the defense industrial base.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ee2fd0ca3759",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "New DoW Audit Progress Marks Breakthrough Toward a Department-Wide Clean Opinion",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4649444/new-dow-audit-progress-marks-breakthrough-toward-a-department-wide-clean-opinion/",
+   "published": "Mon, 16 Nov 2026 21:42:00 GMT",
+   "summary": "The War Department released the fiscal 2026 Agency Financial Report, reflecting a new centralized approach in financial management.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0259dce6e87b",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for Nov. 16, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4649206/secretary-of-war-general-officer-announcements-for-nov-16-2026/",
+   "published": "Mon, 16 Nov 2026 19:36:54 GMT",
+   "summary": "Secretary of War Pete Hegseth announced general officer nominations made by the president.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fa2e33981990",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "The Department Announces New Director of DoWEA",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4649112/the-department-announces-new-director-of-dowea/",
+   "published": "Mon, 16 Nov 2026 18:31:00 GMT",
+   "summary": "Secretary of War Pete Hegseth selected Matthew Kirby as the next director of the Department of War Education Agency.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c0fd900a3072",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Invites Seven Industry Teams to Participate in Phase II Directed Energy Shoot-Off at Dugway Proving Ground",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4648762/department-of-war-invites-seven-industry-teams-to-participate-in-phase-ii-direc/",
+   "published": "Mon, 16 Nov 2026 15:00:22 GMT",
+   "summary": "Seven industry partners received invitations to participate in Phase II of the War Department's Directed Energy Counter-Unmanned Aerial Systems technology evaluation.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-075d4bc1a076",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Redesignates CDAO as Super Intelligence Office",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4647618/department-of-war-redesignates-cdao-as-super-intelligence-office/",
+   "published": "Fri, 13 Nov 2026 14:00:27 GMT",
+   "summary": "The War Department announced the official redesignation of the Chief Digital and Artificial Intelligence Office as the Department of War Super Intelligence Office.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-822828971081",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War Pete Hegseth Elevates Special Operations Leadership to Revitalize the Legacy of the Office of Strategic Services",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4643910/secretary-of-war-pete-hegseth-elevates-special-operations-leadership-to-revital/",
+   "published": "Thu, 12 Nov 2026 19:00:33 GMT",
+   "summary": "Marking a historic shift in the civilian oversight of our nation's elite forces, Secretary of War Pete Hegseth issued a memorandum to elevate the assistant secretary of war for special operations and low-intensity conflict to equal footing with the military department secretaries.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-069d73eb5b25",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Expands Community-Based Childcare Fee Assistance",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4646990/department-of-war-expands-community-based-childcare-fee-assistance/",
+   "published": "Thu, 12 Nov 2026 17:42:00 GMT",
+   "summary": "The War Department remains focused on building and maintaining a ready, lethal fighting force prepared to dominate the battlefield and achieve peace through strength.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-aab2442838c4",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4646284/readout-of-secretary-of-war-pete-hegseths-meeting-with-polands-deputy-prime-min/",
+   "published": "Tue, 10 Nov 2026 19:50:00 GMT",
+   "summary": "Secretary of War Pete Hegseth met with Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz at the Pentagon.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-437d5e00ce84",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "The Department of War's Office of Strategic Capital Signs $150 Million Conditional Loan Commitment With Rocket Lab",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4644766/the-department-of-wars-office-of-strategic-capital-signs-150-million-conditiona/",
+   "published": "Mon, 09 Nov 2026 21:15:12 GMT",
+   "summary": "The War Department's Office of Strategic Capital announced a $150 million conditional loan commitment with Rocket Lab USA Inc. to support Rocket Lab's efforts to increase the flight rate of its reusable Neutron rocket beyond first launch to meet growing commercial and national security demand for access to space.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a29b0923abdc",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War Pete Hegseth Orders Sweeping Overhaul of Military Education to Refocus on Combat Lethality",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4644710/secretary-of-war-pete-hegseth-orders-sweeping-overhaul-of-military-education-to/",
+   "published": "Mon, 09 Nov 2026 16:43:30 GMT",
+   "summary": "In a major move to restore a culture of accountability and warfighting excellence, Secretary of War Pete Hegseth directed the comprehensive overhaul of the Department's Professional Military Education system.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-15977cb2393d",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Trump Administration Deepens Interagency Collaboration to Protect the Nation's Skies From Unmanned Threats",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4644512/trump-administration-deepens-interagency-collaboration-to-protect-the-nations-s/",
+   "published": "Mon, 09 Nov 2026 14:35:09 GMT",
+   "summary": "The War Department, Department of Transportation, Department of Homeland Security, Department of Energy and Department of Justice announced an expanded interagency effort to further coordinate counter-unmanned aircraft systems operations.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8ff83e0899db",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Second Meeting of the Strategic Political and Defence Committee (S-PDC) of the Makkah Alliance for Defence, Joint Statement, Islamabad, 27 November 2026",
+   "url": "http://www.mfa.gov.tr/second-meeting-of-the-strategic-political-and-defence-committee-s-pdc-of-the-makkah-alliance-for-defence-islamabad--27-november-2026.en.mfa",
+   "published": "Fri, 27 Nov 2026 18:57:58 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-65e62e5933f8",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 231, 27 November 2026,  Regarding the Second Meeting of the Strategic Political and Defence Committee Established Under the Makkah Agreement for Joint Defence",
+   "url": "http://www.mfa.gov.tr/no_-231_-ortak-savunma-icin-mekke-anlasmasi-kapsaminda-tesis-edilen-stratejik-siyasi-ve-savunma-komitesi-nin-ikinci-toplantisi-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 18:41:54 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f5c909c14581",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 230, 26 November 2026, Regarding the Resolution Adopted by the European Parliament on the Memorandum of Understanding between Türkiye and Libya on the Delimitation of Maritime Jurisdiction Areas",
+   "url": "http://www.mfa.gov.tr/no_-230_-turkiye-ile-libya-arasindaki-deniz-yetki-alanlarinin-sinirlandirilmasina-iliskin-mutabakat-muhtirasi-na-dair-avrupa-parlamentosu-nda-kabul-edilen-karar-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 15:15:10 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-725ca5214240",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 229, 26 November 2026, Regarding the Fuel Tanker Fire in Egypt",
+   "url": "http://www.mfa.gov.tr/no_-229_-misir-da-meydana-gelen-tanker-yangini-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 13:35:52 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-339f50fe29d1",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 228, 25 November 2026, Regarding the Houthi Attack Targeting Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-228_-husilerin-suudi-arabistan-i-hedef-alan-saldirisi-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 09:15:10 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b7bc1e6b6a8f",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 227, 24 November 2026, Regarding the Passing Away of H.E. Hikmet Çetin, Former Speaker of the Grand National Assembly of Türkiye, Former Deputy Prime Minister, and Former Minister of Foreign Affairs of the Republic of Türkiye",
+   "url": "http://www.mfa.gov.tr/no_-227_-eski-tbmm-baskanimiz--basbakan-yardimcimiz-ve-disisleri-bakanimiz-sayin-hikmet-cetin-in-vefati-hk.en.mfa",
+   "published": "Wed, 25 Nov 2026 09:28:47 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a2b7c04f4e71",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 226, 20 November 2026, Regarding Türkiye’s Election to the International Civil Aviation Organization (ICAO) Council",
+   "url": "http://www.mfa.gov.tr/no_-226_-ulkemizin-uluslararasi-sivil-havacilik-teskilati-(icao)-konsey-uyeligine-secilmesi-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 09:12:40 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-64de81adb4f6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 225, 19 November 2026, Regarding the Judgment of the International Court of Justice in The Gambia v. Myanmar Case",
+   "url": "http://www.mfa.gov.tr/no_-225_-uluslararasi-adalet-divani-nin-gambiya-nin-myanmar-aleyhine-actigi-davada-verdigi-karar-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 09:10:49 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b029c90ccfe1",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement by the Foreign Ministers of Türkiye, Algeria, Egypt, Indonesia, Jordan, Kuwait, Libya, Maldives, Niger, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, UAE, 19 November 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-19-november-2026.en.mfa",
+   "published": "Thu, 19 Nov 2026 19:17:52 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-60e69231b426",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 224, 16 November 2026, Regarding Türkiye’s Reelection to the International Telecommunication Union Council",
+   "url": "http://www.mfa.gov.tr/no_-224_-ulkemizin-uluslararasi-telekomunikasyon-birligi-konsey-uyeligine-yeniden-secilmesi-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 09:09:05 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6b311657bc10",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 223, 16 November 2026, Regarding the Visit of a Syrian Delegation to Türkiye",
+   "url": "http://www.mfa.gov.tr/no_-223_-suriye-heyetinin-ulkemizi-ziyareti-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 10:28:20 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-758b9c0cadbb",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 222, 15 November 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Second Ministerial Meeting on Cross-Regional Security and Connectivity to be Held on the Margins of the European Union Foreign Affairs Council",
+   "url": "http://www.mfa.gov.tr/no_-222_-sayin-bakanimizin-avrupa-birligi-dis-iliskiler-konseyi-kapsaminda-duzenlenecek-bolgelerarasi-guvenlik-ve-baglantisallik-konulu-ikinci-bakanlar-toplantisi-na-katilimi-hk.en.mfa",
+   "published": "Sun, 15 Nov 2026 14:08:59 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-46f3928304a3",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement by the Foreign Ministers of Türkiye, Algeria, Djibouti, Egypt, Indonesia, Jordan, Kuwait, Lebanon, Libya, Mauritania, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, Sudan and the United Arab Emirates regarding the Israeli airstrike on the Nasser Medical Complex in Khan Younis, 14 November 2026",
+   "url": "http://www.mfa.gov.tr/condemn-in-the-strongest-terms-the-israeli-airstrike-on-the-nasser-medical-complex-in-khan-younis.en.mfa",
+   "published": "Sat, 14 Nov 2026 12:42:27 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-af230a290218",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 221, 14 November 2026, Regarding the 82nd Anniversary of the Deportation of Ahıska Turks from Their Homeland",
+   "url": "http://www.mfa.gov.tr/no_-221_-ahiska-turklerinin-anavatanlari-ahiska-dan-surgune-gonderilmelerinin-82-yil-donumu-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 10:25:51 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-2d10d5ce4bbb",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Communiqué of the Twelfth Session of the Supreme Strategic Committee Between the Republic of Türkiye and the State of Qatar, 13 November 2026",
+   "url": "http://www.mfa.gov.tr/turkiye-cumhuriyeti-ile-katar-devleti-arasinda-yuksek-stratejik-komite-on-ikinci-toplantisi-ortak-bildirisi--13-kasim-2026.en.mfa",
+   "published": "Fri, 13 Nov 2026 18:05:39 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-2fe687f754d6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 220, 13 November 2026, Regarding the Traffic Accident in the United Arab Emirates",
+   "url": "http://www.mfa.gov.tr/no_-220_-birlesik-arap-emirlikleri-nde-meydana-gelen-trafik-kazasi-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 10:25:08 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-35debf217850",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 219, 13 November 2026, Regarding Israel’s Attack on a Hospital in Gaza",
+   "url": "http://www.mfa.gov.tr/no_-219_-israil-in-gazze-de-bir-hastaneye-yonelik-saldirisi-hk.en.mfa",
+   "published": "Tue, 24 Nov 2026 09:01:43 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-575ffbbfb85a",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 218, 11 November 2026, Regarding the Statement by the Ministry of Foreign Affairs of Israel Targeting President Erdoğan",
+   "url": "http://www.mfa.gov.tr/no_-218_-israil-disisleri-bakanliginin-sayin-cumhurbaskanimizi-hedef-alan-aciklamasi-hk.en.mfa",
+   "published": "Tue, 24 Nov 2026 08:59:25 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a5c11972ab60",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 217, 11 November 2026, Regarding the Traffic Accidents in Bulgaria",
+   "url": "http://www.mfa.gov.tr/no_-217_-bulgaristan-da-meydana-gelen-trafik-kazalari-hk.en.mfa",
+   "published": "Tue, 24 Nov 2026 08:47:46 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-afb35019ca3f",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "QA-16, 10 November 2026, Statement of the Spokesperson of the Ministry of Foreign Affairs, Öncü Keçeli, in Response to a Question Regarding the Trilateral Meeting Held on the Island of Cyprus between the Leaders and the UN Secretary-General’s Personal Envoy",
+   "url": "http://www.mfa.gov.tr/sc_-16_-disisleri-bakanligi-sozcusu-oncu-keceli-nin-kibris-adasi-nda-liderlerin-bm-genel-sekreteri-nin-sahsi-temsilcisi-yle-uclu-gorusmesi-hk-sc.en.mfa",
+   "published": "Tue, 24 Nov 2026 08:46:47 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b0fc72bf874b",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 216, 9 November 2026, Regarding the Train Accident in Egypt",
+   "url": "http://www.mfa.gov.tr/no_-216_-misir-da-meydana-gelen-tren-kazasi-hk.en.mfa",
+   "published": "Mon, 23 Nov 2026 14:16:30 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f04990b31c03",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 215, 8 November 2026, Regarding the Terrorist Attack in Poland",
+   "url": "http://www.mfa.gov.tr/no_-215_-polonya-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
+   "published": "Mon, 23 Nov 2026 14:14:28 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-ca126a9a08ba",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 214, 6 November 2026, Regarding the Attempt by a French-Flagged Vessel to Conduct an Unauthorized Marine Scientific Research Activity on the Turkish Continental Shelf in the Eastern Mediterranean",
+   "url": "http://www.mfa.gov.tr/no_-214_-fransiz-bayrakli-bir-geminin-dogu-akdeniz-deki-kita-sahanligimizda-izinsiz-deniz-bilimsel-arastirma-faaliyeti-yurutme-girisimi-hk.en.mfa",
+   "published": "Mon, 23 Nov 2026 14:12:46 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-e61b53fa27bf",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 213, 5 November 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to the Turkish Republic of Northern Cyprus",
+   "url": "http://www.mfa.gov.tr/no_-213_-sayin-bakanimizin-kuzey-kibris-turk-cumhuriyeti-ni-ziyareti-hk.en.mfa",
+   "published": "Mon, 23 Nov 2026 14:09:01 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a780a6ecd682",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 212, 4 November 2026, Regarding the European Commission’s 2026 Report on Türkiye",
+   "url": "http://www.mfa.gov.tr/no_-212_-avrupa-komisyonu-2026-turkiye-raporu-hk.en.mfa",
+   "published": "Mon, 23 Nov 2026 14:11:00 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-4768c7b439d3",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Lusail International Circuit President: We Look Forward to Welcoming Formula 1 Fans Next Season",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/30/lusail-international-circuit-president-we-look-forward-to-welcoming-formula-1-fans-next-season",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e5ec92927078",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Experts at QF's WISH8: AI Can Ease Burden of Care, But Humans Must Keep Final Say",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/30/experts-at-qfs-wish8-ai-can-ease-burden-of-care-but-humans-must-keep-final-say",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7a5c0a1a9f6c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QMC CEO: Nahj Initiative Embodies Sense of Responsibility to Raise Awareness, Instill National Identity",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/30/qmc-ceo-nahj-initiative-embodies-sense-of-responsibility-to-raise-awareness-instill-national-identity",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-032d86997970",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "FIA President to QNA: Qatar Enjoys Comprehensive Capabilities for Hosting Successful F1 Races",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/fia-president-to-qna-qatar-enjoys-comprehensive-capabilities-for-hosting-successful-f1-races",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ec12553fe411",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QOC President Crowns Antonelli as F1 Qatar Airways Qatar Grand Prix Champion",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/qoc-president-crowns-antonelli-as-f1-qatar-airways-qatar-grand-prix-champion",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-034358f5b8f3",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar and France Discuss Strengthening Defense Cooperation in Doha Talks",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/qatar-and-france-discuss-strengthening-defense-cooperation-in-doha-talks",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-1384a52dd577",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNA Director-General Meets Ethiopian Charge d'Affaires",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/qna-director-general-meets-ethiopian-charge-daffaires",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-aafc805e7f25",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Community is the Next Frontier for Longevity, QF Vice Chairperson Tells WISH8 Summit",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/community-is-the-next-frontier-for-longevity-qf-vice-chairperson-tells-wish8-summit",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-836dbbebbe25",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Kuwait Book Fair Director: Qatar's Guest-of-Honor Participation in 49th Edition Was Exceptional",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/kuwait-book-fair-director-qatars-guest-of-honor-participation-in-49th-edition-was-exceptional",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-af68700b9ab8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNB Group Named Best Private Bank in the Middle East by Global Finance",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/qnb-group-named-best-private-bank-in-the-middle-east-by-global-finance",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-20559fd26e45",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Aqarat: Qatar Real Estate Sales Climb 21 Percent to QAR 490.5 Million",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/aqarat-qatar-real-estate-sales-climb-21-percent-to-qar-4905-million",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5f8ec5f7e448",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Pakistan Sends Troops to Saudi Arabia",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/pakistan-sends-troops-to-saudi-arabia",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0d9a9e8243e0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "F1 Qatar GP: Russell Seizes Pole Position for Qatar Grand Prix",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/29/f1-qatar-gp-russell-seizes-pole-position-for-qatar-grand-prix",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3013321ef1b6",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "150 Young Leaders from 108 Countries Gather at \"Doha Forum: Youth Edition\" to Redefine Global Trust",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/28/150-young-leaders-from-108-countries-gather-at-doha-forum-youth-edition-to-redefine-global-trust",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3fe1f4860cb8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Arabi, Al Rayyan Steel Themselves for Crucial Gulf Handball Clashes Sunday",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/28/al-arabi-al-rayyan-steel-themselves-for-crucial-gulf-handball-clashes-sunday",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6734d341cf24",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Second Day of Qatar Swimming Trophy Wraps Up",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-11/28/second-day-of-qatar-swimming-trophy-wraps-up",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f300a2c8cfcb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سُموّ السّيد ذي يزن يستقبلُ نائب رئيس مجلس الوزراء الروسي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477419/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fcf17e5d42ae",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الهند وباكستان تتقاسمان ألقاب كأس العالم للسنوكر \"عُمان 2026",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477430/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-626e225d10ef",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روما يتغلب على مونزا برباعية وينتزع وصافة الدوري الإيطالي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477429/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-78a131d31295",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فيلم وثائقي عُماني يفوز بجائزة لجنة التحكيم الخاصة بمهرجان الفيوم السينمائي الدولي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477428/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4e784dddd590",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اكتمال عقد الفرق المتأهلة إلى دور الثمانية لكأس جلالة السلطان المعظم لكرة القدم",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477427/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c9751c867c38",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ريال مدريد يخسر أمام ألافيس في الدوري الإسباني",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477386/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-9737d26c89ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "باريس سان جيرمان يعزّز صدارته للدوري الفرنسي بثنائية أمام لوريان",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477387/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e0d51dd78b10",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ فلسطيني برصاص قوات الاحتلال الإسرائيلي جنوب نابلس",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477388/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-b545e5ad547b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "القوات الإسرائيلية تتوغل وتقصف مناطق في جنوب سوريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477389/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-864d246ba7e6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "كوريا ترفع إنفاق البحث والتطوير 6.3% إلى 104.1 مليار دولار",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477390/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-dcaa10476553",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 14 شخصًا في هجوم مسلّح بنيجيريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477391/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-3760083961be",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سفارة سلطنة عُمان في إثيوبيا تحتفل باليوم الوطني المجيد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477420/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-87aac0dd9bd9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الإعلام تبدأ غدًا تشغيل استوديوهات إذاعية حديثة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477414/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c255e3e4102c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الجمعيةُ العُمانية للفلك والفضاء توقّع على مذكرة تفاهم مع نظيرتها في زنجبار لتعزيز التعاون العلمي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477402/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-749507ca5ae1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأكاديميّة السُّلطانيّة للإدارة تُطلق برنامج \"القيادة في القطاع الصحي\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477400/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-29530aaa4799",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "18 ألفًا و748 مستفيدًا من خدمات شؤون الكفاءة المهنيّة بالمجلس العُماني للاختصاصات الطبية في 2025",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477398/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c93f3069097c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "التنميةُ الاجتماعيّة تُطلق السّجل الوطني للأشخاص ذوي الإعاقة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477395/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-96389fb5aafa",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اكتشاف بقايا مستوطنة من عصور ما قبل التاريخ بالصحراء الغربية في مصر",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477416/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-44070684d79c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين الإصدار الثالث من كتاب إنجازات المحتوى المحلي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477415/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4f5524cca97a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ المؤتمر الدولي للسّمعيات والبصريّات ديسمبر المقبل",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477401/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-24b3e060c147",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إصدار النسخة المحدثة من كتاب تاريخ النقود الحديثة في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477399/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c545a8e14716",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى لدعم الأسر المنتجة بنزوى",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477421/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-255862058518",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "واديا دوكة وغزال.. حين يلتقي عبق التاريخ بمستقبل صناعة اللبان العُماني",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477408/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-686add2bcf30",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "كهفُ الهوتة بولاية الحمراء يستقبل نحو ٣٨٧٠ زائرًا",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477405/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3d9839f5fc36",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئةُ البيئة: زراعة وتثبيت 1823 شظيّة مرجانيّة في محميّة جزر الديمانيّات الطبيعيّة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477404/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d7a50acdf770",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran-related Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261123",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-83da8b1e677c",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran Designations; Issuance of Cuba Frequently Asked Questions",
+   "url": "https://ofac.treasury.gov/recent-actions/20261120",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8d2aeb1b05b5",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Narcotics Designations; Cyber-related Designations; Issuance of Illicit Drugs General License; Issuance of Amended Russia-related General License and Frequently Asked Questions",
+   "url": "https://ofac.treasury.gov/recent-actions/20261119",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-573021dea052",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Terrorism Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261118",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-23762a54ba9f",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Narcotics and Counter Terrorism Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261113",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c342d789a2ef",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran Designation Update",
+   "url": "https://ofac.treasury.gov/recent-actions/20261109",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-1b544887330b",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran-related Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261106",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-28fc85f47ba7",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
+   "url": "https://ofac.treasury.gov/recent-actions/20261105",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b42260b9a2b1",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+   "url": "https://ofac.treasury.gov/recent-actions/20261104",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-7e2c45933325",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Issuance of Amended Iran-related General License",
+   "url": "https://ofac.treasury.gov/recent-actions/20261029",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-1429e13b0f87",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "From Taif to AlUla: Saudi Arabia’s Efforts to Protect the Arabian Leopard",
+   "url": "https://www.spa.gov.sa/en/N2738947",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-20901af3af77",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Uqlat Al-Suqur Offers Mountains, Archaeological Sites, Heritage Landmarks in Qassim Region",
+   "url": "https://www.spa.gov.sa/en/N2738878",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ea8b17bc0743",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al-Bassam Heritage House, Al-Musawkaf Traditional Market Showcase Unaizah's Najdi Architectural and Commercial Legacy",
+   "url": "https://www.spa.gov.sa/en/N2738164",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-18680aae272a",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Farasan Beaches Combine Red Sea Natural Beauty with Rich Maritime and Pearl-Diving Heritage",
+   "url": "https://www.spa.gov.sa/en/N2737631",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d30d384bb77a",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Which Fragrant Plant Defines Al-Baha's Hospitality Customs?",
+   "url": "https://www.spa.gov.sa/en/N2737602",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7d56748831e1",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Aseer Winter Season Launches to Showcase Region's Cultural Heritage and Year-Round Tourism",
+   "url": "https://www.spa.gov.sa/en/N2737587",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-13b7923bdb8f",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jazan Launches SAR270 Million Integrated Fish-Farming Project Targeting 5,000 Tons Annual Production by 2030",
+   "url": "https://www.spa.gov.sa/en/N2737503",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2aeabccdcc12",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Chaired by HRH the Crown Prince, the Cabinet Approves the State's General Budget for Fiscal Year 2027",
+   "url": "https://www.spa.gov.sa/en/N2735111",
+   "published": "",
+   "relevant": false,
+   "new": false
+  }
+ ],
+ "status": {
+  "viirs_n20": "ok: 852 points in watch boxes",
+  "modis": "ok: 137 points in watch boxes",
+  "defense_rss": "ok: 20 items, 0 relevant",
+  "mfa_tr": "ok: 25 items",
+  "qna": "ok: 16 items",
+  "ona": "ok: 25 items",
+  "ofac": "ok: 10 items",
+  "spa": "ok: 8 items"
+ }
+}
