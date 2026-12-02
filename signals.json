@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T10:15:16+00:00",
+ "generatedAt": "2026-12-02T11:09:33+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1152,10 +1152,42 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477573/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d8c466748f79",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a416cd99faaf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تحقيق للأمم المتحدة يشير إلى أن إسرائيل ارتكبت جرائم حرب تشمل القتل والتهجير القسري في لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477547/ona",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
-   "id": "O-eb123fe638b4",
+   "id": "O-5d8ceff9bc40",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1164,78 +1196,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمم المتحدة: التنمية البشرية تسجل أبطأ وتيرة تقدم في التاريخ",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477539/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0d863d7024ca",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شهيد في قصف لقوات الاحتلال الإسرائيلي جنوب قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477540/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-359d7c68f895",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حريق غابات يتسبب في إجلاء مئات السكان بكوريا الجنوبية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477541/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0db1a437bccb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هجوم للمستوطنين على كنيستين في الضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477542/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-82f45d6aedd7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع الأسهم الأوروبية بدعم من أداء البنوك وشركات السلع الأولية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477543/ona",
+   "title": "ضربات روسية على مدينة أوكرانية تسفر عن إصابات",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477548/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-90d2f61498b2",
+   "id": "O-b482ced18d6e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1244,11 +1212,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "توقيع ثماني اتفاقيات لتأهيل شبكة الكهرباء في محافظة الوسطى",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477544/ona",
+   "title": "إيطاليا تندد \"بالاضطهاد السافر\" للمدنيين الفلسطينيين في الضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477549/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-ca8ca4737424",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الدولة يناقش دراسة \" كفاءة إدارة مؤسسات التعليم العالي غير الحكومية\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477550/ona",
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-a6686a737e83",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الصحة الفلسطينية في غزة تحذر من توقف الخدمات الطبية جراء انقطاع إمدادات الوقود",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477551/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-cc2260e07002",
@@ -1459,7 +1459,7 @@
    "new": false
   },
   {
-   "id": "O-d8c466748f79",
+   "id": "O-90d2f61498b2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1468,8 +1468,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
+   "title": "توقيع ثماني اتفاقيات لتأهيل شبكة الكهرباء في محافظة الوسطى",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477544/ona",
    "published": "",
    "relevant": false,
    "new": false
