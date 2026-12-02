@@ -1,0 +1,65 @@
+name: probe4
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe foreign-language feeds
+        shell: python
+        run: |
+          import urllib.request, ssl, re, json, gzip
+          F = {
+           "ar:aljazeera": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+           "ar:aawsat": "https://aawsat.com/feed",
+           "ar:alarabiya": "https://www.alarabiya.net/feed/rss2/ar.xml",
+           "ar:sana": "https://sana.sy/?feed=rss2",
+           "ar:alakhbar": "https://al-akhbar.com/rss",
+           "ar:shafaq": "https://shafaq.com/ar/rss",
+           "ar:rudaw": "https://www.rudaw.net/arabic/rss",
+           "ar:enabbaladi": "https://www.enabbaladi.net/feed",
+           "ar:almasirah": "https://www.almasirah.net/rss.php",
+           "ar:alquds": "https://www.alquds.co.uk/feed/",
+           "ar:annahar": "https://www.annahar.com/rss",
+           "ar:kuna": "https://www.kuna.net.kw/rss.aspx?Language=ar",
+           "fa:irna": "https://www.irna.ir/rss",
+           "fa:tasnim": "https://www.tasnimnews.com/fa/rss/feed/0/7/0/",
+           "fa:farsnews": "https://www.farsnews.ir/rss",
+           "fa:mehr": "https://www.mehrnews.com/rss",
+           "fa:isna": "https://www.isna.ir/rss",
+           "fa:bbcpersian": "https://feeds.bbci.co.uk/persian/rss.xml",
+           "fa:radiofarda": "https://www.radiofarda.com/api/zrqiteuuir",
+           "fa:khabaronline": "https://www.khabaronline.ir/rss",
+           "fa:entekhab": "https://www.entekhab.ir/fa/rss/allnews",
+           "he:ynet": "https://www.ynet.co.il/Integration/StoryRss2.xml",
+           "he:maariv": "https://www.maariv.co.il/Rss/RssChadashot",
+           "he:walla": "https://rss.walla.co.il/feed/1",
+           "he:israelhayom": "https://www.israelhayom.co.il/rss.xml",
+           "he:haaretz": "https://www.haaretz.co.il/srv/htz---all-articles",
+           "he:n12": "https://rcs.mako.co.il/rss/news-israel.xml",
+           "ru:tass": "https://tass.ru/rss/v2.xml",
+           "ru:ria": "https://ria.ru/export/rss2/archive/index.xml",
+           "ru:interfax": "https://www.interfax.ru/rss.asp",
+           "ru:kommersant": "https://www.kommersant.ru/RSS/news.xml",
+           "ru:meduza": "https://meduza.io/rss/all",
+           "ru:rbc": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
+           "ru:izvestia": "https://iz.ru/xml/rss/all.xml",
+          }
+          UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept": "application/rss+xml, application/xml, text/xml, */*", "Accept-Encoding": "gzip"}
+          out = {}
+          for k, u in F.items():
+              try:
+                  req = urllib.request.Request(u, headers=UA)
+                  with urllib.request.urlopen(req, timeout=25, context=ssl._create_unverified_context()) as r:
+                      b = r.read()
+                      if r.headers.get("Content-Encoding") == "gzip": b = gzip.decompress(b)
+                      h = b.decode("utf-8", "ignore")
+                      items = re.findall(r"<item[\s>].*?</item>|<entry[\s>].*?</entry>", h, re.S)
+                      titles = [re.sub(r"<!\[CDATA\[|\]\]>|<[^>]+>", "", (re.search(r"<title[^>]*>(.*?)</title>", i, re.S) or [None, ""])[1]).strip() for i in items[:2]]
+                      dates = [(re.search(r"<(?:pubDate|updated|published|dc:date)>(.*?)</", i, re.S) or [None, ""])[1] for i in items[:1]]
+                      out[k] = {"status": r.status, "bytes": len(b), "items": len(items), "first": titles, "date": dates, "final": r.geturl()[:90]}
+              except Exception as e:
+                  out[k] = {"error": f"{type(e).__name__}: {str(e)[:100]}"}
+          print("PROBE_JSON_START")
+          print(json.dumps(out, ensure_ascii=False))
+          print("PROBE_JSON_END")
