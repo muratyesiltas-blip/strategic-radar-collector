@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:38:38+00:00",
+ "generatedAt": "2026-12-02T10:15:16+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1075,22 +1075,6 @@
    "new": false
   },
   {
-   "id": "O-cdaafd2ca428",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السلطان يصدر أربعة مراسيم سلطانية",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477556/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-972abe5c1678",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1155,7 +1139,7 @@
    "new": false
   },
   {
-   "id": "O-d86aff9f9216",
+   "id": "O-e8cf281dc9a1",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1164,24 +1148,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انطلاق ندوة العوابي عبر التاريخ بمحافظة جنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477537/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d9f505101756",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المعهد العالي للقضاء يحتفل بتخريج الدفعة السادسة من أعضاء النيابة العامة",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477538/ona",
+   "title": "افتتاح النسخة الـ 56 من مسابقة كأس جلالة السُّلطان للهوكي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477573/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1200,7 +1168,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477539/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0d863d7024ca",
@@ -1216,7 +1184,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477540/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-359d7c68f895",
@@ -1232,7 +1200,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/477541/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0db1a437bccb",
@@ -1248,7 +1216,39 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477542/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-82f45d6aedd7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع الأسهم الأوروبية بدعم من أداء البنوك وشركات السلع الأولية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477543/ona",
+   "published": "",
+   "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-90d2f61498b2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "توقيع ثماني اتفاقيات لتأهيل شبكة الكهرباء في محافظة الوسطى",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477544/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-cc2260e07002",
