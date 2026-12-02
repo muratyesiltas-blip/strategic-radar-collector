@@ -145,12 +145,20 @@ class Classifier:
             words = sorted(set(spec.get("keywords", [])), key=len, reverse=True)
             self.rx[fid] = re.compile(r"(?<![\w])(" + "|".join(re.escape(w) for w in words) + r")(?![\w])", re.I)
         self.boost = re.compile(r"(?<![\w])(" + "|".join(re.escape(w) for w in cfg.get("turkey_boost", [])) + r")(?![\w])", re.I)
+        # Native-script keywords (Arabic, Persian, Hebrew, Russian) match as substrings: prefixes and case endings attach to the word
+        self.nrx = {}
+        for fid, words in (cfg.get("native") or {}).items():
+            words = sorted(set(words or []), key=len, reverse=True)
+            if words:
+                self.nrx[fid] = re.compile("|".join(re.escape(w) for w in words), re.I)
+        nneg = cfg.get("native_negative", [])
+        self.nneg = re.compile("|".join(re.escape(w) for w in nneg), re.I) if nneg else None
         neg = cfg.get("negative", [])
         self.neg = re.compile(r"(?<![\w])(" + "|".join(re.escape(w) for w in neg) + r")(?![\w])", re.I) if neg else None
         self.min_hits = cfg.get("min_hits_general", 1)
 
     def noise(self, title: str) -> bool:
-        return bool(self.neg and self.neg.search(title))
+        return bool(self.neg and self.neg.search(title)) or bool(self.nneg and self.nneg.search(title))
 
     def hits(self, text: str) -> dict[str, int]:
         out = {}
@@ -158,6 +166,10 @@ class Classifier:
             n = len(rx.findall(text))
             if n:
                 out[fid] = n
+        for fid, rx in self.nrx.items():
+            n = len(rx.findall(text))
+            if n:
+                out[fid] = out.get(fid, 0) + n
         return out
 
     def turkey(self, text: str) -> bool:
