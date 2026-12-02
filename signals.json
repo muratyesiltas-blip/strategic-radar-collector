@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:07:48+00:00",
+ "generatedAt": "2026-12-02T17:07:46+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -479,6 +479,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-5c254d636639",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War and Seven Countries Pursue Common Battery Standards to Strengthen Military Readiness",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/",
+   "published": "Wed, 02 Dec 2026 16:13:00 GMT",
+   "summary": "The War Department and seven partner countries signed a nonbinding statement of intent to strengthen cooperation on advanced battery technologies for the warfighter, with a focus on securing supply chains, improving interoperability and reducing dependence on adversarial sources of components.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-50a021941290",
    "kind": "official",
    "source": "US Department of War",
@@ -722,19 +735,6 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4644766/the-department-of-wars-office-of-strategic-capital-signs-150-million-conditiona/",
    "published": "Mon, 09 Nov 2026 21:15:12 GMT",
    "summary": "The War Department's Office of Strategic Capital announced a $150 million conditional loan commitment with Rocket Lab USA Inc. to support Rocket Lab's efforts to increase the flight rate of its reusable Neutron rocket beyond first launch to meet growing commercial and national security demand for access to space.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a29b0923abdc",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Secretary of War Pete Hegseth Orders Sweeping Overhaul of Military Education to Refocus on Combat Lethality",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4644710/secretary-of-war-pete-hegseth-orders-sweeping-overhaul-of-military-education-to/",
-   "published": "Mon, 09 Nov 2026 16:43:30 GMT",
-   "summary": "In a major move to restore a culture of accountability and warfighting excellence, Secretary of War Pete Hegseth directed the comprehensive overhaul of the Department's Professional Military Education system.",
    "relevant": false,
    "new": false
   },
@@ -1139,6 +1139,406 @@
    "new": false
   },
   {
+   "id": "O-6ebe977d91ad",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالةُ السُّلطان يبعثُ رسالةً خطيّةً لرئيس مجلس السيادة الانتقالي السوداني",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477615/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-501baf848f53",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2c154be4ffcf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"نِتَاج\" تُتم صفقة الشراكة الاستراتيجية مع شركة برازيلية باستثمار يتجاوز 57 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477594/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-261dd79ca399",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الشورى يناقش مشروع الميزانية العامة لعام 2027.. الاثنين المقبل",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477605/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-686616dc1eba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-03ce3ba27619",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السّفارة الألمانية بمسقط تُقيم حفل استقبال",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477570/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-cc2260e07002",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان تشارك دولة الإمارات في احتفالها بعيد الاتحاد الـ 55",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477571/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1a1af20fba14",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b472d651114f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سفارة الولايات المتحدة الأمريكية بمسقط تُقيم حفل استقبال",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477620/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-a3570e1ae1bc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال مؤتمرين لاستعراض أحدث مستجدات جراحة الأوعية الدموية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477582/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f703e576615e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في الدورة الـ 46 لوزراء الشؤون الاجتماعية العرب بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477567/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-131cf955986c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان راعيًا ذهبيًّا للعام السادس على التوالي لجوائز جمعية الصحفيين الأجانب بالمملكة المتحدة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477558/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f4ed6f0343cc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e74288afe189",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-dd06dfa056bf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فعالية تعريفية بجائزة اليونسكو-السلطان هيثم لصون التراث الثقافي غير المادي بالصين",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477512/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0773f8d6c81a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "17 يناير القادم.. انطلاق فعاليات مهرجان مسقط المسرحي في نسخته الأولى",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477463/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9eb77c061cdd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"مقاربات في النقد الثقافي\".. كتاب يعالج إشكاليات العقل والحداثة والتراث",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477454/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-60c86cf27e58",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري لولاية العوابي",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477616/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-bec99ca13ea3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق فعاليات شتاء ظفار بشليم وجزر الحلانيات",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477569/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3f0d25918f5a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاحتفال بتخريج 912 طالبًا وطالبة من جامعة التقنية والعلوم التطبيقية بمحافظة جنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477552/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d8c466748f79",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-90d2f61498b2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "توقيع ثماني اتفاقيات لتأهيل شبكة الكهرباء في محافظة الوسطى",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477544/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bca6a4c2d28d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a85ce59fd082",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين 3 مشروعات للمياه المجددة تدعم أكثر من 100 مزرعة في محافظتي شمال الباطنة والداخلية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477619/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d463b750904d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع الأسهم الأمريكية والأنظار على قرار الفائدة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477618/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-6e66d508ac63",
    "kind": "official",
    "source": "US Treasury OFAC",
@@ -1154,7 +1554,7 @@
    "url": "https://ofac.treasury.gov/recent-actions/20261202",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d7a50acdf770",
@@ -1397,22 +1797,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-ea8b17bc0743",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al-Bassam Heritage House, Al-Musawkaf Traditional Market Showcase Unaizah's Najdi Architectural and Commercial Legacy",
-   "url": "https://www.spa.gov.sa/en/N2738164",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1421,8 +1805,8 @@
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
-  "ona": "error: <urlopen error [Errno 111] Connection refused>",
+  "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 6 items"
+  "spa": "ok: 5 items"
  }
 }
