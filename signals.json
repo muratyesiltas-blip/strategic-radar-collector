@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:07:53+00:00",
+ "generatedAt": "2026-12-02T14:00:02+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -77,11 +77,11 @@
     "gulf",
     "iran"
    ],
-   "points": 281,
-   "persistentDropped": 272,
-   "newPoints": 9,
+   "points": 296,
+   "persistentDropped": 285,
+   "newPoints": 11,
    "newCells": 5,
-   "frpNew": 75.5,
+   "frpNew": 101.4,
    "top": [
     {
      "lat": 25.5275,
@@ -93,6 +93,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.21385,25.5275,11z"
     },
     {
+     "lat": 25.52961,
+     "lon": 49.21933,
+     "frp": 14.39,
+     "sensor": "modis",
+     "time": "2026-12-02 12:31Z",
+     "cell": "25.5,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.21933,25.52961,11z"
+    },
+    {
      "lat": 25.52858,
      "lon": 49.2184,
      "frp": 12.27,
@@ -100,6 +109,15 @@
      "time": "2026-12-02 09:32Z",
      "cell": "25.5,49.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.2184,25.52858,11z"
+    },
+    {
+     "lat": 25.52807,
+     "lon": 49.20699,
+     "frp": 11.49,
+     "sensor": "modis",
+     "time": "2026-12-02 12:31Z",
+     "cell": "25.5,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.20699,25.52807,11z"
     },
     {
      "lat": 25.52765,
@@ -136,24 +154,6 @@
      "time": "2026-12-02 09:32Z",
      "cell": "25.5,47.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.10986,25.47482,11z"
-    },
-    {
-     "lat": 29.43202,
-     "lon": 47.31239,
-     "frp": 4.17,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 09:32Z",
-     "cell": "29.4,47.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.31239,29.43202,11z"
-    },
-    {
-     "lat": 26.03377,
-     "lon": 50.56399,
-     "frp": 3.91,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 09:32Z",
-     "cell": "26.0,50.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.56399,26.03377,11z"
     }
    ]
   },
@@ -1210,22 +1210,6 @@
    "new": false
   },
   {
-   "id": "O-bf93c6e91703",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يلتقي القناصل الفخريين لسلطنة عُمان ويبحث تعزيز العلاقات والتعاون",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477557/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-131cf955986c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1242,54 +1226,6 @@
    "new": false
   },
   {
-   "id": "O-7a500901e8ac",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس جهاز الرقابة المالية والإدارية للدولة يبحث تعزيز التعاون مع المجلس الأعلى للحسابات بالمغرب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477559/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f4ed6f0343cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-17a4b0c4b1d1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في مؤتمر مستقبل التعدين بلندن",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477561/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
    "id": "O-5a9015df19c9",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1303,7 +1239,71 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477562/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-bca6a4c2d28d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-e74288afe189",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b90aab9bac4f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع معظم بورصات الخليج",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477566/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f703e576615e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في الدورة الـ 46 لوزراء الشؤون الاجتماعية العرب بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477567/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-cc2260e07002",
@@ -1338,7 +1338,7 @@
    "new": false
   },
   {
-   "id": "O-f703e576615e",
+   "id": "O-f4ed6f0343cc",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1347,14 +1347,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تشارك في الدورة الـ 46 لوزراء الشؤون الاجتماعية العرب بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477567/ona",
+   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-e74288afe189",
+   "id": "O-7a500901e8ac",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1363,10 +1363,26 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
+   "title": "رئيس جهاز الرقابة المالية والإدارية للدولة يبحث تعزيز التعاون مع المجلس الأعلى للحسابات بالمغرب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477559/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bf93c6e91703",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية يلتقي القناصل الفخريين لسلطنة عُمان ويبحث تعزيز العلاقات والتعاون",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477557/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1511,23 +1527,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-bca6a4c2d28d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d7a50acdf770",
@@ -1808,7 +1808,7 @@
  ],
  "status": {
   "viirs_n20": "ok: 409 points in watch boxes",
-  "modis": "ok: 16 points in watch boxes",
+  "modis": "ok: 31 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
