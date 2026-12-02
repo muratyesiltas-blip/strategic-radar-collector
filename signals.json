@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T08:31:38+00:00",
+ "generatedAt": "2026-12-02T09:38:38+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -10,10 +10,10 @@
     "gulf"
    ],
    "points": 35,
-   "persistentDropped": 29,
-   "newPoints": 6,
-   "newCells": 6,
-   "frpNew": 9.4,
+   "persistentDropped": 30,
+   "newPoints": 5,
+   "newCells": 5,
+   "frpNew": 8.2,
    "top": [
     {
      "lat": 27.18279,
@@ -43,15 +43,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42811,25.15008,11z"
     },
     {
-     "lat": 25.29696,
-     "lon": 55.61533,
-     "frp": 1.13,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 22:16Z",
-     "cell": "25.3,55.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.61533,25.29696,11z"
-    },
-    {
      "lat": 25.90224,
      "lon": 54.53224,
      "frp": 0.78,
@@ -78,10 +69,10 @@
     "iran"
    ],
    "points": 227,
-   "persistentDropped": 220,
-   "newPoints": 7,
-   "newCells": 5,
-   "frpNew": 44.9,
+   "persistentDropped": 223,
+   "newPoints": 4,
+   "newCells": 2,
+   "frpNew": 40.1,
    "top": [
     {
      "lat": 25.5275,
@@ -111,24 +102,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.21445,25.53118,11z"
     },
     {
-     "lat": 26.27763,
-     "lon": 49.94651,
-     "frp": 2.65,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 22:16Z",
-     "cell": "26.3,49.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.94651,26.27763,11z"
-    },
-    {
-     "lat": 24.16045,
-     "lon": 49.15627,
-     "frp": 1.88,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 22:16Z",
-     "cell": "24.2,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.15627,24.16045,11z"
-    },
-    {
      "lat": 29.0256,
      "lon": 47.57798,
      "frp": 0.52,
@@ -136,15 +109,6 @@
      "time": "2026-12-01 22:16Z",
      "cell": "29.0,47.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.57798,29.0256,11z"
-    },
-    {
-     "lat": 24.43758,
-     "lon": 48.54485,
-     "frp": 0.3,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 22:16Z",
-     "cell": "24.4,48.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54485,24.43758,11z"
     }
    ]
   },
@@ -236,29 +200,11 @@
     "mideast"
    ],
    "points": 17,
-   "persistentDropped": 12,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 4.6,
+   "persistentDropped": 14,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 1.9,
    "top": [
-    {
-     "lat": 36.74681,
-     "lon": 43.49347,
-     "frp": 1.48,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 22:14Z",
-     "cell": "36.7,43.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.49347,36.74681,11z"
-    },
-    {
-     "lat": 36.74598,
-     "lon": 43.49414,
-     "frp": 1.28,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 22:14Z",
-     "cell": "36.7,43.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.49414,36.74598,11z"
-    },
     {
      "lat": 37.08337,
      "lon": 42.54725,
@@ -370,20 +316,11 @@
     "russia"
    ],
    "points": 5,
-   "persistentDropped": 2,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 20.6,
+   "persistentDropped": 3,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 12.7,
    "top": [
-    {
-     "lat": 47.87638,
-     "lon": 35.1557,
-     "frp": 7.89,
-     "sensor": "viirs_n20",
-     "time": "2026-12-01 23:52Z",
-     "cell": "47.9,35.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.1557,47.87638,11z"
-    },
     {
      "lat": 48.07846,
      "lon": 39.34525,
@@ -406,57 +343,6 @@
   }
  },
  "alerts": [
-  {
-   "id": "T-85cde03ea543",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 131.37 MW near 24.66, 49.14 (modis, 2026-11-30 00:22Z)",
-   "lat": 24.66455,
-   "lon": 49.14302,
-   "frp": 131.37,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.14302,24.66455,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-11-30T08:40:16+00:00"
-  },
-  {
-   "id": "T-61e93b73eabe",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 103.24 MW near 25.00, 49.16 (modis, 2026-11-30 00:22Z)",
-   "lat": 25.0007,
-   "lon": 49.15799,
-   "frp": 103.24,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.15799,25.0007,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-11-30T08:40:16+00:00"
-  },
-  {
-   "id": "T-453de50ebb47",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 102.93 MW near 24.79, 49.19 (modis, 2026-11-30 00:22Z)",
-   "lat": 24.78927,
-   "lon": 49.18757,
-   "frp": 102.93,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.18757,24.78927,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-11-30T08:40:16+00:00"
-  },
   {
    "id": "T-e484e5ef0109",
    "kind": "thermal",
@@ -802,7 +688,7 @@
    "url": "http://www.mfa.gov.tr/no_-234_-israilli-yasa-disi-yerlesimcilerin-isgal-altindaki-bati-seria-da-kiliselere-gerceklestirdigi-saldirilar-hk.en.mfa",
    "published": "Wed, 02 Dec 2026 05:25:17 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-95d129716e18",
@@ -1218,7 +1104,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477577/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f5d01b1ff10d",
@@ -1234,7 +1120,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477576/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d71fd93577e4",
@@ -1250,7 +1136,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477575/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-921319e21017",
@@ -1266,10 +1152,10 @@
    "url": "https://omannews.gov.om/topics/ar/119/show/477574/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-cd5748f90adf",
+   "id": "O-d86aff9f9216",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1278,14 +1164,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض 61 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477526/ona",
+   "title": "انطلاق ندوة العوابي عبر التاريخ بمحافظة جنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477537/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-ef4e7dfff792",
+   "id": "O-d9f505101756",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1294,14 +1180,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تدشين أول سجل مهني للشركات المدنية للمحاماة والاستشارات القانونية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477527/ona",
+   "title": "المعهد العالي للقضاء يحتفل بتخريج الدفعة السادسة من أعضاء النيابة العامة",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477538/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-fec821d9b2e4",
+   "id": "O-eb123fe638b4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1310,14 +1196,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدءُ أعمال ملتقى المدارس المنتسبة لمنظمتي لليونسكو والألكسو",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477530/ona",
+   "title": "الأمم المتحدة: التنمية البشرية تسجل أبطأ وتيرة تقدم في التاريخ",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477539/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-adf1b6d61c88",
+   "id": "O-0d863d7024ca",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1326,14 +1212,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انطلاق أعمال الدورة المتقدمة لتدريب وتصنيف السباحة البارالمبية بمشاركة إقليمية",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477531/ona",
+   "title": "شهيد في قصف لقوات الاحتلال الإسرائيلي جنوب قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477540/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-359d7c68f895",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حريق غابات يتسبب في إجلاء مئات السكان بكوريا الجنوبية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477541/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-16272a805caf",
+   "id": "O-0db1a437bccb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1342,24 +1244,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الندوة الوطنية للتعليم المهني والتقني المبكر تختتم أعمالها بخمس مبادرات تطويرية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477532/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d9ab26b84f1c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء اختبارات القبول للبرنامج الوطني للتدريب والتأهيل بالكلية العسكرية التقنية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477533/ona",
+   "title": "هجوم للمستوطنين على كنيستين في الضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477542/ona",
    "published": "",
    "relevant": true,
    "new": true
@@ -1378,7 +1264,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477571/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-03ce3ba27619",
@@ -1394,7 +1280,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477570/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f703e576615e",
@@ -1554,7 +1440,7 @@
    "url": "https://omannews.gov.om/topics/ar/116/show/477569/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3f0d25918f5a",
