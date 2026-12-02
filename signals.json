@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T11:09:33+00:00",
+ "generatedAt": "2026-12-02T13:07:53+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 35,
-   "persistentDropped": 30,
-   "newPoints": 5,
-   "newCells": 5,
-   "frpNew": 8.2,
+   "points": 41,
+   "persistentDropped": 35,
+   "newPoints": 6,
+   "newCells": 6,
+   "frpNew": 10.2,
    "top": [
     {
      "lat": 27.18279,
@@ -23,6 +23,15 @@
      "time": "2026-12-01 22:16Z",
      "cell": "27.2,57.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.98182,27.18279,11z"
+    },
+    {
+     "lat": 27.1778,
+     "lon": 56.2326,
+     "frp": 2.0,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 09:32Z",
+     "cell": "27.2,56.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.2326,27.1778,11z"
     },
     {
      "lat": 25.02907,
@@ -68,11 +77,11 @@
     "gulf",
     "iran"
    ],
-   "points": 227,
-   "persistentDropped": 223,
-   "newPoints": 4,
-   "newCells": 2,
-   "frpNew": 40.1,
+   "points": 281,
+   "persistentDropped": 272,
+   "newPoints": 9,
+   "newCells": 5,
+   "frpNew": 75.5,
    "top": [
     {
      "lat": 25.5275,
@@ -82,6 +91,24 @@
      "time": "2026-12-01 22:16Z",
      "cell": "25.5,49.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.21385,25.5275,11z"
+    },
+    {
+     "lat": 25.52858,
+     "lon": 49.2184,
+     "frp": 12.27,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 09:32Z",
+     "cell": "25.5,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.2184,25.52858,11z"
+    },
+    {
+     "lat": 25.52765,
+     "lon": 49.21385,
+     "frp": 10.1,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 09:32Z",
+     "cell": "25.5,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.21385,25.52765,11z"
     },
     {
      "lat": 25.52688,
@@ -102,13 +129,31 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.21445,25.53118,11z"
     },
     {
-     "lat": 29.0256,
-     "lon": 47.57798,
-     "frp": 0.52,
+     "lat": 25.47482,
+     "lon": 47.10986,
+     "frp": 4.98,
      "sensor": "viirs_n20",
-     "time": "2026-12-01 22:16Z",
-     "cell": "29.0,47.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.57798,29.0256,11z"
+     "time": "2026-12-02 09:32Z",
+     "cell": "25.5,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.10986,25.47482,11z"
+    },
+    {
+     "lat": 29.43202,
+     "lon": 47.31239,
+     "frp": 4.17,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 09:32Z",
+     "cell": "29.4,47.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.31239,29.43202,11z"
+    },
+    {
+     "lat": 26.03377,
+     "lon": 50.56399,
+     "frp": 3.91,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 09:32Z",
+     "cell": "26.0,50.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.56399,26.03377,11z"
     }
    ]
   },
@@ -117,8 +162,8 @@
    "files": [
     "iran"
    ],
-   "points": 48,
-   "persistentDropped": 44,
+   "points": 51,
+   "persistentDropped": 47,
    "newPoints": 4,
    "newCells": 4,
    "frpNew": 15.6,
@@ -199,8 +244,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 17,
-   "persistentDropped": 14,
+   "points": 18,
+   "persistentDropped": 15,
    "newPoints": 3,
    "newCells": 3,
    "frpNew": 1.9,
@@ -303,20 +348,30 @@
    "files": [
     "russia"
    ],
-   "points": 0,
+   "points": 1,
    "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 3.2,
+   "top": [
+    {
+     "lat": 45.21393,
+     "lon": 36.98066,
+     "frp": 3.16,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 09:38Z",
+     "cell": "45.2,37.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.98066,45.21393,11z"
+    }
+   ]
   },
   "ukraine_east": {
    "label": "The front line in eastern and southern Ukraine",
    "files": [
     "russia"
    ],
-   "points": 5,
-   "persistentDropped": 3,
+   "points": 6,
+   "persistentDropped": 4,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 12.7,
@@ -1155,7 +1210,7 @@
    "new": false
   },
   {
-   "id": "O-d8c466748f79",
+   "id": "O-bf93c6e91703",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1164,14 +1219,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
+   "title": "وزير الخارجية يلتقي القناصل الفخريين لسلطنة عُمان ويبحث تعزيز العلاقات والتعاون",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477557/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-131cf955986c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان راعيًا ذهبيًّا للعام السادس على التوالي لجوائز جمعية الصحفيين الأجانب بالمملكة المتحدة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477558/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-a416cd99faaf",
+   "id": "O-7a500901e8ac",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1180,62 +1251,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تحقيق للأمم المتحدة يشير إلى أن إسرائيل ارتكبت جرائم حرب تشمل القتل والتهجير القسري في لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477547/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-5d8ceff9bc40",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ضربات روسية على مدينة أوكرانية تسفر عن إصابات",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477548/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b482ced18d6e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إيطاليا تندد \"بالاضطهاد السافر\" للمدنيين الفلسطينيين في الضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477549/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-ca8ca4737424",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الدولة يناقش دراسة \" كفاءة إدارة مؤسسات التعليم العالي غير الحكومية\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477550/ona",
+   "title": "رئيس جهاز الرقابة المالية والإدارية للدولة يبحث تعزيز التعاون مع المجلس الأعلى للحسابات بالمغرب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477559/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-a6686a737e83",
+   "id": "O-f4ed6f0343cc",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1244,8 +1267,40 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزارة الصحة الفلسطينية في غزة تحذر من توقف الخدمات الطبية جراء انقطاع إمدادات الوقود",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477551/ona",
+   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-17a4b0c4b1d1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في مؤتمر مستقبل التعدين بلندن",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477561/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5a9015df19c9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدفاع الروسية\" تعلن استهداف منشآت للطاقة والنقل وسفينة شحن في أوكرانيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477562/ona",
    "published": "",
    "relevant": true,
    "new": true
@@ -1296,70 +1351,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477567/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-131cf955986c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان راعيًا ذهبيًّا للعام السادس على التوالي لجوائز جمعية الصحفيين الأجانب بالمملكة المتحدة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477558/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f4ed6f0343cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7a500901e8ac",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس جهاز الرقابة المالية والإدارية للدولة يبحث تعزيز التعاون مع المجلس الأعلى للحسابات بالمغرب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477559/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bf93c6e91703",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يلتقي القناصل الفخريين لسلطنة عُمان ويبحث تعزيز العلاقات والتعاون",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477557/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1459,6 +1450,22 @@
    "new": false
   },
   {
+   "id": "O-d8c466748f79",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-90d2f61498b2",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1473,6 +1480,54 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-d9f505101756",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المعهد العالي للقضاء يحتفل بتخريج الدفعة السادسة من أعضاء النيابة العامة",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477538/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1a1af20fba14",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-bca6a4c2d28d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-d7a50acdf770",
@@ -1752,7 +1807,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 343 points in watch boxes",
+  "viirs_n20": "ok: 409 points in watch boxes",
   "modis": "ok: 16 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
