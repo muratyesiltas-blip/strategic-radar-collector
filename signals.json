@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T14:00:02+00:00",
+ "generatedAt": "2026-12-02T15:07:48+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -348,12 +348,21 @@
    "files": [
     "russia"
    ],
-   "points": 1,
+   "points": 2,
    "persistentDropped": 0,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 3.2,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 8.4,
    "top": [
+    {
+     "lat": 45.39138,
+     "lon": 37.88189,
+     "frp": 5.19,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 11:19Z",
+     "cell": "45.4,37.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.88189,45.39138,11z"
+    },
     {
      "lat": 45.21393,
      "lon": 36.98066,
@@ -370,8 +379,8 @@
    "files": [
     "russia"
    ],
-   "points": 6,
-   "persistentDropped": 4,
+   "points": 7,
+   "persistentDropped": 5,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 12.7,
@@ -1130,404 +1139,22 @@
    "new": false
   },
   {
-   "id": "O-972abe5c1678",
+   "id": "O-6e66d508ac63",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
    "rel": "A",
    "files": [
+    "iran",
+    "russia",
     "gulf"
    ],
-   "lang": "ar",
-   "title": "الكليةُ العسكريّةُ التقنية تحتفل بتخريج عددٍ من طلبتها",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477577/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f5d01b1ff10d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفيرُ سلطنة عُمان يقدّم أوراق اعتماده للرّئيس السُّوري",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477576/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d71fd93577e4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة التراث والسياحة تنظّم النسخة الثانية من منتدى «إيكّا الجامعي»",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477575/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-921319e21017",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "معهد السُّلطان قابوس لتعليم اللغة العربية للناطقين بغيرها ينظّم أمسية ثقافية",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477574/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e8cf281dc9a1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح النسخة الـ 56 من مسابقة كأس جلالة السُّلطان للهوكي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477573/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-131cf955986c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان راعيًا ذهبيًّا للعام السادس على التوالي لجوائز جمعية الصحفيين الأجانب بالمملكة المتحدة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477558/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5a9015df19c9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدفاع الروسية\" تعلن استهداف منشآت للطاقة والنقل وسفينة شحن في أوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477562/ona",
+   "lang": "en",
+   "title": "Iran-related Designation",
+   "url": "https://ofac.treasury.gov/recent-actions/20261202",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bca6a4c2d28d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-e74288afe189",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b90aab9bac4f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع معظم بورصات الخليج",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477566/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f703e576615e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في الدورة الـ 46 لوزراء الشؤون الاجتماعية العرب بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477567/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cc2260e07002",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنةُ عُمان تشارك دولة الإمارات في احتفالها بعيد الاتحاد الـ 55",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477571/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-03ce3ba27619",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السّفارة الألمانية بمسقط تُقيم حفل استقبال",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477570/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f4ed6f0343cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7a500901e8ac",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس جهاز الرقابة المالية والإدارية للدولة يبحث تعزيز التعاون مع المجلس الأعلى للحسابات بالمغرب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477559/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bf93c6e91703",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يلتقي القناصل الفخريين لسلطنة عُمان ويبحث تعزيز العلاقات والتعاون",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477557/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-dd06dfa056bf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فعالية تعريفية بجائزة اليونسكو-السلطان هيثم لصون التراث الثقافي غير المادي بالصين",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477512/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0773f8d6c81a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "17 يناير القادم.. انطلاق فعاليات مهرجان مسقط المسرحي في نسخته الأولى",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477463/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9eb77c061cdd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"مقاربات في النقد الثقافي\".. كتاب يعالج إشكاليات العقل والحداثة والتراث",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477454/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bec99ca13ea3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاق فعاليات شتاء ظفار بشليم وجزر الحلانيات",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477569/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3f0d25918f5a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاحتفال بتخريج 912 طالبًا وطالبة من جامعة التقنية والعلوم التطبيقية بمحافظة جنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477552/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d8c466748f79",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-90d2f61498b2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "توقيع ثماني اتفاقيات لتأهيل شبكة الكهرباء في محافظة الوسطى",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477544/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d9f505101756",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المعهد العالي للقضاء يحتفل بتخريج الدفعة السادسة من أعضاء النيابة العامة",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477538/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1a1af20fba14",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
+   "new": true
   },
   {
    "id": "O-d7a50acdf770",
@@ -1692,24 +1319,6 @@
    "new": false
   },
   {
-   "id": "O-7e2c45933325",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Issuance of Amended Iran-related General License",
-   "url": "https://ofac.treasury.gov/recent-actions/20261029",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-6f0f8d6f4225",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1807,12 +1416,12 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 409 points in watch boxes",
+  "viirs_n20": "ok: 411 points in watch boxes",
   "modis": "ok: 31 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
-  "ona": "ok: 25 items",
+  "ona": "error: <urlopen error [Errno 111] Connection refused>",
   "ofac": "ok: 10 items",
   "spa": "ok: 6 items"
  }
