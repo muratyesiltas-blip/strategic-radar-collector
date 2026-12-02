@@ -115,6 +115,27 @@ feeds:
   - {id: tt-warontherocks, name: War on the Rocks, url: 'https://warontherocks.com/feed/', home: 'https://warontherocks.com', files: [], type: thinktank, lang: en, rel: B, kind: thinktank}
 
 # GDELT DOC 2.0 fills the gap for outlets without public feeds (wires, FT, Turkish press, think tanks).
+
+  # Foreign-language lane (Arabic, Persian, Hebrew, Russian): native-script keywords in classify.yaml keep the items, Haiku adds title_en and the English summary.
+  - {id: aljazeera-ar, name: 'الجزيرة (Al Jazeera Arabic)', url: 'https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9', home: 'https://www.aljazeera.net', files: [], type: international, lang: ar, rel: B, kind: news, gnews: false}
+  - {id: aawsat, name: 'الشرق الأوسط (Asharq Al-Awsat)', url: 'https://aawsat.com/feed', home: 'https://aawsat.com', files: [gulf], type: local, lang: ar, rel: B, kind: news, gnews: false}
+  - {id: sana-ar, name: 'سانا (SANA)', url: 'https://sana.sy/feed/', home: 'https://sana.sy', files: [syria], type: official, lang: ar, rel: B, kind: news, gnews: false}
+  - {id: annahar, name: 'النهار (An-Nahar)', url: 'https://www.annahar.com/rss', home: 'https://www.annahar.com', files: [mideast], type: local, lang: ar, rel: B, kind: news, gnews: false}
+  - {id: alquds, name: 'القدس العربي (Al-Quds Al-Arabi)', url: 'https://www.alquds.co.uk/feed/', home: 'https://www.alquds.co.uk', files: [], type: international, lang: ar, rel: C, kind: news, gnews: false}
+  - {id: irna-fa, name: 'ایرنا (IRNA)', url: 'https://www.irna.ir/rss', home: 'https://www.irna.ir', files: [iran], type: official, lang: fa, rel: B, kind: news, gnews: false}
+  - {id: mehr-fa, name: 'مهر (Mehr News)', url: 'https://www.mehrnews.com/rss', home: 'https://www.mehrnews.com', files: [iran], type: local, lang: fa, rel: C, kind: news, gnews: false}
+  - {id: isna-fa, name: 'ایسنا (ISNA)', url: 'https://www.isna.ir/rss', home: 'https://www.isna.ir', files: [iran], type: local, lang: fa, rel: C, kind: news, gnews: false}
+  - {id: bbc-persian, name: 'BBC Persian', url: 'https://feeds.bbci.co.uk/persian/rss.xml', home: 'https://www.bbc.com/persian', files: [iran], type: international, lang: fa, rel: B, kind: news, gnews: false}
+  - {id: khabaronline, name: 'خبرآنلاین (Khabar Online)', url: 'https://www.khabaronline.ir/rss', home: 'https://www.khabaronline.ir', files: [iran], type: local, lang: fa, rel: C, kind: news, gnews: false}
+  - {id: ynet-he, name: 'Ynet (Hebrew)', url: 'https://www.ynet.co.il/Integration/StoryRss2.xml', home: 'https://www.ynet.co.il', files: [israel], type: local, lang: he, rel: B, kind: news, gnews: false}
+  - {id: maariv, name: 'Maariv', url: 'https://www.maariv.co.il/Rss/RssChadashot', home: 'https://www.maariv.co.il', files: [israel], type: local, lang: he, rel: B, kind: news, gnews: false}
+  - {id: haaretz-he, name: 'Haaretz (Hebrew)', url: 'https://www.haaretz.co.il/srv/htz---all-articles', home: 'https://www.haaretz.co.il', files: [israel], type: local, lang: he, rel: B, kind: news, gnews: false}
+  - {id: walla, name: 'Walla News', url: 'https://rss.walla.co.il/feed/1', home: 'https://news.walla.co.il', files: [israel], type: local, lang: he, rel: C, kind: news, gnews: false}
+  - {id: tass-ru, name: 'ТАСС (TASS)', url: 'https://tass.ru/rss/v2.xml', home: 'https://tass.ru', files: [russia], type: official, lang: ru, rel: B, kind: news, gnews: false}
+  - {id: ria-ru, name: 'РИА Новости (RIA Novosti)', url: 'https://ria.ru/export/rss2/archive/index.xml', home: 'https://ria.ru', files: [russia], type: official, lang: ru, rel: C, kind: news, gnews: false}
+  - {id: interfax-ru, name: 'Интерфакс (Interfax)', url: 'https://www.interfax.ru/rss.asp', home: 'https://www.interfax.ru', files: [russia], type: local, lang: ru, rel: B, kind: news, gnews: false}
+  - {id: meduza, name: 'Meduza', url: 'https://meduza.io/rss/all', home: 'https://meduza.io', files: [russia], type: diaspora, lang: ru, rel: B, kind: news, gnews: false}
+
 gdelt:
   enabled: true
   timespan: 4h
@@ -463,8 +484,8 @@ blocked_domains:
 # AI layer (enrich.py). Needs the repository secret ANTHROPIC_API_KEY; without it nothing runs.
 ai:
   enabled: true
-  monthly_usd: 45          # hard stop for the month (estimate from token counts)
-  daily_usd: 2.5           # hard stop for the day
+  monthly_usd: 60          # hard stop for the month (estimate from token counts)
+  daily_usd: 3             # hard stop for the day
   time_budget_seconds: 420 # stop starting new AI work after this many seconds
   workers: 4
   batch_size: 20           # items per Haiku triage call
