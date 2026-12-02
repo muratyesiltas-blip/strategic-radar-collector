@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T21:07:26+00:00",
+ "generatedAt": "2026-12-02T23:07:26+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -479,6 +479,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-6aa18d3bc896",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for December 2, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4663109/secretary-of-war-general-officer-announcements-for-december-2-2026/",
+   "published": "Wed, 02 Dec 2026 20:59:52 GMT",
+   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-5c254d636639",
    "kind": "official",
    "source": "US Department of War",
@@ -722,19 +735,6 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4646284/readout-of-secretary-of-war-pete-hegseths-meeting-with-polands-deputy-prime-min/",
    "published": "Tue, 10 Nov 2026 19:50:00 GMT",
    "summary": "Secretary of War Pete Hegseth met with Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz at the Pentagon.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-437d5e00ce84",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "The Department of War's Office of Strategic Capital Signs $150 Million Conditional Loan Commitment With Rocket Lab",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4644766/the-department-of-wars-office-of-strategic-capital-signs-150-million-conditiona/",
-   "published": "Mon, 09 Nov 2026 21:15:12 GMT",
-   "summary": "The War Department's Office of Strategic Capital announced a $150 million conditional loan commitment with Rocket Lab USA Inc. to support Rocket Lab's efforts to increase the flight rate of its reusable Neutron rocket beyond first launch to meet growing commercial and national security demand for access to space.",
    "relevant": false,
    "new": false
   },
@@ -1168,7 +1168,7 @@
    "url": "https://omannews.gov.om/topics/ar/87/show/477625/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f090d4551f7d",
@@ -1219,6 +1219,38 @@
    "new": false
   },
   {
+   "id": "O-06d6d8e9ee96",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-43e8cf37938a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-a3570e1ae1bc",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1235,86 +1267,6 @@
    "new": false
   },
   {
-   "id": "O-501baf848f53",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-686616dc1eba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2c154be4ffcf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"نِتَاج\" تُتم صفقة الشراكة الاستراتيجية مع شركة برازيلية باستثمار يتجاوز 57 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477594/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-261dd79ca399",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الشورى يناقش مشروع الميزانية العامة لعام 2027.. الاثنين المقبل",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477605/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-229070355b33",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تطوير منظومة صناعية متكاملة بالمنطقة الاقتصادية الخاصة بالدقم",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477612/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
    "id": "O-33b95eb598a8",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1326,6 +1278,22 @@
    "lang": "ar",
    "title": "262 طالبًا وطالبةً يتنافسون في الأولمبياد الوطني للابتكارات العلمية والذكاء الاصطناعي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477586/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-188a590d53be",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئة الدفاع المدني والإسعاف تدشّن مشروع توطين وتطوير مركبات الإسعاف",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477587/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1358,22 +1326,6 @@
    "lang": "ar",
    "title": "سلطنة عُمان تشارك في اجتماعات الدورة الـ48 لمجلس اتحاد مجالس البحث العلمي العربية",
    "url": "https://omannews.gov.om/topics/ar/3/show/477596/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-188a590d53be",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هيئة الدفاع المدني والإسعاف تدشّن مشروع توطين وتطوير مركبات الإسعاف",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477587/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1427,7 +1379,7 @@
    "new": false
   },
   {
-   "id": "O-43e8cf37938a",
+   "id": "O-501baf848f53",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1436,24 +1388,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-06d6d8e9ee96",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
+   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1523,6 +1459,22 @@
    "new": false
   },
   {
+   "id": "O-686616dc1eba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-bec99ca13ea3",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1534,6 +1486,54 @@
    "lang": "ar",
    "title": "انطلاق فعاليات شتاء ظفار بشليم وجزر الحلانيات",
    "url": "https://omannews.gov.om/topics/ar/116/show/477569/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1a1af20fba14",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-bca6a4c2d28d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c421688ce090",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اللجنة الدائمة للإحصاء تستعرض مستجدات العمل الإحصائي الوطني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477621/ona",
    "published": "",
    "relevant": false,
    "new": false
