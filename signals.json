@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T17:07:46+00:00",
+ "generatedAt": "2026-12-02T19:07:39+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -489,7 +489,7 @@
    "published": "Wed, 02 Dec 2026 16:13:00 GMT",
    "summary": "The War Department and seven partner countries signed a nonbinding statement of intent to strengthen cooperation on advanced battery technologies for the warfighter, with a focus on securing supply chains, improving interoperability and reducing dependence on adversarial sources of components.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-50a021941290",
@@ -1152,6 +1152,182 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477615/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f090d4551f7d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان يرتفع 3 دولارات أمريكية و98 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477585/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-1ff4d0f5a8b2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع أسعار الذهب وسط ترقب بيانات الوظائف الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477624/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-260c3afbc9d6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة موسكو يغلق على ارتفاع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477623/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-69d9b860d75a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "شرطة عُمان السلطانية تتصدر نتائج مسابقة الاتحاد لالتقاط الأوتاد ببركاء",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477622/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-33b95eb598a8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "262 طالبًا وطالبةً يتنافسون في الأولمبياد الوطني للابتكارات العلمية والذكاء الاصطناعي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477586/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7cba4884c81a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء برنامج التواصل المجتمعي في الأكاديمية السلطانية للإدارة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477588/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5054fa149951",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في اجتماعات الدورة الـ48 لمجلس اتحاد مجالس البحث العلمي العربية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477596/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-188a590d53be",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئة الدفاع المدني والإسعاف تدشّن مشروع توطين وتطوير مركبات الإسعاف",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477587/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2e1429e843e3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وهولندا تبحثان علاقات التعاون خلال جلسة المشاورات السياسية الـ 32",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477595/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e8a5d8120b62",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الجيش السلطاني العُماني يحتفل بتخريج دورتين من الضباط المرشحين والجامعيين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477598/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7155ce8c236f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تسليم البراءة السلطانية وشهادات التخرج لخريجي كلية السلطان قابوس العسكرية وتكريم الأوائل",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477597/ona",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1168,10 +1344,10 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-2c154be4ffcf",
+   "id": "O-43e8cf37938a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1180,30 +1356,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "\"نِتَاج\" تُتم صفقة الشراكة الاستراتيجية مع شركة برازيلية باستثمار يتجاوز 57 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477594/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-261dd79ca399",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الشورى يناقش مشروع الميزانية العامة لعام 2027.. الاثنين المقبل",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477605/ona",
+   "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-686616dc1eba",
+   "id": "O-06d6d8e9ee96",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1212,139 +1372,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
+   "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
    "published": "",
    "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-03ce3ba27619",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السّفارة الألمانية بمسقط تُقيم حفل استقبال",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477570/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cc2260e07002",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنةُ عُمان تشارك دولة الإمارات في احتفالها بعيد الاتحاد الـ 55",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477571/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1a1af20fba14",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b472d651114f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفارة الولايات المتحدة الأمريكية بمسقط تُقيم حفل استقبال",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477620/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-a3570e1ae1bc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء أعمال مؤتمرين لاستعراض أحدث مستجدات جراحة الأوعية الدموية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477582/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f703e576615e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في الدورة الـ 46 لوزراء الشؤون الاجتماعية العرب بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477567/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-131cf955986c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان راعيًا ذهبيًّا للعام السادس على التوالي لجوائز جمعية الصحفيين الأجانب بالمملكة المتحدة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477558/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f4ed6f0343cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء معرض \"عُمان أجروفود 2026\" في دورته الثامنة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477560/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-e74288afe189",
@@ -1363,54 +1395,6 @@
    "new": false
   },
   {
-   "id": "O-dd06dfa056bf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فعالية تعريفية بجائزة اليونسكو-السلطان هيثم لصون التراث الثقافي غير المادي بالصين",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477512/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0773f8d6c81a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "17 يناير القادم.. انطلاق فعاليات مهرجان مسقط المسرحي في نسخته الأولى",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477463/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9eb77c061cdd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"مقاربات في النقد الثقافي\".. كتاب يعالج إشكاليات العقل والحداثة والتراث",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477454/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-60c86cf27e58",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1424,7 +1408,39 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/477616/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3cd4b2c91bcb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق معرض أنامل ريفية بولاية ينقل",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477609/ona",
+   "published": "",
+   "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-686616dc1eba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-bec99ca13ea3",
@@ -1459,7 +1475,7 @@
    "new": false
   },
   {
-   "id": "O-d8c466748f79",
+   "id": "O-1a1af20fba14",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1468,26 +1484,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "محافظة الداخلية تعلن المشروعات الفائزة في برنامج \"تمكين\" للتخطيط التنموي والاستثماري",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477546/ona",
+   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
    "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-90d2f61498b2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "توقيع ثماني اتفاقيات لتأهيل شبكة الكهرباء في محافظة الوسطى",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477544/ona",
-   "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": false
   },
   {
@@ -1507,6 +1507,22 @@
    "new": false
   },
   {
+   "id": "O-c421688ce090",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اللجنة الدائمة للإحصاء تستعرض مستجدات العمل الإحصائي الوطني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477621/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-a85ce59fd082",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1520,23 +1536,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477619/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d463b750904d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع الأسهم الأمريكية والأنظار على قرار الفائدة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477618/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6e66d508ac63",
