@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:07:21+00:00",
+ "generatedAt": "2026-12-03T05:07:35+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -10,10 +10,10 @@
     "gulf"
    ],
    "points": 74,
-   "persistentDropped": 66,
-   "newPoints": 8,
-   "newCells": 7,
-   "frpNew": 15.8,
+   "persistentDropped": 67,
+   "newPoints": 7,
+   "newCells": 6,
+   "frpNew": 14.8,
    "top": [
     {
      "lat": 27.22472,
@@ -50,15 +50,6 @@
      "time": "2026-12-01 22:16Z",
      "cell": "25.2,55.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42811,25.15008,11z"
-    },
-    {
-     "lat": 27.3022,
-     "lon": 56.3023,
-     "frp": 0.93,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 21:59Z",
-     "cell": "27.3,56.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.3023,27.3022,11z"
     },
     {
      "lat": 25.15011,
@@ -273,20 +264,11 @@
     "syria"
    ],
    "points": 8,
-   "persistentDropped": 6,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 2.1,
+   "persistentDropped": 7,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.0,
    "top": [
-    {
-     "lat": 31.33492,
-     "lon": 36.12978,
-     "frp": 1.09,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 23:37Z",
-     "cell": "31.3,36.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.12978,31.33492,11z"
-    },
     {
      "lat": 32.63541,
      "lon": 35.36792,
@@ -1128,6 +1110,54 @@
    "new": false
   },
   {
+   "id": "O-af343fb2cfb3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يرتفع وسط رهانات على نمو اقتصاد أمريكا ورفع الفائدة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477628/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7b3f0d13506c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النفط يرتفع لليوم الثالث مع تصاعد المخاوف إزاء إمدادات الشرق الأوسط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477627/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c7dc6531bc4f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعار الذهب تتراجع وسط ترقب بيانات وظائف أمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477626/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-bb2059410b40",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1139,54 +1169,6 @@
    "lang": "ar",
    "title": "ارتفاع حصيلة وفيات \"إيبولا\" بالكونجو الديمقراطية إلى 6082 حالة",
    "url": "https://omannews.gov.om/topics/ar/87/show/477625/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f090d4551f7d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 3 دولارات أمريكية و98 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477585/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1ff4d0f5a8b2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع أسعار الذهب وسط ترقب بيانات الوظائف الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477624/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-260c3afbc9d6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة موسكو يغلق على ارتفاع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477623/ona",
    "published": "",
    "relevant": false,
    "new": false
