@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:09:24+00:00",
+ "generatedAt": "2026-12-03T16:41:16+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -315,76 +315,7 @@
    ]
   }
  },
- "alerts": [
-  {
-   "id": "T-e484e5ef0109",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 96.22 MW near 24.51, 49.11 (modis, 2026-11-30 00:22Z)",
-   "lat": 24.51171,
-   "lon": 49.11213,
-   "frp": 96.22,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.11213,24.51171,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-01T16:11:00+00:00"
-  },
-  {
-   "id": "T-fa0a3599cb6b",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 78.85 MW near 24.50, 49.10 (modis, 2026-12-01 01:00Z)",
-   "lat": 24.50322,
-   "lon": 49.10241,
-   "frp": 78.85,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.10241,24.50322,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-01T16:11:00+00:00"
-  },
-  {
-   "id": "T-d18fb7f134aa",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 70.5 MW near 24.12, 49.12 (viirs_n20, 2026-11-30 10:08Z)",
-   "lat": 24.121,
-   "lon": 49.11658,
-   "frp": 70.5,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.11658,24.121,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-01T16:11:00+00:00"
-  },
-  {
-   "id": "T-a3db65408aa4",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 68.79 MW near 24.12, 49.12 (viirs_n20, 2026-12-01 09:49Z)",
-   "lat": 24.11583,
-   "lon": 49.11775,
-   "frp": 68.79,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.11775,24.11583,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-01T16:11:00+00:00"
-  }
- ],
+ "alerts": [],
  "newAlerts": 0,
  "official": [
   {
@@ -1080,6 +1011,38 @@
    "new": false
   },
   {
+   "id": "O-40a2fb0cac59",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صدور التّرجمة النرويجيّة للمجموعة القصصيّة العُمانية \"اثنتا عشرة نجمة\" في سياقات سردية متعدّدة",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477665/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-046ee9543e35",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-3e119b414d34",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1109,39 +1072,7 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-1a8b12fcfac6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البورصات الخليجية تغلق على ارتفاع رغم مخاطر الشحن البحري",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477662/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3927ece6e8c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-06d6d8e9ee96",
@@ -1171,22 +1102,6 @@
    "lang": "ar",
    "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
    "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a3570e1ae1bc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء أعمال مؤتمرين لاستعراض أحدث مستجدات جراحة الأوعية الدموية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477582/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1240,6 +1155,22 @@
    "new": false
   },
   {
+   "id": "O-501baf848f53",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-eb97f12ffd56",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1253,7 +1184,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1e1b54cc3c88",
@@ -1352,22 +1283,6 @@
    "new": false
   },
   {
-   "id": "O-501baf848f53",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-e74288afe189",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1459,6 +1374,22 @@
    "lang": "ar",
    "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري لولاية العوابي",
    "url": "https://omannews.gov.om/topics/ar/121/show/477616/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3927ece6e8c1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
    "published": "",
    "relevant": false,
    "new": false
