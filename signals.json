@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:07:44+00:00",
+ "generatedAt": "2026-12-03T15:09:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -59,30 +59,12 @@
     "gulf",
     "iran"
    ],
-   "points": 276,
-   "persistentDropped": 267,
-   "newPoints": 9,
-   "newCells": 8,
-   "frpNew": 48.6,
+   "points": 289,
+   "persistentDropped": 282,
+   "newPoints": 7,
+   "newCells": 7,
+   "frpNew": 25.6,
    "top": [
-    {
-     "lat": 27.998,
-     "lon": 48.73925,
-     "frp": 11.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 09:13Z",
-     "cell": "28.0,48.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.73925,27.998,11z"
-    },
-    {
-     "lat": 28.00355,
-     "lon": 48.73756,
-     "frp": 11.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 09:13Z",
-     "cell": "28.0,48.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.73756,28.00355,11z"
-    },
     {
      "lat": 28.41692,
      "lon": 48.95544,
@@ -136,6 +118,15 @@
      "time": "2026-12-03 09:13Z",
      "cell": "28.3,49.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65946,28.31939,11z"
+    },
+    {
+     "lat": 24.35301,
+     "lon": 48.98746,
+     "frp": 0.65,
+     "sensor": "viirs_n20",
+     "time": "2026-12-02 21:59Z",
+     "cell": "24.4,49.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.98746,24.35301,11z"
     }
    ]
   },
@@ -144,8 +135,8 @@
    "files": [
     "iran"
    ],
-   "points": 75,
-   "persistentDropped": 75,
+   "points": 79,
+   "persistentDropped": 79,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -157,12 +148,22 @@
     "mideast",
     "gulf"
    ],
-   "points": 1,
+   "points": 2,
    "persistentDropped": 1,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 2.0,
+   "top": [
+    {
+     "lat": 12.79204,
+     "lon": 43.03867,
+     "frp": 2.04,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 10:49Z",
+     "cell": "12.8,43.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.03867,12.79204,11z"
+    }
+   ]
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -207,12 +208,21 @@
     "mideast",
     "syria"
    ],
-   "points": 2,
+   "points": 3,
    "persistentDropped": 1,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 1.0,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 4.5,
    "top": [
+    {
+     "lat": 33.31614,
+     "lon": 36.45512,
+     "frp": 3.5,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 10:55Z",
+     "cell": "33.3,36.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.45512,33.31614,11z"
+    },
     {
      "lat": 32.63541,
      "lon": 35.36792,
@@ -651,7 +661,7 @@
    "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
    "published": "Thu, 03 Dec 2026 11:27:11 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c929b338797c",
@@ -1070,7 +1080,7 @@
    "new": false
   },
   {
-   "id": "O-8534a5d3b5c9",
+   "id": "O-3e119b414d34",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1079,14 +1089,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح سد وادي ويت بولاية صحار",
-   "url": "https://omannews.gov.om/topics/ar/120/show/477659/ona",
+   "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d641c8ffa24b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-f8205c8328d4",
+   "id": "O-1a8b12fcfac6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1095,14 +1121,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح فنادق في مسندم ضمن مشروعات الاستثمارات المشتركة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477656/ona",
+   "title": "البورصات الخليجية تغلق على ارتفاع رغم مخاطر الشحن البحري",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477662/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-decd45574ae2",
+   "id": "O-3927ece6e8c1",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1111,24 +1137,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمم المتحدة تتوقع استمرار ظاهرة \"إل نينيو\" حتى مايو المقبل",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477658/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-161cb3bbc9d5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.08 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477657/ona",
+   "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1230,6 +1240,22 @@
    "new": false
   },
   {
+   "id": "O-eb97f12ffd56",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المختبر الوطني لمبادرة \"ازرع عُمان\" يعد محفظة وطنية تستهدف أكثر من 206 ملايين شجرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-1e1b54cc3c88",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1243,23 +1269,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477653/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3e119b414d34",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f4978cd8ad34",
@@ -1275,7 +1285,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477648/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d4c8fcd5d940",
@@ -1374,6 +1384,22 @@
    "new": false
   },
   {
+   "id": "O-8534a5d3b5c9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح سد وادي ويت بولاية صحار",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477659/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-114eec19705a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1433,22 +1459,6 @@
    "lang": "ar",
    "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري لولاية العوابي",
    "url": "https://omannews.gov.om/topics/ar/121/show/477616/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3cd4b2c91bcb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاق معرض أنامل ريفية بولاية ينقل",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477609/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1647,7 +1657,7 @@
    "url": "https://www.spa.gov.sa/en/N2742316",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ce9cb25e4b4b",
@@ -1663,7 +1673,7 @@
    "url": "https://www.spa.gov.sa/en/N2742273",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6df590efe3cd",
@@ -1731,7 +1741,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 374 points in watch boxes",
+  "viirs_n20": "ok: 393 points in watch boxes",
   "modis": "ok: 39 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
