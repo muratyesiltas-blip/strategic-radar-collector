@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:07:30+00:00",
+ "generatedAt": "2026-12-03T13:07:44+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -59,12 +59,39 @@
     "gulf",
     "iran"
    ],
-   "points": 257,
-   "persistentDropped": 252,
-   "newPoints": 5,
-   "newCells": 5,
-   "frpNew": 17.1,
+   "points": 276,
+   "persistentDropped": 267,
+   "newPoints": 9,
+   "newCells": 8,
+   "frpNew": 48.6,
    "top": [
+    {
+     "lat": 27.998,
+     "lon": 48.73925,
+     "frp": 11.52,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 09:13Z",
+     "cell": "28.0,48.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.73925,27.998,11z"
+    },
+    {
+     "lat": 28.00355,
+     "lon": 48.73756,
+     "frp": 11.52,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 09:13Z",
+     "cell": "28.0,48.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.73756,28.00355,11z"
+    },
+    {
+     "lat": 28.41692,
+     "lon": 48.95544,
+     "frp": 5.78,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 09:13Z",
+     "cell": "28.4,49.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.95544,28.41692,11z"
+    },
     {
      "lat": 25.47482,
      "lon": 47.10986,
@@ -102,13 +129,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.95049,26.63806,11z"
     },
     {
-     "lat": 24.35301,
-     "lon": 48.98746,
-     "frp": 0.65,
+     "lat": 28.31939,
+     "lon": 49.65946,
+     "frp": 2.68,
      "sensor": "viirs_n20",
-     "time": "2026-12-02 21:59Z",
-     "cell": "24.4,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.98746,24.35301,11z"
+     "time": "2026-12-03 09:13Z",
+     "cell": "28.3,49.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65946,28.31939,11z"
     }
    ]
   },
@@ -117,8 +144,8 @@
    "files": [
     "iran"
    ],
-   "points": 62,
-   "persistentDropped": 62,
+   "points": 75,
+   "persistentDropped": 75,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -143,8 +170,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 4,
-   "persistentDropped": 3,
+   "points": 6,
+   "persistentDropped": 5,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 0.4,
@@ -202,11 +229,11 @@
    "files": [
     "russia"
    ],
-   "points": 4,
+   "points": 5,
    "persistentDropped": 0,
-   "newPoints": 4,
-   "newCells": 3,
-   "frpNew": 9.8,
+   "newPoints": 5,
+   "newCells": 4,
+   "frpNew": 13.5,
    "top": [
     {
      "lat": 45.39138,
@@ -216,6 +243,15 @@
      "time": "2026-12-02 11:19Z",
      "cell": "45.4,37.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.88189,45.39138,11z"
+    },
+    {
+     "lat": 45.00325,
+     "lon": 37.72994,
+     "frp": 3.77,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 09:17Z",
+     "cell": "45.0,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.72994,45.00325,11z"
     },
     {
      "lat": 45.21393,
@@ -602,6 +638,22 @@
    "new": false
   },
   {
+   "id": "O-639bb3fd135e",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 235, 3 December 2026, Regarding the Inscription of Türkiye’s Multinational Nomination Files on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
+   "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
+   "published": "Thu, 03 Dec 2026 11:27:11 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-c929b338797c",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -986,22 +1038,6 @@
    "new": false
   },
   {
-   "id": "O-f04990b31c03",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 215, 8 November 2026, Regarding the Terrorist Attack in Poland",
-   "url": "http://www.mfa.gov.tr/no_-215_-polonya-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
-   "published": "Mon, 23 Nov 2026 14:14:28 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-32181429f663",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1034,7 +1070,7 @@
    "new": false
   },
   {
-   "id": "O-fe73dcfdaaef",
+   "id": "O-8534a5d3b5c9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1043,14 +1079,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع الأسهم الأوروبية بدعم من قطاعي التكنولوجيا والصناعة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477647/ona",
+   "title": "افتتاح سد وادي ويت بولاية صحار",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477659/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-114eec19705a",
+   "id": "O-f8205c8328d4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1059,30 +1095,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d4c8fcd5d940",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجيش السلطاني العُماني يشارك في تمرين (مراكز القيادة تكامل بري /2) بالسعودية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477646/ona",
+   "title": "افتتاح فنادق في مسندم ضمن مشروعات الاستثمارات المشتركة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477656/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-2cc6eb20fc7c",
+   "id": "O-decd45574ae2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1091,10 +1111,26 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "التضخم في تركيا يتخطى 30 بالمائة في نوفمبر",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477645/ona",
+   "title": "الأمم المتحدة تتوقع استمرار ظاهرة \"إل نينيو\" حتى مايو المقبل",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477658/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-161cb3bbc9d5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.08 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477657/ona",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
@@ -1194,6 +1230,70 @@
    "new": false
   },
   {
+   "id": "O-1e1b54cc3c88",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الدولة يستضيف وزير المالية لمناقشة مشروع الميزانية العامة للدولة للسنة المالية 2027م",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477653/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3e119b414d34",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f4978cd8ad34",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال مؤتمر مسقط الدولي المشترك لطب وجراحة العيون",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477648/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d4c8fcd5d940",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الجيش السلطاني العُماني يشارك في تمرين (مراكز القيادة تكامل بري /2) بالسعودية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477646/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-8677ea8c7a08",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1242,38 +1342,6 @@
    "new": false
   },
   {
-   "id": "O-f15c11354fc3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفارة سلطنة عُمان لدى الولايات المتحدة الأمريكية تُقيم حفل استقبال بمناسبة اليوم الوطني المجيد",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477629/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5054fa149951",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في اجتماعات الدورة الـ48 لمجلس اتحاد مجالس البحث العلمي العربية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477596/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-501baf848f53",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1301,6 +1369,22 @@
    "lang": "ar",
    "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
    "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-114eec19705a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1367,54 +1451,6 @@
    "url": "https://omannews.gov.om/topics/ar/124/show/477609/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-686616dc1eba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6ebe977d91ad",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالةُ السُّلطان يبعثُ رسالةً خطيّةً لرئيس مجلس السيادة الانتقالي السوداني",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477615/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1a1af20fba14",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1598,6 +1634,38 @@
    "new": false
   },
   {
+   "id": "O-b51c16ef5c35",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Heritage Village of Uyun Al-Jiwa: Historic Landmarks Reflecting Authenticity of Najdi Architecture in Qassim",
+   "url": "https://www.spa.gov.sa/en/N2742316",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ce9cb25e4b4b",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Arabian Oryx Moves Out of Threatened Categories After Four Decades of Saudi Conservation Efforts",
+   "url": "https://www.spa.gov.sa/en/N2742273",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-6df590efe3cd",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1611,7 +1679,7 @@
    "url": "https://www.spa.gov.sa/en/N2742188",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6f0f8d6f4225",
@@ -1663,13 +1731,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 339 points in watch boxes",
+  "viirs_n20": "ok: 374 points in watch boxes",
   "modis": "ok: 39 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 1 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 4 items"
+  "spa": "ok: 6 items"
  }
 }
