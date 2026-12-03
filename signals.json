@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:07:33+00:00",
+ "generatedAt": "2026-12-03T23:07:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -319,19 +319,6 @@
  "newAlerts": 0,
  "official": [
   {
-   "id": "O-c5bb3f138a98",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4668362/project-agincourt-establishes-accelerated-milestones-to-launch-us-autonomous-wa/",
-   "published": "Thu, 03 Dec 2026 20:31:33 GMT",
-   "summary": "Moving on an urgent, fast-tracked timeline, the leadership of Project Agincourt has finalized the strategic roadmap to establish the U.S. Autonomous Warfare Command, with initial operational capability set for Oct. 1, 2027.",
-   "relevant": false,
-   "new": true
-  },
-  {
    "id": "O-6aa18d3bc896",
    "kind": "official",
    "source": "US Department of War",
@@ -575,6 +562,19 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4646990/department-of-war-expands-community-based-childcare-fee-assistance/",
    "published": "Thu, 12 Nov 2026 17:42:00 GMT",
    "summary": "The War Department remains focused on building and maintaining a ready, lethal fighting force prepared to dominate the battlefield and achieve peace through strength.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-aab2442838c4",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4646284/readout-of-secretary-of-war-pete-hegseths-meeting-with-polands-deputy-prime-min/",
+   "published": "Tue, 10 Nov 2026 19:50:00 GMT",
+   "summary": "Secretary of War Pete Hegseth met with Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz at the Pentagon.",
    "relevant": false,
    "new": false
   },
@@ -1008,7 +1008,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-214e846f074a",
@@ -1024,7 +1024,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477670/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b1970362aa0c",
@@ -1040,7 +1040,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/477669/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a4e730bb5874",
@@ -1056,7 +1056,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477668/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c7dc6531bc4f",
@@ -1637,22 +1637,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-1429e13b0f87",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "From Taif to AlUla: Saudi Arabia’s Efforts to Protect the Arabian Leopard",
-   "url": "https://www.spa.gov.sa/en/N2738947",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1663,6 +1647,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 6 items"
+  "spa": "ok: 5 items"
  }
 }
