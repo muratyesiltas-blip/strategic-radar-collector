@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:07:40+00:00",
+ "generatedAt": "2026-12-03T19:08:01+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -579,6 +579,22 @@
    "new": false
   },
   {
+   "id": "O-f57c62f11f34",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 236, 3 December 2026, Regarding the Loss of Life Among Syrian Military Personnel in an Accident in Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-236_-suudi-arabistan-da-meydana-gelen-kazada-suriyeli-askeri-personelin-hayatini-kaybetmesi-hk.en.mfa",
+   "published": "Thu, 03 Dec 2026 15:31:41 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-639bb3fd135e",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -963,22 +979,6 @@
    "new": false
   },
   {
-   "id": "O-b0fc72bf874b",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 216, 9 November 2026, Regarding the Train Accident in Egypt",
-   "url": "http://www.mfa.gov.tr/no_-216_-misir-da-meydana-gelen-tren-kazasi-hk.en.mfa",
-   "published": "Mon, 23 Nov 2026 14:16:30 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-32181429f663",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1009,6 +1009,38 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-43019b662ee4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الإعلانُ عن فتح باب الترشّح للدّورة الأولى من جائزة اليونسكو- السُّلطان هيثم لصون التراث الثقافي غير المادي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477667/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-248544986381",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزيرُ الخارجيّة ونظيرُه المصري يبحثان مُستجدّات الأوضاع الإقليميّة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477666/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-40a2fb0cac59",
@@ -1043,6 +1075,102 @@
    "new": false
   },
   {
+   "id": "O-bb2059410b40",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة وفيات \"إيبولا\" بالكونجو الديمقراطية إلى 6082 حالة",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477625/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c7dc6531bc4f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعار الذهب تتراجع وسط ترقب بيانات وظائف أمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477626/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7b3f0d13506c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النفط يرتفع لليوم الثالث مع تصاعد المخاوف إزاء إمدادات الشرق الأوسط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477627/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-af343fb2cfb3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يرتفع وسط رهانات على نمو اقتصاد أمريكا ورفع الفائدة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477628/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f15c11354fc3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سفارة سلطنة عُمان لدى الولايات المتحدة الأمريكية تُقيم حفل استقبال بمناسبة اليوم الوطني المجيد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477629/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-20053409c9b3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سفير سلطنة عُمان يقدم أوراق اعتماده للرئيس الأنجولي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477630/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-3e119b414d34",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1054,118 +1182,6 @@
    "lang": "ar",
    "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
    "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d641c8ffa24b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-06d6d8e9ee96",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-43e8cf37938a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-33b95eb598a8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "262 طالبًا وطالبةً يتنافسون في الأولمبياد الوطني للابتكارات العلمية والذكاء الاصطناعي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477586/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-188a590d53be",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هيئة الدفاع المدني والإسعاف تدشّن مشروع توطين وتطوير مركبات الإسعاف",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477587/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7cba4884c81a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء برنامج التواصل المجتمعي في الأكاديمية السلطانية للإدارة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477588/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2e1429e843e3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وهولندا تبحثان علاقات التعاون خلال جلسة المشاورات السياسية الـ 32",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477595/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1267,22 +1283,6 @@
    "new": false
   },
   {
-   "id": "O-20053409c9b3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفير سلطنة عُمان يقدم أوراق اعتماده للرئيس الأنجولي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477630/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-501baf848f53",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1299,6 +1299,38 @@
    "new": false
   },
   {
+   "id": "O-43e8cf37938a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-06d6d8e9ee96",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-e74288afe189",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1310,6 +1342,22 @@
    "lang": "ar",
    "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
    "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d641c8ffa24b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1342,54 +1390,6 @@
    "lang": "ar",
    "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
    "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6854d6ee4156",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-69d9b860d75a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شرطة عُمان السلطانية تتصدر نتائج مسابقة الاتحاد لالتقاط الأوتاد ببركاء",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477622/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-60c86cf27e58",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري لولاية العوابي",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477616/ona",
    "published": "",
    "relevant": false,
    "new": false
