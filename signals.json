@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:07:45+00:00",
+ "generatedAt": "2026-12-03T09:07:32+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1015,10 +1015,10 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-11/28/fifa-u-17-world-cup-qatar-2026-round-of-32-gets-underway-monday",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-114eec19705a",
+   "id": "O-0a4c1927bf3d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1027,14 +1027,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
+   "title": "جلالة السُّلطان يستقبل سمو الشيخ سرور آل نهيان",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477642/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-f13de75620ab",
+   "id": "O-8677ea8c7a08",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1043,14 +1043,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إمدادات الديزل الروسي العالمية تسهم في خفض أسعار الوقود بأمريكا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477636/ona",
+   "title": "سلطنة عُمان تشارك دول العالم الاحتفاء باليوم الدولي للأشخاص ذوي الإعاقة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477644/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-08aa7b6c002f",
+   "id": "O-44950560db45",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1059,14 +1059,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع احتياطي النقد الأجنبي في كوريا خلال نوفمبر",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477635/ona",
+   "title": "سعر نفط عُمان ينخفض دولارًا أمريكيًّا و64 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477643/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-6854d6ee4156",
+   "id": "O-ea96b2fa4e34",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1075,14 +1075,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
+   "title": "أوكيو تُسند عقدين للتصاميم الهندسية الأولية لمشروع استخلاص سوائل الغاز الطبيعي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477641/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-85c10556d8cb",
+   "id": "O-e61cc1c20749",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1091,8 +1091,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "نيبال تعلن رسميًّا وفاة 3915 مفقودًا منذ الفيضانات المدمرة التي اجتاحتها في أغسطس",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477633/ona",
+   "title": "/جوجل/ تطلق نموذجًا مفتوحًا يتنبأ باستجابة الخلايا البشرية للأدوية لتسريع أبحاث السرطان",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477640/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1207,7 +1207,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477631/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-20053409c9b3",
@@ -1223,7 +1223,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477630/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f15c11354fc3",
@@ -1239,7 +1239,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477629/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5054fa149951",
@@ -1285,6 +1285,38 @@
    "lang": "ar",
    "title": "بدء التصفيات النهائية لمسابقة السلطان قابوس للقرآن الكريم بمحافظة مسقط",
    "url": "https://omannews.gov.om/topics/ar/6/show/477564/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-114eec19705a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6854d6ee4156",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1338,22 +1370,6 @@
    "new": false
   },
   {
-   "id": "O-686616dc1eba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-6ebe977d91ad",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1400,22 +1416,6 @@
    "published": "",
    "relevant": true,
    "new": false
-  },
-  {
-   "id": "O-99179abf2a9e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المؤشر نيكي الياباني يصعد بدعم من أسهم شركات التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477632/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
   },
   {
    "id": "O-6e66d508ac63",
