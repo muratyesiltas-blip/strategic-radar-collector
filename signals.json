@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T09:07:32+00:00",
+ "generatedAt": "2026-12-03T11:07:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1031,10 +1031,10 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/477642/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-8677ea8c7a08",
+   "id": "O-fe73dcfdaaef",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1043,14 +1043,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تشارك دول العالم الاحتفاء باليوم الدولي للأشخاص ذوي الإعاقة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477644/ona",
+   "title": "ارتفاع الأسهم الأوروبية بدعم من قطاعي التكنولوجيا والصناعة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477647/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-44950560db45",
+   "id": "O-114eec19705a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1059,14 +1059,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض دولارًا أمريكيًّا و64 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477643/ona",
+   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-ea96b2fa4e34",
+   "id": "O-d4c8fcd5d940",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1075,14 +1075,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أوكيو تُسند عقدين للتصاميم الهندسية الأولية لمشروع استخلاص سوائل الغاز الطبيعي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477641/ona",
+   "title": "الجيش السلطاني العُماني يشارك في تمرين (مراكز القيادة تكامل بري /2) بالسعودية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477646/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-e61cc1c20749",
+   "id": "O-2cc6eb20fc7c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1091,10 +1091,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "/جوجل/ تطلق نموذجًا مفتوحًا يتنبأ باستجابة الخلايا البشرية للأدوية لتسريع أبحاث السرطان",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477640/ona",
+   "title": "التضخم في تركيا يتخطى 30 بالمائة في نوفمبر",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477645/ona",
    "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": true
   },
   {
@@ -1189,6 +1189,22 @@
    "lang": "ar",
    "title": "بدء برنامج التواصل المجتمعي في الأكاديمية السلطانية للإدارة",
    "url": "https://omannews.gov.om/topics/ar/3/show/477588/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8677ea8c7a08",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك دول العالم الاحتفاء باليوم الدولي للأشخاص ذوي الإعاقة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477644/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1290,22 +1306,6 @@
    "new": false
   },
   {
-   "id": "O-114eec19705a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-6854d6ee4156",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1370,6 +1370,22 @@
    "new": false
   },
   {
+   "id": "O-686616dc1eba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة التقنية والعلوم التطبيقية بعبري تحتفل بتخريج دفعة جديدة من طلبتها",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477593/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-6ebe977d91ad",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1397,22 +1413,6 @@
    "lang": "ar",
    "title": "استشهادُ 3 فلسطينيين بنيران الاحتلال الإسرائيلي في غزة",
    "url": "https://omannews.gov.om/topics/ar/5/show/477572/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bca6a4c2d28d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تفجيرات إسرائيلية وقصف مدفعي يستهدف بلدات في جنوب لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477563/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1598,6 +1598,22 @@
    "new": false
   },
   {
+   "id": "O-6df590efe3cd",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Najran Starts Citrus Harvest Season with Production Exceeding 40,000 Tons",
+   "url": "https://www.spa.gov.sa/en/N2742188",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-6f0f8d6f4225",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1654,6 +1670,6 @@
   "qna": "ok: 1 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 3 items"
+  "spa": "ok: 4 items"
  }
 }
