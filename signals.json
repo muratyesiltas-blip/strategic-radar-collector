@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:41:16+00:00",
+ "generatedAt": "2026-12-03T17:07:40+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1024,7 +1024,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477665/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-046ee9543e35",
@@ -1040,7 +1040,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3e119b414d34",
@@ -1155,7 +1155,7 @@
    "new": false
   },
   {
-   "id": "O-501baf848f53",
+   "id": "O-2e1429e843e3",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1164,8 +1164,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
+   "title": "سلطنة عُمان وهولندا تبحثان علاقات التعاون خلال جلسة المشاورات السياسية الـ 32",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477595/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1283,6 +1283,22 @@
    "new": false
   },
   {
+   "id": "O-501baf848f53",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-e74288afe189",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1374,22 +1390,6 @@
    "lang": "ar",
    "title": "ندوة علمية توصي بتوثيق المعالم والموروث الحضاري لولاية العوابي",
    "url": "https://omannews.gov.om/topics/ar/121/show/477616/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3927ece6e8c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
    "published": "",
    "relevant": false,
    "new": false
