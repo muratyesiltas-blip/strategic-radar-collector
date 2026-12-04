@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:07:39+00:00",
+ "generatedAt": "2026-12-04T19:07:36+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -244,6 +244,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-37ee3b472b45",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for December 4, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4669098/secretary-of-war-general-officer-announcements-for-december-4-2026/",
+   "published": "Fri, 04 Dec 2026 17:47:24 GMT",
+   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-12bba1e86039",
    "kind": "official",
    "source": "US Department of War",
@@ -254,7 +267,7 @@
    "published": "Fri, 04 Dec 2026 15:10:00 GMT",
    "summary": "Senior representatives from ten Combined Space Operations Initiative nations met in Oslo, Norway, to strengthen combined space operations and deterrence.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c5bb3f138a98",
@@ -487,19 +500,6 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4647618/department-of-war-redesignates-cdao-as-super-intelligence-office/",
    "published": "Fri, 13 Nov 2026 14:00:27 GMT",
    "summary": "The War Department announced the official redesignation of the Chief Digital and Artificial Intelligence Office as the Department of War Super Intelligence Office.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-822828971081",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Secretary of War Pete Hegseth Elevates Special Operations Leadership to Revitalize the Legacy of the Office of Strategic Services",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4643910/secretary-of-war-pete-hegseth-elevates-special-operations-leadership-to-revital/",
-   "published": "Thu, 12 Nov 2026 19:00:33 GMT",
-   "summary": "Marking a historic shift in the civilian oversight of our nation's elite forces, Secretary of War Pete Hegseth issued a memorandum to elevate the assistant secretary of war for special operations and low-intensity conflict to equal footing with the military department secretaries.",
    "relevant": false,
    "new": false
   },
@@ -920,6 +920,38 @@
    "new": false
   },
   {
+   "id": "O-fbb1f8831f2d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نادي ليفربول الإنجليزي يجدد عقد تري نيوني",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477698/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-51b6b13ab2b1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرعُ تسعة أشخاص على الأقلّ في انفجار لغم بولاية بورنو النيجيرية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477696/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-12134260151b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -933,7 +965,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477695/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-dd5adaa035cc",
@@ -947,70 +979,6 @@
    "lang": "ar",
    "title": "البريطاني نوريس يتصدّر التّجارب الحرّة الثانية لجائزة أبوظبي الكبرى للفورمولا1",
    "url": "https://omannews.gov.om/topics/ar/8/show/477694/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-7aed006fb60c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اجتماعٌ دوليٌّ بمسقط لمُتابعة تنفيذ قرار سلطنة عُمان للوقاية من السّرطان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477693/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-81391b0fd594",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-248544986381",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزيرُ الخارجيّة ونظيرُه المصري يبحثان مُستجدّات الأوضاع الإقليميّة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477666/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-43019b662ee4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلانُ عن فتح باب الترشّح للدّورة الأولى من جائزة اليونسكو- السُّلطان هيثم لصون التراث الثقافي غير المادي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477667/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1080,6 +1048,70 @@
    "new": false
   },
   {
+   "id": "O-f30bdb16bed2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النفط يتراجع بتأثير من زيادة الإمدادات الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477672/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f70eb2a63da8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع الدولار مع تزايد الرهانات على تشديد السياسة النقدية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477673/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7aed006fb60c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعٌ دوليٌّ بمسقط لمُتابعة تنفيذ قرار سلطنة عُمان للوقاية من السّرطان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477693/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-81391b0fd594",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-3aaa92e335d5",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1096,6 +1128,22 @@
    "new": false
   },
   {
+   "id": "O-43019b662ee4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الإعلانُ عن فتح باب الترشّح للدّورة الأولى من جائزة اليونسكو- السُّلطان هيثم لصون التراث الثقافي غير المادي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477667/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-046ee9543e35",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1107,38 +1155,6 @@
    "lang": "ar",
    "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
    "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3e119b414d34",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-eb97f12ffd56",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المختبر الوطني لمبادرة \"ازرع عُمان\" يعد محفظة وطنية تستهدف أكثر من 206 ملايين شجرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1283,22 +1299,6 @@
    "lang": "ar",
    "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
    "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3927ece6e8c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1484,6 +1484,22 @@
    "new": false
   },
   {
+   "id": "O-d4871a521ecc",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Domes of Prophet's Mosque Blend Decorative Beauty with Engineering Precision",
+   "url": "https://www.spa.gov.sa/en/N2743225",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-7ebd183896c9",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1620,6 +1636,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 8 items"
+  "spa": "ok: 9 items"
  }
 }
