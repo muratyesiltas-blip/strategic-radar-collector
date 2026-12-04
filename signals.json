@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T11:09:30+00:00",
+ "generatedAt": "2026-12-04T13:07:50+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 9,
-   "persistentDropped": 9,
+   "points": 11,
+   "persistentDropped": 11,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -22,8 +22,8 @@
     "gulf",
     "iran"
    ],
-   "points": 537,
-   "persistentDropped": 518,
+   "points": 545,
+   "persistentDropped": 526,
    "newPoints": 19,
    "newCells": 14,
    "frpNew": 66.8,
@@ -107,8 +107,8 @@
    "files": [
     "iran"
    ],
-   "points": 82,
-   "persistentDropped": 82,
+   "points": 88,
+   "persistentDropped": 88,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -908,10 +908,10 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477683/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-cc759c4099e7",
+   "id": "O-e34742d36e66",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -920,30 +920,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3aaa92e335d5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
+   "title": "سباق شتاء بدية لخيول القدرة بمحافظة شمال الشرقية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-df901387e8f2",
+   "id": "O-361078d7919c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -952,14 +936,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تطوير تقنية بـ\" الليزر\" للكشف عن الأمراض من خلايا الدم",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477682/ona",
+   "title": "وكالة فيتش تُعدّل نظرتها المستقبلية لسلطنة عُمان إلى إيجابية عند مستوى الجدارة الاستثمارية BBB-",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477688/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-b030594ee485",
+   "id": "O-1d634333def7",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -968,14 +952,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السُّلطان المعظم يهنئ ملك تايلند",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477681/ona",
+   "title": "الأسواق الآسيوية تنهي الأسبوع على تراجع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477686/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-f4978cd8ad34",
+   "id": "O-16ac3058721b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -984,43 +968,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء أعمال مؤتمر مسقط الدولي المشترك لطب وجراحة العيون",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477648/ona",
+   "title": "الفاو ترفع توقعاتها لمخزونات الحبوب العالمية لمستوى قياسي جديد",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477687/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5bcf7805bcc6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهاد فلسطيني متأثرا بجراحه في قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477649/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-648d5ad95ead",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مشروعا المسفاة والدقم للطاقة يضيفان نحو 2600 ميجاواط إلى شبكة الكهرباء في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477650/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-3e119b414d34",
@@ -1039,7 +991,7 @@
    "new": false
   },
   {
-   "id": "O-1966a0ec15be",
+   "id": "O-eb97f12ffd56",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1048,14 +1000,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمم المتحدة: هجوم بمسيّرة على دار إقامة موظفين أمميين بالسودان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477652/ona",
+   "title": "المختبر الوطني لمبادرة \"ازرع عُمان\" يعد محفظة وطنية تستهدف أكثر من 206 ملايين شجرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
    "published": "",
-   "relevant": true,
-   "new": true
+   "relevant": false,
+   "new": false
   },
   {
-   "id": "O-1e1b54cc3c88",
+   "id": "O-3927ece6e8c1",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1064,8 +1016,72 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس الدولة يستضيف وزير المالية لمناقشة مشروع الميزانية العامة للدولة للسنة المالية 2027م",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477653/ona",
+   "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1a8b12fcfac6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البورصات الخليجية تغلق على ارتفاع رغم مخاطر الشحن البحري",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477662/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d641c8ffa24b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-046ee9543e35",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3aaa92e335d5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1098,38 +1114,6 @@
    "lang": "ar",
    "title": "الإعلانُ عن فتح باب الترشّح للدّورة الأولى من جائزة اليونسكو- السُّلطان هيثم لصون التراث الثقافي غير المادي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477667/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-046ee9543e35",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-eb97f12ffd56",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المختبر الوطني لمبادرة \"ازرع عُمان\" يعد محفظة وطنية تستهدف أكثر من 206 ملايين شجرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1199,7 +1183,7 @@
    "new": false
   },
   {
-   "id": "O-d641c8ffa24b",
+   "id": "O-cc759c4099e7",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1208,8 +1192,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
+   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1263,22 +1247,6 @@
    "new": false
   },
   {
-   "id": "O-69d9b860d75a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شرطة عُمان السلطانية تتصدر نتائج مسابقة الاتحاد لالتقاط الأوتاد ببركاء",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477622/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-8f9e4c268b8c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1292,6 +1260,38 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-248544986381",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزيرُ الخارجيّة ونظيرُه المصري يبحثان مُستجدّات الأوضاع الإقليميّة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477666/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1e4fa2f9b645",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و38 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477680/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1475,6 +1475,22 @@
    "new": false
   },
   {
+   "id": "O-d5d806ae1ae6",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Which Gazelle Species Characterizes the Biodiversity of Farasan Islands?",
+   "url": "https://www.spa.gov.sa/en/N2743018",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-e99161d6c981",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1572,13 +1588,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 594 points in watch boxes",
+  "viirs_n20": "ok: 610 points in watch boxes",
   "modis": "ok: 52 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 6 items"
+  "spa": "ok: 7 items"
  }
 }
