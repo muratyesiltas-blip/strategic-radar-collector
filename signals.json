@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T19:14:22+00:00",
+ "generatedAt": "2026-12-04T21:07:22+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -920,6 +920,54 @@
    "new": false
   },
   {
+   "id": "O-57f1f4445403",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع البتكوين إلى أقل من 50 ألف دولار",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477702/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f0bb809eef16",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالةُ السُّلطان يبعثُ رسالةً خطيّةً للرئيس الإيراني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477700/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-1b186ad867a2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ فلسطينيين وإصابة آخرين بقطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477699/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-fbb1f8831f2d",
    "kind": "official",
    "source": "Oman News Agency",
@@ -933,118 +981,6 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477698/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-51b6b13ab2b1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرعُ تسعة أشخاص على الأقلّ في انفجار لغم بولاية بورنو النيجيرية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477696/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-12134260151b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدّولار الأمريكي يهبط بعد صدور تقرير وظائف أضعف من المتوقّع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477695/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dd5adaa035cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البريطاني نوريس يتصدّر التّجارب الحرّة الثانية لجائزة أبوظبي الكبرى للفورمولا1",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477694/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a4e730bb5874",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ختامُ فعاليّات المهرجان السّنوي السّابع للأشخاص ذوي الإعاقة بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477668/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b1970362aa0c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تقرير أممي: العالم يشهد أقوى ظاهرة \"نينيو\" منذ منتصف القرن الماضي",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477669/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-214e846f074a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تهديدُ الحوسبة الكميّة يهوي بسوق العملات المشفرة دون تريليوني دولار",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477670/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8f9e4c268b8c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"البحريّة الدوليّة\": التوترات الجيوسياسيّة تؤثّر على حركة الملاحة البحرية وتهدّد سلامة الطواقم",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1075,6 +1011,70 @@
    "lang": "ar",
    "title": "ارتفاع الدولار مع تزايد الرهانات على تشديد السياسة النقدية",
    "url": "https://omannews.gov.om/topics/ar/7/show/477673/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7f725dd54550",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استقرار الذهب قبيل صدور بيانات وظائف أمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477674/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-95cd8d848d8f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المؤشر الياباني يتجه لتسجيل أطول سلسلة مكاسب في خمسة أشهر",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477675/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-342243459cbf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "موجة حر شديدة تجتاح جنوب شرق أستراليا وتحذيرات من اندلاع حرائق الغابات",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477676/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-82f9c0378017",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنتخب المدرسي يستهل مشواره في الجمنزياد العالمي بالبرازيل بمنافسات ألعاب القوى",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477678/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1123,6 +1123,22 @@
    "lang": "ar",
    "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a4e730bb5874",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختامُ فعاليّات المهرجان السّنوي السّابع للأشخاص ذوي الإعاقة بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477668/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1283,22 +1299,6 @@
    "lang": "ar",
    "title": "افتتاح سد وادي ويت بولاية صحار",
    "url": "https://omannews.gov.om/topics/ar/120/show/477659/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-114eec19705a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1610,22 +1610,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-d06e718a3ef5",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Abanat Mountains in Qassim Attract Adventure and Nature Enthusiasts",
-   "url": "https://www.spa.gov.sa/en/N2739894",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1636,6 +1620,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 9 items"
+  "spa": "ok: 8 items"
  }
 }
