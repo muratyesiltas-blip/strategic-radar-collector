@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:07:24+00:00",
+ "generatedAt": "2026-12-04T01:08:10+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 40,
-   "persistentDropped": 36,
+   "points": 48,
+   "persistentDropped": 44,
    "newPoints": 4,
    "newCells": 4,
    "frpNew": 9.2,
@@ -59,12 +59,39 @@
     "gulf",
     "iran"
    ],
-   "points": 289,
-   "persistentDropped": 282,
-   "newPoints": 7,
-   "newCells": 7,
-   "frpNew": 25.6,
+   "points": 497,
+   "persistentDropped": 480,
+   "newPoints": 17,
+   "newCells": 14,
+   "frpNew": 65.1,
    "top": [
+    {
+     "lat": 24.31711,
+     "lon": 49.04929,
+     "frp": 11.69,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 21:40Z",
+     "cell": "24.3,49.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.04929,24.31711,11z"
+    },
+    {
+     "lat": 24.31055,
+     "lon": 49.04865,
+     "frp": 11.69,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 21:40Z",
+     "cell": "24.3,49.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.04865,24.31055,11z"
+    },
+    {
+     "lat": 27.81908,
+     "lon": 48.84813,
+     "frp": 6.12,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 21:37Z",
+     "cell": "27.8,48.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.84813,27.81908,11z"
+    },
     {
      "lat": 28.41692,
      "lon": 48.95544,
@@ -109,24 +136,6 @@
      "time": "2026-12-02 21:59Z",
      "cell": "26.6,52.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.95049,26.63806,11z"
-    },
-    {
-     "lat": 28.31939,
-     "lon": 49.65946,
-     "frp": 2.68,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 09:13Z",
-     "cell": "28.3,49.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65946,28.31939,11z"
-    },
-    {
-     "lat": 24.35301,
-     "lon": 48.98746,
-     "frp": 0.65,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 21:59Z",
-     "cell": "24.4,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.98746,24.35301,11z"
     }
    ]
   },
@@ -135,12 +144,22 @@
    "files": [
     "iran"
    ],
-   "points": 79,
-   "persistentDropped": 79,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 97,
+   "persistentDropped": 96,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 5.4,
+   "top": [
+    {
+     "lat": 29.99346,
+     "lon": 55.84773,
+     "frp": 5.37,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 21:37Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84773,29.99346,11z"
+    }
+   ]
   },
   "red_sea_yemen": {
    "label": "Hodeidah, the Yemeni Red Sea coast and Bab al-Mandeb",
@@ -318,6 +337,19 @@
  "alerts": [],
  "newAlerts": 0,
  "official": [
+  {
+   "id": "O-c5bb3f138a98",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4668362/project-agincourt-establishes-accelerated-milestones-to-launch-us-autonomous-wa/",
+   "published": "Thu, 03 Dec 2026 20:31:33 GMT",
+   "summary": "Moving on an urgent, fast-tracked timeline, the leadership of Project Agincourt has finalized the strategic roadmap to establish the U.S. Autonomous Warfare Command, with initial operational capability set for Oct. 1, 2027.",
+   "relevant": false,
+   "new": false
+  },
   {
    "id": "O-6aa18d3bc896",
    "kind": "official",
@@ -562,19 +594,6 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4646990/department-of-war-expands-community-based-childcare-fee-assistance/",
    "published": "Thu, 12 Nov 2026 17:42:00 GMT",
    "summary": "The War Department remains focused on building and maintaining a ready, lethal fighting force prepared to dominate the battlefield and achieve peace through strength.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-aab2442838c4",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4646284/readout-of-secretary-of-war-pete-hegseths-meeting-with-polands-deputy-prime-min/",
-   "published": "Tue, 10 Nov 2026 19:50:00 GMT",
-   "summary": "Secretary of War Pete Hegseth met with Poland's Deputy Prime Minister and Minister of National Defense Władysław Kosiniak-Kamysz at the Pentagon.",
    "relevant": false,
    "new": false
   },
@@ -1640,7 +1659,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 393 points in watch boxes",
+  "viirs_n20": "ok: 627 points in watch boxes",
   "modis": "ok: 39 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
