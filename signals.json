@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:47:06+00:00",
+ "generatedAt": "2026-12-04T11:09:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -895,6 +895,54 @@
    "new": false
   },
   {
+   "id": "O-5df8ecd5c1c8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس السنغافوري يزور سلطنة عُمان الأحد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477683/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cc759c4099e7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3aaa92e335d5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-df901387e8f2",
    "kind": "official",
    "source": "Oman News Agency",
@@ -908,7 +956,7 @@
    "url": "https://omannews.gov.om/topics/ar/86/show/477682/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b030594ee485",
@@ -922,102 +970,6 @@
    "lang": "ar",
    "title": "جلالة السُّلطان المعظم يهنئ ملك تايلند",
    "url": "https://omannews.gov.om/topics/ar/85/show/477681/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1e4fa2f9b645",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و38 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477680/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-09f9abc17ca1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بليزرز يفوز على جاز في دوري السلة الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477679/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-82f9c0378017",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنتخب المدرسي يستهل مشواره في الجمنزياد العالمي بالبرازيل بمنافسات ألعاب القوى",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477678/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-114eec19705a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d4c8fcd5d940",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجيش السلطاني العُماني يشارك في تمرين (مراكز القيادة تكامل بري /2) بالسعودية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477646/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fe73dcfdaaef",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع الأسهم الأوروبية بدعم من قطاعي التكنولوجيا والصناعة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477647/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1068,7 +1020,55 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477650/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3e119b414d34",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1966a0ec15be",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمم المتحدة: هجوم بمسيّرة على دار إقامة موظفين أمميين بالسودان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477652/ona",
+   "published": "",
+   "relevant": true,
    "new": true
+  },
+  {
+   "id": "O-1e1b54cc3c88",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الدولة يستضيف وزير المالية لمناقشة مشروع الميزانية العامة للدولة للسنة المالية 2027م",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477653/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-a4e730bb5874",
@@ -1119,22 +1119,6 @@
    "new": false
   },
   {
-   "id": "O-3e119b414d34",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان والفلبين تعقدان الجلسة السادسة للمشاورات السياسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477651/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-eb97f12ffd56",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1146,22 +1130,6 @@
    "lang": "ar",
    "title": "المختبر الوطني لمبادرة \"ازرع عُمان\" يعد محفظة وطنية تستهدف أكثر من 206 ملايين شجرة",
    "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1e1b54cc3c88",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الدولة يستضيف وزير المالية لمناقشة مشروع الميزانية العامة للدولة للسنة المالية 2027م",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477653/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1263,6 +1231,22 @@
    "new": false
   },
   {
+   "id": "O-114eec19705a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-6854d6ee4156",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1292,6 +1276,22 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/477622/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8f9e4c268b8c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"البحريّة الدوليّة\": التوترات الجيوسياسيّة تؤثّر على حركة الملاحة البحرية وتهدّد سلامة الطواقم",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
