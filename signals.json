@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:07:16+00:00",
+ "generatedAt": "2026-12-04T07:07:11+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,22 +9,12 @@
     "iran",
     "gulf"
    ],
-   "points": 48,
-   "persistentDropped": 47,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 5.5,
-   "top": [
-    {
-     "lat": 27.22472,
-     "lon": 57.27188,
-     "frp": 5.54,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 21:59Z",
-     "cell": "27.2,57.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.27188,27.22472,11z"
-    }
-   ]
+   "points": 9,
+   "persistentDropped": 9,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "gulf_north": {
    "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
@@ -32,11 +22,11 @@
     "gulf",
     "iran"
    ],
-   "points": 749,
-   "persistentDropped": 728,
-   "newPoints": 21,
-   "newCells": 15,
-   "frpNew": 70.9,
+   "points": 537,
+   "persistentDropped": 518,
+   "newPoints": 19,
+   "newCells": 14,
+   "frpNew": 66.8,
    "top": [
     {
      "lat": 24.31711,
@@ -102,13 +92,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.35663,24.7902,11z"
     },
     {
-     "lat": 26.63806,
-     "lon": 51.95049,
-     "frp": 3.39,
+     "lat": 28.31939,
+     "lon": 49.65946,
+     "frp": 2.68,
      "sensor": "viirs_n20",
-     "time": "2026-12-02 21:59Z",
-     "cell": "26.6,52.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.95049,26.63806,11z"
+     "time": "2026-12-03 09:13Z",
+     "cell": "28.3,49.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65946,28.31939,11z"
     }
    ]
   },
@@ -117,8 +107,8 @@
    "files": [
     "iran"
    ],
-   "points": 138,
-   "persistentDropped": 138,
+   "points": 82,
+   "persistentDropped": 82,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -130,8 +120,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 6,
-   "persistentDropped": 5,
+   "points": 5,
+   "persistentDropped": 4,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 2.0,
@@ -153,8 +143,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 10,
-   "persistentDropped": 10,
+   "points": 6,
+   "persistentDropped": 6,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -166,8 +156,8 @@
     "syria",
     "pkk"
    ],
-   "points": 7,
-   "persistentDropped": 7,
+   "points": 2,
+   "persistentDropped": 2,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -180,11 +170,11 @@
     "mideast",
     "syria"
    ],
-   "points": 6,
-   "persistentDropped": 3,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 5.9,
+   "points": 4,
+   "persistentDropped": 2,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 4.9,
    "top": [
     {
      "lat": 33.31614,
@@ -203,15 +193,6 @@
      "time": "2026-12-03 23:18Z",
      "cell": "32.9,35.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.08991,32.89138,11z"
-    },
-    {
-     "lat": 32.63541,
-     "lon": 35.36792,
-     "frp": 1.0,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 23:37Z",
-     "cell": "32.6,35.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.36792,32.63541,11z"
     }
    ]
   },
@@ -220,11 +201,11 @@
    "files": [
     "russia"
    ],
-   "points": 5,
-   "persistentDropped": 2,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 5.2,
+   "points": 1,
+   "persistentDropped": 0,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 3.8,
    "top": [
     {
      "lat": 45.00325,
@@ -234,24 +215,6 @@
      "time": "2026-12-03 09:17Z",
      "cell": "45.0,37.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.72994,45.00325,11z"
-    },
-    {
-     "lat": 44.84578,
-     "lon": 37.667,
-     "frp": 0.8,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 23:35Z",
-     "cell": "44.8,37.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.667,44.84578,11z"
-    },
-    {
-     "lat": 44.84106,
-     "lon": 37.67568,
-     "frp": 0.61,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 23:35Z",
-     "cell": "44.8,37.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.67568,44.84106,11z"
     }
    ]
   },
@@ -260,22 +223,12 @@
    "files": [
     "russia"
    ],
-   "points": 3,
-   "persistentDropped": 2,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 0.7,
-   "top": [
-    {
-     "lat": 49.69984,
-     "lon": 37.61277,
-     "frp": 0.66,
-     "sensor": "viirs_n20",
-     "time": "2026-12-02 23:33Z",
-     "cell": "49.7,37.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.61277,49.69984,11z"
-    }
-   ]
+   "points": 0,
+   "persistentDropped": 0,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   }
  },
  "alerts": [],
@@ -553,7 +506,7 @@
    "lang": "en",
    "title": "No: 236, 3 December 2026, Regarding the Loss of Life Among Syrian Military Personnel in an Accident in Saudi Arabia",
    "url": "http://www.mfa.gov.tr/no_-236_-suudi-arabistan-da-meydana-gelen-kazada-suriyeli-askeri-personelin-hayatini-kaybetmesi-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 15:31:41 GMT",
+   "published": "Thu, 03 Dec 2026 21:30:33 GMT",
    "relevant": true,
    "new": false
   },
@@ -569,7 +522,7 @@
    "lang": "en",
    "title": "No: 235, 3 December 2026, Regarding the Inscription of Türkiye’s Multinational Nomination Files on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
    "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 11:27:11 GMT",
+   "published": "Thu, 03 Dec 2026 12:59:51 GMT",
    "relevant": true,
    "new": false
   },
@@ -585,7 +538,7 @@
    "lang": "en",
    "title": "No: 234, 2 December 2026, Regarding the Attacks by Israeli Illegal Settlers on Churches in the Occupied West Bank",
    "url": "http://www.mfa.gov.tr/no_-234_-israilli-yasa-disi-yerlesimcilerin-isgal-altindaki-bati-seria-da-kiliselere-gerceklestirdigi-saldirilar-hk.en.mfa",
-   "published": "Wed, 02 Dec 2026 15:00:02 GMT",
+   "published": "Thu, 03 Dec 2026 14:35:04 GMT",
    "relevant": true,
    "new": false
   },
@@ -601,7 +554,7 @@
    "lang": "en",
    "title": "No: 233, 1 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Meeting of NATO Ministers of Foreign Affairs",
    "url": "http://www.mfa.gov.tr/no_-233_-sayin-bakanimizin-nato-disisleri-bakanlari-toplantisi-na-katilimi-hk.en.mfa",
-   "published": "Wed, 02 Dec 2026 14:57:59 GMT",
+   "published": "Thu, 03 Dec 2026 14:33:55 GMT",
    "relevant": true,
    "new": false
   },
@@ -617,7 +570,7 @@
    "lang": "en",
    "title": "No: 232, 30 November 2026, Regarding the Elections for the Governor (Bashkan) and the People’s Assembly of the Autonomous Territorial Unit of Gagauzia in the Republic of Moldova",
    "url": "http://www.mfa.gov.tr/no_-232_-moldova-cumhuriyeti-gagauz-ozerk-yeri-nde-duzenlenen-baskanlik-ve-halk-toplusu-secimleri-hk.en.mfa",
-   "published": "Tue, 01 Dec 2026 11:03:51 GMT",
+   "published": "Thu, 03 Dec 2026 14:32:11 GMT",
    "relevant": true,
    "new": false
   },
@@ -958,7 +911,7 @@
    "new": false
   },
   {
-   "id": "O-8f9e4c268b8c",
+   "id": "O-342243459cbf",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -967,14 +920,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "\"البحريّة الدوليّة\": التوترات الجيوسياسيّة تؤثّر على حركة الملاحة البحرية وتهدّد سلامة الطواقم",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
+   "title": "موجة حر شديدة تجتاح جنوب شرق أستراليا وتحذيرات من اندلاع حرائق الغابات",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477676/ona",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
   },
   {
-   "id": "O-214e846f074a",
+   "id": "O-95cd8d848d8f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -983,14 +936,62 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تهديدُ الحوسبة الكميّة يهوي بسوق العملات المشفرة دون تريليوني دولار",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477670/ona",
+   "title": "المؤشر الياباني يتجه لتسجيل أطول سلسلة مكاسب في خمسة أشهر",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477675/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7f725dd54550",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استقرار الذهب قبيل صدور بيانات وظائف أمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477674/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f70eb2a63da8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع الدولار مع تزايد الرهانات على تشديد السياسة النقدية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477673/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-114eec19705a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b1970362aa0c",
+   "id": "O-035cf7446208",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -999,8 +1000,72 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تقرير أممي: العالم يشهد أقوى ظاهرة \"نينيو\" منذ منتصف القرن الماضي",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477669/ona",
+   "title": "قطاع الخدمات في الصين ينمو بوتيرة متسارعة خلال نوفمبر",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477638/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f1531a87965b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تحذير أممي من تزايد خطر المجاعة في منطقة القرن الإفريقي",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477639/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e61cc1c20749",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "/جوجل/ تطلق نموذجًا مفتوحًا يتنبأ باستجابة الخلايا البشرية للأدوية لتسريع أبحاث السرطان",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477640/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ea96b2fa4e34",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أوكيو تُسند عقدين للتصاميم الهندسية الأولية لمشروع استخلاص سوائل الغاز الطبيعي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477641/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-44950560db45",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض دولارًا أمريكيًّا و64 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477643/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1017,102 +1082,6 @@
    "lang": "ar",
    "title": "ختامُ فعاليّات المهرجان السّنوي السّابع للأشخاص ذوي الإعاقة بمسقط",
    "url": "https://omannews.gov.om/topics/ar/3/show/477668/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f15c11354fc3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفارة سلطنة عُمان لدى الولايات المتحدة الأمريكية تُقيم حفل استقبال بمناسبة اليوم الوطني المجيد",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477629/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-20053409c9b3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفير سلطنة عُمان يقدم أوراق اعتماده للرئيس الأنجولي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477630/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b33dfd007495",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فريقٌ عُمانيٌّ يحصد المركز الأول في هاكاثون المنظمة العربية لشبكات البحث والتعليم",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477631/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-99179abf2a9e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المؤشر نيكي الياباني يصعد بدعم من أسهم شركات التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477632/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-85c10556d8cb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نيبال تعلن رسميًّا وفاة 3915 مفقودًا منذ الفيضانات المدمرة التي اجتاحتها في أغسطس",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477633/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6854d6ee4156",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1214,22 +1183,6 @@
    "new": false
   },
   {
-   "id": "O-d4c8fcd5d940",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجيش السلطاني العُماني يشارك في تمرين (مراكز القيادة تكامل بري /2) بالسعودية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477646/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-40a2fb0cac59",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1326,7 +1279,7 @@
    "new": false
   },
   {
-   "id": "O-114eec19705a",
+   "id": "O-6854d6ee4156",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1335,8 +1288,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
+   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1522,6 +1475,22 @@
    "new": false
   },
   {
+   "id": "O-e99161d6c981",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Traditional Social Gatherings in Historic Jeddah Attract Residents and Visitors amid Mild Weather",
+   "url": "https://www.spa.gov.sa/en/N2742841",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b51c16ef5c35",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1603,13 +1572,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 933 points in watch boxes",
-  "modis": "ok: 39 points in watch boxes",
+  "viirs_n20": "ok: 594 points in watch boxes",
+  "modis": "ok: 52 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 5 items"
+  "spa": "ok: 6 items"
  }
 }
