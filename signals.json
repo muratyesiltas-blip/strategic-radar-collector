@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T19:07:36+00:00",
+ "generatedAt": "2026-12-04T19:14:22+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -254,7 +254,7 @@
    "published": "Fri, 04 Dec 2026 17:47:24 GMT",
    "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-12bba1e86039",
@@ -933,7 +933,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477698/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-51b6b13ab2b1",
@@ -949,7 +949,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/477696/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-12134260151b",
@@ -1061,7 +1061,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477672/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f70eb2a63da8",
@@ -1497,7 +1497,7 @@
    "url": "https://www.spa.gov.sa/en/N2743225",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7ebd183896c9",
