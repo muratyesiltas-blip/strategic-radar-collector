@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T03:07:05+00:00",
+ "generatedAt": "2026-12-04T05:07:16+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -33,10 +33,10 @@
     "iran"
    ],
    "points": 749,
-   "persistentDropped": 726,
-   "newPoints": 23,
-   "newCells": 17,
-   "frpNew": 72.5,
+   "persistentDropped": 728,
+   "newPoints": 21,
+   "newCells": 15,
+   "frpNew": 70.9,
    "top": [
     {
      "lat": 24.31711,
@@ -131,20 +131,11 @@
     "gulf"
    ],
    "points": 6,
-   "persistentDropped": 3,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 6.3,
+   "persistentDropped": 5,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 2.0,
    "top": [
-    {
-     "lat": 16.93894,
-     "lon": 42.63358,
-     "frp": 2.32,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:22Z",
-     "cell": "16.9,42.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.63358,16.93894,11z"
-    },
     {
      "lat": 12.79204,
      "lon": 43.03867,
@@ -153,15 +144,6 @@
      "time": "2026-12-03 10:49Z",
      "cell": "12.8,43.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.03867,12.79204,11z"
-    },
-    {
-     "lat": 16.93843,
-     "lon": 42.63034,
-     "frp": 1.97,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:22Z",
-     "cell": "16.9,42.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.63034,16.93843,11z"
     }
    ]
   },
@@ -199,10 +181,10 @@
     "syria"
    ],
    "points": 6,
-   "persistentDropped": 1,
-   "newPoints": 5,
-   "newCells": 5,
-   "frpNew": 7.4,
+   "persistentDropped": 3,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 5.9,
    "top": [
     {
      "lat": 33.31614,
@@ -230,24 +212,6 @@
      "time": "2026-12-02 23:37Z",
      "cell": "32.6,35.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.36792,32.63541,11z"
-    },
-    {
-     "lat": 33.62941,
-     "lon": 36.57359,
-     "frp": 0.81,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:18Z",
-     "cell": "33.6,36.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.57359,33.62941,11z"
-    },
-    {
-     "lat": 32.21387,
-     "lon": 36.19985,
-     "frp": 0.68,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:18Z",
-     "cell": "32.2,36.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.19985,32.21387,11z"
     }
    ]
   },
@@ -1058,54 +1022,6 @@
    "new": false
   },
   {
-   "id": "O-c7dc6531bc4f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أسعار الذهب تتراجع وسط ترقب بيانات وظائف أمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477626/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7b3f0d13506c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "النفط يرتفع لليوم الثالث مع تصاعد المخاوف إزاء إمدادات الشرق الأوسط",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477627/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-af343fb2cfb3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار يرتفع وسط رهانات على نمو اقتصاد أمريكا ورفع الفائدة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477628/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-f15c11354fc3",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1149,6 +1065,54 @@
    "lang": "ar",
    "title": "فريقٌ عُمانيٌّ يحصد المركز الأول في هاكاثون المنظمة العربية لشبكات البحث والتعليم",
    "url": "https://omannews.gov.om/topics/ar/3/show/477631/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-99179abf2a9e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المؤشر نيكي الياباني يصعد بدعم من أسهم شركات التكنولوجيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477632/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-85c10556d8cb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نيبال تعلن رسميًّا وفاة 3915 مفقودًا منذ الفيضانات المدمرة التي اجتاحتها في أغسطس",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477633/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6854d6ee4156",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
    "published": "",
    "relevant": false,
    "new": false
