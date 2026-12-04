@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T15:07:52+00:00",
+ "generatedAt": "2026-12-04T17:07:39+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -23,10 +23,10 @@
     "iran"
    ],
    "points": 561,
-   "persistentDropped": 540,
-   "newPoints": 21,
-   "newCells": 15,
-   "frpNew": 72.6,
+   "persistentDropped": 541,
+   "newPoints": 20,
+   "newCells": 14,
+   "frpNew": 69.3,
    "top": [
     {
      "lat": 24.31711,
@@ -92,13 +92,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.35663,24.7902,11z"
     },
     {
-     "lat": 29.85945,
-     "lon": 47.79755,
-     "frp": 3.29,
+     "lat": 28.31939,
+     "lon": 49.65946,
+     "frp": 2.68,
      "sensor": "viirs_n20",
-     "time": "2026-12-04 10:36Z",
-     "cell": "29.9,47.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.79755,29.85945,11z"
+     "time": "2026-12-03 09:13Z",
+     "cell": "28.3,49.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65946,28.31939,11z"
     }
    ]
   },
@@ -243,6 +243,19 @@
  "alerts": [],
  "newAlerts": 0,
  "official": [
+  {
+   "id": "O-12bba1e86039",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Combined Space Operations Initiative Principals' Board Convenes in Norway",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4668721/combined-space-operations-initiative-principals-board-convenes-in-norway/",
+   "published": "Fri, 04 Dec 2026 15:10:00 GMT",
+   "summary": "Senior representatives from ten Combined Space Operations Initiative nations met in Oslo, Norway, to strengthen combined space operations and deterrence.",
+   "relevant": false,
+   "new": true
+  },
   {
    "id": "O-c5bb3f138a98",
    "kind": "official",
@@ -491,19 +504,6 @@
    "new": false
   },
   {
-   "id": "O-069d73eb5b25",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Department of War Expands Community-Based Childcare Fee Assistance",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4646990/department-of-war-expands-community-based-childcare-fee-assistance/",
-   "published": "Thu, 12 Nov 2026 17:42:00 GMT",
-   "summary": "The War Department remains focused on building and maintaining a ready, lethal fighting force prepared to dominate the battlefield and achieve peace through strength.",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-806b538a3be6",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -517,7 +517,7 @@
    "url": "http://www.mfa.gov.tr/no_-237_-sayin-bakanimizin-doha-forumu-na-katilimi-hk.en.mfa",
    "published": "Fri, 04 Dec 2026 13:58:51 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f57c62f11f34",
@@ -920,6 +920,54 @@
    "new": false
   },
   {
+   "id": "O-12134260151b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدّولار الأمريكي يهبط بعد صدور تقرير وظائف أضعف من المتوقّع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477695/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-dd5adaa035cc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البريطاني نوريس يتصدّر التّجارب الحرّة الثانية لجائزة أبوظبي الكبرى للفورمولا1",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477694/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7aed006fb60c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعٌ دوليٌّ بمسقط لمُتابعة تنفيذ قرار سلطنة عُمان للوقاية من السّرطان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477693/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-81391b0fd594",
    "kind": "official",
    "source": "Oman News Agency",
@@ -931,86 +979,6 @@
    "lang": "ar",
    "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-30e53cb35dc7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ريال مدريد يواجه أفيلا وبرشلونة يلتقي سرقسطة في كأس ملك إسبانيا",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477691/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-6fddbe055545",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ريال مدريد يعلن عن تمديد عقد قائده فالفيردي حتى صيف 2031",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477690/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e34742d36e66",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سباق شتاء بدية لخيول القدرة بمحافظة شمال الشرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-046ee9543e35",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-40a2fb0cac59",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "صدور التّرجمة النرويجيّة للمجموعة القصصيّة العُمانية \"اثنتا عشرة نجمة\" في سياقات سردية متعدّدة",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477665/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1080,6 +1048,38 @@
    "new": false
   },
   {
+   "id": "O-214e846f074a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تهديدُ الحوسبة الكميّة يهوي بسوق العملات المشفرة دون تريليوني دولار",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477670/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8f9e4c268b8c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"البحريّة الدوليّة\": التوترات الجيوسياسيّة تؤثّر على حركة الملاحة البحرية وتهدّد سلامة الطواقم",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
    "id": "O-3aaa92e335d5",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1091,6 +1091,22 @@
    "lang": "ar",
    "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-046ee9543e35",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1123,6 +1139,22 @@
    "lang": "ar",
    "title": "المختبر الوطني لمبادرة \"ازرع عُمان\" يعد محفظة وطنية تستهدف أكثر من 206 ملايين شجرة",
    "url": "https://omannews.gov.om/topics/ar/3/show/477660/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-40a2fb0cac59",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صدور التّرجمة النرويجيّة للمجموعة القصصيّة العُمانية \"اثنتا عشرة نجمة\" في سياقات سردية متعدّدة",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477665/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1171,6 +1203,22 @@
    "lang": "ar",
    "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
    "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e34742d36e66",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1240,38 +1288,6 @@
    "new": false
   },
   {
-   "id": "O-6854d6ee4156",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مركز الرعاية العاجلة بصلالة لتقريب الخدمات الصحية وتخفيف الضغط على الطوارئ",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477634/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8f9e4c268b8c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"البحريّة الدوليّة\": التوترات الجيوسياسيّة تؤثّر على حركة الملاحة البحرية وتهدّد سلامة الطواقم",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477671/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-3927ece6e8c1",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1283,22 +1299,6 @@
    "lang": "ar",
    "title": "مصرع وإصابة ضباط خلال تدريب بحري مشترك في السعودية",
    "url": "https://omannews.gov.om/topics/ar/5/show/477661/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-361078d7919c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وكالة فيتش تُعدّل نظرتها المستقبلية لسلطنة عُمان إلى إيجابية عند مستوى الجدارة الاستثمارية BBB-",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477688/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1497,7 +1497,7 @@
    "url": "https://www.spa.gov.sa/en/N2743101",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d5d806ae1ae6",
