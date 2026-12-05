@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T07:07:06+00:00",
+ "generatedAt": "2026-12-05T09:07:10+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -858,7 +858,7 @@
    "new": false
   },
   {
-   "id": "O-487b26db56f0",
+   "id": "O-faca67951356",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -867,46 +867,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "7.5 مليار ريال عُماني فائض الميزان التجاري لسلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477708/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4a4e8bd6b2f8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاثنين المقبل.. انطلاق البطولة الخليجية للجولف للرجال والشباب بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477706/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9ccd6c9ac0d9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "علماء روس يحذّرون من تداعيات ارتفاع منسوب المحيطات على المدن الساحلية والأمن الغذائي",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477705/ona",
+   "title": "الصحّة العالميّة: 570 حالة اشتباه بالتهاب السحايا في قطاع غزة منذ منتصف أكتوبر الماضي",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477722/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-90a7e6430314",
+   "id": "O-815ea602ecfb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -915,14 +883,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "خطر حرائق الغابات في جنوب شرق أستراليا يرتفع بسبب موجة حارة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477704/ona",
+   "title": "جلالةُ السُّلطان يهنّئ رئيس جُمهوريّة فنلنـدا",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477721/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7e984e96f85c",
+   "id": "O-a21895f1c234",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -931,14 +899,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "26 قتيلًا إثر حريق مركبة داخل نفق بالصين",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477703/ona",
+   "title": "بدءُ الانتخابات الرئاسيّة في جامبيا لاختيار رئيس جديد",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477720/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-82f9c0378017",
+   "id": "O-585752abf785",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -947,14 +915,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "المنتخب المدرسي يستهل مشواره في الجمنزياد العالمي بالبرازيل بمنافسات ألعاب القوى",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477678/ona",
+   "title": "سبيرز يتأهّل إلى قبل نهائي كأس دوري السلة الأمريكي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477718/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-09f9abc17ca1",
+   "id": "O-852b14ac4e14",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -963,27 +931,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بليزرز يفوز على جاز في دوري السلة الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477679/ona",
+   "title": "بدءُ الجولة التّاسعة من موسم سباقات عرضة الهجن العربيّة الأصيلة بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477719/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1e4fa2f9b645",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و38 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477680/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-df901387e8f2",
@@ -1029,6 +981,54 @@
    "lang": "ar",
    "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-cc759c4099e7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1d634333def7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسواق الآسيوية تنهي الأسبوع على تراجع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477686/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-16ac3058721b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الفاو ترفع توقعاتها لمخزونات الحبوب العالمية لمستوى قياسي جديد",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477687/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1194,22 +1194,6 @@
    "new": false
   },
   {
-   "id": "O-cc759c4099e7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-d641c8ffa24b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1256,6 +1240,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-4e3ae7c453f0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تعيين مايك والتز متحدّثًا باسم البيت الأبيض",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477717/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-6e66d508ac63",
