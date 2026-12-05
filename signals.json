@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T01:07:04+00:00",
+ "generatedAt": "2026-12-05T02:32:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -23,10 +23,10 @@
     "iran"
    ],
    "points": 561,
-   "persistentDropped": 541,
-   "newPoints": 20,
-   "newCells": 14,
-   "frpNew": 69.3,
+   "persistentDropped": 546,
+   "newPoints": 15,
+   "newCells": 9,
+   "frpNew": 59.1,
    "top": [
     {
      "lat": 24.31711,
@@ -65,15 +65,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.84813,27.81908,11z"
     },
     {
-     "lat": 28.41692,
-     "lon": 48.95544,
-     "frp": 5.78,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 09:13Z",
-     "cell": "28.4,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.95544,28.41692,11z"
-    },
-    {
      "lat": 27.68591,
      "lon": 52.25142,
      "frp": 4.22,
@@ -92,13 +83,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.35663,24.7902,11z"
     },
     {
-     "lat": 28.31939,
-     "lon": 49.65946,
-     "frp": 2.68,
+     "lat": 24.79106,
+     "lon": 50.36025,
+     "frp": 2.49,
      "sensor": "viirs_n20",
-     "time": "2026-12-03 09:13Z",
-     "cell": "28.3,49.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65946,28.31939,11z"
+     "time": "2026-12-04 10:34Z",
+     "cell": "24.8,50.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.36025,24.79106,11z"
+    },
+    {
+     "lat": 26.24682,
+     "lon": 49.96152,
+     "frp": 2.26,
+     "sensor": "viirs_n20",
+     "time": "2026-12-03 21:37Z",
+     "cell": "26.2,50.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.96152,26.24682,11z"
     }
    ]
   },
@@ -121,21 +121,11 @@
     "gulf"
    ],
    "points": 5,
-   "persistentDropped": 4,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 2.0,
-   "top": [
-    {
-     "lat": 12.79204,
-     "lon": 43.03867,
-     "frp": 2.04,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 10:49Z",
-     "cell": "12.8,43.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.03867,12.79204,11z"
-    }
-   ]
+   "persistentDropped": 5,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -171,10 +161,10 @@
     "syria"
    ],
    "points": 5,
-   "persistentDropped": 2,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 9.9,
+   "persistentDropped": 3,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 6.4,
    "top": [
     {
      "lat": 33.20311,
@@ -184,15 +174,6 @@
      "time": "2026-12-04 10:36Z",
      "cell": "33.2,34.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.28667,33.20311,11z"
-    },
-    {
-     "lat": 33.31614,
-     "lon": 36.45512,
-     "frp": 3.5,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 10:55Z",
-     "cell": "33.3,36.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.45512,33.31614,11z"
     },
     {
      "lat": 32.89138,
@@ -211,21 +192,11 @@
     "russia"
    ],
    "points": 1,
-   "persistentDropped": 0,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 3.8,
-   "top": [
-    {
-     "lat": 45.00325,
-     "lon": 37.72994,
-     "frp": 3.77,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 09:17Z",
-     "cell": "45.0,37.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.72994,45.00325,11z"
-    }
-   ]
+   "persistentDropped": 1,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "ukraine_east": {
    "label": "The front line in eastern and southern Ukraine",
