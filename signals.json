@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T03:06:50+00:00",
+ "generatedAt": "2026-12-05T05:07:09+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -23,10 +23,10 @@
     "iran"
    ],
    "points": 723,
-   "persistentDropped": 702,
-   "newPoints": 21,
-   "newCells": 11,
-   "frpNew": 70.1,
+   "persistentDropped": 704,
+   "newPoints": 19,
+   "newCells": 10,
+   "frpNew": 67.5,
    "top": [
     {
      "lat": 24.31711,
@@ -108,75 +108,11 @@
     "iran"
    ],
    "points": 190,
-   "persistentDropped": 183,
-   "newPoints": 7,
-   "newCells": 3,
-   "frpNew": 14.4,
-   "top": [
-    {
-     "lat": 30.71362,
-     "lon": 50.12046,
-     "frp": 3.65,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 23:01Z",
-     "cell": "30.7,50.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.12046,30.71362,11z"
-    },
-    {
-     "lat": 30.71457,
-     "lon": 50.11599,
-     "frp": 2.92,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 23:01Z",
-     "cell": "30.7,50.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.11599,30.71457,11z"
-    },
-    {
-     "lat": 31.22687,
-     "lon": 48.94778,
-     "frp": 2.12,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "31.2,48.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.94778,31.22687,11z"
-    },
-    {
-     "lat": 31.22743,
-     "lon": 48.94824,
-     "frp": 1.81,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "31.2,48.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.94824,31.22743,11z"
-    },
-    {
-     "lat": 31.2104,
-     "lon": 48.94926,
-     "frp": 1.66,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "31.2,48.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.94926,31.2104,11z"
-    },
-    {
-     "lat": 31.27905,
-     "lon": 48.73242,
-     "frp": 1.14,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "31.3,48.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.73242,31.27905,11z"
-    },
-    {
-     "lat": 31.27526,
-     "lon": 48.7314,
-     "frp": 1.14,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "31.3,48.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.7314,31.27526,11z"
-    }
-   ]
+   "persistentDropped": 190,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "red_sea_yemen": {
    "label": "Hodeidah, the Yemeni Red Sea coast and Bab al-Mandeb",
