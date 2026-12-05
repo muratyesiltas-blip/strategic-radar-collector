@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T13:26:45+00:00",
+ "generatedAt": "2026-12-05T15:07:08+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 27,
-   "persistentDropped": 27,
+   "points": 30,
+   "persistentDropped": 30,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -22,11 +22,11 @@
     "gulf",
     "iran"
    ],
-   "points": 240,
-   "persistentDropped": 235,
-   "newPoints": 5,
-   "newCells": 3,
-   "frpNew": 10.9,
+   "points": 274,
+   "persistentDropped": 268,
+   "newPoints": 6,
+   "newCells": 4,
+   "frpNew": 13.7,
    "top": [
     {
      "lat": 24.7924,
@@ -36,6 +36,15 @@
      "time": "2026-12-04 22:58Z",
      "cell": "24.8,50.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.35659,24.7924,11z"
+    },
+    {
+     "lat": 25.10945,
+     "lon": 49.2718,
+     "frp": 2.8,
+     "sensor": "viirs_n20",
+     "time": "2026-12-05 10:15Z",
+     "cell": "25.1,49.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.2718,25.10945,11z"
     },
     {
      "lat": 24.79106,
@@ -80,8 +89,8 @@
    "files": [
     "iran"
    ],
-   "points": 113,
-   "persistentDropped": 113,
+   "points": 116,
+   "persistentDropped": 116,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -93,12 +102,40 @@
     "mideast",
     "gulf"
    ],
-   "points": 2,
+   "points": 5,
    "persistentDropped": 2,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 3,
+   "newCells": 2,
+   "frpNew": 14.9,
+   "top": [
+    {
+     "lat": 12.62969,
+     "lon": 43.91479,
+     "frp": 7.42,
+     "sensor": "viirs_n20",
+     "time": "2026-12-05 10:13Z",
+     "cell": "12.6,43.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.91479,12.62969,11z"
+    },
+    {
+     "lat": 12.6285,
+     "lon": 43.91636,
+     "frp": 4.83,
+     "sensor": "viirs_n20",
+     "time": "2026-12-05 10:13Z",
+     "cell": "12.6,43.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.91636,12.6285,11z"
+    },
+    {
+     "lat": 16.72226,
+     "lon": 42.80121,
+     "frp": 2.62,
+     "sensor": "viirs_n20",
+     "time": "2026-12-05 10:15Z",
+     "cell": "16.7,42.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.80121,16.72226,11z"
+    }
+   ]
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -874,6 +911,38 @@
    "new": false
   },
   {
+   "id": "O-92e2b0bdf618",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تكريم المشاركين في النسخة الـ/3/ لمسابقة سمد الشأن للقرآن الكريم بالمضيبي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-283cdb5c8d61",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "معدل التضخم في النمسا يتراجع خلال نوفمبر بدعم تراجع الطاقة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477730/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-3c3e82b15f86",
    "kind": "official",
    "source": "Oman News Agency",
@@ -901,70 +970,6 @@
    "lang": "ar",
    "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
    "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a43c89409324",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0f43921554d2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاتحاد الأوروبي وحلف الناتو يدعوان لإنهاء الحرب في أوكرانيا وبدء مفاوضات جدية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477726/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-30e53cb35dc7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ريال مدريد يواجه أفيلا وبرشلونة يلتقي سرقسطة في كأس ملك إسبانيا",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477691/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-81391b0fd594",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1029,6 +1034,54 @@
    "lang": "ar",
    "title": "مصرعُ تسعة أشخاص على الأقلّ في انفجار لغم بولاية بورنو النيجيرية",
    "url": "https://omannews.gov.om/topics/ar/88/show/477696/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7e984e96f85c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "26 قتيلًا إثر حريق مركبة داخل نفق بالصين",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477703/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-90a7e6430314",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "خطر حرائق الغابات في جنوب شرق أستراليا يرتفع بسبب موجة حارة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477704/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-81391b0fd594",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1178,6 +1231,22 @@
    "new": false
   },
   {
+   "id": "O-a43c89409324",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-208bebbe2188",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1221,38 +1290,6 @@
    "lang": "ar",
    "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
    "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cc759c4099e7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d641c8ffa24b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1470,22 +1507,6 @@
    "new": false
   },
   {
-   "id": "O-7ebd183896c9",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "NCW Marks International Cheetah Day with Breeding and Reintroduction Efforts",
-   "url": "https://www.spa.gov.sa/en/N2743101",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-d5d806ae1ae6",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1583,13 +1604,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 323 points in watch boxes",
+  "viirs_n20": "ok: 366 points in watch boxes",
   "modis": "ok: 62 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 9 items"
+  "spa": "ok: 8 items"
  }
 }
