@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T11:07:22+00:00",
+ "generatedAt": "2026-12-05T13:07:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 23,
-   "persistentDropped": 23,
+   "points": 27,
+   "persistentDropped": 27,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -469,7 +469,7 @@
    "lang": "en",
    "title": "No: 237, 4 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in Doha Forum",
    "url": "http://www.mfa.gov.tr/no_-237_-sayin-bakanimizin-doha-forumu-na-katilimi-hk.en.mfa",
-   "published": "Fri, 04 Dec 2026 13:58:51 GMT",
+   "published": "Fri, 04 Dec 2026 15:21:59 GMT",
    "relevant": true,
    "new": false
   },
@@ -485,7 +485,7 @@
    "lang": "en",
    "title": "No: 236, 3 December 2026, Regarding the Loss of Life Among Syrian Military Personnel in an Accident in Saudi Arabia",
    "url": "http://www.mfa.gov.tr/no_-236_-suudi-arabistan-da-meydana-gelen-kazada-suriyeli-askeri-personelin-hayatini-kaybetmesi-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 21:30:33 GMT",
+   "published": "Fri, 04 Dec 2026 07:57:06 GMT",
    "relevant": true,
    "new": false
   },
@@ -501,7 +501,7 @@
    "lang": "en",
    "title": "No: 235, 3 December 2026, Regarding the Inscription of Türkiye’s Multinational Nomination Files on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
    "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 12:59:51 GMT",
+   "published": "Fri, 04 Dec 2026 07:54:06 GMT",
    "relevant": true,
    "new": false
   },
@@ -874,6 +874,22 @@
    "new": false
   },
   {
+   "id": "O-3c3e82b15f86",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمين العام لمجلس التعاون يبحث تعزيز العلاقات الخليجية مع بلغاريا والاتحاد الأوروبي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477729/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-b3baf9003445",
    "kind": "official",
    "source": "Oman News Agency",
@@ -887,7 +903,7 @@
    "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a43c89409324",
@@ -903,7 +919,7 @@
    "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0f43921554d2",
@@ -919,86 +935,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477726/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-2e0382e3e0c8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شهيدةٌ متأثّرة بإصابتها بنزيف دماغي عقب اقتحام الاحتلال الإسرائيلي منزلها",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477725/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-1d634333def7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسواق الآسيوية تنهي الأسبوع على تراجع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477686/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-16ac3058721b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الفاو ترفع توقعاتها لمخزونات الحبوب العالمية لمستوى قياسي جديد",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477687/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-361078d7919c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وكالة فيتش تُعدّل نظرتها المستقبلية لسلطنة عُمان إلى إيجابية عند مستوى الجدارة الاستثمارية BBB-",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477688/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e34742d36e66",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1034,6 +970,22 @@
    "new": false
   },
   {
+   "id": "O-81391b0fd594",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-7aed006fb60c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1050,7 +1002,7 @@
    "new": false
   },
   {
-   "id": "O-81391b0fd594",
+   "id": "O-dd5adaa035cc",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1059,8 +1011,24 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
+   "title": "البريطاني نوريس يتصدّر التّجارب الحرّة الثانية لجائزة أبوظبي الكبرى للفورمولا1",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477694/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-12134260151b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدّولار الأمريكي يهبط بعد صدور تقرير وظائف أضعف من المتوقّع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477695/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1223,7 +1191,7 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-852b14ac4e14",
@@ -1242,6 +1210,22 @@
    "new": false
   },
   {
+   "id": "O-e34742d36e66",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-cc759c4099e7",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1253,6 +1237,22 @@
    "lang": "ar",
    "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
    "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d641c8ffa24b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1438,6 +1438,22 @@
    "new": false
   },
   {
+   "id": "O-7497ce1e2bb8",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Kadi Plant in Jazan Region Preserves Cultural Heritage, Opens Horizons for Sustainable Economic Derivatives",
+   "url": "https://www.spa.gov.sa/en/N2743588",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-d4871a521ecc",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1567,13 +1583,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 319 points in watch boxes",
+  "viirs_n20": "ok: 323 points in watch boxes",
   "modis": "ok: 62 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 8 items"
+  "spa": "ok: 9 items"
  }
 }
