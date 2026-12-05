@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T13:07:30+00:00",
+ "generatedAt": "2026-12-05T13:26:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -887,7 +887,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477729/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b3baf9003445",
@@ -935,22 +935,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477726/ona",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6fddbe055545",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ريال مدريد يعلن عن تمديد عقد قائده فالفيردي حتى صيف 2031",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477690/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1029,6 +1013,22 @@
    "lang": "ar",
    "title": "الدّولار الأمريكي يهبط بعد صدور تقرير وظائف أضعف من المتوقّع",
    "url": "https://omannews.gov.om/topics/ar/7/show/477695/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-51b6b13ab2b1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرعُ تسعة أشخاص على الأقلّ في انفجار لغم بولاية بورنو النيجيرية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477696/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1451,7 +1451,7 @@
    "url": "https://www.spa.gov.sa/en/N2743588",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d4871a521ecc",
