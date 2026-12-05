@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T22:00:12+00:00",
+ "generatedAt": "2026-12-05T23:07:14+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -924,7 +924,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477742/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-be22d18d5380",
@@ -1569,22 +1569,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-6df590efe3cd",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Najran Starts Citrus Harvest Season with Production Exceeding 40,000 Tons",
-   "url": "https://www.spa.gov.sa/en/N2742188",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1595,6 +1579,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 7 items"
+  "spa": "ok: 6 items"
  }
 }
