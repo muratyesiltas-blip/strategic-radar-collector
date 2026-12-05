@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T23:09:26+00:00",
+ "generatedAt": "2026-12-05T01:07:04+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 11,
-   "persistentDropped": 11,
+   "points": 19,
+   "persistentDropped": 19,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -107,8 +107,8 @@
    "files": [
     "iran"
    ],
-   "points": 97,
-   "persistentDropped": 97,
+   "points": 124,
+   "persistentDropped": 124,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -1613,7 +1613,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 634 points in watch boxes",
+  "viirs_n20": "ok: 669 points in watch boxes",
   "modis": "ok: 54 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
