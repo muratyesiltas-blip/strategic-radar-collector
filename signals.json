@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:07:18+00:00",
+ "generatedAt": "2026-12-05T19:07:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -911,6 +911,54 @@
    "new": false
   },
   {
+   "id": "O-845fdc1baaeb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 8 أشخاص في هجوم على مشروع لتعدين الذهب بباكستان",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477736/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-71ecacecb646",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السبّاحة الأمريكية كيت دوجلاس تحطم الرقم القياسي في سباق 50 مترًا ببطولة العالم للمسافات القصيرة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477735/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d60fbca5fc28",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إصابة 6 فلسطينيين برصاص الاحتلال الإسرائيلي بغزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477734/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-bbe5c951169d",
    "kind": "official",
    "source": "Oman News Agency",
@@ -922,70 +970,6 @@
    "lang": "ar",
    "title": "تشيلسي يتغلب على ليفربول بثلاثية في الدوري الإنجليزي الممتاز",
    "url": "https://omannews.gov.om/topics/ar/8/show/477733/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c3fb623ac4f7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان المعظّم يهنئ رئيس وزراء السويد",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477732/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-92e2b0bdf618",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تكريم المشاركين في النسخة الـ/3/ لمسابقة سمد الشأن للقرآن الكريم بالمضيبي",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-283cdb5c8d61",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "معدل التضخم في النمسا يتراجع خلال نوفمبر بدعم تراجع الطاقة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477730/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-51b6b13ab2b1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرعُ تسعة أشخاص على الأقلّ في انفجار لغم بولاية بورنو النيجيرية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477696/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1068,7 +1052,23 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477707/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-487b26db56f0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "7.5 مليار ريال عُماني فائض الميزان التجاري لسلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477708/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-7aed006fb60c",
@@ -1247,6 +1247,22 @@
    "new": false
   },
   {
+   "id": "O-92e2b0bdf618",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تكريم المشاركين في النسخة الـ/3/ لمسابقة سمد الشأن للقرآن الكريم بالمضيبي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-b3baf9003445",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1274,22 +1290,6 @@
    "lang": "ar",
    "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
    "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-208bebbe2188",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1585,22 +1585,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-6f0f8d6f4225",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jumada Al-Akhirah Moon Enters Last Quarter Phase",
-   "url": "https://www.spa.gov.sa/en/N2740679",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1611,6 +1595,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 8 items"
+  "spa": "ok: 7 items"
  }
 }
