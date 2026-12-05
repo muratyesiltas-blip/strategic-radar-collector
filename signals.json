@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:07:08+00:00",
+ "generatedAt": "2026-12-05T17:07:18+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -911,6 +911,38 @@
    "new": false
   },
   {
+   "id": "O-bbe5c951169d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تشيلسي يتغلب على ليفربول بثلاثية في الدوري الإنجليزي الممتاز",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477733/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c3fb623ac4f7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان المعظّم يهنئ رئيس وزراء السويد",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477732/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-92e2b0bdf618",
    "kind": "official",
    "source": "Oman News Agency",
@@ -924,7 +956,7 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-283cdb5c8d61",
@@ -938,86 +970,6 @@
    "lang": "ar",
    "title": "معدل التضخم في النمسا يتراجع خلال نوفمبر بدعم تراجع الطاقة",
    "url": "https://omannews.gov.om/topics/ar/7/show/477730/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3c3e82b15f86",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمين العام لمجلس التعاون يبحث تعزيز العلاقات الخليجية مع بلغاريا والاتحاد الأوروبي",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477729/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b3baf9003445",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7aed006fb60c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اجتماعٌ دوليٌّ بمسقط لمُتابعة تنفيذ قرار سلطنة عُمان للوقاية من السّرطان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477693/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dd5adaa035cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البريطاني نوريس يتصدّر التّجارب الحرّة الثانية لجائزة أبوظبي الكبرى للفورمولا1",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477694/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-12134260151b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدّولار الأمريكي يهبط بعد صدور تقرير وظائف أضعف من المتوقّع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477695/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1066,6 +1018,70 @@
    "lang": "ar",
    "title": "خطر حرائق الغابات في جنوب شرق أستراليا يرتفع بسبب موجة حارة",
    "url": "https://omannews.gov.om/topics/ar/88/show/477704/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9ccd6c9ac0d9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "علماء روس يحذّرون من تداعيات ارتفاع منسوب المحيطات على المدن الساحلية والأمن الغذائي",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477705/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-4a4e8bd6b2f8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاثنين المقبل.. انطلاق البطولة الخليجية للجولف للرجال والشباب بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477706/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2053dfadac35",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ سباق الرّجل الحديدي \"اكتشف عُمان\" بمشاركة 1300 رياضي من 98 دولة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477707/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7aed006fb60c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعٌ دوليٌّ بمسقط لمُتابعة تنفيذ قرار سلطنة عُمان للوقاية من السّرطان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477693/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1231,6 +1247,22 @@
    "new": false
   },
   {
+   "id": "O-b3baf9003445",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-a43c89409324",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1258,38 +1290,6 @@
    "lang": "ar",
    "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
    "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-852b14ac4e14",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدءُ الجولة التّاسعة من موسم سباقات عرضة الهجن العربيّة الأصيلة بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477719/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e34742d36e66",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
    "published": "",
    "relevant": false,
    "new": false
