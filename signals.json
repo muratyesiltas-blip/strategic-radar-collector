@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T05:07:09+00:00",
+ "generatedAt": "2026-12-05T07:07:06+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 31,
-   "persistentDropped": 31,
+   "points": 23,
+   "persistentDropped": 23,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -22,48 +22,12 @@
     "gulf",
     "iran"
    ],
-   "points": 723,
-   "persistentDropped": 704,
-   "newPoints": 19,
-   "newCells": 10,
-   "frpNew": 67.5,
+   "points": 240,
+   "persistentDropped": 235,
+   "newPoints": 5,
+   "newCells": 3,
+   "frpNew": 10.9,
    "top": [
-    {
-     "lat": 24.31711,
-     "lon": 49.04929,
-     "frp": 11.69,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 21:40Z",
-     "cell": "24.3,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.04929,24.31711,11z"
-    },
-    {
-     "lat": 24.31055,
-     "lon": 49.04865,
-     "frp": 11.69,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 21:40Z",
-     "cell": "24.3,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.04865,24.31055,11z"
-    },
-    {
-     "lat": 27.68758,
-     "lon": 52.25138,
-     "frp": 8.5,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:18Z",
-     "cell": "27.7,52.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.25138,27.68758,11z"
-    },
-    {
-     "lat": 27.81908,
-     "lon": 48.84813,
-     "frp": 6.12,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 21:37Z",
-     "cell": "27.8,48.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.84813,27.81908,11z"
-    },
     {
      "lat": 24.7924,
      "lon": 50.35659,
@@ -74,24 +38,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.35659,24.7924,11z"
     },
     {
-     "lat": 27.68591,
-     "lon": 52.25142,
-     "frp": 4.22,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:18Z",
-     "cell": "27.7,52.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.25142,27.68591,11z"
-    },
-    {
-     "lat": 24.7902,
-     "lon": 50.35663,
-     "frp": 3.73,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:20Z",
-     "cell": "24.8,50.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.35663,24.7902,11z"
-    },
-    {
      "lat": 24.79106,
      "lon": 50.36025,
      "frp": 2.49,
@@ -99,6 +45,33 @@
      "time": "2026-12-04 10:34Z",
      "cell": "24.8,50.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.36025,24.79106,11z"
+    },
+    {
+     "lat": 24.92759,
+     "lon": 49.28011,
+     "frp": 1.93,
+     "sensor": "viirs_n20",
+     "time": "2026-12-04 22:58Z",
+     "cell": "24.9,49.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.28011,24.92759,11z"
+    },
+    {
+     "lat": 30.45639,
+     "lon": 49.09041,
+     "frp": 1.19,
+     "sensor": "viirs_n20",
+     "time": "2026-12-04 23:01Z",
+     "cell": "30.5,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.09041,30.45639,11z"
+    },
+    {
+     "lat": 30.476,
+     "lon": 49.0957,
+     "frp": 0.29,
+     "sensor": "viirs_n20",
+     "time": "2026-12-04 23:01Z",
+     "cell": "30.5,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.0957,30.476,11z"
     }
    ]
   },
@@ -107,8 +80,8 @@
    "files": [
     "iran"
    ],
-   "points": 190,
-   "persistentDropped": 190,
+   "points": 113,
+   "persistentDropped": 113,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -120,8 +93,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 7,
-   "persistentDropped": 7,
+   "points": 2,
+   "persistentDropped": 2,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -133,8 +106,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 7,
-   "persistentDropped": 6,
+   "points": 1,
+   "persistentDropped": 0,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 1.7,
@@ -156,8 +129,8 @@
     "syria",
     "pkk"
    ],
-   "points": 2,
-   "persistentDropped": 2,
+   "points": 0,
+   "persistentDropped": 0,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -170,11 +143,11 @@
     "mideast",
     "syria"
    ],
-   "points": 6,
-   "persistentDropped": 3,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 7.1,
+   "points": 2,
+   "persistentDropped": 0,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 5.7,
    "top": [
     {
      "lat": 33.20311,
@@ -184,15 +157,6 @@
      "time": "2026-12-04 10:36Z",
      "cell": "33.2,34.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.28667,33.20311,11z"
-    },
-    {
-     "lat": 32.89138,
-     "lon": 35.08991,
-     "frp": 1.37,
-     "sensor": "viirs_n20",
-     "time": "2026-12-03 23:18Z",
-     "cell": "32.9,35.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.08991,32.89138,11z"
     },
     {
      "lat": 34.71708,
@@ -210,8 +174,8 @@
    "files": [
     "russia"
    ],
-   "points": 1,
-   "persistentDropped": 1,
+   "points": 0,
+   "persistentDropped": 0,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -894,6 +858,150 @@
    "new": false
   },
   {
+   "id": "O-487b26db56f0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "7.5 مليار ريال عُماني فائض الميزان التجاري لسلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477708/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4a4e8bd6b2f8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاثنين المقبل.. انطلاق البطولة الخليجية للجولف للرجال والشباب بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477706/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-9ccd6c9ac0d9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "علماء روس يحذّرون من تداعيات ارتفاع منسوب المحيطات على المدن الساحلية والأمن الغذائي",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477705/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-90a7e6430314",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "خطر حرائق الغابات في جنوب شرق أستراليا يرتفع بسبب موجة حارة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477704/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7e984e96f85c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "26 قتيلًا إثر حريق مركبة داخل نفق بالصين",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477703/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-82f9c0378017",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنتخب المدرسي يستهل مشواره في الجمنزياد العالمي بالبرازيل بمنافسات ألعاب القوى",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477678/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-09f9abc17ca1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بليزرز يفوز على جاز في دوري السلة الأمريكي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477679/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1e4fa2f9b645",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و38 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477680/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-df901387e8f2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تطوير تقنية بـ\" الليزر\" للكشف عن الأمراض من خلايا الدم",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477682/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-5df8ecd5c1c8",
    "kind": "official",
    "source": "Oman News Agency",
@@ -910,7 +1018,7 @@
    "new": false
   },
   {
-   "id": "O-57f1f4445403",
+   "id": "O-3aaa92e335d5",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -919,152 +1027,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تراجع البتكوين إلى أقل من 50 ألف دولار",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477702/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f0bb809eef16",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالةُ السُّلطان يبعثُ رسالةً خطيّةً للرئيس الإيراني",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477700/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-1b186ad867a2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ فلسطينيين وإصابة آخرين بقطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477699/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-fbb1f8831f2d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نادي ليفربول الإنجليزي يجدد عقد تري نيوني",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477698/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f30bdb16bed2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "النفط يتراجع بتأثير من زيادة الإمدادات الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477672/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f70eb2a63da8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع الدولار مع تزايد الرهانات على تشديد السياسة النقدية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477673/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7f725dd54550",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استقرار الذهب قبيل صدور بيانات وظائف أمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477674/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-95cd8d848d8f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المؤشر الياباني يتجه لتسجيل أطول سلسلة مكاسب في خمسة أشهر",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477675/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-342243459cbf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "موجة حر شديدة تجتاح جنوب شرق أستراليا وتحذيرات من اندلاع حرائق الغابات",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477676/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-82f9c0378017",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنتخب المدرسي يستهل مشواره في الجمنزياد العالمي بالبرازيل بمنافسات ألعاب القوى",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477678/ona",
+   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1097,22 +1061,6 @@
    "lang": "ar",
    "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3aaa92e335d5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1289,6 +1237,22 @@
    "lang": "ar",
    "title": "افتتاح سد وادي ويت بولاية صحار",
    "url": "https://omannews.gov.om/topics/ar/120/show/477659/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-114eec19705a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1603,8 +1567,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 913 points in watch boxes",
-  "modis": "ok: 54 points in watch boxes",
+  "viirs_n20": "ok: 319 points in watch boxes",
+  "modis": "ok: 62 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
