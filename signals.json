@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:07:20+00:00",
+ "generatedAt": "2026-12-05T22:00:12+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -911,6 +911,22 @@
    "new": false
   },
   {
+   "id": "O-e1f57bf02888",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيسُ جُمهوريّة سنغافورة يصل إلى سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477742/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-be22d18d5380",
    "kind": "official",
    "source": "Oman News Agency",
@@ -924,7 +940,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477740/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ceaa57664023",
@@ -940,7 +956,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477739/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-eeea851eea7e",
@@ -956,23 +972,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477738/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-5f3d0ae9b025",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فريقا أستون فيلا وكريستال بالاس يبقيان على التعادل في منافسات الدوري الإنجليزي الممتاز",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477737/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7e984e96f85c",
