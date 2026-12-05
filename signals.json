@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:07:10+00:00",
+ "generatedAt": "2026-12-05T11:07:22+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -858,22 +858,6 @@
    "new": false
   },
   {
-   "id": "O-faca67951356",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصحّة العالميّة: 570 حالة اشتباه بالتهاب السحايا في قطاع غزة منذ منتصف أكتوبر الماضي",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477722/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
    "id": "O-815ea602ecfb",
    "kind": "official",
    "source": "Oman News Agency",
@@ -887,10 +871,10 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/477721/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-a21895f1c234",
+   "id": "O-b3baf9003445",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -899,30 +883,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدءُ الانتخابات الرئاسيّة في جامبيا لاختيار رئيس جديد",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477720/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-585752abf785",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سبيرز يتأهّل إلى قبل نهائي كأس دوري السلة الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477718/ona",
+   "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-852b14ac4e14",
+   "id": "O-a43c89409324",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -931,14 +899,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدءُ الجولة التّاسعة من موسم سباقات عرضة الهجن العربيّة الأصيلة بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477719/ona",
+   "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-df901387e8f2",
+   "id": "O-0f43921554d2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -947,14 +915,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تطوير تقنية بـ\" الليزر\" للكشف عن الأمراض من خلايا الدم",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477682/ona",
+   "title": "الاتحاد الأوروبي وحلف الناتو يدعوان لإنهاء الحرب في أوكرانيا وبدء مفاوضات جدية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477726/ona",
    "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
-   "id": "O-5df8ecd5c1c8",
+   "id": "O-2e0382e3e0c8",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -963,43 +931,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الرئيس السنغافوري يزور سلطنة عُمان الأحد",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477683/ona",
+   "title": "شهيدةٌ متأثّرة بإصابتها بنزيف دماغي عقب اقتحام الاحتلال الإسرائيلي منزلها",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477725/ona",
    "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3aaa92e335d5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cc759c4099e7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-1d634333def7",
@@ -1034,6 +970,70 @@
    "new": false
   },
   {
+   "id": "O-361078d7919c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وكالة فيتش تُعدّل نظرتها المستقبلية لسلطنة عُمان إلى إيجابية عند مستوى الجدارة الاستثمارية BBB-",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477688/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e34742d36e66",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6fddbe055545",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ريال مدريد يعلن عن تمديد عقد قائده فالفيردي حتى صيف 2031",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477690/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-30e53cb35dc7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ريال مدريد يواجه أفيلا وبرشلونة يلتقي سرقسطة في كأس ملك إسبانيا",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477691/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-7aed006fb60c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1061,6 +1061,38 @@
    "lang": "ar",
    "title": "مقترحٌ عُماني لتحديد مناطق بحريّة يجتاز التّقييم الفنّي الدّولي الأوّلي",
    "url": "https://omannews.gov.om/topics/ar/3/show/477692/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3aaa92e335d5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عُمان وسنغافورة.. نمو التبادل التجاري والاستثمارات يفتح آفاقًا أوسع للتعاون الاقتصادي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477684/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5df8ecd5c1c8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس السنغافوري يزور سلطنة عُمان الأحد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477683/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1178,7 +1210,7 @@
    "new": false
   },
   {
-   "id": "O-e34742d36e66",
+   "id": "O-208bebbe2188",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1187,75 +1219,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سباق شتاء بديّة لخيول القدرة بشمال الشرقيّة وفعاليّات ركضة العرضة",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477689/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d641c8ffa24b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ثمانية أشواط في السباق السابع لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477663/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8534a5d3b5c9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح سد وادي ويت بولاية صحار",
-   "url": "https://omannews.gov.om/topics/ar/120/show/477659/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-114eec19705a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح مشروع عقبة وادي بني خالد بتكلفة 13 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477637/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4e3ae7c453f0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تعيين مايك والتز متحدّثًا باسم البيت الأبيض",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477717/ona",
+   "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
    "published": "",
    "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-852b14ac4e14",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدءُ الجولة التّاسعة من موسم سباقات عرضة الهجن العربيّة الأصيلة بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477719/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-cc759c4099e7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤتمر الأوعية الدموية يوصي بتوظيف الذكاء الاصطناعي وتوسيع القسطرات التداخلية",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477685/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-6e66d508ac63",
