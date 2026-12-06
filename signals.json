@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:20:55+00:00",
+ "generatedAt": "2026-12-06T05:06:56+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -967,22 +967,6 @@
    "new": false
   },
   {
-   "id": "O-815ea602ecfb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالةُ السُّلطان يهنّئ رئيس جُمهوريّة فنلنـدا",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477721/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-e1f57bf02888",
    "kind": "official",
    "source": "Oman News Agency",
@@ -999,7 +983,7 @@
    "new": false
   },
   {
-   "id": "O-be22d18d5380",
+   "id": "O-f8521a814736",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1008,14 +992,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الإعلان عن الفائز بجائزة ابن خلدون سنغور للترجمة لعام 2026 بباريس",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477740/ona",
+   "title": "كوريا الجنوبيّة تستأنف المُفاوضات مع تكتّل /ميركوسور/ بشأن اتفاقيّة التّجارة الحرّة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477746/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-ceaa57664023",
+   "id": "O-917a91a9e8c9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1024,14 +1008,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "البنك الدولي يستهدف تمويلًا بقيمة 100 مليار دولار للدول الأكثر فقرًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477739/ona",
+   "title": "تقنيةٌ مبتكرةٌ للكشف عن أمراض الفم والأسنان",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477745/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-eeea851eea7e",
+   "id": "O-65a95290ab02",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1040,11 +1024,27 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "منتخب ألمانيا يحصد لقب الرجال والنساء في ختام نهائيات الجولة العالمية لكرة اليد الشاطئية",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477738/ona",
+   "title": "برشلونة يفوز على سيلتا فيجو ويعزز صدارته للدوري الإسباني",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477744/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-05d29bc79219",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "برينتفورد يتعادل أمام مانشستر سيتي في الدوري الإنجليزي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477743/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-7e984e96f85c",
@@ -1239,7 +1239,7 @@
    "new": false
   },
   {
-   "id": "O-046ee9543e35",
+   "id": "O-be22d18d5380",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1248,8 +1248,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان والنمسا تعقدان أعمال الدورة الرابعة لجلسة المشاورات السياسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477664/ona",
+   "title": "الإعلان عن الفائز بجائزة ابن خلدون سنغور للترجمة لعام 2026 بباريس",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477740/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1303,22 +1303,6 @@
    "new": false
   },
   {
-   "id": "O-06d6d8e9ee96",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المتحف الوطني يفتتح معرض \"عجائب العالم: من الخرائط إلى الروائع الفنية\"",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477578/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-92e2b0bdf618",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1362,6 +1346,22 @@
    "lang": "ar",
    "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
    "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-208bebbe2188",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
    "published": "",
    "relevant": false,
    "new": false
