@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:07:11+00:00",
+ "generatedAt": "2026-12-06T13:35:29+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -571,7 +571,7 @@
    "url": "http://www.mfa.gov.tr/no_-238_-pakistan-da-meydana-gelen-teror-saldirisi-hk.en.mfa",
    "published": "Sun, 06 Dec 2026 12:19:51 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-806b538a3be6",
@@ -974,22 +974,6 @@
    "new": false
   },
   {
-   "id": "O-871fee7a5711",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء الدورة الثالثة عشرة لمهرجان الجزائر الدولي للسينما بمشاركة أكثر من 100 فيلم",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477782/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
    "id": "O-4aee82ef22bb",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1003,7 +987,39 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477772/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b742d5eaf26b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إيرادات الفنادق 3-5 نجوم في سلطنة عُمان تتجاوز 189 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477783/ona",
+   "published": "",
+   "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-871fee7a5711",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء الدورة الثالثة عشرة لمهرجان الجزائر الدولي للسينما بمشاركة أكثر من 100 فيلم",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477782/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-e4ca788c8c9c",
@@ -1019,23 +1035,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477781/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9077a93979f1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع عدد الشهداء الفلسطينيين جراء القصف الإسرائيلي بغزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477780/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-283cdb5c8d61",
@@ -1147,7 +1147,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477779/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1f6fb433b838",
@@ -1163,7 +1163,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477778/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fa8f1f90861d",
@@ -1179,7 +1179,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477777/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-356ac31c1d8f",
@@ -1195,7 +1195,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477775/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-59e89c443149",
@@ -1211,7 +1211,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477774/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-06fda2b6af90",
@@ -1227,7 +1227,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477771/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e1f57bf02888",
