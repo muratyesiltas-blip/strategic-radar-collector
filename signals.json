@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:09:27+00:00",
+ "generatedAt": "2026-12-06T09:07:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -974,7 +974,7 @@
    "new": false
   },
   {
-   "id": "O-53b3d5558d82",
+   "id": "O-63a425c5864f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -983,14 +983,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "البتكوين تهبط دون 42 ألف دولار لأول مرة منذ نحو 3 سنوات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477748/ona",
+   "title": "أكثر من 172 ألف مستفيد من منافع الحماية الاجتماعية و67 ألف مؤمن عليه نشط بجنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477754/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3737f03b6a06",
+   "id": "O-d85ba1db73da",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -999,14 +999,94 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "استشهاد 3 فلسطينيين برصاص الاحتلال الإسرائيلي على مدينة غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477747/ona",
+   "title": "نماء لتوزيع الكهرباء تعزز كفاءة الشبكة الكهربائية في محافظة جنوب الشرقية",
+   "url": "https://omannews.gov.om/topics/ar/122/show/477755/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8649cab7cb70",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "10.3 مليون ريال عُماني استثمارات في مشروع للاستزراع السمكي بمسندم",
+   "url": "https://omannews.gov.om/topics/ar/117/show/477758/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4423c2d26016",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"الدّقم الآن\" تبحث آفاق نموّ التّجارة وفرص تعزيز الصادرات العُمانيّة",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477757/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-208bebbe2188",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3d33c885c523",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تحذيرٌ من تزايد مخاطر انقطاع الكهرباء في أوروبا مع تسارع التحوّل إلى الطاقة النظيفة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477724/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2e0382e3e0c8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "شهيدةٌ متأثّرة بإصابتها بنزيف دماغي عقب اقتحام الاحتلال الإسرائيلي منزلها",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477725/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-f8521a814736",
+   "id": "O-0f43921554d2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1015,14 +1095,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "كوريا الجنوبيّة تستأنف المُفاوضات مع تكتّل /ميركوسور/ بشأن اتفاقيّة التّجارة الحرّة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477746/ona",
+   "title": "الاتحاد الأوروبي وحلف الناتو يدعوان لإنهاء الحرب في أوكرانيا وبدء مفاوضات جدية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477726/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a43c89409324",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-917a91a9e8c9",
+   "id": "O-b3baf9003445",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1031,107 +1127,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تقنيةٌ مبتكرةٌ للكشف عن أمراض الفم والأسنان",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477745/ona",
+   "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-454e2b2e5318",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إطلاقُ الصّندوق الإسباني العُماني الثّالث بحجم مُستهدف يتجاوز 86 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477711/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d468d8f5f376",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أكثر من 7.5 ألف نشاط اقتصادي تحتضنها مدينة الوادي الكبير الصناعية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477712/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-efc328f1bd1e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "46 بالمائة نسبة إعادة تدوير النفايات في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477713/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-bd5b3616d8b6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أكثر من 15 ألف وحدة سكنية مُعتمدة في مبادرة \"صروح\"",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477714/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3cd12ccbca06",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الثلاثاء المقبل.. بدء أعمال معرض ومؤتمر \"لوجستكس 2026\"",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477715/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e24be72216f9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأربعاء المُقبل.. تنظيم ملتقى الأتمتة الصناعي لتعزيز التحول نحو التصنيع الذكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477716/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
   },
   {
    "id": "O-7aed006fb60c",
@@ -1294,6 +1294,22 @@
    "new": false
   },
   {
+   "id": "O-2ea5454e4306",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بعثةُ إيطاليّة تعثر على حليّ ذهبيّة وبرونزيّة خلال التنقيب عن حياة القدماء بوادي المعاول",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477756/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-92e2b0bdf618",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1310,7 +1326,7 @@
    "new": false
   },
   {
-   "id": "O-b3baf9003445",
+   "id": "O-abf26ff0a28d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1319,14 +1335,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
+   "title": "مخاوف من احتمال امتداد الحرب بين روسيا وأوكرانيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477751/ona",
    "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
-   "id": "O-a43c89409324",
+   "id": "O-3737f03b6a06",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1335,26 +1351,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
+   "title": "استشهاد 3 فلسطينيين برصاص الاحتلال الإسرائيلي على مدينة غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477747/ona",
    "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-208bebbe2188",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
-   "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": false
   },
   {
@@ -1538,6 +1538,22 @@
    "new": false
   },
   {
+   "id": "O-67647d0c4263",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al-Ardah Lookout Enhances Mountain Tourism in Jazan",
+   "url": "https://www.spa.gov.sa/en/N2744160",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-7497ce1e2bb8",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1610,6 +1626,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 4 items"
+  "spa": "ok: 5 items"
  }
 }
