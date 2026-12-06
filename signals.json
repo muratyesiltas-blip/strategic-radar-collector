@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:06:57+00:00",
+ "generatedAt": "2026-12-06T03:20:55+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -23,10 +23,10 @@
     "iran"
    ],
    "points": 510,
-   "persistentDropped": 489,
-   "newPoints": 21,
-   "newCells": 16,
-   "frpNew": 21.5,
+   "persistentDropped": 493,
+   "newPoints": 17,
+   "newCells": 13,
+   "frpNew": 17.7,
    "top": [
     {
      "lat": 28.49472,
@@ -54,15 +54,6 @@
      "time": "2026-12-04 22:58Z",
      "cell": "24.9,49.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.28011,24.92759,11z"
-    },
-    {
-     "lat": 27.53518,
-     "lon": 49.13922,
-     "frp": 1.75,
-     "sensor": "viirs_n20",
-     "time": "2026-12-05 22:41Z",
-     "cell": "27.5,49.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.13922,27.53518,11z"
     },
     {
      "lat": 30.48174,
@@ -99,6 +90,15 @@
      "time": "2026-12-05 22:39Z",
      "cell": "30.0,47.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.5591,30.00002,11z"
+    },
+    {
+     "lat": 29.91165,
+     "lon": 47.86666,
+     "frp": 0.69,
+     "sensor": "viirs_n20",
+     "time": "2026-12-05 22:39Z",
+     "cell": "29.9,47.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.86666,29.91165,11z"
     }
    ]
   },
