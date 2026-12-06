@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T05:06:56+00:00",
+ "generatedAt": "2026-12-06T07:09:27+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 53,
-   "persistentDropped": 53,
+   "points": 31,
+   "persistentDropped": 31,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -22,12 +22,30 @@
     "gulf",
     "iran"
    ],
-   "points": 510,
-   "persistentDropped": 493,
-   "newPoints": 17,
+   "points": 324,
+   "persistentDropped": 306,
+   "newPoints": 18,
    "newCells": 13,
-   "frpNew": 17.7,
+   "frpNew": 50.1,
    "top": [
+    {
+     "lat": 25.42719,
+     "lon": 49.25117,
+     "frp": 23.54,
+     "sensor": "modis",
+     "time": "2026-12-06 00:52Z",
+     "cell": "25.4,49.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.25117,25.42719,11z"
+    },
+    {
+     "lat": 28.00119,
+     "lon": 48.75006,
+     "frp": 10.73,
+     "sensor": "modis",
+     "time": "2026-12-06 00:52Z",
+     "cell": "28.0,48.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.75006,28.00119,11z"
+    },
     {
      "lat": 28.49472,
      "lon": 49.71303,
@@ -45,15 +63,6 @@
      "time": "2026-12-05 10:15Z",
      "cell": "25.1,49.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.2718,25.10945,11z"
-    },
-    {
-     "lat": 24.92759,
-     "lon": 49.28011,
-     "frp": 1.93,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "24.9,49.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.28011,24.92759,11z"
     },
     {
      "lat": 30.48174,
@@ -90,15 +99,6 @@
      "time": "2026-12-05 22:39Z",
      "cell": "30.0,47.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.5591,30.00002,11z"
-    },
-    {
-     "lat": 29.91165,
-     "lon": 47.86666,
-     "frp": 0.69,
-     "sensor": "viirs_n20",
-     "time": "2026-12-05 22:39Z",
-     "cell": "29.9,47.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.86666,29.91165,11z"
     }
    ]
   },
@@ -107,8 +107,8 @@
    "files": [
     "iran"
    ],
-   "points": 172,
-   "persistentDropped": 165,
+   "points": 66,
+   "persistentDropped": 59,
    "newPoints": 7,
    "newCells": 4,
    "frpNew": 6.1,
@@ -184,8 +184,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 8,
-   "persistentDropped": 5,
+   "points": 6,
+   "persistentDropped": 3,
    "newPoints": 3,
    "newCells": 2,
    "frpNew": 14.9,
@@ -225,8 +225,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 8,
-   "persistentDropped": 8,
+   "points": 7,
+   "persistentDropped": 7,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -252,11 +252,11 @@
     "mideast",
     "syria"
    ],
-   "points": 3,
+   "points": 2,
    "persistentDropped": 1,
-   "newPoints": 2,
+   "newPoints": 1,
    "newCells": 1,
-   "frpNew": 2.2,
+   "frpNew": 1.6,
    "top": [
     {
      "lat": 34.71544,
@@ -266,15 +266,6 @@
      "time": "2026-12-05 22:39Z",
      "cell": "34.7,36.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.62997,34.71544,11z"
-    },
-    {
-     "lat": 34.71708,
-     "lon": 36.63513,
-     "frp": 0.68,
-     "sensor": "viirs_n20",
-     "time": "2026-12-04 22:58Z",
-     "cell": "34.7,36.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.63513,34.71708,11z"
     }
    ]
   },
@@ -983,6 +974,38 @@
    "new": false
   },
   {
+   "id": "O-53b3d5558d82",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البتكوين تهبط دون 42 ألف دولار لأول مرة منذ نحو 3 سنوات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477748/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3737f03b6a06",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد 3 فلسطينيين برصاص الاحتلال الإسرائيلي على مدينة غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477747/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-f8521a814736",
    "kind": "official",
    "source": "Oman News Agency",
@@ -996,7 +1019,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477746/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-917a91a9e8c9",
@@ -1012,10 +1035,10 @@
    "url": "https://omannews.gov.om/topics/ar/87/show/477745/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-65a95290ab02",
+   "id": "O-454e2b2e5318",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1024,30 +1047,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "برشلونة يفوز على سيلتا فيجو ويعزز صدارته للدوري الإسباني",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477744/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-05d29bc79219",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "برينتفورد يتعادل أمام مانشستر سيتي في الدوري الإنجليزي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477743/ona",
+   "title": "إطلاقُ الصّندوق الإسباني العُماني الثّالث بحجم مُستهدف يتجاوز 86 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477711/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7e984e96f85c",
+   "id": "O-d468d8f5f376",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1056,14 +1063,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "26 قتيلًا إثر حريق مركبة داخل نفق بالصين",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477703/ona",
+   "title": "أكثر من 7.5 ألف نشاط اقتصادي تحتضنها مدينة الوادي الكبير الصناعية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477712/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-90a7e6430314",
+   "id": "O-efc328f1bd1e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1072,14 +1079,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "خطر حرائق الغابات في جنوب شرق أستراليا يرتفع بسبب موجة حارة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477704/ona",
+   "title": "46 بالمائة نسبة إعادة تدوير النفايات في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477713/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-9ccd6c9ac0d9",
+   "id": "O-bd5b3616d8b6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1088,30 +1095,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "علماء روس يحذّرون من تداعيات ارتفاع منسوب المحيطات على المدن الساحلية والأمن الغذائي",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477705/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-4a4e8bd6b2f8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاثنين المقبل.. انطلاق البطولة الخليجية للجولف للرجال والشباب بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477706/ona",
+   "title": "أكثر من 15 ألف وحدة سكنية مُعتمدة في مبادرة \"صروح\"",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477714/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-2053dfadac35",
+   "id": "O-3cd12ccbca06",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1120,14 +1111,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انطلاقُ سباق الرّجل الحديدي \"اكتشف عُمان\" بمشاركة 1300 رياضي من 98 دولة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477707/ona",
+   "title": "الثلاثاء المقبل.. بدء أعمال معرض ومؤتمر \"لوجستكس 2026\"",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477715/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-487b26db56f0",
+   "id": "O-e24be72216f9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1136,11 +1127,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "7.5 مليار ريال عُماني فائض الميزان التجاري لسلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477708/ona",
+   "title": "الأربعاء المُقبل.. تنظيم ملتقى الأتمتة الصناعي لتعزيز التحول نحو التصنيع الذكي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477716/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-7aed006fb60c",
@@ -1612,7 +1603,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 692 points in watch boxes",
+  "viirs_n20": "ok: 374 points in watch boxes",
   "modis": "ok: 62 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
