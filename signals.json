@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T17:07:29+00:00",
+ "generatedAt": "2026-12-06T19:07:23+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -958,7 +958,7 @@
    "new": false
   },
   {
-   "id": "O-92baf2f7f7e0",
+   "id": "O-0f532e2a1eb6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -967,30 +967,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مراسمُ استقبال رسميّةٌ للرّئيس السّنغافوري",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477749/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-52789636fe6a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلان عن الفائزين بجائزة الرؤية الاقتصادية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477791/ona",
+   "title": "جلالةُ السُّلطان يُقيم مأدبةَ عَشاء تكريمًا للرّئيس السّنغافوري",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477792/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-6df188124474",
+   "id": "O-933a4a4ca93f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -999,14 +983,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سباق الرجل الحديدي يختتم نسخته الأولى بمسقط وتتويج الفرنسي ألكسندر كايل باللقب",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477790/ona",
+   "title": "قراءات وشهادات من حياة «العريمي» الأدبية بالنادي الثقافي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477798/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-e679dec3a902",
+   "id": "O-06212329120c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1015,14 +999,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تشارك في منتدى الدوحة 2026",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477789/ona",
+   "title": "الأمانة العامة للاحتفالات الوطنية تقيم حفلًا بمناسبة عيد الاتحاد الإماراتي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477797/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-2d2e3914b7df",
+   "id": "O-d2561d7903fd",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1031,14 +1015,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أوبن إيه آي وأنثروبيك تعززان حماية نماذجهما بعد اكتشاف ثغرات في أنظمة التشفير",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477788/ona",
+   "title": "مسقط يتوّج بلقب دوري الشباب لكرة اليد للمرة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477795/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-d60fbca5fc28",
+   "id": "O-9ad7239634e4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1047,43 +1031,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إصابة 6 فلسطينيين برصاص الاحتلال الإسرائيلي بغزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477734/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-71ecacecb646",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السبّاحة الأمريكية كيت دوجلاس تحطم الرقم القياسي في سباق 50 مترًا ببطولة العالم للمسافات القصيرة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477735/ona",
+   "title": "الجمعية العُمانية للأشخاص ذوي الإعاقة بظفار تقيم احتفالا",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477794/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-845fdc1baaeb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل 8 أشخاص في هجوم على مشروع لتعدين الذهب بباكستان",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477736/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
+   "new": true
   },
   {
    "id": "O-5f3d0ae9b025",
@@ -1129,6 +1081,86 @@
    "lang": "ar",
    "title": "البنك الدولي يستهدف تمويلًا بقيمة 100 مليار دولار للدول الأكثر فقرًا",
    "url": "https://omannews.gov.om/topics/ar/7/show/477739/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-be22d18d5380",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الإعلان عن الفائز بجائزة ابن خلدون سنغور للترجمة لعام 2026 بباريس",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477740/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e1f57bf02888",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيسُ جُمهوريّة سنغافورة يصل إلى سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477742/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-05d29bc79219",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "برينتفورد يتعادل أمام مانشستر سيتي في الدوري الإنجليزي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477743/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4b8837218aa9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "كلية العلوم الشرعية تحتفي بتخريج 389 طالبًا من الدفعتين الثامنة والثلاثين والتاسعة والثلاثين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477793/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e679dec3a902",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في منتدى الدوحة 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477789/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1214,38 +1246,6 @@
    "new": false
   },
   {
-   "id": "O-356ac31c1d8f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وفرنسا تبحثان مستجدات الأوضاع في المنطقة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477775/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-59e89c443149",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء برنامج تفعيل أدوار الجهاز الإداري للدولة تجاه الأشخاص ذوي الإعاقة في نسخته الثانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477774/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-871fee7a5711",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1257,22 +1257,6 @@
    "lang": "ar",
    "title": "بدء الدورة الثالثة عشرة لمهرجان الجزائر الدولي للسينما بمشاركة أكثر من 100 فيلم",
    "url": "https://omannews.gov.om/topics/ar/6/show/477782/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-be22d18d5380",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلان عن الفائز بجائزة ابن خلدون سنغور للترجمة لعام 2026 بباريس",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477740/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1353,6 +1337,22 @@
    "lang": "ar",
    "title": "تدشين مُبادرة نبض العطاء المعنيّة بمساعدة مرضى القلب بمسقط",
    "url": "https://omannews.gov.om/topics/ar/115/show/477765/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-62b853f7ea42",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ برنامج تطوير الموردين المحليين بالبريمي",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477764/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1538,6 +1538,22 @@
    "new": false
   },
   {
+   "id": "O-fd61627688ed",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Harrat Al Rass Al Abyad Reserve in Khaybar: Rare Formations Set White Volcanoes Against Black Basalt",
+   "url": "https://www.spa.gov.sa/en/N2744698",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-3f3bbc0da37e",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1677,22 +1693,6 @@
    "lang": "en",
    "title": "Which Gazelle Species Characterizes the Biodiversity of Farasan Islands?",
    "url": "https://www.spa.gov.sa/en/N2743018",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e99161d6c981",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Traditional Social Gatherings in Historic Jeddah Attract Residents and Visitors amid Mild Weather",
-   "url": "https://www.spa.gov.sa/en/N2742841",
    "published": "",
    "relevant": false,
    "new": false
