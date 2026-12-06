@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:35:29+00:00",
+ "generatedAt": "2026-12-06T15:07:18+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -974,7 +974,7 @@
    "new": false
   },
   {
-   "id": "O-4aee82ef22bb",
+   "id": "O-e679dec3a902",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -983,30 +983,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "حرَم الرئيس السنغافوري تزور دار الفنون الموسيقية بدار الأوبرا السُّلطانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477772/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b742d5eaf26b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إيرادات الفنادق 3-5 نجوم في سلطنة عُمان تتجاوز 189 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477783/ona",
+   "title": "سلطنة عُمان تشارك في منتدى الدوحة 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477789/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-871fee7a5711",
+   "id": "O-2d2e3914b7df",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1015,14 +999,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء الدورة الثالثة عشرة لمهرجان الجزائر الدولي للسينما بمشاركة أكثر من 100 فيلم",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477782/ona",
+   "title": "أوبن إيه آي وأنثروبيك تعززان حماية نماذجهما بعد اكتشاف ثغرات في أنظمة التشفير",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477788/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-e4ca788c8c9c",
+   "id": "O-fe418b775799",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1031,14 +1015,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الوكالة الذرية تعلن بدء إصلاح خط الكهرباء المغذي لمحطة زابوروجيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477781/ona",
+   "title": "نيو إنجلاند ريفولوشن يفوز على كولومبوس كرو ويتأهل لنهائي المنطقة الشرقية في أمريكا",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477787/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-283cdb5c8d61",
+   "id": "O-4119e22cb084",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1047,27 +1031,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "معدل التضخم في النمسا يتراجع خلال نوفمبر بدعم تراجع الطاقة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477730/ona",
+   "title": "شنغهاي تسجل أعلى حرارة في ديسمبر",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477786/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-92e2b0bdf618",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تكريم المشاركين في النسخة الـ/3/ لمسابقة سمد الشأن للقرآن الكريم بالمضيبي",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-bbe5c951169d",
@@ -1131,6 +1099,70 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/477736/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-5f3d0ae9b025",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فريقا أستون فيلا وكريستال بالاس يبقيان على التعادل في منافسات الدوري الإنجليزي الممتاز",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477737/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-eeea851eea7e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "منتخب ألمانيا يحصد لقب الرجال والنساء في ختام نهائيات الجولة العالمية لكرة اليد الشاطئية",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477738/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d4b1bbaa2483",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الشورى يعقد الجلسة الاعتيادية لدور الانعقاد العادي الرابع (2026-2027)",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477784/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4aee82ef22bb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حرَم الرئيس السنغافوري تزور دار الفنون الموسيقية بدار الأوبرا السُّلطانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477772/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1214,7 +1246,7 @@
    "new": false
   },
   {
-   "id": "O-06fda2b6af90",
+   "id": "O-871fee7a5711",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1223,24 +1255,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تعزّز حضورها الدّولي باعتماد 23 اسمًا لمعالم تحت سطح بحر العرب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477771/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e1f57bf02888",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيسُ جُمهوريّة سنغافورة يصل إلى سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477742/ona",
+   "title": "بدء الدورة الثالثة عشرة لمهرجان الجزائر الدولي للسينما بمشاركة أكثر من 100 فيلم",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477782/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1289,22 +1305,6 @@
    "lang": "ar",
    "title": "ندوة تأريخية تناقش قصة الإنسان والمكان ببوشر",
    "url": "https://omannews.gov.om/topics/ar/6/show/477592/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-43e8cf37938a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تُدرج فن الرزحة في قوائم منظمة اليونسكو للتراث الثقافي غير المادي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477581/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1538,6 +1538,86 @@
    "new": false
   },
   {
+   "id": "O-3f3bbc0da37e",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Mangrove Forests Bring Ecological Richness and Scenic Beauty to Aseer Coast",
+   "url": "https://www.spa.gov.sa/en/N2744541",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7b295ed223fc",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jeddah Islamic Port Strengthens Role as Red Sea Logistics Hub",
+   "url": "https://www.spa.gov.sa/en/N2744497",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-dee88d2c2e7e",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gypsum Ornaments Showcase Beauty of Mud Architecture in Riyadh Al-Khabra",
+   "url": "https://www.spa.gov.sa/en/N2744488",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d78d3e55afb0",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Historic Neighborhood in Al-Jouf Showcases Architectural Heritage and Social Traditions",
+   "url": "https://www.spa.gov.sa/en/N2744476",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f2959247f274",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Camels Preserve Generations of Desert Knowledge in Northern Borders Region",
+   "url": "https://www.spa.gov.sa/en/N2744473",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-67647d0c4263",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1626,6 +1706,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 5 items"
+  "spa": "ok: 10 items"
  }
 }
