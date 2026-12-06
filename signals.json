@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:07:18+00:00",
+ "generatedAt": "2026-12-06T17:07:29+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -569,7 +569,7 @@
    "lang": "en",
    "title": "No: 238, 6 December 2026, Regarding the Terrorist Attack in Pakistan",
    "url": "http://www.mfa.gov.tr/no_-238_-pakistan-da-meydana-gelen-teror-saldirisi-hk.en.mfa",
-   "published": "Sun, 06 Dec 2026 12:19:51 GMT",
+   "published": "Sun, 06 Dec 2026 12:21:38 GMT",
    "relevant": true,
    "new": false
   },
@@ -974,6 +974,38 @@
    "new": false
   },
   {
+   "id": "O-52789636fe6a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الإعلان عن الفائزين بجائزة الرؤية الاقتصادية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477791/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-6df188124474",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سباق الرجل الحديدي يختتم نسخته الأولى بمسقط وتتويج الفرنسي ألكسندر كايل باللقب",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477790/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-e679dec3a902",
    "kind": "official",
    "source": "Oman News Agency",
@@ -987,7 +1019,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477789/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2d2e3914b7df",
@@ -1001,54 +1033,6 @@
    "lang": "ar",
    "title": "أوبن إيه آي وأنثروبيك تعززان حماية نماذجهما بعد اكتشاف ثغرات في أنظمة التشفير",
    "url": "https://omannews.gov.om/topics/ar/86/show/477788/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-fe418b775799",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نيو إنجلاند ريفولوشن يفوز على كولومبوس كرو ويتأهل لنهائي المنطقة الشرقية في أمريكا",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477787/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4119e22cb084",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شنغهاي تسجل أعلى حرارة في ديسمبر",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477786/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-bbe5c951169d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تشيلسي يتغلب على ليفربول بثلاثية في الدوري الإنجليزي الممتاز",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477733/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1134,6 +1118,22 @@
    "new": false
   },
   {
+   "id": "O-ceaa57664023",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البنك الدولي يستهدف تمويلًا بقيمة 100 مليار دولار للدول الأكثر فقرًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477739/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-d4b1bbaa2483",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1147,7 +1147,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477784/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4aee82ef22bb",
@@ -1551,7 +1551,7 @@
    "url": "https://www.spa.gov.sa/en/N2744541",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7b295ed223fc",
@@ -1567,7 +1567,7 @@
    "url": "https://www.spa.gov.sa/en/N2744497",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-dee88d2c2e7e",
@@ -1583,7 +1583,7 @@
    "url": "https://www.spa.gov.sa/en/N2744488",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d78d3e55afb0",
@@ -1599,7 +1599,7 @@
    "url": "https://www.spa.gov.sa/en/N2744476",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f2959247f274",
@@ -1615,7 +1615,7 @@
    "url": "https://www.spa.gov.sa/en/N2744473",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-67647d0c4263",
