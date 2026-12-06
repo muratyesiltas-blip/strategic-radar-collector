@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:07:41+00:00",
+ "generatedAt": "2026-12-06T21:59:04+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -987,7 +987,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477802/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0f4bc693dcff",
@@ -1003,7 +1003,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477801/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-699282fdb345",
@@ -1019,7 +1019,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477800/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7a5c92ada0cb",
@@ -1035,22 +1035,6 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477799/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-e1f57bf02888",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيسُ جُمهوريّة سنغافورة يصل إلى سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477742/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1131,6 +1115,22 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477747/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-53b3d5558d82",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البتكوين تهبط دون 42 ألف دولار لأول مرة منذ نحو 3 سنوات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477748/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
