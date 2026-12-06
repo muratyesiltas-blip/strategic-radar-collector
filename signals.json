@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T09:07:24+00:00",
+ "generatedAt": "2026-12-06T11:07:19+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -958,6 +958,182 @@
    "new": false
   },
   {
+   "id": "O-92baf2f7f7e0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مراسمُ استقبال رسميّةٌ للرّئيس السّنغافوري",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477749/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0fe5a7a6c701",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثلاث ميداليات برونزية للمنتخب المدرسي في الجمنزياد العالمي بالبرازيل",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477770/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-45e2c8b3eae1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدءُ أعمال ملتقى شمال الباطنة التقني بصحار",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477767/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5680b3fac591",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق مُلتقى الابتكار والذّكاء الاصطناعي بالبريمي",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477766/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-aa00fc45181e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين مُبادرة نبض العطاء المعنيّة بمساعدة مرضى القلب بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477765/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3c3e82b15f86",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمين العام لمجلس التعاون يبحث تعزيز العلاقات الخليجية مع بلغاريا والاتحاد الأوروبي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477729/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-283cdb5c8d61",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "معدل التضخم في النمسا يتراجع خلال نوفمبر بدعم تراجع الطاقة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477730/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-92e2b0bdf618",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تكريم المشاركين في النسخة الـ/3/ لمسابقة سمد الشأن للقرآن الكريم بالمضيبي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bbe5c951169d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تشيلسي يتغلب على ليفربول بثلاثية في الدوري الإنجليزي الممتاز",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477733/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d60fbca5fc28",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إصابة 6 فلسطينيين برصاص الاحتلال الإسرائيلي بغزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477734/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-71ecacecb646",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السبّاحة الأمريكية كيت دوجلاس تحطم الرقم القياسي في سباق 50 مترًا ببطولة العالم للمسافات القصيرة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477735/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-e1f57bf02888",
    "kind": "official",
    "source": "Oman News Agency",
@@ -969,166 +1145,6 @@
    "lang": "ar",
    "title": "رئيسُ جُمهوريّة سنغافورة يصل إلى سلطنة عُمان",
    "url": "https://omannews.gov.om/topics/ar/3/show/477742/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-63a425c5864f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أكثر من 172 ألف مستفيد من منافع الحماية الاجتماعية و67 ألف مؤمن عليه نشط بجنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477754/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d85ba1db73da",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نماء لتوزيع الكهرباء تعزز كفاءة الشبكة الكهربائية في محافظة جنوب الشرقية",
-   "url": "https://omannews.gov.om/topics/ar/122/show/477755/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-8649cab7cb70",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "10.3 مليون ريال عُماني استثمارات في مشروع للاستزراع السمكي بمسندم",
-   "url": "https://omannews.gov.om/topics/ar/117/show/477758/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4423c2d26016",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"الدّقم الآن\" تبحث آفاق نموّ التّجارة وفرص تعزيز الصادرات العُمانيّة",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477757/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-208bebbe2188",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مُلتقى بديّة للصّقور بمحافظة شمال الشّرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477723/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3d33c885c523",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تحذيرٌ من تزايد مخاطر انقطاع الكهرباء في أوروبا مع تسارع التحوّل إلى الطاقة النظيفة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477724/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-2e0382e3e0c8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شهيدةٌ متأثّرة بإصابتها بنزيف دماغي عقب اقتحام الاحتلال الإسرائيلي منزلها",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477725/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-0f43921554d2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاتحاد الأوروبي وحلف الناتو يدعوان لإنهاء الحرب في أوكرانيا وبدء مفاوضات جدية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477726/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-a43c89409324",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مهرجانُ عرضة الهجن بولاية بدبد يحتفي بالموروث العُماني الأصيل",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477727/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b3baf9003445",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "208 مشاركين في اليوم القرآني الثاني بصلالة",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477728/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1294,7 +1310,7 @@
    "new": false
   },
   {
-   "id": "O-2ea5454e4306",
+   "id": "O-62b853f7ea42",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1303,14 +1319,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بعثةُ إيطاليّة تعثر على حليّ ذهبيّة وبرونزيّة خلال التنقيب عن حياة القدماء بوادي المعاول",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477756/ona",
+   "title": "انطلاقُ برنامج تطوير الموردين المحليين بالبريمي",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477764/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-92e2b0bdf618",
+   "id": "O-9606e1d9cd53",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1319,30 +1335,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تكريم المشاركين في النسخة الـ/3/ لمسابقة سمد الشأن للقرآن الكريم بالمضيبي",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477731/ona",
+   "title": "محافظةُ الظّاهرة توقّع على 18 اتفاقية لتنفيذ عددٍ من المشروعات بقيمة 5 ملايين ريال",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477761/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-abf26ff0a28d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مخاوف من احتمال امتداد الحرب بين روسيا وأوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477751/ona",
-   "published": "",
-   "relevant": true,
    "new": true
   },
   {
-   "id": "O-3737f03b6a06",
+   "id": "O-77df6b9f7d3b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1351,11 +1351,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "استشهاد 3 فلسطينيين برصاص الاحتلال الإسرائيلي على مدينة غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477747/ona",
+   "title": "انطلاقُ مختبرات ملتقى مسقط للابتكار والتّنمية لتطوير المُبادرات والمشروعات التنمويّة",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477759/ona",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-6e66d508ac63",
@@ -1551,7 +1551,7 @@
    "url": "https://www.spa.gov.sa/en/N2744160",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7497ce1e2bb8",
