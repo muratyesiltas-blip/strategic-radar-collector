@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T21:59:04+00:00",
+ "generatedAt": "2026-12-06T23:07:01+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -558,6 +558,22 @@
    "new": false
   },
   {
+   "id": "O-cd4d9567eac4",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 239, 6 December 2026, Regarding the Elections Held in the Turkish Republic of Northern Cyprus",
+   "url": "http://www.mfa.gov.tr/no_-239_-kuzey-kibris-turk-cumhuriyeti-nde-gerceklestirilen-secimler-hk.en.mfa",
+   "published": "Sun, 06 Dec 2026 21:07:08 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-25f6d98d19c3",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -938,22 +954,6 @@
    "title": "No: 219, 13 November 2026, Regarding Israel’s Attack on a Hospital in Gaza",
    "url": "http://www.mfa.gov.tr/no_-219_-israil-in-gazze-de-bir-hastaneye-yonelik-saldirisi-hk.en.mfa",
    "published": "Tue, 24 Nov 2026 09:01:43 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-575ffbbfb85a",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 218, 11 November 2026, Regarding the Statement by the Ministry of Foreign Affairs of Israel Targeting President Erdoğan",
-   "url": "http://www.mfa.gov.tr/no_-218_-israil-disisleri-bakanliginin-sayin-cumhurbaskanimizi-hedef-alan-aciklamasi-hk.en.mfa",
-   "published": "Tue, 24 Nov 2026 08:59:25 GMT",
    "relevant": true,
    "new": false
   },
