@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:07:40+00:00",
+ "generatedAt": "2026-12-07T11:07:41+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -994,7 +994,7 @@
    "new": false
   },
   {
-   "id": "O-61f6162b29f5",
+   "id": "O-9aede756079a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1003,14 +1003,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء فعاليات النسخة الثانية من أيام مسقط للتحكيم والوساطة 2026",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477824/ona",
+   "title": "3 شهداء جراء قصف الاحتلال الإسرائيلي قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477836/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-cff3d0d687fc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تتراجع مع ضغوط أسهم التكنولوجيا وترقب قرار الفيدرالي الأمريكي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477835/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3a600e3dd417",
+   "id": "O-d09271f25e5f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1019,14 +1035,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سعرٌ نفط عُمان يرتفع دولارًا أمريكيًّا و12 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477823/ona",
+   "title": "تسليم شهادات الثناء والتقدير لعدد من منتسبي رئاسة أركان قوات السلطان المسلحة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477834/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-78869a454184",
+   "id": "O-30360c38c398",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1035,14 +1051,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "غدًا.. انطلاق الحملة الوطنية للتوعية بمخاطر الأنواء المناخية وأمواج تسونامي بمحافظة الوسطى",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477822/ona",
+   "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477833/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-874c2a612df0",
+   "id": "O-cc6a132a0c82",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1051,14 +1067,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنةُ عُمان وكوريا تبحثان فرص الشّراكة في المناطق الاقتصاديّة والحرّة والمدن الصّناعيّة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477821/ona",
+   "title": "قائدُ القوات البحريّة المصريّة يزور الكليّة العسكريّة التّقنية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477832/ona",
    "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": true
   },
   {
-   "id": "O-72a7a4612208",
+   "id": "O-06fda2b6af90",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1067,30 +1083,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزيرُ الداخلية يلتقي باللجنة الرئيسة للانتخابات ويرعى إطلاق الإصدار الثالث من تطبيق \" أنتخب\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477820/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-77df6b9f7d3b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاقُ مختبرات ملتقى مسقط للابتكار والتّنمية لتطوير المُبادرات والمشروعات التنمويّة",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477759/ona",
+   "title": "سلطنة عُمان تعزّز حضورها الدّولي باعتماد 23 اسمًا لمعالم تحت سطح بحر العرب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477771/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-ea3c2ef2321f",
+   "id": "O-4aee82ef22bb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1099,30 +1099,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مصرع 3 أشخاص إثر انهيار جزئي لسوق شعبي في إندونيسيا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477760/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9606e1d9cd53",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "محافظةُ الظّاهرة توقّع على 18 اتفاقية لتنفيذ عددٍ من المشروعات بقيمة 5 ملايين ريال",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477761/ona",
+   "title": "حرَم الرئيس السنغافوري تزور دار الفنون الموسيقية بدار الأوبرا السُّلطانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477772/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-048fcc311b3e",
+   "id": "O-14113b6181ff",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1131,14 +1115,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وفدٌ عُمانيٌّ يطّلع على التجربة الصينيّة في مشروعات تخزين الطاقة الكهرومائية بالضخ",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477763/ona",
+   "title": "منتدى الأعمال العُماني الإيطالي يستعرض آفاق التعاون التجاري والاستثماري",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477773/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-62b853f7ea42",
+   "id": "O-59e89c443149",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1147,14 +1131,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انطلاقُ برنامج تطوير الموردين المحليين بالبريمي",
-   "url": "https://omannews.gov.om/topics/ar/118/show/477764/ona",
+   "title": "بدء برنامج تفعيل أدوار الجهاز الإداري للدولة تجاه الأشخاص ذوي الإعاقة في نسخته الثانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477774/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-aa00fc45181e",
+   "id": "O-356ac31c1d8f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1163,14 +1147,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تدشين مُبادرة نبض العطاء المعنيّة بمساعدة مرضى القلب بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477765/ona",
+   "title": "سلطنة عُمان وفرنسا تبحثان مستجدات الأوضاع في المنطقة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477775/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-86d5ae73daef",
+   "id": "O-78844612f0e0",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1179,14 +1163,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدءُ أعمال المؤتمر الدّولي للسّمعيّات والبصريّات بمسقط بمشاركة أكثر من 25 دولة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477819/ona",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.06 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477776/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-2f3728ccede5",
+   "id": "O-1b17b7632a25",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1195,14 +1179,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزارةُ الدّفاع وقُوّات السُّلطان المسلّحة تحتفى بيوم المتقاعدين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477818/ona",
+   "title": "حرمُ الرّئيس السّنغافوري تزور قلعة الميراني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477831/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-2f08ed77de21",
+   "id": "O-88f61c6641a6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1211,14 +1195,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلسةٌ حواريةٌ لتعزيز الاستثمار والشراكة في مراكز تنمية الطفولة المبكرة المتكاملة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477817/ona",
+   "title": "أمين عام وزارة الدّفاع يستقبل قائد القُوات البحريّة المصريّة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477830/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-f01b6f45bd5c",
+   "id": "O-dc5a47678d71",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1227,14 +1211,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الرئيسُ السّنغافوري يلتقي بوزير الخارجيّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477814/ona",
+   "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477829/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-1124511c4992",
+   "id": "O-9b51d8a466cb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1243,14 +1227,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأول من يناير المقبل.. انطلاقُ فعاليات \"هلا مسقط 2027م\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477809/ona",
+   "title": "قائدُ القوّات البحريّة المصريّة يزور مركز الأمن البحري",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477828/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-40913f21819d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قائدُ البحريّة السُّلطانية العُمانية يستقبل قائد القُوات البحريّة المصريّة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477827/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-25c320a34867",
+   "id": "O-65af95d9bf41",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1259,11 +1259,27 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سُموّ السّيد ذي يزن والرئيس البيلاروسي يبحثان تعزيز التعاون الاقتصادي وتسريع وتيرة تنفيذ المشروعات المشتركة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477803/ona",
+   "title": "الرئيسُ السنغافوري وحرَمُه يزوران المتحف الوطني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477826/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-cebe65a0bcd6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيسُ أركان قُوات السُّلطان المسلّحة يستقبل قائد القُوّات البحريّة المصريّة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477825/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-f71164a448a8",
@@ -1279,7 +1295,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477816/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-38f84602e37d",
@@ -1295,7 +1311,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477815/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e32831da1577",
@@ -1311,7 +1327,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477813/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b6fb4690b4ec",
@@ -1327,7 +1343,23 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477812/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-78869a454184",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا.. انطلاق الحملة الوطنية للتوعية بمخاطر الأنواء المناخية وأمواج تسونامي بمحافظة الوسطى",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477822/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-9ad7239634e4",
@@ -1360,38 +1392,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-5680b3fac591",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاق مُلتقى الابتكار والذّكاء الاصطناعي بالبريمي",
-   "url": "https://omannews.gov.om/topics/ar/118/show/477766/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d7470b1e4586",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمم المُتّحدة تسعى لجمع 37 مليار دولار للمساعدات الإنسانية في عام 2027",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477811/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
   },
   {
    "id": "O-6e66d508ac63",
