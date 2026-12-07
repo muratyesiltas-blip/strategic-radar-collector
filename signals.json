@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:36:29+00:00",
+ "generatedAt": "2026-12-07T05:06:58+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -304,12 +304,22 @@
    "files": [
     "russia"
    ],
-   "points": 0,
+   "points": 1,
    "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 3.5,
+   "top": [
+    {
+     "lat": 47.87695,
+     "lon": 35.15573,
+     "frp": 3.47,
+     "sensor": "viirs_n20",
+     "time": "2026-12-06 23:58Z",
+     "cell": "47.9,35.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.15573,47.87695,11z"
+    }
+   ]
   }
  },
  "alerts": [],
@@ -976,7 +986,7 @@
    "new": false
   },
   {
-   "id": "O-0f532e2a1eb6",
+   "id": "O-32bd248147c3",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -985,14 +995,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالةُ السُّلطان يُقيم مأدبةَ عَشاء تكريمًا للرّئيس السّنغافوري",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477792/ona",
+   "title": "الغاز الطبيعي يخفض تكاليف الوقود الصناعي بأكثر من 80 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477807/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-fa9925f77c63",
+   "id": "O-9d1ee5a76e6c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1001,14 +1011,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سحب قرعة تصفيات أمم أوروبا يورو 2028",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477802/ona",
+   "title": "ريال بيتيس يهزم أتلتيكو مدريد بهدف في الوقت بدل الضائع",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477806/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-0f4bc693dcff",
+   "id": "O-528057b84b3b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1017,14 +1027,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "يوفنتوس يتغلب برباعية على أودينيزي بالدوري الإيطالي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477801/ona",
+   "title": "الذّهبُ يتراجع مع ترقّب اجتماع الاحتياطي الاتحادي الأمريكي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477805/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-699282fdb345",
+   "id": "O-22f5c294019c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1033,14 +1043,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "توتنهام وأرسنال يتعادلان في الدوري الإنجليزي الممتاز",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477800/ona",
+   "title": "أسعارُ النّفط تتراجع للجلسة الثالثة على التوالي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477804/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-7a5c92ada0cb",
+   "id": "O-25c320a34867",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1049,75 +1059,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أحد منتسبي البحرية السلطانية العُمانية يحرز المركز الأول ببطولة الجري الجبلي في تايلاند",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477799/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-05d29bc79219",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "برينتفورد يتعادل أمام مانشستر سيتي في الدوري الإنجليزي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477743/ona",
+   "title": "سُموّ السّيد ذي يزن والرئيس البيلاروسي يبحثان تعزيز التعاون الاقتصادي وتسريع وتيرة تنفيذ المشروعات المشتركة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477803/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-65a95290ab02",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "برشلونة يفوز على سيلتا فيجو ويعزز صدارته للدوري الإسباني",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477744/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-917a91a9e8c9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تقنيةٌ مبتكرةٌ للكشف عن أمراض الفم والأسنان",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477745/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f8521a814736",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "كوريا الجنوبيّة تستأنف المُفاوضات مع تكتّل /ميركوسور/ بشأن اتفاقيّة التّجارة الحرّة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477746/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-3737f03b6a06",
@@ -1147,6 +1093,70 @@
    "lang": "ar",
    "title": "البتكوين تهبط دون 42 ألف دولار لأول مرة منذ نحو 3 سنوات",
    "url": "https://omannews.gov.om/topics/ar/7/show/477748/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2bd9da93b98b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعُ الجمعيّة العموميّة لمحكمة الاستثمار العربية بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477750/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-abf26ff0a28d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مخاوف من احتمال امتداد الحرب بين روسيا وأوكرانيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477751/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-63a425c5864f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أكثر من 172 ألف مستفيد من منافع الحماية الاجتماعية و67 ألف مؤمن عليه نشط بجنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477754/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d85ba1db73da",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نماء لتوزيع الكهرباء تعزز كفاءة الشبكة الكهربائية في محافظة جنوب الشرقية",
+   "url": "https://omannews.gov.om/topics/ar/122/show/477755/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1717,7 +1727,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 710 points in watch boxes",
+  "viirs_n20": "ok: 711 points in watch boxes",
   "modis": "ok: 62 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
