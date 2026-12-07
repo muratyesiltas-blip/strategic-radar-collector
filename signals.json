@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T17:07:33+00:00",
+ "generatedAt": "2026-12-07T19:07:33+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1044,7 +1044,7 @@
    "new": false
   },
   {
-   "id": "O-afb528a884e0",
+   "id": "O-029d4490425d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1053,14 +1053,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "هيئة الطيران المدني تحتفي بيوم الطيران المدني الدولي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477867/ona",
+   "title": "جامعة الشرقية تحتفل بتخريج أكثر من 2300 خريج وخريجة",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477873/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-73c137c8d28d",
+   "id": "O-f25bf093410d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1069,14 +1069,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ندوة \"العُمانيون رسل سلام\" ببهلاء تستعرض الإرث الحضاري العُماني في الشرق الأفريقي",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477866/ona",
+   "title": "\"مايكروسوفت تختبر أداة ذكية لإصلاح أعطال متصفح \"إيدج",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477872/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c60b29d690e4",
+   "id": "O-68ea6e318882",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1085,14 +1085,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "المدرب الوطني جابر البلوشي يقود منتخب المالديف لكرة اليد الشاطئية",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477865/ona",
+   "title": "الاتحاد الأوروبي يخفف قواعد الاندماج والاستحواذ لتعزيز قدرته التنافسية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477871/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d924642969a2",
+   "id": "O-0d9a85746f05",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1101,91 +1101,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "\"الوزن غير المرئي\" معرض فني بصالة \"ستال للفنون\" بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477864/ona",
+   "title": "المنخفضات الجوية تفاقم معاناة النازحين في غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477870/ona",
    "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": true
-  },
-  {
-   "id": "O-4b8837218aa9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "كلية العلوم الشرعية تحتفي بتخريج 389 طالبًا من الدفعتين الثامنة والثلاثين والتاسعة والثلاثين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477793/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9ad7239634e4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجمعية العُمانية للأشخاص ذوي الإعاقة بظفار تقيم احتفالا",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477794/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d2561d7903fd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مسقط يتوّج بلقب دوري الشباب لكرة اليد للمرة الرابعة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477795/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-06212329120c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمانة العامة للاحتفالات الوطنية تقيم حفلًا بمناسبة عيد الاتحاد الإماراتي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477797/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-933a4a4ca93f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قراءات وشهادات من حياة «العريمي» الأدبية بالنادي الثقافي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477798/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-7a5c92ada0cb",
@@ -1201,6 +1121,102 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/477799/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-699282fdb345",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "توتنهام وأرسنال يتعادلان في الدوري الإنجليزي الممتاز",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477800/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0f4bc693dcff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "يوفنتوس يتغلب برباعية على أودينيزي بالدوري الإيطالي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477801/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fa9925f77c63",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سحب قرعة تصفيات أمم أوروبا يورو 2028",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477802/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-25c320a34867",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سُموّ السّيد ذي يزن والرئيس البيلاروسي يبحثان تعزيز التعاون الاقتصادي وتسريع وتيرة تنفيذ المشروعات المشتركة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477803/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-22f5c294019c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعارُ النّفط تتراجع للجلسة الثالثة على التوالي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477804/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-afb528a884e0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئة الطيران المدني تحتفي بيوم الطيران المدني الدولي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477867/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1300,7 +1316,7 @@
    "new": false
   },
   {
-   "id": "O-09d75b8bddf4",
+   "id": "O-837e02ab238c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1309,8 +1325,24 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "صاحب السمو السيد بلعرب يزور مختبرات ملتقى مسقط للابتكار والتنمية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477841/ona",
+   "title": "المتحف الوطني ومسرح البولشوي البيلاروسي يقدّمان أمسية \"روائع موسيقية خالدة\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477869/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d924642969a2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"الوزن غير المرئي\" معرض فني بصالة \"ستال للفنون\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477864/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1348,7 +1380,7 @@
    "new": false
   },
   {
-   "id": "O-38f84602e37d",
+   "id": "O-73c137c8d28d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1357,24 +1389,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "\"الإنسان واللون\".. لوحاتٌ تدعو المتلقّي للمشاركة في بناء الحكاية",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477815/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e32831da1577",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"الشهبندر\".. روايةٌ تستعيد ذاكرة المدينة",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477813/ona",
+   "title": "ندوة \"العُمانيون رسل سلام\" ببهلاء تستعرض الإرث الحضاري العُماني في الشرق الأفريقي",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477866/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1407,22 +1423,6 @@
    "lang": "ar",
    "title": "جهاز الرقابة ينظم ندوة توعوية حول حماية المال العام وتعزيز النزاهة في محافظة الظاهرة",
    "url": "https://omannews.gov.om/topics/ar/124/show/477858/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c290638bea6c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المجلس البلدي بمسندم يناقش مشروعات ومقترحات خدمية وتنموية",
-   "url": "https://omannews.gov.om/topics/ar/117/show/477855/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1621,7 +1621,7 @@
    "url": "https://www.spa.gov.sa/en/N2745505",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-00804b499209",
@@ -1637,7 +1637,7 @@
    "url": "https://www.spa.gov.sa/en/N2745482",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fd61627688ed",
