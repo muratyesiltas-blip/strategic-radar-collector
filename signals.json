@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:07:34+00:00",
+ "generatedAt": "2026-12-07T15:27:32+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -365,7 +365,7 @@
    "seenAt": "2026-12-07T15:07:34+00:00"
   }
  ],
- "newAlerts": 1,
+ "newAlerts": 0,
  "official": [
   {
    "id": "O-37ee3b472b45",
@@ -1041,7 +1041,7 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/477851/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4cd21829ef69",
@@ -1057,7 +1057,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a52157b4ef16",
@@ -1073,7 +1073,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/477862/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ba6fbd6a499b",
@@ -1089,7 +1089,7 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/477861/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ffd86200c0bf",
@@ -1105,7 +1105,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477860/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6df188124474",
@@ -1217,7 +1217,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477857/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-570803faa97b",
@@ -1233,7 +1233,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477856/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-633243f68539",
@@ -1249,7 +1249,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477854/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-748396f23512",
@@ -1265,7 +1265,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477852/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ea46b2e77c0b",
@@ -1393,7 +1393,7 @@
    "url": "https://omannews.gov.om/topics/ar/124/show/477858/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c290638bea6c",
@@ -1409,7 +1409,7 @@
    "url": "https://omannews.gov.om/topics/ar/117/show/477855/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f868a4ac878c",
@@ -1443,7 +1443,7 @@
    "url": "https://ofac.treasury.gov/recent-actions/20261207",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6e66d508ac63",
