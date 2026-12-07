@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T11:07:41+00:00",
+ "generatedAt": "2026-12-07T13:09:40+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,12 +9,30 @@
     "iran",
     "gulf"
    ],
-   "points": 32,
-   "persistentDropped": 29,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 1.8,
+   "points": 39,
+   "persistentDropped": 34,
+   "newPoints": 5,
+   "newCells": 3,
+   "frpNew": 5.9,
    "top": [
+    {
+     "lat": 25.14956,
+     "lon": 55.42844,
+     "frp": 2.19,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 09:38Z",
+     "cell": "25.1,55.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42844,25.14956,11z"
+    },
+    {
+     "lat": 25.14844,
+     "lon": 55.42082,
+     "frp": 1.87,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 09:38Z",
+     "cell": "25.1,55.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42082,25.14844,11z"
+    },
     {
      "lat": 27.42146,
      "lon": 56.50091,
@@ -50,8 +68,8 @@
     "gulf",
     "iran"
    ],
-   "points": 258,
-   "persistentDropped": 247,
+   "points": 314,
+   "persistentDropped": 303,
    "newPoints": 11,
    "newCells": 9,
    "frpNew": 219.2,
@@ -135,12 +153,39 @@
    "files": [
     "iran"
    ],
-   "points": 83,
-   "persistentDropped": 72,
-   "newPoints": 11,
-   "newCells": 7,
-   "frpNew": 10.4,
+   "points": 104,
+   "persistentDropped": 89,
+   "newPoints": 15,
+   "newCells": 10,
+   "frpNew": 30.8,
    "top": [
+    {
+     "lat": 30.92719,
+     "lon": 48.21838,
+     "frp": 6.76,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 09:38Z",
+     "cell": "30.9,48.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.21838,30.92719,11z"
+    },
+    {
+     "lat": 30.89071,
+     "lon": 49.6168,
+     "frp": 6.61,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 09:38Z",
+     "cell": "30.9,49.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.6168,30.89071,11z"
+    },
+    {
+     "lat": 30.86704,
+     "lon": 48.20757,
+     "frp": 5.4,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 09:38Z",
+     "cell": "30.9,48.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.20757,30.86704,11z"
+    },
     {
      "lat": 30.62579,
      "lon": 49.13103,
@@ -149,6 +194,15 @@
      "time": "2026-12-06 22:22Z",
      "cell": "30.6,49.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.13103,30.62579,11z"
+    },
+    {
+     "lat": 31.12174,
+     "lon": 48.33046,
+     "frp": 1.55,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 09:41Z",
+     "cell": "31.1,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.33046,31.12174,11z"
     },
     {
      "lat": 29.73608,
@@ -176,42 +230,6 @@
      "time": "2026-12-06 22:22Z",
      "cell": "31.3,48.8",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.76772,31.31062,11z"
-    },
-    {
-     "lat": 30.96607,
-     "lon": 49.11952,
-     "frp": 0.97,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "31.0,49.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.11952,30.96607,11z"
-    },
-    {
-     "lat": 27.57976,
-     "lon": 52.52919,
-     "frp": 0.89,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "27.6,52.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.52919,27.57976,11z"
-    },
-    {
-     "lat": 27.55263,
-     "lon": 52.57148,
-     "frp": 0.83,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "27.6,52.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.57148,27.55263,11z"
-    },
-    {
-     "lat": 31.30998,
-     "lon": 48.77292,
-     "frp": 0.59,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "31.3,48.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.77292,31.30998,11z"
     }
    ]
   },
@@ -592,6 +610,22 @@
    "summary": "The War Department announced the official redesignation of the Chief Digital and Artificial Intelligence Office as the Department of War Super Intelligence Office.",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-5f7d6b6ce6c7",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement Following the Political Dialogue Meeting between the Deputy Foreign Ministers of the Republic of Türkiye and the Hellenic Republic, 7 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-following-the-political-dialogue-meeting-between-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic-7-12-2026.en.mfa",
+   "published": "Mon, 07 Dec 2026 12:44:54 GMT",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-33db88a452fa",
@@ -978,23 +1012,7 @@
    "new": false
   },
   {
-   "id": "O-2fe687f754d6",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 220, 13 November 2026, Regarding the Traffic Accident in the United Arab Emirates",
-   "url": "http://www.mfa.gov.tr/no_-220_-birlesik-arap-emirlikleri-nde-meydana-gelen-trafik-kazasi-hk.en.mfa",
-   "published": "Thu, 26 Nov 2026 10:25:08 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-9aede756079a",
+   "id": "O-ea46b2e77c0b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1003,30 +1021,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "3 شهداء جراء قصف الاحتلال الإسرائيلي قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477836/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-cff3d0d687fc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأوروبية تتراجع مع ضغوط أسهم التكنولوجيا وترقب قرار الفيدرالي الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477835/ona",
+   "title": "الرئيس السنغافوري وحرمُه يزوران مركز الشباب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477850/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d09271f25e5f",
+   "id": "O-c9009290b97f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1035,14 +1037,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تسليم شهادات الثناء والتقدير لعدد من منتسبي رئاسة أركان قوات السلطان المسلحة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477834/ona",
+   "title": "اللجنة العُمانية – الكورية المشتركة تبحث توسيع شراكات استثمارية واقتصادية وصناعية وتكنولوجية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477849/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-30360c38c398",
+   "id": "O-f868a4ac878c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1051,14 +1053,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477833/ona",
+   "title": "لقاء القابل الأول يستعرض جهود التنمية المجتمعية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477848/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-cc6a132a0c82",
+   "id": "O-52cc7edc8bae",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1067,14 +1069,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "قائدُ القوات البحريّة المصريّة يزور الكليّة العسكريّة التّقنية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477832/ona",
+   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.11 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477847/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
   },
   {
-   "id": "O-06fda2b6af90",
+   "id": "O-0f91f0cf67ce",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1083,11 +1085,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تعزّز حضورها الدّولي باعتماد 23 اسمًا لمعالم تحت سطح بحر العرب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477771/ona",
+   "title": "مجلس الشورى يناقش مشروع الميزانية العامة للدولة للسنة المالية 2027 مع وزير المالية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477846/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-4aee82ef22bb",
@@ -1106,7 +1108,7 @@
    "new": false
   },
   {
-   "id": "O-14113b6181ff",
+   "id": "O-b742d5eaf26b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1115,30 +1117,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "منتدى الأعمال العُماني الإيطالي يستعرض آفاق التعاون التجاري والاستثماري",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477773/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-59e89c443149",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء برنامج تفعيل أدوار الجهاز الإداري للدولة تجاه الأشخاص ذوي الإعاقة في نسخته الثانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477774/ona",
+   "title": "إيرادات الفنادق 3-5 نجوم في سلطنة عُمان تتجاوز 189 مليون ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477783/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-356ac31c1d8f",
+   "id": "O-d4b1bbaa2483",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1147,14 +1133,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان وفرنسا تبحثان مستجدات الأوضاع في المنطقة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477775/ona",
+   "title": "مجلس الشورى يعقد الجلسة الاعتيادية لدور الانعقاد العادي الرابع (2026-2027)",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477784/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-78844612f0e0",
+   "id": "O-614710ad845a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1163,11 +1149,107 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.06 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477776/ona",
+   "title": "السلطات اليابانية تحذر من انهيارات أرضية وأمطار غزيرة وفيضانات",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477785/ona",
    "published": "",
    "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-4119e22cb084",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "شنغهاي تسجل أعلى حرارة في ديسمبر",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477786/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fe418b775799",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نيو إنجلاند ريفولوشن يفوز على كولومبوس كرو ويتأهل لنهائي المنطقة الشرقية في أمريكا",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477787/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-09d75b8bddf4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صاحب السمو السيد بلعرب يزور مختبرات ملتقى مسقط للابتكار والتنمية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477841/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2ec9e7426a28",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الحرس السُّلطاني العُماني يحتفل بيوم المتقاعدين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477840/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d09271f25e5f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تسليم شهادات الثناء والتقدير لعدد من منتسبي رئاسة أركان قوات السلطان المسلحة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477834/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-cc6a132a0c82",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قائدُ القوات البحريّة المصريّة يزور الكليّة العسكريّة التّقنية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477832/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
   },
   {
    "id": "O-1b17b7632a25",
@@ -1183,7 +1265,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477831/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-88f61c6641a6",
@@ -1199,87 +1281,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477830/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-dc5a47678d71",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477829/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9b51d8a466cb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قائدُ القوّات البحريّة المصريّة يزور مركز الأمن البحري",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477828/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-40913f21819d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قائدُ البحريّة السُّلطانية العُمانية يستقبل قائد القُوات البحريّة المصريّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477827/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-65af95d9bf41",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيسُ السنغافوري وحرَمُه يزوران المتحف الوطني",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477826/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-cebe65a0bcd6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيسُ أركان قُوات السُّلطان المسلّحة يستقبل قائد القُوّات البحريّة المصريّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477825/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f71164a448a8",
@@ -1346,7 +1348,7 @@
    "new": false
   },
   {
-   "id": "O-78869a454184",
+   "id": "O-f2f08464b302",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1355,14 +1357,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "غدًا.. انطلاق الحملة الوطنية للتوعية بمخاطر الأنواء المناخية وأمواج تسونامي بمحافظة الوسطى",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477822/ona",
+   "title": "افتتاح النسخة الرابعة من معرض محضة للعسل والتمور",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477844/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-9ad7239634e4",
+   "id": "O-ef9e73e4fcc9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1371,14 +1373,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الجمعية العُمانية للأشخاص ذوي الإعاقة بظفار تقيم احتفالا",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477794/ona",
+   "title": "جامعة التقنية والعلوم التطبيقية تحتفل بتخريج دفعة من طلبتها بصحار وشناص",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477843/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-45e2c8b3eae1",
+   "id": "O-d5dd84431143",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1387,8 +1389,24 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدءُ أعمال ملتقى شمال الباطنة التقني بصحار",
-   "url": "https://omannews.gov.om/topics/ar/120/show/477767/ona",
+   "title": "النقل والاتصالات وتقنية المعلومات تنفذ مبادرة بجنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477842/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-30360c38c398",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477833/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1735,7 +1753,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 339 points in watch boxes",
+  "viirs_n20": "ok: 423 points in watch boxes",
   "modis": "ok: 57 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
