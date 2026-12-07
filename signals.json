@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T23:07:01+00:00",
+ "generatedAt": "2026-12-07T01:07:04+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -571,7 +571,7 @@
    "url": "http://www.mfa.gov.tr/no_-239_-kuzey-kibris-turk-cumhuriyeti-nde-gerceklestirilen-secimler-hk.en.mfa",
    "published": "Sun, 06 Dec 2026 21:07:08 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-25f6d98d19c3",
