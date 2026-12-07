@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:07:23+00:00",
+ "generatedAt": "2026-12-07T23:07:29+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -655,7 +655,7 @@
    "lang": "en",
    "title": "No: 240, 7 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Iraq",
    "url": "http://www.mfa.gov.tr/no_-240_-sayin-bakanimizin-irak-i-ziyareti-hk.en.mfa",
-   "published": "Mon, 07 Dec 2026 06:28:06 GMT",
+   "published": "Mon, 07 Dec 2026 10:02:12 GMT",
    "relevant": true,
    "new": false
   },
@@ -671,7 +671,7 @@
    "lang": "en",
    "title": "No: 239, 6 December 2026, Regarding the Elections Held in the Turkish Republic of Northern Cyprus",
    "url": "http://www.mfa.gov.tr/no_-239_-kuzey-kibris-turk-cumhuriyeti-nde-gerceklestirilen-secimler-hk.en.mfa",
-   "published": "Sun, 06 Dec 2026 21:07:08 GMT",
+   "published": "Mon, 07 Dec 2026 09:57:25 GMT",
    "relevant": true,
    "new": false
   },
@@ -687,7 +687,7 @@
    "lang": "en",
    "title": "No: 238, 6 December 2026, Regarding the Terrorist Attack in Pakistan",
    "url": "http://www.mfa.gov.tr/no_-238_-pakistan-da-meydana-gelen-teror-saldirisi-hk.en.mfa",
-   "published": "Sun, 06 Dec 2026 12:21:38 GMT",
+   "published": "Mon, 07 Dec 2026 14:54:02 GMT",
    "relevant": true,
    "new": false
   },
@@ -703,7 +703,7 @@
    "lang": "en",
    "title": "No: 237, 4 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in Doha Forum",
    "url": "http://www.mfa.gov.tr/no_-237_-sayin-bakanimizin-doha-forumu-na-katilimi-hk.en.mfa",
-   "published": "Fri, 04 Dec 2026 15:21:59 GMT",
+   "published": "Mon, 07 Dec 2026 14:52:17 GMT",
    "relevant": true,
    "new": false
   },
@@ -719,7 +719,7 @@
    "lang": "en",
    "title": "No: 236, 3 December 2026, Regarding the Loss of Life Among Syrian Military Personnel in an Accident in Saudi Arabia",
    "url": "http://www.mfa.gov.tr/no_-236_-suudi-arabistan-da-meydana-gelen-kazada-suriyeli-askeri-personelin-hayatini-kaybetmesi-hk.en.mfa",
-   "published": "Fri, 04 Dec 2026 07:57:06 GMT",
+   "published": "Mon, 07 Dec 2026 10:52:49 GMT",
    "relevant": true,
    "new": false
   },
@@ -751,7 +751,7 @@
    "lang": "en",
    "title": "No: 234, 2 December 2026, Regarding the Attacks by Israeli Illegal Settlers on Churches in the Occupied West Bank",
    "url": "http://www.mfa.gov.tr/no_-234_-israilli-yasa-disi-yerlesimcilerin-isgal-altindaki-bati-seria-da-kiliselere-gerceklestirdigi-saldirilar-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 14:35:04 GMT",
+   "published": "Mon, 07 Dec 2026 08:47:26 GMT",
    "relevant": true,
    "new": false
   },
@@ -767,7 +767,7 @@
    "lang": "en",
    "title": "No: 233, 1 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Meeting of NATO Ministers of Foreign Affairs",
    "url": "http://www.mfa.gov.tr/no_-233_-sayin-bakanimizin-nato-disisleri-bakanlari-toplantisi-na-katilimi-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 14:33:55 GMT",
+   "published": "Mon, 07 Dec 2026 07:26:02 GMT",
    "relevant": true,
    "new": false
   },
@@ -783,7 +783,7 @@
    "lang": "en",
    "title": "No: 232, 30 November 2026, Regarding the Elections for the Governor (Bashkan) and the People’s Assembly of the Autonomous Territorial Unit of Gagauzia in the Republic of Moldova",
    "url": "http://www.mfa.gov.tr/no_-232_-moldova-cumhuriyeti-gagauz-ozerk-yeri-nde-duzenlenen-baskanlik-ve-halk-toplusu-secimleri-hk.en.mfa",
-   "published": "Thu, 03 Dec 2026 14:32:11 GMT",
+   "published": "Mon, 07 Dec 2026 07:05:52 GMT",
    "relevant": true,
    "new": false
   },
@@ -1057,7 +1057,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477876/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f6ecdd09d944",
@@ -1073,7 +1073,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477875/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-329f48b201c9",
@@ -1089,7 +1089,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477874/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-029d4490425d",
