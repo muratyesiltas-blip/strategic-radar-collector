@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T13:09:40+00:00",
+ "generatedAt": "2026-12-07T15:07:34+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -68,8 +68,8 @@
     "gulf",
     "iran"
    ],
-   "points": 314,
-   "persistentDropped": 303,
+   "points": 329,
+   "persistentDropped": 318,
    "newPoints": 11,
    "newCells": 9,
    "frpNew": 219.2,
@@ -153,12 +153,75 @@
    "files": [
     "iran"
    ],
-   "points": 104,
-   "persistentDropped": 89,
-   "newPoints": 15,
-   "newCells": 10,
-   "frpNew": 30.8,
+   "points": 120,
+   "persistentDropped": 98,
+   "newPoints": 22,
+   "newCells": 12,
+   "frpNew": 260.9,
    "top": [
+    {
+     "lat": 31.03566,
+     "lon": 48.26252,
+     "frp": 77.83,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "31.0,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26252,31.03566,11z"
+    },
+    {
+     "lat": 30.9996,
+     "lon": 48.26905,
+     "frp": 52.65,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "31.0,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26905,30.9996,11z"
+    },
+    {
+     "lat": 31.03419,
+     "lon": 48.25164,
+     "frp": 38.49,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "31.0,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.25164,31.03419,11z"
+    },
+    {
+     "lat": 30.93968,
+     "lon": 48.23008,
+     "frp": 28.94,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "30.9,48.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.23008,30.93968,11z"
+    },
+    {
+     "lat": 31.00105,
+     "lon": 48.27993,
+     "frp": 11.43,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "31.0,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.27993,31.00105,11z"
+    },
+    {
+     "lat": 30.9367,
+     "lon": 48.55618,
+     "frp": 11.18,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "30.9,48.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.55618,30.9367,11z"
+    },
+    {
+     "lat": 31.00861,
+     "lon": 48.26742,
+     "frp": 9.64,
+     "sensor": "modis",
+     "time": "2026-12-07 12:27Z",
+     "cell": "31.0,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26742,31.00861,11z"
+    },
     {
      "lat": 30.92719,
      "lon": 48.21838,
@@ -167,69 +230,6 @@
      "time": "2026-12-07 09:38Z",
      "cell": "30.9,48.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.21838,30.92719,11z"
-    },
-    {
-     "lat": 30.89071,
-     "lon": 49.6168,
-     "frp": 6.61,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 09:38Z",
-     "cell": "30.9,49.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.6168,30.89071,11z"
-    },
-    {
-     "lat": 30.86704,
-     "lon": 48.20757,
-     "frp": 5.4,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 09:38Z",
-     "cell": "30.9,48.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.20757,30.86704,11z"
-    },
-    {
-     "lat": 30.62579,
-     "lon": 49.13103,
-     "frp": 2.09,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "30.6,49.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.13103,30.62579,11z"
-    },
-    {
-     "lat": 31.12174,
-     "lon": 48.33046,
-     "frp": 1.55,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 09:41Z",
-     "cell": "31.1,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.33046,31.12174,11z"
-    },
-    {
-     "lat": 29.73608,
-     "lon": 52.65379,
-     "frp": 1.24,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "29.7,52.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.65379,29.73608,11z"
-    },
-    {
-     "lat": 27.55139,
-     "lon": 52.57917,
-     "frp": 1.09,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "27.6,52.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.57917,27.55139,11z"
-    },
-    {
-     "lat": 31.31062,
-     "lon": 48.76772,
-     "frp": 1.08,
-     "sensor": "viirs_n20",
-     "time": "2026-12-06 22:22Z",
-     "cell": "31.3,48.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.76772,31.31062,11z"
     }
    ]
   },
@@ -347,9 +347,25 @@
    "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.26429,25.42459,11z",
    "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
    "seenAt": "2026-12-07T07:07:33+00:00"
+  },
+  {
+   "id": "T-afcae4f08f2f",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 77.83 MW near 31.04, 48.26 (modis, 2026-12-07 12:27Z)",
+   "lat": 31.03566,
+   "lon": 48.26252,
+   "frp": 77.83,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26252,31.03566,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-12-07T15:07:34+00:00"
   }
  ],
- "newAlerts": 0,
+ "newAlerts": 1,
  "official": [
   {
    "id": "O-37ee3b472b45",
@@ -625,7 +641,7 @@
    "url": "http://www.mfa.gov.tr/joint-statement-following-the-political-dialogue-meeting-between-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic-7-12-2026.en.mfa",
    "published": "Mon, 07 Dec 2026 12:44:54 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-33db88a452fa",
@@ -1012,6 +1028,246 @@
    "new": false
   },
   {
+   "id": "O-a27078cf2994",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السلطان يصدر مرسومين سلطانيين",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477851/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4cd21829ef69",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a52157b4ef16",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا الهجمات المسلحة بقرى نيجيرية إلى 80 شخصًا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/477862/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ba6fbd6a499b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء منافسات البطولة الخليجية للجولف للرجال والشباب بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477861/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ffd86200c0bf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاحتلال الإسرائيلي يقر 10 مناطق نفوذ استيطانية جديدة بالضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477860/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-6df188124474",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سباق الرجل الحديدي يختتم نسخته الأولى بمسقط وتتويج الفرنسي ألكسندر كايل باللقب",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477790/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52789636fe6a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الإعلان عن الفائزين بجائزة الرؤية الاقتصادية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477791/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4b8837218aa9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "كلية العلوم الشرعية تحتفي بتخريج 389 طالبًا من الدفعتين الثامنة والثلاثين والتاسعة والثلاثين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477793/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9ad7239634e4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الجمعية العُمانية للأشخاص ذوي الإعاقة بظفار تقيم احتفالا",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477794/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d2561d7903fd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مسقط يتوّج بلقب دوري الشباب لكرة اليد للمرة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477795/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-06212329120c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمانة العامة للاحتفالات الوطنية تقيم حفلًا بمناسبة عيد الاتحاد الإماراتي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477797/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4bab7e8023d1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في افتتاح مؤتمر \"صون الإنسانية في الحرب\" بالأردن",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477857/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-570803faa97b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"الخارجية\" تنظم جلسة مع سفراء دول الاتحاد الأوروبي حول آفاق التعاون في مجال تجارة الهيدروجين الأخضر",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477856/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-633243f68539",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية يتلقى اتصالًا هاتفيًا من نظيره التونسي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477854/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-748396f23512",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والاتحاد الأوروبي يبحثان الخطوات المتخذة لفتح بعثة دبلوماسية للاتحاد في مسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477852/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-ea46b2e77c0b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1025,55 +1281,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477850/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c9009290b97f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اللجنة العُمانية – الكورية المشتركة تبحث توسيع شراكات استثمارية واقتصادية وصناعية وتكنولوجية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477849/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f868a4ac878c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "لقاء القابل الأول يستعرض جهود التنمية المجتمعية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477848/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-52cc7edc8bae",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.11 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477847/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0f91f0cf67ce",
@@ -1087,102 +1295,6 @@
    "lang": "ar",
    "title": "مجلس الشورى يناقش مشروع الميزانية العامة للدولة للسنة المالية 2027 مع وزير المالية",
    "url": "https://omannews.gov.om/topics/ar/3/show/477846/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4aee82ef22bb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حرَم الرئيس السنغافوري تزور دار الفنون الموسيقية بدار الأوبرا السُّلطانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477772/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b742d5eaf26b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إيرادات الفنادق 3-5 نجوم في سلطنة عُمان تتجاوز 189 مليون ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477783/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d4b1bbaa2483",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الشورى يعقد الجلسة الاعتيادية لدور الانعقاد العادي الرابع (2026-2027)",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477784/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-614710ad845a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السلطات اليابانية تحذر من انهيارات أرضية وأمطار غزيرة وفيضانات",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477785/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4119e22cb084",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شنغهاي تسجل أعلى حرارة في ديسمبر",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477786/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fe418b775799",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نيو إنجلاند ريفولوشن يفوز على كولومبوس كرو ويتأهل لنهائي المنطقة الشرقية في أمريكا",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477787/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1199,86 +1311,6 @@
    "lang": "ar",
    "title": "صاحب السمو السيد بلعرب يزور مختبرات ملتقى مسقط للابتكار والتنمية",
    "url": "https://omannews.gov.om/topics/ar/3/show/477841/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-2ec9e7426a28",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الحرس السُّلطاني العُماني يحتفل بيوم المتقاعدين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477840/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d09271f25e5f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تسليم شهادات الثناء والتقدير لعدد من منتسبي رئاسة أركان قوات السلطان المسلحة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477834/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cc6a132a0c82",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قائدُ القوات البحريّة المصريّة يزور الكليّة العسكريّة التّقنية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477832/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-1b17b7632a25",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حرمُ الرّئيس السّنغافوري تزور قلعة الميراني",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477831/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-88f61c6641a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أمين عام وزارة الدّفاع يستقبل قائد القُوات البحريّة المصريّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477830/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1348,7 +1380,7 @@
    "new": false
   },
   {
-   "id": "O-f2f08464b302",
+   "id": "O-d9c46c423df7",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1357,14 +1389,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "افتتاح النسخة الرابعة من معرض محضة للعسل والتمور",
-   "url": "https://omannews.gov.om/topics/ar/118/show/477844/ona",
+   "title": "جهاز الرقابة ينظم ندوة توعوية حول حماية المال العام وتعزيز النزاهة في محافظة الظاهرة",
+   "url": "https://omannews.gov.om/topics/ar/124/show/477858/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-ef9e73e4fcc9",
+   "id": "O-c290638bea6c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1373,14 +1405,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة التقنية والعلوم التطبيقية تحتفل بتخريج دفعة من طلبتها بصحار وشناص",
-   "url": "https://omannews.gov.om/topics/ar/120/show/477843/ona",
+   "title": "المجلس البلدي بمسندم يناقش مشروعات ومقترحات خدمية وتنموية",
+   "url": "https://omannews.gov.om/topics/ar/117/show/477855/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d5dd84431143",
+   "id": "O-f868a4ac878c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1389,27 +1421,29 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "النقل والاتصالات وتقنية المعلومات تنفذ مبادرة بجنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477842/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-30360c38c398",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نماء لخدمات المياه تفتتح 3 مشروعات بتكلفة تتجاوز 90 مليون ريال",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477833/ona",
+   "title": "لقاء القابل الأول يستعرض جهود التنمية المجتمعية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477848/ona",
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-728ad25d2894",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Designations Updates; Designations Removals",
+   "url": "https://ofac.treasury.gov/recent-actions/20261207",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-6e66d508ac63",
@@ -1569,24 +1603,6 @@
    "lang": "en",
    "title": "Cyber-related and Transnational Criminal Organizations Designations; Cuba Designations; Publication of Cuba-related Determination",
    "url": "https://ofac.treasury.gov/recent-actions/20261105",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b42260b9a2b1",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-   "url": "https://ofac.treasury.gov/recent-actions/20261104",
    "published": "",
    "relevant": true,
    "new": false
@@ -1754,7 +1770,7 @@
  ],
  "status": {
   "viirs_n20": "ok: 423 points in watch boxes",
-  "modis": "ok: 57 points in watch boxes",
+  "modis": "ok: 88 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
