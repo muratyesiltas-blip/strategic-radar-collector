@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:27:32+00:00",
+ "generatedAt": "2026-12-07T17:07:33+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1044,7 +1044,7 @@
    "new": false
   },
   {
-   "id": "O-4cd21829ef69",
+   "id": "O-afb528a884e0",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1053,14 +1053,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "title": "هيئة الطيران المدني تحتفي بيوم الطيران المدني الدولي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477867/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-a52157b4ef16",
+   "id": "O-73c137c8d28d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1069,14 +1069,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا الهجمات المسلحة بقرى نيجيرية إلى 80 شخصًا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/477862/ona",
+   "title": "ندوة \"العُمانيون رسل سلام\" ببهلاء تستعرض الإرث الحضاري العُماني في الشرق الأفريقي",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477866/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-ba6fbd6a499b",
+   "id": "O-c60b29d690e4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1085,14 +1085,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء منافسات البطولة الخليجية للجولف للرجال والشباب بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477861/ona",
+   "title": "المدرب الوطني جابر البلوشي يقود منتخب المالديف لكرة اليد الشاطئية",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477865/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-ffd86200c0bf",
+   "id": "O-d924642969a2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1101,43 +1101,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاحتلال الإسرائيلي يقر 10 مناطق نفوذ استيطانية جديدة بالضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477860/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6df188124474",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سباق الرجل الحديدي يختتم نسخته الأولى بمسقط وتتويج الفرنسي ألكسندر كايل باللقب",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477790/ona",
+   "title": "\"الوزن غير المرئي\" معرض فني بصالة \"ستال للفنون\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477864/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-52789636fe6a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلان عن الفائزين بجائزة الرؤية الاقتصادية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477791/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-4b8837218aa9",
@@ -1201,6 +1169,38 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477797/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-933a4a4ca93f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قراءات وشهادات من حياة «العريمي» الأدبية بالنادي الثقافي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477798/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7a5c92ada0cb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أحد منتسبي البحرية السلطانية العُمانية يحرز المركز الأول ببطولة الجري الجبلي في تايلاند",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477799/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1316,6 +1316,22 @@
    "new": false
   },
   {
+   "id": "O-4cd21829ef69",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-f71164a448a8",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1364,7 +1380,7 @@
    "new": false
   },
   {
-   "id": "O-b6fb4690b4ec",
+   "id": "O-ba6fbd6a499b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1373,8 +1389,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "المنازل الخشبية في إسطنبول.. ذاكرة مدينة تقاوم النّسيان",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477812/ona",
+   "title": "بدء منافسات البطولة الخليجية للجولف للرجال والشباب بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477861/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1407,22 +1423,6 @@
    "lang": "ar",
    "title": "المجلس البلدي بمسندم يناقش مشروعات ومقترحات خدمية وتنموية",
    "url": "https://omannews.gov.om/topics/ar/117/show/477855/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f868a4ac878c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "لقاء القابل الأول يستعرض جهود التنمية المجتمعية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477848/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1608,6 +1608,38 @@
    "new": false
   },
   {
+   "id": "O-2c3b218def1d",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jeddah’s Environmental Diversity Reflects Its Geographical Richness and Strategic Location",
+   "url": "https://www.spa.gov.sa/en/N2745505",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-00804b499209",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Makkah's Tayrima: Architectural Legacy Bridging Past and Future",
+   "url": "https://www.spa.gov.sa/en/N2745482",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-fd61627688ed",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1731,38 +1763,6 @@
    "lang": "en",
    "title": "Kadi Plant in Jazan Region Preserves Cultural Heritage, Opens Horizons for Sustainable Economic Derivatives",
    "url": "https://www.spa.gov.sa/en/N2743588",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d4871a521ecc",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Domes of Prophet's Mosque Blend Decorative Beauty with Engineering Precision",
-   "url": "https://www.spa.gov.sa/en/N2743225",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d5d806ae1ae6",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Which Gazelle Species Characterizes the Biodiversity of Farasan Islands?",
-   "url": "https://www.spa.gov.sa/en/N2743018",
    "published": "",
    "relevant": false,
    "new": false
