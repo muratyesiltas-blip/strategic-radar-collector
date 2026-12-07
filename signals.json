@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T19:07:33+00:00",
+ "generatedAt": "2026-12-07T21:07:23+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1044,6 +1044,54 @@
    "new": false
   },
   {
+   "id": "O-9f48dfaee79c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أمين عام الناتو يتعهد بتعزيز الحلف أيا كانت نتيجة الانتخابات الفرنسية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477876/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-f6ecdd09d944",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع الأسهم الأوروبية وسط ترقب لقرار أسعار الفائدة بأمريكا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477875/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-329f48b201c9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصومال يعلن مقتل أكثر من 100 من مجموعة مسلحة خلال عمليات عسكرية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477874/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-029d4490425d",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1055,118 +1103,6 @@
    "lang": "ar",
    "title": "جامعة الشرقية تحتفل بتخريج أكثر من 2300 خريج وخريجة",
    "url": "https://omannews.gov.om/topics/ar/126/show/477873/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f25bf093410d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"مايكروسوفت تختبر أداة ذكية لإصلاح أعطال متصفح \"إيدج",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477872/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-68ea6e318882",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاتحاد الأوروبي يخفف قواعد الاندماج والاستحواذ لتعزيز قدرته التنافسية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477871/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-0d9a85746f05",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنخفضات الجوية تفاقم معاناة النازحين في غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477870/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-7a5c92ada0cb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أحد منتسبي البحرية السلطانية العُمانية يحرز المركز الأول ببطولة الجري الجبلي في تايلاند",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477799/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-699282fdb345",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "توتنهام وأرسنال يتعادلان في الدوري الإنجليزي الممتاز",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477800/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0f4bc693dcff",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "يوفنتوس يتغلب برباعية على أودينيزي بالدوري الإيطالي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477801/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fa9925f77c63",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سحب قرعة تصفيات أمم أوروبا يورو 2028",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477802/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1199,6 +1135,70 @@
    "lang": "ar",
    "title": "أسعارُ النّفط تتراجع للجلسة الثالثة على التوالي",
    "url": "https://omannews.gov.om/topics/ar/7/show/477804/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-528057b84b3b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذّهبُ يتراجع مع ترقّب اجتماع الاحتياطي الاتحادي الأمريكي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477805/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9d1ee5a76e6c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ريال بيتيس يهزم أتلتيكو مدريد بهدف في الوقت بدل الضائع",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477806/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-32bd248147c3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الغاز الطبيعي يخفض تكاليف الوقود الصناعي بأكثر من 80 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477807/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-59ef473fe74c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المهنّد البلوشي يحرز برونزية بطولة أفريقيا المفتوحة للتضامن للتايكواندو",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477808/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1329,7 +1329,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477869/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d924642969a2",
