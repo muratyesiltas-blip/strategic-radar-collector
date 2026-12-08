@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:08:46+00:00",
+ "generatedAt": "2026-12-08T18:32:10+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -705,7 +705,7 @@
    "url": "http://www.mfa.gov.tr/joint-statement-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic--8-december-2026.en.mfa",
    "published": "Tue, 08 Dec 2026 12:52:10 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5f7d6b6ce6c7",
@@ -1108,7 +1108,7 @@
    "new": false
   },
   {
-   "id": "O-f7db1d3bf53a",
+   "id": "O-0f1fbcec24a2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1117,14 +1117,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "طرح أكثر من 3600 فرصة وظيفية للعُمانيين ضمن مبادرة \"نؤهل لنمكّن\" في نسختها الثانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477933/ona",
+   "title": "إطلاقُ مشروع «روف منازل مسقط سنترال» باستثمارات عقاريّة واعدة",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477942/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-71fad12f5ab1",
+   "id": "O-fdfb4239d5bf",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1133,14 +1133,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان والسعودية توقّعان مذكرة تفاهم لتعزيز التعاون في مجال سلامة النقل",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477932/ona",
+   "title": "ميتا تطلق رسميًّا ميزة الكشف عن الرسائل الاحتيالية في واتساب",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477941/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-65950d26fafd",
+   "id": "O-9a7249534fc2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1149,14 +1149,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الدقم توقع اتفاقية لإنشاء منشأة لإنتاج الحديد الأخضر بقيمة 1.5 مليار دولار أمريكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477931/ona",
+   "title": "مؤشرات الأسهم الأمريكيّة تبدأ تعاملاتها مرتفعة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477940/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-9361cb008ffa",
+   "id": "O-e0c933d823d9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1165,91 +1165,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تراجع معظم بورصات الخليج بسبب التوتر في المنطقة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477930/ona",
+   "title": "جامعةُ الشّرقية تحتفل بتخريج 155 من طلبة التأهيل التّربوي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477939/ona",
    "published": "",
    "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-d645c35e79d6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بلدية مسقط توقّع اتفاقية انتفاع لتنفيذ مشروع \"ميدان الصحوة\" بولاية السيب",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477868/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-837e02ab238c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المتحف الوطني ومسرح البولشوي البيلاروسي يقدّمان أمسية \"روائع موسيقية خالدة\" بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477869/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0d9a85746f05",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنخفضات الجوية تفاقم معاناة النازحين في غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477870/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-68ea6e318882",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاتحاد الأوروبي يخفف قواعد الاندماج والاستحواذ لتعزيز قدرته التنافسية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477871/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f25bf093410d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"مايكروسوفت تختبر أداة ذكية لإصلاح أعطال متصفح \"إيدج",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477872/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-329f48b201c9",
@@ -1265,6 +1185,118 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477874/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f6ecdd09d944",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع الأسهم الأوروبية وسط ترقب لقرار أسعار الفائدة بأمريكا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477875/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9f48dfaee79c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أمين عام الناتو يتعهد بتعزيز الحلف أيا كانت نتيجة الانتخابات الفرنسية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477876/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-5cbeca05d787",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعار النفط تواصل التراجع لليوم الرابع على التوالي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477877/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d85deb38e747",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشرات الأسهم اليابانية تتراجع متأثرة بانخفاض أسهم التكنولوجيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477878/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ebafef273c40",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار الأسترالي يتراجع لليوم الرابع على التوالي وسط ترقب قرارات البنوك المركزية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477879/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7811574c1139",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السّفارةُ السّوريّة بمسقط تقيم حفل استقبال بمناسبة ذكرى يوم التحرير",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477935/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f7db1d3bf53a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "طرح أكثر من 3600 فرصة وظيفية للعُمانيين ضمن مبادرة \"نؤهل لنمكّن\" في نسختها الثانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477933/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1348,38 +1380,6 @@
    "new": false
   },
   {
-   "id": "O-6cd3e8114fa8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان ومحكمة التحكيم الدائمة تبحثان تعزيز التعاون في التحكيم الدولي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477915/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7437a7751e16",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وسنغافورة تتفقان على رفع مستوى التمثيل الدبلوماسي المتبادل إلى سفير مقيم",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477911/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1391,6 +1391,22 @@
    "lang": "ar",
    "title": "7 مجالات متنوعة في مسابقة الأندية للإبداع الثقافي 2026/2027م",
    "url": "https://omannews.gov.om/topics/ar/6/show/477887/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-837e02ab238c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المتحف الوطني ومسرح البولشوي البيلاروسي يقدّمان أمسية \"روائع موسيقية خالدة\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477869/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1428,6 +1444,22 @@
    "new": false
   },
   {
+   "id": "O-ce720cd920a9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ مُنافسات كأس اليوم الوطني لالتقاط الأوتاد",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477936/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-df1240044c53",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1455,38 +1487,6 @@
    "lang": "ar",
    "title": "تعليمية ظفار تكرّم المجيدين في مجالات الابتكار والإبداع والتميز المؤسسي",
    "url": "https://omannews.gov.om/topics/ar/116/show/477924/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-db9ea63d8beb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "15 ورقة عمل تناقش صون الذاكرة الوطنية والحفظ الرقمي في المؤتمر الدولي للسمعيات والبصريات",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477922/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-15d077188447",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المجلس البلدي بشمال الباطنة يستعرض احتياجات الولايات من المشروعات التنموية والخدمية",
-   "url": "https://omannews.gov.om/topics/ar/120/show/477921/ona",
    "published": "",
    "relevant": false,
    "new": false
