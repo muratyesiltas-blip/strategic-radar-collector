@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T21:07:35+00:00",
+ "generatedAt": "2026-12-08T23:07:34+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -692,6 +692,22 @@
    "new": false
   },
   {
+   "id": "O-fc312920f5fc",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 242, 8 December 2026, Regarding the Attack on a Qatar-Owned Liquefied Natural Gas Tanker",
+   "url": "http://www.mfa.gov.tr/no_-242_-katar-a-ait-sivilastirilmis-dogal-gaz-tankerine-yonelik-saldiri-hk.en.mfa",
+   "published": "Tue, 08 Dec 2026 20:52:06 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-5569b5feae80",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -705,7 +721,7 @@
    "url": "http://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
    "published": "Tue, 08 Dec 2026 20:08:15 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-12c132e7a96b",
@@ -1076,22 +1092,6 @@
    "new": false
   },
   {
-   "id": "O-46f3928304a3",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "Joint Statement by the Foreign Ministers of Türkiye, Algeria, Djibouti, Egypt, Indonesia, Jordan, Kuwait, Lebanon, Libya, Mauritania, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, Sudan and the United Arab Emirates regarding the Israeli airstrike on the Nasser Medical Complex in Khan Younis, 14 November 2026",
-   "url": "http://www.mfa.gov.tr/condemn-in-the-strongest-terms-the-israeli-airstrike-on-the-nasser-medical-complex-in-khan-younis.en.mfa",
-   "published": "Sat, 14 Nov 2026 12:42:27 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-74e3d11d46d7",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1121,7 +1121,7 @@
    "url": "https://omannews.gov.om/topics/ar/118/show/477943/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0f1fbcec24a2",
@@ -1249,7 +1249,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477881/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e1ab1dacd47c",
