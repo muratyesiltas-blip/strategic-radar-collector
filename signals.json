@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:07:18+00:00",
+ "generatedAt": "2026-12-08T05:13:50+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1102,22 +1102,6 @@
    "new": false
   },
   {
-   "id": "O-a27078cf2994",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السلطان يصدر مرسومين سلطانيين",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477851/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-b51d1494da7d",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1131,7 +1115,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477880/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ebafef273c40",
@@ -1147,7 +1131,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477879/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d85deb38e747",
@@ -1163,7 +1147,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477878/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5cbeca05d787",
@@ -1179,7 +1163,23 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477877/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-9f48dfaee79c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أمين عام الناتو يتعهد بتعزيز الحلف أيا كانت نتيجة الانتخابات الفرنسية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477876/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
   },
   {
    "id": "O-59ef473fe74c",
@@ -1227,7 +1227,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/477810/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d7470b1e4586",
