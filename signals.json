@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T18:32:10+00:00",
+ "generatedAt": "2026-12-08T19:09:56+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1121,7 +1121,7 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/477942/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fdfb4239d5bf",
@@ -1137,7 +1137,7 @@
    "url": "https://omannews.gov.om/topics/ar/86/show/477941/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-9a7249534fc2",
@@ -1153,7 +1153,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477940/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e0c933d823d9",
@@ -1169,7 +1169,7 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/477939/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-329f48b201c9",
@@ -1281,7 +1281,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477935/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f7db1d3bf53a",
@@ -1457,7 +1457,7 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/477936/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-df1240044c53",
