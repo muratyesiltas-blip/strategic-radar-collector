@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:07:29+00:00",
+ "generatedAt": "2026-12-08T01:06:56+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1606,166 +1606,6 @@
    "published": "",
    "relevant": true,
    "new": false
-  },
-  {
-   "id": "O-2c3b218def1d",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah’s Environmental Diversity Reflects Its Geographical Richness and Strategic Location",
-   "url": "https://www.spa.gov.sa/en/N2745505",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-00804b499209",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Makkah's Tayrima: Architectural Legacy Bridging Past and Future",
-   "url": "https://www.spa.gov.sa/en/N2745482",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fd61627688ed",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Harrat Al Rass Al Abyad Reserve in Khaybar: Rare Formations Set White Volcanoes Against Black Basalt",
-   "url": "https://www.spa.gov.sa/en/N2744698",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3f3bbc0da37e",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Mangrove Forests Bring Ecological Richness and Scenic Beauty to Aseer Coast",
-   "url": "https://www.spa.gov.sa/en/N2744541",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7b295ed223fc",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah Islamic Port Strengthens Role as Red Sea Logistics Hub",
-   "url": "https://www.spa.gov.sa/en/N2744497",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-dee88d2c2e7e",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Gypsum Ornaments Showcase Beauty of Mud Architecture in Riyadh Al-Khabra",
-   "url": "https://www.spa.gov.sa/en/N2744488",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d78d3e55afb0",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Historic Neighborhood in Al-Jouf Showcases Architectural Heritage and Social Traditions",
-   "url": "https://www.spa.gov.sa/en/N2744476",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f2959247f274",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Camels Preserve Generations of Desert Knowledge in Northern Borders Region",
-   "url": "https://www.spa.gov.sa/en/N2744473",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-67647d0c4263",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al-Ardah Lookout Enhances Mountain Tourism in Jazan",
-   "url": "https://www.spa.gov.sa/en/N2744160",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7497ce1e2bb8",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kadi Plant in Jazan Region Preserves Cultural Heritage, Opens Horizons for Sustainable Economic Derivatives",
-   "url": "https://www.spa.gov.sa/en/N2743588",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1776,6 +1616,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 10 items"
+  "spa": "error: The read operation timed out"
  }
 }
