@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:07:41+00:00",
+ "generatedAt": "2026-12-08T17:08:46+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -692,6 +692,806 @@
    "new": false
   },
   {
+   "id": "O-12c132e7a96b",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement Following the Positive Agenda Joint Action Plan Meeting Between the Deputy Foreign Ministers of the Republic of Türkiye and the Hellenic Republic, 8 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic--8-december-2026.en.mfa",
+   "published": "Tue, 08 Dec 2026 12:52:10 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-5f7d6b6ce6c7",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement Following the Political Dialogue Meeting between the Deputy Foreign Ministers of the Republic of Türkiye and the Hellenic Republic, 7 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-following-the-political-dialogue-meeting-between-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic-7-12-2026.en.mfa",
+   "published": "Mon, 07 Dec 2026 12:44:54 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-33db88a452fa",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 240, 7 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Iraq",
+   "url": "http://www.mfa.gov.tr/no_-240_-sayin-bakanimizin-irak-i-ziyareti-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 10:02:12 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-cd4d9567eac4",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 239, 6 December 2026, Regarding the Elections Held in the Turkish Republic of Northern Cyprus",
+   "url": "http://www.mfa.gov.tr/no_-239_-kuzey-kibris-turk-cumhuriyeti-nde-gerceklestirilen-secimler-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 09:57:25 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-25f6d98d19c3",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 238, 6 December 2026, Regarding the Terrorist Attack in Pakistan",
+   "url": "http://www.mfa.gov.tr/no_-238_-pakistan-da-meydana-gelen-teror-saldirisi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 14:54:02 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-806b538a3be6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 237, 4 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in Doha Forum",
+   "url": "http://www.mfa.gov.tr/no_-237_-sayin-bakanimizin-doha-forumu-na-katilimi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 14:52:17 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f57c62f11f34",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 236, 3 December 2026, Regarding the Loss of Life Among Syrian Military Personnel in an Accident in Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-236_-suudi-arabistan-da-meydana-gelen-kazada-suriyeli-askeri-personelin-hayatini-kaybetmesi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 10:52:49 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-639bb3fd135e",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 235, 3 December 2026, Regarding the Inscription of Türkiye’s Multinational Nomination Files on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
+   "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
+   "published": "Fri, 04 Dec 2026 07:54:06 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c929b338797c",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 234, 2 December 2026, Regarding the Attacks by Israeli Illegal Settlers on Churches in the Occupied West Bank",
+   "url": "http://www.mfa.gov.tr/no_-234_-israilli-yasa-disi-yerlesimcilerin-isgal-altindaki-bati-seria-da-kiliselere-gerceklestirdigi-saldirilar-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 08:47:26 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-95d129716e18",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 233, 1 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Meeting of NATO Ministers of Foreign Affairs",
+   "url": "http://www.mfa.gov.tr/no_-233_-sayin-bakanimizin-nato-disisleri-bakanlari-toplantisi-na-katilimi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 07:26:02 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8460c1aa6efe",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 232, 30 November 2026, Regarding the Elections for the Governor (Bashkan) and the People’s Assembly of the Autonomous Territorial Unit of Gagauzia in the Republic of Moldova",
+   "url": "http://www.mfa.gov.tr/no_-232_-moldova-cumhuriyeti-gagauz-ozerk-yeri-nde-duzenlenen-baskanlik-ve-halk-toplusu-secimleri-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 07:05:52 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8ff83e0899db",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Second Meeting of the Strategic Political and Defence Committee (S-PDC) of the Makkah Alliance for Defence, Joint Statement, Islamabad, 27 November 2026",
+   "url": "http://www.mfa.gov.tr/second-meeting-of-the-strategic-political-and-defence-committee-s-pdc-of-the-makkah-alliance-for-defence-islamabad--27-november-2026.en.mfa",
+   "published": "Mon, 30 Nov 2026 07:58:59 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-65e62e5933f8",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 231, 27 November 2026,  Regarding the Second Meeting of the Strategic Political and Defence Committee Established Under the Makkah Agreement for Joint Defence",
+   "url": "http://www.mfa.gov.tr/no_-231_-ortak-savunma-icin-mekke-anlasmasi-kapsaminda-tesis-edilen-stratejik-siyasi-ve-savunma-komitesi-nin-ikinci-toplantisi-hk.en.mfa",
+   "published": "Wed, 02 Dec 2026 08:38:01 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f5c909c14581",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 230, 26 November 2026, Regarding the Resolution Adopted by the European Parliament on the Memorandum of Understanding between Türkiye and Libya on the Delimitation of Maritime Jurisdiction Areas",
+   "url": "http://www.mfa.gov.tr/no_-230_-turkiye-ile-libya-arasindaki-deniz-yetki-alanlarinin-sinirlandirilmasina-iliskin-mutabakat-muhtirasi-na-dair-avrupa-parlamentosu-nda-kabul-edilen-karar-hk.en.mfa",
+   "published": "Mon, 30 Nov 2026 07:51:03 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-725ca5214240",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 229, 26 November 2026, Regarding the Fuel Tanker Fire in Egypt",
+   "url": "http://www.mfa.gov.tr/no_-229_-misir-da-meydana-gelen-tanker-yangini-hk.en.mfa",
+   "published": "Mon, 30 Nov 2026 07:42:11 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-339f50fe29d1",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 228, 25 November 2026, Regarding the Houthi Attack Targeting Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-228_-husilerin-suudi-arabistan-i-hedef-alan-saldirisi-hk.en.mfa",
+   "published": "Mon, 30 Nov 2026 07:40:04 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b7bc1e6b6a8f",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 227, 24 November 2026, Regarding the Passing Away of H.E. Hikmet Çetin, Former Speaker of the Grand National Assembly of Türkiye, Former Deputy Prime Minister, and Former Minister of Foreign Affairs of the Republic of Türkiye",
+   "url": "http://www.mfa.gov.tr/no_-227_-eski-tbmm-baskanimiz--basbakan-yardimcimiz-ve-disisleri-bakanimiz-sayin-hikmet-cetin-in-vefati-hk.en.mfa",
+   "published": "Wed, 25 Nov 2026 09:28:47 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a2b7c04f4e71",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 226, 20 November 2026, Regarding Türkiye’s Election to the International Civil Aviation Organization (ICAO) Council",
+   "url": "http://www.mfa.gov.tr/no_-226_-ulkemizin-uluslararasi-sivil-havacilik-teskilati-(icao)-konsey-uyeligine-secilmesi-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 09:12:40 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-64de81adb4f6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 225, 19 November 2026, Regarding the Judgment of the International Court of Justice in The Gambia v. Myanmar Case",
+   "url": "http://www.mfa.gov.tr/no_-225_-uluslararasi-adalet-divani-nin-gambiya-nin-myanmar-aleyhine-actigi-davada-verdigi-karar-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 09:10:49 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b029c90ccfe1",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement by the Foreign Ministers of Türkiye, Algeria, Egypt, Indonesia, Jordan, Kuwait, Libya, Maldives, Niger, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, UAE, 19 November 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-19-november-2026.en.mfa",
+   "published": "Thu, 19 Nov 2026 19:17:52 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-60e69231b426",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 224, 16 November 2026, Regarding Türkiye’s Reelection to the International Telecommunication Union Council",
+   "url": "http://www.mfa.gov.tr/no_-224_-ulkemizin-uluslararasi-telekomunikasyon-birligi-konsey-uyeligine-yeniden-secilmesi-hk.en.mfa",
+   "published": "Fri, 27 Nov 2026 09:09:05 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6b311657bc10",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 223, 16 November 2026, Regarding the Visit of a Syrian Delegation to Türkiye",
+   "url": "http://www.mfa.gov.tr/no_-223_-suriye-heyetinin-ulkemizi-ziyareti-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 10:28:20 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-758b9c0cadbb",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 222, 15 November 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Second Ministerial Meeting on Cross-Regional Security and Connectivity to be Held on the Margins of the European Union Foreign Affairs Council",
+   "url": "http://www.mfa.gov.tr/no_-222_-sayin-bakanimizin-avrupa-birligi-dis-iliskiler-konseyi-kapsaminda-duzenlenecek-bolgelerarasi-guvenlik-ve-baglantisallik-konulu-ikinci-bakanlar-toplantisi-na-katilimi-hk.en.mfa",
+   "published": "Sun, 15 Nov 2026 14:08:59 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-46f3928304a3",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement by the Foreign Ministers of Türkiye, Algeria, Djibouti, Egypt, Indonesia, Jordan, Kuwait, Lebanon, Libya, Mauritania, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, Sudan and the United Arab Emirates regarding the Israeli airstrike on the Nasser Medical Complex in Khan Younis, 14 November 2026",
+   "url": "http://www.mfa.gov.tr/condemn-in-the-strongest-terms-the-israeli-airstrike-on-the-nasser-medical-complex-in-khan-younis.en.mfa",
+   "published": "Sat, 14 Nov 2026 12:42:27 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-af230a290218",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 221, 14 November 2026, Regarding the 82nd Anniversary of the Deportation of Ahıska Turks from Their Homeland",
+   "url": "http://www.mfa.gov.tr/no_-221_-ahiska-turklerinin-anavatanlari-ahiska-dan-surgune-gonderilmelerinin-82-yil-donumu-hk.en.mfa",
+   "published": "Thu, 26 Nov 2026 10:25:51 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-74e3d11d46d7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السلطان يصدر مرسومًا سلطانيًّا",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477916/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f7db1d3bf53a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "طرح أكثر من 3600 فرصة وظيفية للعُمانيين ضمن مبادرة \"نؤهل لنمكّن\" في نسختها الثانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477933/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-71fad12f5ab1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان والسعودية توقّعان مذكرة تفاهم لتعزيز التعاون في مجال سلامة النقل",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477932/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-65950d26fafd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدقم توقع اتفاقية لإنشاء منشأة لإنتاج الحديد الأخضر بقيمة 1.5 مليار دولار أمريكي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477931/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-9361cb008ffa",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع معظم بورصات الخليج بسبب التوتر في المنطقة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477930/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d645c35e79d6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بلدية مسقط توقّع اتفاقية انتفاع لتنفيذ مشروع \"ميدان الصحوة\" بولاية السيب",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477868/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-837e02ab238c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المتحف الوطني ومسرح البولشوي البيلاروسي يقدّمان أمسية \"روائع موسيقية خالدة\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477869/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0d9a85746f05",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنخفضات الجوية تفاقم معاناة النازحين في غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477870/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-68ea6e318882",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاتحاد الأوروبي يخفف قواعد الاندماج والاستحواذ لتعزيز قدرته التنافسية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477871/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f25bf093410d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"مايكروسوفت تختبر أداة ذكية لإصلاح أعطال متصفح \"إيدج",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477872/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-329f48b201c9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصومال يعلن مقتل أكثر من 100 من مجموعة مسلحة خلال عمليات عسكرية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477874/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-13e3dfb07ea4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الدولة يناقش \"مشروع الميزانية العامة للدولة للسنة المالية 2027م\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477927/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-afae187ef3b7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في أعمال مؤتمر الأمم المتحدة للمياه 2026 بأبوظبي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477923/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0f6782632ab8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حلقة عمل دولية لتعزيز الجهود الوطنية لحماية أسماك القرش واستدامتها",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477920/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ad03449dab73",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختام مسابقات النادي العلمي بالجيش السلطاني العُماني لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477918/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-62e8b2c6a33e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. سموّ السّيد بلعرب يرعى غدًا تدشين مشروع عمراني واقتصادي جديد بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477917/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6cd3e8114fa8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان ومحكمة التحكيم الدائمة تبحثان تعزيز التعاون في التحكيم الدولي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477915/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7437a7751e16",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وسنغافورة تتفقان على رفع مستوى التمثيل الدبلوماسي المتبادل إلى سفير مقيم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477911/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2a43aef0ff77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "7 مجالات متنوعة في مسابقة الأندية للإبداع الثقافي 2026/2027م",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477887/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d924642969a2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"الوزن غير المرئي\" معرض فني بصالة \"ستال للفنون\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477864/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4cd21829ef69",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-df1240044c53",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى التكامل المجتمعي للرعاية المنزلية لكبار السن بالبريمي",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477925/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-702485d225a3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تعليمية ظفار تكرّم المجيدين في مجالات الابتكار والإبداع والتميز المؤسسي",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477924/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-db9ea63d8beb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "15 ورقة عمل تناقش صون الذاكرة الوطنية والحفظ الرقمي في المؤتمر الدولي للسمعيات والبصريات",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477922/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-15d077188447",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المجلس البلدي بشمال الباطنة يستعرض احتياجات الولايات من المشروعات التنموية والخدمية",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477921/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-6d035bb4a080",
    "kind": "official",
    "source": "US Treasury OFAC",
@@ -707,7 +1507,7 @@
    "url": "https://ofac.treasury.gov/recent-actions/20261208",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-728ad25d2894",
@@ -1036,9 +1836,9 @@
   "viirs_n20": "ok: 681 points in watch boxes",
   "modis": "ok: 65 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
-  "mfa_tr": "error: HTTP Error 403: Forbidden",
+  "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
-  "ona": "error: <urlopen error [Errno 111] Connection refused>",
+  "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 10 items"
  }
