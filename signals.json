@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:09:56+00:00",
+ "generatedAt": "2026-12-08T21:07:35+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -692,6 +692,22 @@
    "new": false
   },
   {
+   "id": "O-5569b5feae80",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 241, 8 December 2026, Regarding the Houthi Attacks Against Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
+   "published": "Tue, 08 Dec 2026 20:08:15 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-12c132e7a96b",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -1076,22 +1092,6 @@
    "new": false
   },
   {
-   "id": "O-af230a290218",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 221, 14 November 2026, Regarding the 82nd Anniversary of the Deportation of Ahıska Turks from Their Homeland",
-   "url": "http://www.mfa.gov.tr/no_-221_-ahiska-turklerinin-anavatanlari-ahiska-dan-surgune-gonderilmelerinin-82-yil-donumu-hk.en.mfa",
-   "published": "Thu, 26 Nov 2026 10:25:51 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-74e3d11d46d7",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1106,6 +1106,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-d01db8db2c1b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعةُ البريمي تحتفي بتخريج 700 طالب وطالبة",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477943/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-0f1fbcec24a2",
@@ -1156,70 +1172,6 @@
    "new": false
   },
   {
-   "id": "O-e0c933d823d9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعةُ الشّرقية تحتفل بتخريج 155 من طلبة التأهيل التّربوي",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477939/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-329f48b201c9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصومال يعلن مقتل أكثر من 100 من مجموعة مسلحة خلال عمليات عسكرية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477874/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f6ecdd09d944",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع الأسهم الأوروبية وسط ترقب لقرار أسعار الفائدة بأمريكا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477875/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9f48dfaee79c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أمين عام الناتو يتعهد بتعزيز الحلف أيا كانت نتيجة الانتخابات الفرنسية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477876/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-5cbeca05d787",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1263,6 +1215,54 @@
    "lang": "ar",
    "title": "الدولار الأسترالي يتراجع لليوم الرابع على التوالي وسط ترقب قرارات البنوك المركزية",
    "url": "https://omannews.gov.om/topics/ar/7/show/477879/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b51d1494da7d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استقرار أسعار الذهب وسط ترقب قرار الاحتياطي الاتحادي بشأن الفائدة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477880/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-401584ae2df2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الأمن يعتمد قرارًا حول حماية الرعاية الصحية في الصراعات المسلحة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477881/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-e1ab1dacd47c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس السِّنغافوري وحرمُه يزوران جامع السُّلطان قابوس الأكبر",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477882/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1444,6 +1444,22 @@
    "new": false
   },
   {
+   "id": "O-e0c933d823d9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعةُ الشّرقية تحتفل بتخريج 615 من طلبة التأهيل التّربوي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477939/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-ce720cd920a9",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1471,22 +1487,6 @@
    "lang": "ar",
    "title": "ملتقى التكامل المجتمعي للرعاية المنزلية لكبار السن بالبريمي",
    "url": "https://omannews.gov.om/topics/ar/118/show/477925/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-702485d225a3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تعليمية ظفار تكرّم المجيدين في مجالات الابتكار والإبداع والتميز المؤسسي",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477924/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1800,22 +1800,6 @@
    "new": false
   },
   {
-   "id": "O-67647d0c4263",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al-Ardah Lookout Enhances Mountain Tourism in Jazan",
-   "url": "https://www.spa.gov.sa/en/N2744160",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-7497ce1e2bb8",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1827,6 +1811,22 @@
    "lang": "en",
    "title": "Kadi Plant in Jazan Region Preserves Cultural Heritage, Opens Horizons for Sustainable Economic Derivatives",
    "url": "https://www.spa.gov.sa/en/N2743588",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d4871a521ecc",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Domes of Prophet's Mosque Blend Decorative Beauty with Engineering Precision",
+   "url": "https://www.spa.gov.sa/en/N2743225",
    "published": "",
    "relevant": false,
    "new": false
