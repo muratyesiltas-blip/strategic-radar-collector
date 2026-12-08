@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T03:07:10+00:00",
+ "generatedAt": "2026-12-08T05:07:18+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -10,10 +10,10 @@
     "gulf"
    ],
    "points": 63,
-   "persistentDropped": 56,
-   "newPoints": 7,
-   "newCells": 4,
-   "frpNew": 7.8,
+   "persistentDropped": 57,
+   "newPoints": 6,
+   "newCells": 3,
+   "frpNew": 7.1,
    "top": [
     {
      "lat": 25.14956,
@@ -52,15 +52,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.50091,27.42146,11z"
     },
     {
-     "lat": 25.38811,
-     "lon": 55.96651,
-     "frp": 0.7,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 22:03Z",
-     "cell": "25.4,56.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.96651,25.38811,11z"
-    },
-    {
      "lat": 25.15846,
      "lon": 55.23968,
      "frp": 0.68,
@@ -87,10 +78,10 @@
     "iran"
    ],
    "points": 720,
-   "persistentDropped": 690,
-   "newPoints": 30,
-   "newCells": 17,
-   "frpNew": 108.7,
+   "persistentDropped": 694,
+   "newPoints": 26,
+   "newCells": 14,
+   "frpNew": 98.7,
    "top": [
     {
      "lat": 29.00583,
@@ -138,15 +129,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.68523,30.30902,11z"
     },
     {
-     "lat": 26.67229,
-     "lon": 52.01038,
-     "frp": 4.19,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 22:03Z",
-     "cell": "26.7,52.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.01038,26.67229,11z"
-    },
-    {
      "lat": 28.47324,
      "lon": 47.06271,
      "frp": 3.15,
@@ -163,6 +145,15 @@
      "time": "2026-12-07 22:03Z",
      "cell": "28.5,47.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.06641,28.47294,11z"
+    },
+    {
+     "lat": 28.68521,
+     "lon": 52.09128,
+     "frp": 2.38,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 22:03Z",
+     "cell": "28.7,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.09128,28.68521,11z"
     }
    ]
   },
@@ -172,10 +163,10 @@
     "iran"
    ],
    "points": 243,
-   "persistentDropped": 211,
-   "newPoints": 32,
-   "newCells": 17,
-   "frpNew": 271.6,
+   "persistentDropped": 213,
+   "newPoints": 30,
+   "newCells": 15,
+   "frpNew": 263.8,
    "top": [
     {
      "lat": 31.03566,
@@ -241,13 +232,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26742,31.00861,11z"
     },
     {
-     "lat": 30.71389,
-     "lon": 50.11644,
-     "frp": 7.02,
+     "lat": 30.92719,
+     "lon": 48.21838,
+     "frp": 6.76,
      "sensor": "viirs_n20",
-     "time": "2026-12-07 22:01Z",
-     "cell": "30.7,50.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.11644,30.71389,11z"
+     "time": "2026-12-07 09:38Z",
+     "cell": "30.9,48.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.21838,30.92719,11z"
     }
    ]
   },
@@ -1127,7 +1118,7 @@
    "new": false
   },
   {
-   "id": "O-9f48dfaee79c",
+   "id": "O-b51d1494da7d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1136,30 +1127,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أمين عام الناتو يتعهد بتعزيز الحلف أيا كانت نتيجة الانتخابات الفرنسية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477876/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f6ecdd09d944",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع الأسهم الأوروبية وسط ترقب لقرار أسعار الفائدة بأمريكا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477875/ona",
+   "title": "استقرار أسعار الذهب وسط ترقب قرار الاحتياطي الاتحادي بشأن الفائدة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477880/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-329f48b201c9",
+   "id": "O-ebafef273c40",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1168,30 +1143,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الصومال يعلن مقتل أكثر من 100 من مجموعة مسلحة خلال عمليات عسكرية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477874/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-029d4490425d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة الشرقية تحتفل بتخريج أكثر من 2300 خريج وخريجة",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477873/ona",
+   "title": "الدولار الأسترالي يتراجع لليوم الرابع على التوالي وسط ترقب قرارات البنوك المركزية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477879/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-25c320a34867",
+   "id": "O-d85deb38e747",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1200,14 +1159,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سُموّ السّيد ذي يزن والرئيس البيلاروسي يبحثان تعزيز التعاون الاقتصادي وتسريع وتيرة تنفيذ المشروعات المشتركة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477803/ona",
+   "title": "مؤشرات الأسهم اليابانية تتراجع متأثرة بانخفاض أسهم التكنولوجيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477878/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-22f5c294019c",
+   "id": "O-5cbeca05d787",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1216,59 +1175,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أسعارُ النّفط تتراجع للجلسة الثالثة على التوالي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477804/ona",
+   "title": "أسعار النفط تواصل التراجع لليوم الرابع على التوالي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477877/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-528057b84b3b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذّهبُ يتراجع مع ترقّب اجتماع الاحتياطي الاتحادي الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477805/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9d1ee5a76e6c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ريال بيتيس يهزم أتلتيكو مدريد بهدف في الوقت بدل الضائع",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477806/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-32bd248147c3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الغاز الطبيعي يخفض تكاليف الوقود الصناعي بأكثر من 80 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477807/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-59ef473fe74c",
@@ -1282,6 +1193,86 @@
    "lang": "ar",
    "title": "المهنّد البلوشي يحرز برونزية بطولة أفريقيا المفتوحة للتضامن للتايكواندو",
    "url": "https://omannews.gov.om/topics/ar/8/show/477808/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1124511c4992",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأول من يناير المقبل.. انطلاقُ فعاليات \"هلا مسقط 2027م\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477809/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-76d6b23c93e8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"مخطوط الجزائر\".. روايةٌ تحفر عن أسرار مقدّمة ابن خلدون",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477810/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d7470b1e4586",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمم المُتّحدة تسعى لجمع 37 مليار دولار للمساعدات الإنسانية في عام 2027",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477811/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b6fb4690b4ec",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنازل الخشبية في إسطنبول.. ذاكرة مدينة تقاوم النّسيان",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477812/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e32831da1577",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"الشهبندر\".. روايةٌ تستعيد ذاكرة المدينة",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477813/ona",
    "published": "",
    "relevant": false,
    "new": false
