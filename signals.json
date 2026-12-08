@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:07:32+00:00",
+ "generatedAt": "2026-12-08T09:07:26+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -410,7 +410,7 @@
    "seenAt": "2026-12-08T07:07:32+00:00"
   }
  ],
- "newAlerts": 1,
+ "newAlerts": 0,
  "official": [
   {
    "id": "O-37ee3b472b45",
@@ -1073,7 +1073,7 @@
    "new": false
   },
   {
-   "id": "O-a825a767b346",
+   "id": "O-0652d0f33cc7",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1082,14 +1082,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تتقدم في مؤشرات دولية رئيسة وتدخل قائمة أفضل 40 دولة في الحرية الاقتصادية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477883/ona",
+   "title": "جلالة السلطان المعظم يهنئ الرئيس السوري",
+   "url": "https://omannews.gov.om/topics/ar/85/show/477900/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d74e13acf933",
+   "id": "O-c6caf192744c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1098,30 +1098,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مقتل 3 من أفراد الأمن في أفغانستان جراء غارات جوية باكستانية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477886/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-c86dcbca5bae",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"ناسا\" تكشف عن خطة لبناء قاعدة على سطح القمر حتى عام 2032",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477885/ona",
+   "title": "سعر نفط عُمان ينخفض دولارًا أمريكيًّا و48 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477902/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-61a61ca057fd",
+   "id": "O-ab82290186db",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1130,10 +1114,186 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "نمو التجارة الخارجية للصين بنسبة 20.8%",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477884/ona",
+   "title": "شرطة عُمان السُّلطانية تحتفل بتخريج دفعة من الشرطة المستجدين والشرطة النسائية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477901/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2dd2e0772a3a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حرم الرئيس السنغافوري تزور جمعية التدخل المبكر للأطفال ذوي الإعاقة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477898/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-09a00db14385",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "دول المجلس تحقق مستويات متقدمة في مؤشرات صحة الطفل",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477899/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cebe65a0bcd6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيسُ أركان قُوات السُّلطان المسلّحة يستقبل قائد القُوّات البحريّة المصريّة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477825/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-65af95d9bf41",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيسُ السنغافوري وحرَمُه يزوران المتحف الوطني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477826/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-40913f21819d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قائدُ البحريّة السُّلطانية العُمانية يستقبل قائد القُوات البحريّة المصريّة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477827/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9b51d8a466cb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قائدُ القوّات البحريّة المصريّة يزور مركز الأمن البحري",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477828/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-dc5a47678d71",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حلقةُ عمل دوليّة بمسقط لتعزيز دور النّظم الصحيّة في بناء السّلام",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477829/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-88f61c6641a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أمين عام وزارة الدّفاع يستقبل قائد القُوات البحريّة المصريّة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477830/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f7f3d38a9d89",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المركز الوطني للإحصاء والمعلومات يطلق منصة لإنتاج المحتوى الإعلامي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477897/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-6ae0bee6ab8e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس السِّنغافوري يطَّلع على المخطَّط الهيكلي لمشروع مسقط الكبرى بمدينة السُّلطان هيثم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477895/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f830325d0ba4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "دور متنامٍ للشباب العُماني في قيادة المبادرات وصناعة الأثر المجتمعي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477888/ona",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
@@ -1148,102 +1308,6 @@
    "lang": "ar",
    "title": "الرئيس السِّنغافوري وحرمُه يزوران جامع السُّلطان قابوس الأكبر",
    "url": "https://omannews.gov.om/topics/ar/3/show/477882/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-1124511c4992",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأول من يناير المقبل.. انطلاقُ فعاليات \"هلا مسقط 2027م\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477809/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-76d6b23c93e8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"مخطوط الجزائر\".. روايةٌ تحفر عن أسرار مقدّمة ابن خلدون",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477810/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d7470b1e4586",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمم المُتّحدة تسعى لجمع 37 مليار دولار للمساعدات الإنسانية في عام 2027",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477811/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b6fb4690b4ec",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنازل الخشبية في إسطنبول.. ذاكرة مدينة تقاوم النّسيان",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477812/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e32831da1577",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"الشهبندر\".. روايةٌ تستعيد ذاكرة المدينة",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477813/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f01b6f45bd5c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيسُ السّنغافوري يلتقي بوزير الخارجيّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477814/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1297,7 +1361,7 @@
    "new": false
   },
   {
-   "id": "O-633243f68539",
+   "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1306,59 +1370,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزير الخارجية يتلقى اتصالًا هاتفيًا من نظيره التونسي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477854/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-748396f23512",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان والاتحاد الأوروبي يبحثان الخطوات المتخذة لفتح بعثة دبلوماسية للاتحاد في مسقط",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477852/ona",
+   "title": "7 مجالات متنوعة في مسابقة الأندية للإبداع الثقافي 2026/2027م",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477887/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ea46b2e77c0b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيس السنغافوري وحرمُه يزوران مركز الشباب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477850/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0f91f0cf67ce",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الشورى يناقش مشروع الميزانية العامة للدولة للسنة المالية 2027 مع وزير المالية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477846/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-837e02ab238c",
@@ -1409,7 +1425,7 @@
    "new": false
   },
   {
-   "id": "O-f71164a448a8",
+   "id": "O-377e9930f636",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1418,11 +1434,27 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنةُ عُمان ضيف شرف مهرجان وهران الدّولي للفيلم العربي بالجزائر",
-   "url": "https://omannews.gov.om/topics/ar/6/show/477816/ona",
+   "title": "افتتاح أعمال الملتقى الإثرائي الخامس حول الهوية الوطنية بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477896/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-7c4d28ae231f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الثقافة والرياضة والشباب تطلق ملتقى المبادرات الشبابية في صحار",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477893/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-73c137c8d28d",
@@ -1436,38 +1468,6 @@
    "lang": "ar",
    "title": "ندوة \"العُمانيون رسل سلام\" ببهلاء تستعرض الإرث الحضاري العُماني في الشرق الأفريقي",
    "url": "https://omannews.gov.om/topics/ar/119/show/477866/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ba6fbd6a499b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء منافسات البطولة الخليجية للجولف للرجال والشباب بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477861/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d9c46c423df7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جهاز الرقابة ينظم ندوة توعوية حول حماية المال العام وتعزيز النزاهة في محافظة الظاهرة",
-   "url": "https://omannews.gov.om/topics/ar/124/show/477858/ona",
    "published": "",
    "relevant": false,
    "new": false
