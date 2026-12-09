@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:07:36+00:00",
+ "generatedAt": "2026-12-09T15:07:59+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -32,8 +32,8 @@
     "gulf",
     "iran"
    ],
-   "points": 519,
-   "persistentDropped": 514,
+   "points": 563,
+   "persistentDropped": 558,
    "newPoints": 5,
    "newCells": 4,
    "frpNew": 7.1,
@@ -90,12 +90,39 @@
    "files": [
     "iran"
    ],
-   "points": 118,
-   "persistentDropped": 97,
-   "newPoints": 21,
-   "newCells": 7,
-   "frpNew": 216.3,
+   "points": 163,
+   "persistentDropped": 129,
+   "newPoints": 34,
+   "newCells": 10,
+   "frpNew": 631.0,
    "top": [
+    {
+     "lat": 30.94748,
+     "lon": 48.54241,
+     "frp": 129.65,
+     "sensor": "modis",
+     "time": "2026-12-09 12:04Z",
+     "cell": "30.9,48.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54241,30.94748,11z"
+    },
+    {
+     "lat": 30.93781,
+     "lon": 48.54476,
+     "frp": 99.14,
+     "sensor": "modis",
+     "time": "2026-12-09 12:04Z",
+     "cell": "30.9,48.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54476,30.93781,11z"
+    },
+    {
+     "lat": 31.02788,
+     "lon": 48.52065,
+     "frp": 86.59,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:42Z",
+     "cell": "31.0,48.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.52065,31.02788,11z"
+    },
     {
      "lat": 31.05313,
      "lon": 48.45903,
@@ -124,49 +151,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.46075,31.05762,11z"
     },
     {
-     "lat": 30.8937,
-     "lon": 55.76426,
-     "frp": 12.23,
+     "lat": 31.02818,
+     "lon": 48.52495,
+     "frp": 34.3,
      "sensor": "viirs_n20",
-     "time": "2026-12-08 09:19Z",
-     "cell": "30.9,55.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.76426,30.8937,11z"
+     "time": "2026-12-09 10:42Z",
+     "cell": "31.0,48.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.52495,31.02818,11z"
     },
     {
-     "lat": 30.89297,
-     "lon": 55.75998,
-     "frp": 12.23,
+     "lat": 31.27629,
+     "lon": 48.88017,
+     "frp": 16.05,
      "sensor": "viirs_n20",
-     "time": "2026-12-08 09:19Z",
-     "cell": "30.9,55.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.75998,30.89297,11z"
-    },
-    {
-     "lat": 31.27561,
-     "lon": 48.88375,
-     "frp": 7.69,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 09:02Z",
+     "time": "2026-12-09 10:42Z",
      "cell": "31.3,48.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.88375,31.27561,11z"
-    },
-    {
-     "lat": 29.88612,
-     "lon": 52.74378,
-     "frp": 7.0,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:24Z",
-     "cell": "29.9,52.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.74378,29.88612,11z"
-    },
-    {
-     "lat": 30.8805,
-     "lon": 48.29153,
-     "frp": 5.26,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 09:02Z",
-     "cell": "30.9,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.29153,30.8805,11z"
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.88017,31.27629,11z"
     }
    ]
   },
@@ -176,11 +176,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 4,
+   "points": 6,
    "persistentDropped": 3,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 2.9,
+   "newPoints": 3,
+   "newCells": 2,
+   "frpNew": 5.3,
    "top": [
     {
      "lat": 17.28391,
@@ -190,6 +190,24 @@
      "time": "2026-12-08 23:28Z",
      "cell": "17.3,42.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.40495,17.28391,11z"
+    },
+    {
+     "lat": 14.14396,
+     "lon": 43.23269,
+     "frp": 1.35,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:38Z",
+     "cell": "14.1,43.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.23269,14.14396,11z"
+    },
+    {
+     "lat": 14.14342,
+     "lon": 43.22897,
+     "frp": 1.1,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:38Z",
+     "cell": "14.1,43.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.22897,14.14342,11z"
     }
    ]
   },
@@ -199,8 +217,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 6,
-   "persistentDropped": 6,
+   "points": 8,
+   "persistentDropped": 8,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -212,12 +230,66 @@
     "syria",
     "pkk"
    ],
-   "points": 9,
-   "persistentDropped": 7,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 0.8,
+   "points": 16,
+   "persistentDropped": 8,
+   "newPoints": 8,
+   "newCells": 7,
+   "frpNew": 22.2,
    "top": [
+    {
+     "lat": 37.0048,
+     "lon": 39.07944,
+     "frp": 4.43,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:45Z",
+     "cell": "37.0,39.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.07944,37.0048,11z"
+    },
+    {
+     "lat": 37.18485,
+     "lon": 40.4501,
+     "frp": 3.9,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:45Z",
+     "cell": "37.2,40.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.4501,37.18485,11z"
+    },
+    {
+     "lat": 36.99918,
+     "lon": 40.13636,
+     "frp": 3.5,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:45Z",
+     "cell": "37.0,40.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.13636,36.99918,11z"
+    },
+    {
+     "lat": 37.18108,
+     "lon": 40.45075,
+     "frp": 3.48,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:45Z",
+     "cell": "37.2,40.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.45075,37.18108,11z"
+    },
+    {
+     "lat": 37.26104,
+     "lon": 39.67696,
+     "frp": 3.06,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:45Z",
+     "cell": "37.3,39.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.67696,37.26104,11z"
+    },
+    {
+     "lat": 36.9071,
+     "lon": 40.15828,
+     "frp": 3.02,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 10:45Z",
+     "cell": "36.9,40.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.15828,36.9071,11z"
+    },
     {
      "lat": 37.01482,
      "lon": 41.58255,
@@ -298,22 +370,6 @@
  },
  "alerts": [
   {
-   "id": "T-afcae4f08f2f",
-   "kind": "thermal",
-   "box": "iran_south",
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "what": "New heat source of 77.83 MW near 31.04, 48.26 (modis, 2026-12-07 12:27Z)",
-   "lat": 31.03566,
-   "lon": 48.26252,
-   "frp": 77.83,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26252,31.03566,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-07T15:07:34+00:00"
-  },
-  {
    "id": "T-8e36569de881",
    "kind": "thermal",
    "box": "gulf_north",
@@ -345,9 +401,41 @@
    "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.45903,31.05313,11z",
    "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
    "seenAt": "2026-12-09T13:07:36+00:00"
+  },
+  {
+   "id": "T-b0377952e20c",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 129.65 MW near 30.95, 48.54 (modis, 2026-12-09 12:04Z)",
+   "lat": 30.94748,
+   "lon": 48.54241,
+   "frp": 129.65,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54241,30.94748,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-12-09T15:07:59+00:00"
+  },
+  {
+   "id": "T-4d84454656d5",
+   "kind": "thermal",
+   "box": "iran_south",
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "what": "New heat source of 86.59 MW near 31.03, 48.52 (viirs_n20, 2026-12-09 10:42Z)",
+   "lat": 31.02788,
+   "lon": 48.52065,
+   "frp": 86.59,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.52065,31.02788,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-12-09T15:07:59+00:00"
   }
  ],
- "newAlerts": 1,
+ "newAlerts": 2,
  "official": [
   {
    "id": "O-d24309987b17",
@@ -1010,7 +1098,7 @@
    "new": false
   },
   {
-   "id": "O-771269c04e12",
+   "id": "O-6f55242a544b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1019,14 +1107,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الحملة الوطنية للتوعية من مخاطر الأنواء المناخية بالوسطى تعزز الجاهزية المجتمعية للتعامل مع الحالات الطارئة",
-   "url": "https://omannews.gov.om/topics/ar/125/show/477986/ona",
+   "title": "الصحة العالمية: تسجيل 287 مليون إصابة و634 ألف حالة وفاة بسبب الملاريا عام 2025",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477991/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d5e934bd39ce",
+   "id": "O-3369e93a1a4a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1035,14 +1123,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزارة الداخلية تعلن القوائم النهائية للناخبين لانتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477985/ona",
+   "title": "استشهاد ثلاثة فلسطينين في قصف للاحتلال الإسرائيلي شمال قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477990/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-bfc8d24e01cb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عدم ثبوت رؤية هلال شهر رجب لعام 1448هـ",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477989/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-8661930b56e4",
+   "id": "O-bb079f0b55ad",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1051,14 +1155,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "معهد السُّلطان قابوس لتعليم اللغة العربية للناطقين بغيرها يحتفل بختام دورته الـ/64/",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477984/ona",
+   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل أمين عام وزارة الدفاع النمساوي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477988/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-dbffb4d64f5c",
+   "id": "O-e1d25fd4c314",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1067,75 +1171,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤتمر أيام مسقط للتحكيم والوساطة 2026 يوصي بتعزيز مكانة سلطنة عُمان في تسوية المنازعات",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477983/ona",
+   "title": "المؤتمر الدولي للسمعيات والبصريات يوصي بتدشين برنامج لإنقاذ الأرصدة المهددة بالاندثار",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477987/ona",
    "published": "",
    "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-a1b1b16eaabc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "78 ورقة بحثية في المؤتمر الوطني الثاني للبحوث الطلابية بجامعة التقنية والعلوم التطبيقية بنزوى",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477982/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3ac07939d62f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار الأمريكي قرب أعلى مستوياته في 21 شهرا وترقب قرار الفيدرالي الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477928/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-0c8a7ca74463",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نيجيريا تعلن خلوّها من فيروس إيبولا",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477929/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9361cb008ffa",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع معظم بورصات الخليج بسبب التوتر في المنطقة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477930/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-65950d26fafd",
@@ -1183,7 +1223,71 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477934/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7811574c1139",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السّفارةُ السّوريّة بمسقط تقيم حفل استقبال بمناسبة ذكرى يوم التحرير",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477935/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ce720cd920a9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ مُنافسات كأس اليوم الوطني لالتقاط الأوتاد",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477936/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1386c3b90d20",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان والسّعودية توقّعان على مذكرة تفاهم لتعزيز التعاون في مجال سلامة النقل",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477937/ona",
+   "published": "",
+   "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-d5e934bd39ce",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الداخلية تعلن القوائم النهائية للناخبين لانتخابات أعضاء المجالس البلدية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477985/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-2b056dde86b8",
@@ -1199,7 +1303,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/477981/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7a5b5561d8d0",
@@ -1282,22 +1386,6 @@
    "new": false
   },
   {
-   "id": "O-dd385d4684b9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك دول العالم الاحتفال باليوم الدولي لمكافحة الفساد",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477947/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1362,7 +1450,7 @@
    "new": false
   },
   {
-   "id": "O-710fa1696074",
+   "id": "O-771269c04e12",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1371,14 +1459,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "« مدائن»تنظم لقاءً استثماريًا للتعريف بمقومات مدينة السويق الصناعية",
-   "url": "https://omannews.gov.om/topics/ar/120/show/477978/ona",
+   "title": "الحملة الوطنية للتوعية من مخاطر الأنواء المناخية تعزز الجاهزية للتعامل مع الحالات الطارئة",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477986/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-0ddae5d6d56d",
+   "id": "O-8661930b56e4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1387,14 +1475,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بلدي البريمي يناقش جهود توظيف الباحثين عن عمل وخطط التنمية الاجتماعية لعام 2027م",
-   "url": "https://omannews.gov.om/topics/ar/118/show/477973/ona",
+   "title": "معهد السُّلطان قابوس لتعليم اللغة العربية للناطقين بغيرها يحتفل بختام دورته الـ/64/",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477984/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-7a20920e6c23",
+   "id": "O-dbffb4d64f5c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1403,10 +1491,28 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "استعراض مشروعات تطوير خدمات الكهرباء والمياه والصرف الصحي بمحافظة الداخلية",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477971/ona",
+   "title": "مؤتمر أيام مسقط للتحكيم والوساطة 2026 يوصي بتعزيز مكانة سلطنة عُمان في تسوية المنازعات",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477983/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-96b7db258892",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Terrorism and Counter Narcotics Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261209",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1572,22 +1678,68 @@
    "new": false
   },
   {
-   "id": "O-1b544887330b",
+   "id": "O-2e2bde424aca",
    "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
-    "iran",
-    "russia",
     "gulf"
    ],
    "lang": "en",
-   "title": "Iran-related Designations",
-   "url": "https://ofac.treasury.gov/recent-actions/20261106",
+   "title": "Jeddah Honey Markets Reflect Diversity of Pastures and Beekeepers' Skill",
+   "url": "https://www.spa.gov.sa/en/N2747386",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-1b564ae3df83",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Villages West of Najran: A Harmony of Nature, Agriculture, and Mud Architecture",
+   "url": "https://www.spa.gov.sa/en/N2747376",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3225e7157c85",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Four-Bladed Windmills Rise amid Wildflower Fields South of Rafha",
+   "url": "https://www.spa.gov.sa/en/N2747322",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d4f35536aeb1",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Valleys Shape Terrain of Northern Borders Region",
+   "url": "https://www.spa.gov.sa/en/N2747281",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-c22e497a34e9",
@@ -1655,13 +1807,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 651 points in watch boxes",
-  "modis": "ok: 32 points in watch boxes",
+  "viirs_n20": "ok: 718 points in watch boxes",
+  "modis": "ok: 65 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 4 items"
+  "spa": "ok: 8 items"
  }
 }
