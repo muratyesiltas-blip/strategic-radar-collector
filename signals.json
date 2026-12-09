@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:07:07+00:00",
+ "generatedAt": "2026-12-09T04:53:40+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -33,10 +33,10 @@
     "iran"
    ],
    "points": 940,
-   "persistentDropped": 916,
-   "newPoints": 24,
-   "newCells": 17,
-   "frpNew": 47.4,
+   "persistentDropped": 923,
+   "newPoints": 17,
+   "newCells": 12,
+   "frpNew": 40.6,
    "top": [
     {
      "lat": 29.05023,
@@ -93,15 +93,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.09128,28.68521,11z"
     },
     {
-     "lat": 27.19017,
-     "lon": 49.1372,
-     "frp": 2.22,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 21:44Z",
-     "cell": "27.2,49.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.1372,27.19017,11z"
-    },
-    {
      "lat": 28.47501,
      "lon": 47.06755,
      "frp": 1.71,
@@ -109,6 +100,15 @@
      "time": "2026-12-07 23:43Z",
      "cell": "28.5,47.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.06755,28.47501,11z"
+    },
+    {
+     "lat": 28.46837,
+     "lon": 47.06517,
+     "frp": 1.71,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 23:43Z",
+     "cell": "28.5,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.06517,28.46837,11z"
     }
    ]
   },
@@ -276,29 +276,11 @@
     "pkk"
    ],
    "points": 10,
-   "persistentDropped": 4,
-   "newPoints": 6,
-   "newCells": 5,
-   "frpNew": 4.0,
+   "persistentDropped": 8,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 0.8,
    "top": [
-    {
-     "lat": 36.94282,
-     "lon": 42.16983,
-     "frp": 1.5,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:22Z",
-     "cell": "36.9,42.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.16983,36.94282,11z"
-    },
-    {
-     "lat": 36.96652,
-     "lon": 42.08101,
-     "frp": 0.67,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:22Z",
-     "cell": "37.0,42.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.08101,36.96652,11z"
-    },
     {
      "lat": 37.01482,
      "lon": 41.58255,
@@ -307,24 +289,6 @@
      "time": "2026-12-08 23:22Z",
      "cell": "37.0,41.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.58255,37.01482,11z"
-    },
-    {
-     "lat": 36.9353,
-     "lon": 42.13224,
-     "frp": 0.54,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:22Z",
-     "cell": "36.9,42.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.13224,36.9353,11z"
-    },
-    {
-     "lat": 36.93797,
-     "lon": 42.11792,
-     "frp": 0.49,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:22Z",
-     "cell": "36.9,42.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.11792,36.93797,11z"
     },
     {
      "lat": 36.1652,
@@ -345,21 +309,11 @@
     "syria"
    ],
    "points": 2,
-   "persistentDropped": 1,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 1.1,
-   "top": [
-    {
-     "lat": 32.88905,
-     "lon": 35.0911,
-     "frp": 1.07,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:24Z",
-     "cell": "32.9,35.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.0911,32.88905,11z"
-    }
-   ]
+   "persistentDropped": 2,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "black_sea_crimea": {
    "label": "Crimea, Novorossiysk and the Kerch Strait",
@@ -1148,7 +1102,7 @@
    "new": false
   },
   {
-   "id": "O-74e3d11d46d7",
+   "id": "O-b4359d1bcb50",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1157,11 +1111,27 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السلطان يصدر مرسومًا سلطانيًّا",
-   "url": "https://omannews.gov.om/topics/ar/85/show/477916/ona",
+   "title": "أسعار النفط تتراجع مع ارتفاع المخزونات الأمريكية ومخاوف اضطراب الإمدادات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477945/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-040c31390f2b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم اليابانية تتراجع بضغط من أسهم شركات الرقائق",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477944/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-d01db8db2c1b",
@@ -1207,38 +1177,6 @@
    "lang": "ar",
    "title": "ميتا تطلق رسميًّا ميزة الكشف عن الرسائل الاحتيالية في واتساب",
    "url": "https://omannews.gov.om/topics/ar/86/show/477941/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9a7249534fc2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشرات الأسهم الأمريكيّة تبدأ تعاملاتها مرتفعة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477940/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5cbeca05d787",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أسعار النفط تواصل التراجع لليوم الرابع على التوالي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477877/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1319,6 +1257,22 @@
    "lang": "ar",
    "title": "الرئيس السِّنغافوري وحرمُه يزوران جامع السُّلطان قابوس الأكبر",
    "url": "https://omannews.gov.om/topics/ar/3/show/477882/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a825a767b346",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تتقدم في مؤشرات دولية رئيسة وتدخل قائمة أفضل 40 دولة في الحرية الاقتصادية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477883/ona",
    "published": "",
    "relevant": false,
    "new": false
