@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T01:07:18+00:00",
+ "generatedAt": "2026-12-09T03:07:07+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,38 +9,20 @@
     "iran",
     "gulf"
    ],
-   "points": 33,
-   "persistentDropped": 30,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 5.3,
+   "points": 53,
+   "persistentDropped": 52,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.5,
    "top": [
     {
-     "lat": 25.14956,
-     "lon": 55.42844,
-     "frp": 2.19,
+     "lat": 25.02757,
+     "lon": 55.08346,
+     "frp": 1.54,
      "sensor": "viirs_n20",
-     "time": "2026-12-07 09:38Z",
-     "cell": "25.1,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42844,25.14956,11z"
-    },
-    {
-     "lat": 25.14844,
-     "lon": 55.42082,
-     "frp": 1.87,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 09:38Z",
-     "cell": "25.1,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42082,25.14844,11z"
-    },
-    {
-     "lat": 27.42436,
-     "lon": 56.50211,
-     "frp": 1.21,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 22:03Z",
-     "cell": "27.4,56.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.50211,27.42436,11z"
+     "time": "2026-12-08 21:46Z",
+     "cell": "25.0,55.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.08346,25.02757,11z"
     }
    ]
   },
@@ -50,30 +32,12 @@
     "gulf",
     "iran"
    ],
-   "points": 524,
-   "persistentDropped": 500,
+   "points": 940,
+   "persistentDropped": 916,
    "newPoints": 24,
-   "newCells": 13,
-   "frpNew": 152.3,
+   "newCells": 17,
+   "frpNew": 47.4,
    "top": [
-    {
-     "lat": 29.01013,
-     "lon": 47.75787,
-     "frp": 53.67,
-     "sensor": "modis",
-     "time": "2026-12-08 00:28Z",
-     "cell": "29.0,47.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.75787,29.01013,11z"
-    },
-    {
-     "lat": 29.00583,
-     "lon": 47.76144,
-     "frp": 47.75,
-     "sensor": "modis",
-     "time": "2026-12-07 01:28Z",
-     "cell": "29.0,47.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.76144,29.00583,11z"
-    },
     {
      "lat": 29.05023,
      "lon": 47.58093,
@@ -93,24 +57,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.87677,30.24085,11z"
     },
     {
-     "lat": 30.31122,
-     "lon": 50.68309,
-     "frp": 4.34,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 22:01Z",
-     "cell": "30.3,50.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.68309,30.31122,11z"
-    },
-    {
-     "lat": 30.30902,
-     "lon": 50.68523,
-     "frp": 4.24,
-     "sensor": "viirs_n20",
-     "time": "2026-12-07 22:01Z",
-     "cell": "30.3,50.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.68523,30.30902,11z"
-    },
-    {
      "lat": 28.47324,
      "lon": 47.06271,
      "frp": 3.15,
@@ -127,6 +73,42 @@
      "time": "2026-12-07 22:03Z",
      "cell": "28.5,47.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.06641,28.47294,11z"
+    },
+    {
+     "lat": 29.78129,
+     "lon": 47.72021,
+     "frp": 2.59,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 09:19Z",
+     "cell": "29.8,47.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.72021,29.78129,11z"
+    },
+    {
+     "lat": 28.68521,
+     "lon": 52.09128,
+     "frp": 2.38,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 22:03Z",
+     "cell": "28.7,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.09128,28.68521,11z"
+    },
+    {
+     "lat": 27.19017,
+     "lon": 49.1372,
+     "frp": 2.22,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 21:44Z",
+     "cell": "27.2,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.1372,27.19017,11z"
+    },
+    {
+     "lat": 28.47501,
+     "lon": 47.06755,
+     "frp": 1.71,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 23:43Z",
+     "cell": "28.5,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.06755,28.47501,11z"
     }
    ]
   },
@@ -135,48 +117,12 @@
    "files": [
     "iran"
    ],
-   "points": 174,
-   "persistentDropped": 149,
-   "newPoints": 25,
-   "newCells": 14,
-   "frpNew": 282.2,
+   "points": 247,
+   "persistentDropped": 227,
+   "newPoints": 20,
+   "newCells": 11,
+   "frpNew": 56.8,
    "top": [
-    {
-     "lat": 31.03566,
-     "lon": 48.26252,
-     "frp": 77.83,
-     "sensor": "modis",
-     "time": "2026-12-07 12:27Z",
-     "cell": "31.0,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26252,31.03566,11z"
-    },
-    {
-     "lat": 30.9996,
-     "lon": 48.26905,
-     "frp": 52.65,
-     "sensor": "modis",
-     "time": "2026-12-07 12:27Z",
-     "cell": "31.0,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26905,30.9996,11z"
-    },
-    {
-     "lat": 31.03419,
-     "lon": 48.25164,
-     "frp": 38.49,
-     "sensor": "modis",
-     "time": "2026-12-07 12:27Z",
-     "cell": "31.0,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.25164,31.03419,11z"
-    },
-    {
-     "lat": 30.93968,
-     "lon": 48.23008,
-     "frp": 28.94,
-     "sensor": "modis",
-     "time": "2026-12-07 12:27Z",
-     "cell": "30.9,48.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.23008,30.93968,11z"
-    },
     {
      "lat": 30.8937,
      "lon": 55.76426,
@@ -196,22 +142,58 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.75998,30.89297,11z"
     },
     {
-     "lat": 31.00105,
-     "lon": 48.27993,
-     "frp": 11.43,
-     "sensor": "modis",
-     "time": "2026-12-07 12:27Z",
-     "cell": "31.0,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.27993,31.00105,11z"
+     "lat": 29.88612,
+     "lon": 52.74378,
+     "frp": 7.0,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:24Z",
+     "cell": "29.9,52.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.74378,29.88612,11z"
     },
     {
-     "lat": 30.9367,
-     "lon": 48.55618,
-     "frp": 11.18,
-     "sensor": "modis",
-     "time": "2026-12-07 12:27Z",
-     "cell": "30.9,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.55618,30.9367,11z"
+     "lat": 29.88854,
+     "lon": 52.73543,
+     "frp": 5.12,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:24Z",
+     "cell": "29.9,52.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.73543,29.88854,11z"
+    },
+    {
+     "lat": 31.28218,
+     "lon": 48.87471,
+     "frp": 3.14,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 21:44Z",
+     "cell": "31.3,48.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.87471,31.28218,11z"
+    },
+    {
+     "lat": 30.51065,
+     "lon": 49.16393,
+     "frp": 2.63,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 21:44Z",
+     "cell": "30.5,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.16393,30.51065,11z"
+    },
+    {
+     "lat": 29.17358,
+     "lon": 54.6158,
+     "frp": 1.85,
+     "sensor": "viirs_n20",
+     "time": "2026-12-07 22:01Z",
+     "cell": "29.2,54.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.6158,29.17358,11z"
+    },
+    {
+     "lat": 30.51087,
+     "lon": 49.17258,
+     "frp": 1.39,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:24Z",
+     "cell": "30.5,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.17258,30.51087,11z"
     }
    ]
   },
@@ -221,11 +203,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 7,
-   "persistentDropped": 3,
-   "newPoints": 4,
-   "newCells": 3,
-   "frpNew": 6.3,
+   "points": 11,
+   "persistentDropped": 6,
+   "newPoints": 5,
+   "newCells": 4,
+   "frpNew": 9.2,
    "top": [
     {
      "lat": 15.44421,
@@ -235,6 +217,15 @@
      "time": "2026-12-07 22:07Z",
      "cell": "15.4,44.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.18009,15.44421,11z"
+    },
+    {
+     "lat": 17.28391,
+     "lon": 42.40495,
+     "frp": 2.88,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:28Z",
+     "cell": "17.3,42.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.40495,17.28391,11z"
     },
     {
      "lat": 15.28231,
@@ -271,8 +262,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 0,
-   "persistentDropped": 0,
+   "points": 5,
+   "persistentDropped": 5,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -284,12 +275,67 @@
     "syria",
     "pkk"
    ],
-   "points": 1,
-   "persistentDropped": 1,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 10,
+   "persistentDropped": 4,
+   "newPoints": 6,
+   "newCells": 5,
+   "frpNew": 4.0,
+   "top": [
+    {
+     "lat": 36.94282,
+     "lon": 42.16983,
+     "frp": 1.5,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:22Z",
+     "cell": "36.9,42.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.16983,36.94282,11z"
+    },
+    {
+     "lat": 36.96652,
+     "lon": 42.08101,
+     "frp": 0.67,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:22Z",
+     "cell": "37.0,42.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.08101,36.96652,11z"
+    },
+    {
+     "lat": 37.01482,
+     "lon": 41.58255,
+     "frp": 0.56,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:22Z",
+     "cell": "37.0,41.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.58255,37.01482,11z"
+    },
+    {
+     "lat": 36.9353,
+     "lon": 42.13224,
+     "frp": 0.54,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:22Z",
+     "cell": "36.9,42.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.13224,36.9353,11z"
+    },
+    {
+     "lat": 36.93797,
+     "lon": 42.11792,
+     "frp": 0.49,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:22Z",
+     "cell": "36.9,42.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.11792,36.93797,11z"
+    },
+    {
+     "lat": 36.1652,
+     "lon": 41.0463,
+     "frp": 0.26,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:24Z",
+     "cell": "36.2,41.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.0463,36.1652,11z"
+    }
+   ]
   },
   "levant": {
    "label": "Gaza, Israel, Lebanon and southwest Syria",
@@ -298,12 +344,22 @@
     "mideast",
     "syria"
    ],
-   "points": 1,
+   "points": 2,
    "persistentDropped": 1,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.1,
+   "top": [
+    {
+     "lat": 32.88905,
+     "lon": 35.0911,
+     "frp": 1.07,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:24Z",
+     "cell": "32.9,35.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.0911,32.88905,11z"
+    }
+   ]
   },
   "black_sea_crimea": {
    "label": "Crimea, Novorossiysk and the Kerch Strait",
@@ -442,7 +498,7 @@
    "published": "Tue, 08 Dec 2026 21:49:00 GMT",
    "summary": "President Donald J. Trump's historic 2027 military budget increase funds the multiyear investments needed to rebuild the military and secure another generation of American military superiority.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-9d232f1e1ea1",
@@ -455,7 +511,7 @@
    "published": "Tue, 08 Dec 2026 21:39:00 GMT",
    "summary": "The War Department announced the conclusion of the first phase of the Next Great American Base competition.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-37ee3b472b45",
@@ -703,7 +759,7 @@
    "lang": "en",
    "title": "No: 242, 8 December 2026, Regarding the Attack on a Qatar-Owned Liquefied Natural Gas Tanker",
    "url": "http://www.mfa.gov.tr/no_-242_-katar-a-ait-sivilastirilmis-dogal-gaz-tankerine-yonelik-saldiri-hk.en.mfa",
-   "published": "Tue, 08 Dec 2026 20:52:06 GMT",
+   "published": "Tue, 08 Dec 2026 21:32:10 GMT",
    "relevant": true,
    "new": false
   },
@@ -719,7 +775,7 @@
    "lang": "en",
    "title": "No: 241, 8 December 2026, Regarding the Houthi Attacks Against Saudi Arabia",
    "url": "http://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
-   "published": "Tue, 08 Dec 2026 20:08:15 GMT",
+   "published": "Tue, 08 Dec 2026 20:09:49 GMT",
    "relevant": true,
    "new": false
   },
@@ -1720,86 +1776,6 @@
    "new": false
   },
   {
-   "id": "O-3f3bbc0da37e",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Mangrove Forests Bring Ecological Richness and Scenic Beauty to Aseer Coast",
-   "url": "https://www.spa.gov.sa/en/N2744541",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7b295ed223fc",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah Islamic Port Strengthens Role as Red Sea Logistics Hub",
-   "url": "https://www.spa.gov.sa/en/N2744497",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-dee88d2c2e7e",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Gypsum Ornaments Showcase Beauty of Mud Architecture in Riyadh Al-Khabra",
-   "url": "https://www.spa.gov.sa/en/N2744488",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d78d3e55afb0",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Historic Neighborhood in Al-Jouf Showcases Architectural Heritage and Social Traditions",
-   "url": "https://www.spa.gov.sa/en/N2744476",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f2959247f274",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Camels Preserve Generations of Desert Knowledge in Northern Borders Region",
-   "url": "https://www.spa.gov.sa/en/N2744473",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-7497ce1e2bb8",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1817,13 +1793,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 681 points in watch boxes",
+  "viirs_n20": "ok: 1209 points in watch boxes",
   "modis": "ok: 65 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 9 items"
+  "spa": "ok: 4 items"
  }
 }
