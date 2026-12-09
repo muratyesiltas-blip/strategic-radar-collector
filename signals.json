@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:07:34+00:00",
+ "generatedAt": "2026-12-09T01:07:18+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -432,6 +432,32 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-d24309987b17",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Deputy Secretary of War Stephen A. Feinberg Releases Economic Analysis Report on President Trump's FY27 Budget Request",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
+   "published": "Tue, 08 Dec 2026 21:49:00 GMT",
+   "summary": "President Donald J. Trump's historic 2027 military budget increase funds the multiyear investments needed to rebuild the military and secure another generation of American military superiority.",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-9d232f1e1ea1",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "DOW Concludes States' Self-Nomination Phase of the Next Great American Base (NGAB) Competition",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4671621/dow-concludes-states-self-nomination-phase-of-the-next-great-american-base-ngab/",
+   "published": "Tue, 08 Dec 2026 21:39:00 GMT",
+   "summary": "The War Department announced the conclusion of the first phase of the Next Great American Base competition.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-37ee3b472b45",
    "kind": "official",
    "source": "US Department of War",
@@ -666,32 +692,6 @@
    "new": false
   },
   {
-   "id": "O-c0fd900a3072",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Department of War Invites Seven Industry Teams to Participate in Phase II Directed Energy Shoot-Off at Dugway Proving Ground",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4648762/department-of-war-invites-seven-industry-teams-to-participate-in-phase-ii-direc/",
-   "published": "Mon, 16 Nov 2026 15:00:22 GMT",
-   "summary": "Seven industry partners received invitations to participate in Phase II of the War Department's Directed Energy Counter-Unmanned Aerial Systems technology evaluation.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-075d4bc1a076",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Department of War Redesignates CDAO as Super Intelligence Office",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4647618/department-of-war-redesignates-cdao-as-super-intelligence-office/",
-   "published": "Fri, 13 Nov 2026 14:00:27 GMT",
-   "summary": "The War Department announced the official redesignation of the Chief Digital and Artificial Intelligence Office as the Department of War Super Intelligence Office.",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-fc312920f5fc",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -705,7 +705,7 @@
    "url": "http://www.mfa.gov.tr/no_-242_-katar-a-ait-sivilastirilmis-dogal-gaz-tankerine-yonelik-saldiri-hk.en.mfa",
    "published": "Tue, 08 Dec 2026 20:52:06 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5569b5feae80",
@@ -1814,22 +1814,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-d4871a521ecc",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Domes of Prophet's Mosque Blend Decorative Beauty with Engineering Precision",
-   "url": "https://www.spa.gov.sa/en/N2743225",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1840,6 +1824,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 10 items"
+  "spa": "ok: 9 items"
  }
 }
