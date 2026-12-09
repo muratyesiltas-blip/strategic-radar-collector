@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T21:11:48+00:00",
+ "generatedAt": "2026-12-09T23:07:36+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -464,6 +464,19 @@
    "new": false
   },
   {
+   "id": "O-a2afba7b6b4e",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Permanent Committee of United States, Denmark, and Greenland Meets in Washington, D.C.",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4672553/permanent-committee-of-united-states-denmark-and-greenland-meets-in-washington/",
+   "published": "Mon, 07 Dec 2026 21:32:00 GMT",
+   "summary": "Representatives from the governments of the U.S., Denmark and Greenland met during the annual Permanent Committee at the Pentagon to discuss implementation of the 2026 U.S.-Denmark-Greenland Defense and Security Agreement, among other topics.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-37ee3b472b45",
    "kind": "official",
    "source": "US Department of War",
@@ -681,19 +694,6 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4649206/secretary-of-war-general-officer-announcements-for-nov-16-2026/",
    "published": "Mon, 16 Nov 2026 19:36:54 GMT",
    "summary": "Secretary of War Pete Hegseth announced general officer nominations made by the president.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fa2e33981990",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "The Department Announces New Director of DoWEA",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4649112/the-department-announces-new-director-of-dowea/",
-   "published": "Mon, 16 Nov 2026 18:31:00 GMT",
-   "summary": "Secretary of War Pete Hegseth selected Matthew Kirby as the next director of the Department of War Education Agency.",
    "relevant": false,
    "new": false
   },
@@ -1098,6 +1098,102 @@
    "new": false
   },
   {
+   "id": "O-82581061ac01",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Bahrain Condemns Continued Houthi Attacks on Saudi Arabia",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/bahrain-condemns-continued-houthi-attacks-on-saudi-arabia",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-57e59dccda8a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jordan's King Calls for More Aid to Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/jordans-king-calls-for-more-aid-to-gaza",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-117de9a85afa",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Saudi Central Bank Raises Interest Rates by 25 Basis Points",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/saudi-central-bank-raises-interest-rates-by-25-basis-points",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-368fe82ef224",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "ANOC General Assembly Meetings Conclude in Hong Kong",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/anoc-general-assembly-meetings-conclude-in-hong-kong",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e7872c7e832c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Falls to USD 3,726.48 an Ounce After Fed Rate Hike",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/gold-falls-to-usd-372648-an-ounce-after-fed-rate-hike",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-59bdf2218f3f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. سموّ السيد بلعرب يرعى تدشين مشروع وسط مسقط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477994/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-0fc1db43bbaf",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1157,22 +1253,6 @@
    "lang": "ar",
    "title": "سان أنطونيو سبيرز يتأهل إلى نهائي دوري كرة السلة الأمريكي للمحترفين",
    "url": "https://omannews.gov.om/topics/ar/8/show/478001/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8b18a4704837",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رفعُ سعر الفائدة على عمليّات إعادة الشّراء بمقدار 25 نقطة أساس",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478000/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1795,7 +1875,7 @@
   "modis": "ok: 65 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok but no items parsed",
+  "qna": "ok: 5 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 7 items"
