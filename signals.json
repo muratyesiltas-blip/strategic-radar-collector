@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T09:07:37+00:00",
+ "generatedAt": "2026-12-09T11:07:37+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -994,7 +994,7 @@
    "new": false
   },
   {
-   "id": "O-efbb7d06df78",
+   "id": "O-8bdb1d5b69b0",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1003,8 +1003,184 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان والاتحاد السويسري يعقدان الدورة السابعة للمشاورات السياسية بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477963/ona",
+   "title": "ندوة علمية بإبراء تستعرض جهود علماء عُمان في خدمة علوم القرآن",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477970/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7a5b5561d8d0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين عدد من الخدمات الإلكترونية للحماية والسلامة العامة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477969/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-bfb8e19f1ce9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تؤكد تحقيق تقدم ملحوظ في تنفيذ الهدف السادس من أهداف التنمية المستدامة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477968/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-95054fdbebf3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يتراجع قليلًا مع ترقب قرار الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477967/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d9fe98376ac1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة التقنية والعلوم التطبيقية تحتفي بتخريج 592 خريجًا وخريجة من فرعي إبراء وصور",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477966/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-85323e6379b4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إنتاج سلطنة عُمان من الكهرباء يتجاوز 47.8 ألف جيجاواط ساعة والمياه 417.2 مليون متر مكعب",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477913/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-6d2a4a4f93d4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء الحملة الوطنية للتوعية من مخاطر الأنواء المناخية وأمواج تسونامي في محافظة الوسطى",
+   "url": "https://omannews.gov.om/topics/ar/125/show/477914/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6cd3e8114fa8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان ومحكمة التحكيم الدائمة تبحثان تعزيز التعاون في التحكيم الدولي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477915/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-62e8b2c6a33e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. سموّ السّيد بلعرب يرعى غدًا تدشين مشروع عمراني واقتصادي جديد بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477917/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ad03449dab73",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختام مسابقات النادي العلمي بالجيش السلطاني العُماني لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477918/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-352f7977cd83",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.18 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477919/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-25f3445725ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين خدمة (طب السموم) لتعزيز الرعاية التخصصية والجاهزية الطبية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477965/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1021,150 +1197,6 @@
    "lang": "ar",
    "title": "مرصد الأمن الغذائي.. نقلة نوعية في صناعة القرار واستشراف المستقبل في سلطنة عُمان",
    "url": "https://omannews.gov.om/topics/ar/3/show/477962/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-496aa5f2e7b9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مناقشة الخطة التنفيذية لاستعدادات الجبل الأخضر عاصمة للسياحة الخليجية لعام 2027",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477961/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-000fb632cb75",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 83 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477960/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-958c293ee641",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تدشين مشروع \"شارع اللبان\" بولاية مرباط لزراعة 3000 شجرة",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477959/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b6a2a26e8f13",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أوكيو للاستكشاف والإنتاج تعتمد سياسة جديدة لتوزيع الأرباح",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477903/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-05dae005ff2a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وهونج كونج توقعان اتفاقية لإزالة الازدواج الضريبي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477904/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c085bfb2a17d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا تطور لقاحًا جينيًّا لعلاج سرطان البنكرياس",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477905/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-035aaebc66cc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تدشين حديقة \"ظلال الصحراء\" بولاية ثمريت لزراعة 20 ألف شجرة صحراوية",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477906/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-73c8abb6a5de",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاتحاد العُماني لكرة القدم يُعلن عن تأسيس أكاديمية السيب لكرة القدم",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477907/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-778e3d408730",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وجمهورية النمسا توقعان على مذكرة تفاهم في مجال التعاون العسكري",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477908/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1250,38 +1282,6 @@
    "new": false
   },
   {
-   "id": "O-afae187ef3b7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في أعمال مؤتمر الأمم المتحدة للمياه 2026 بأبوظبي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477923/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0f6782632ab8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حلقة عمل دولية لتعزيز الجهود الوطنية لحماية أسماك القرش واستدامتها",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477920/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1346,7 +1346,7 @@
    "new": false
   },
   {
-   "id": "O-21d903b6a0bf",
+   "id": "O-c0a431bd31e4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1355,14 +1355,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "اختتام التصفيات النهائية لمسابقة السُّلطان قابوس للقرآن الكريم في دورتها الـ 34",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477957/ona",
+   "title": "ميناء صحار والمنطقة الحرة ينظم النسخة السادسة من معرض \"تكافؤ الفرص الوطنية\"",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477964/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-bbf3a23b18da",
+   "id": "O-496aa5f2e7b9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1371,14 +1371,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ولاية رخيوت تسجّل الظهور الأول لسمكة شقائق النعمان العُمانية",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477954/ona",
+   "title": "مناقشة الخطة التنفيذية لاستعدادات الجبل الأخضر عاصمة للسياحة الخليجية لعام 2027",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477961/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-9a7a916858a3",
+   "id": "O-958c293ee641",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1387,11 +1387,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "\"التراث والسياحة\" تدعم المبادرات الأهلية لترميم المعالم التاريخية بجنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477953/ona",
+   "title": "تدشين مشروع \"شارع اللبان\" بولاية مرباط لزراعة 3000 شجرة",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477959/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6d035bb4a080",
@@ -1587,7 +1587,7 @@
    "url": "https://www.spa.gov.sa/en/N2747004",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2c3b218def1d",
