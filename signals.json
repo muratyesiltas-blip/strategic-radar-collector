@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T04:53:40+00:00",
+ "generatedAt": "2026-12-09T05:07:00+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1102,6 +1102,22 @@
    "new": false
   },
   {
+   "id": "O-abfe7c75cb01",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يستقر قرب أعلى مستوى له في 21 شهرًا ترقبًا لقرار الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477946/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b4359d1bcb50",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1115,7 +1131,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477945/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-040c31390f2b",
@@ -1131,7 +1147,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477944/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d01db8db2c1b",
@@ -1161,70 +1177,6 @@
    "lang": "ar",
    "title": "إطلاقُ مشروع «روف منازل مسقط سنترال» باستثمارات عقاريّة واعدة",
    "url": "https://omannews.gov.om/topics/ar/115/show/477942/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fdfb4239d5bf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ميتا تطلق رسميًّا ميزة الكشف عن الرسائل الاحتيالية في واتساب",
-   "url": "https://omannews.gov.om/topics/ar/86/show/477941/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d85deb38e747",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشرات الأسهم اليابانية تتراجع متأثرة بانخفاض أسهم التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477878/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ebafef273c40",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار الأسترالي يتراجع لليوم الرابع على التوالي وسط ترقب قرارات البنوك المركزية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477879/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b51d1494da7d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استقرار أسعار الذهب وسط ترقب قرار الاحتياطي الاتحادي بشأن الفائدة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477880/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1275,6 +1227,54 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477883/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-61a61ca057fd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نمو التجارة الخارجية للصين بنسبة 20.8%",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477884/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c86dcbca5bae",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"ناسا\" تكشف عن خطة لبناء قاعدة على سطح القمر حتى عام 2032",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477885/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d74e13acf933",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 3 من أفراد الأمن في أفغانستان جراء غارات جوية باكستانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477886/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
