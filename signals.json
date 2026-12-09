@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T17:07:55+00:00",
+ "generatedAt": "2026-12-09T19:07:37+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1098,6 +1098,70 @@
    "new": false
   },
   {
+   "id": "O-55cce7610bb8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشّرات الأسهم الأمريكيّة تستهل تعاملاتها على انخفاض",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477998/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-fd137a96392e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدنماركي كريستيان إريكسن يعلن اعتزاله كرة القدم",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477997/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-9342bfca7c11",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأممُ ‌المُتحدة تدعو إلى وضع قواعد لتنظم الذّكاء الاصطناعي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477996/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-6cd9feb13da0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أهمية الفحص الطبي قبل الزواج ودوره في حماية الأسرة والمجتمع",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477995/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-ea73a90c5771",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1111,10 +1175,10 @@
    "url": "https://omannews.gov.om/topics/ar/117/show/477993/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-b40dee472dd0",
+   "id": "O-d01db8db2c1b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1123,30 +1187,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ختام منافسات كأس اليوم الوطني لالتقاط الأوتاد",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477992/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-6f55242a544b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصحة العالمية: تسجيل 287 مليون إصابة و634 ألف حالة وفاة بسبب الملاريا عام 2025",
-   "url": "https://omannews.gov.om/topics/ar/87/show/477991/ona",
+   "title": "جامعةُ البريمي تحتفي بتخريج 700 طالب وطالبة",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477943/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-3369e93a1a4a",
+   "id": "O-040c31390f2b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1155,10 +1203,74 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "استشهاد ثلاثة فلسطينين في قصف للاحتلال الإسرائيلي شمال قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477990/ona",
+   "title": "الأسهم اليابانية تتراجع بضغط من أسهم شركات الرقائق",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477944/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b4359d1bcb50",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعار النفط تتراجع مع ارتفاع المخزونات الأمريكية ومخاوف اضطراب الإمدادات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477945/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-abfe7c75cb01",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يستقر قرب أعلى مستوى له في 21 شهرًا ترقبًا لقرار الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477946/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-dd385d4684b9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك دول العالم الاحتفال باليوم الدولي لمكافحة الفساد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477947/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f1027197e3c3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع المؤشرات الرئيسة في وول ستريت مع تعافي أسهم التكنولوجيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477948/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1173,102 +1285,6 @@
    "lang": "ar",
    "title": "عدم ثبوت رؤية هلال شهر رجب لعام 1448هـ",
    "url": "https://omannews.gov.om/topics/ar/3/show/477989/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-84787ea5337d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "معرض ومؤتمر \"لوجستكس2026\" يستعرض الفرص الاستثمارية في مجالات النقل والخدمات اللوجستية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477934/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7811574c1139",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السّفارةُ السّوريّة بمسقط تقيم حفل استقبال بمناسبة ذكرى يوم التحرير",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477935/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ce720cd920a9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاقُ مُنافسات كأس اليوم الوطني لالتقاط الأوتاد",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477936/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1386c3b90d20",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنةُ عُمان والسّعودية توقّعان على مذكرة تفاهم لتعزيز التعاون في مجال سلامة النقل",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477937/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dd1611d781c0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهاد فلسطيني جراء غارة إسرائيلية على غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477938/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-e0c933d823d9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعةُ الشّرقية تحتفل بتخريج 615 من طلبة التأهيل التّربوي",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477939/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1370,22 +1386,6 @@
    "new": false
   },
   {
-   "id": "O-f23178ecde4f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مرصد الأمن الغذائي.. نقلة نوعية في صناعة القرار واستشراف المستقبل في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477962/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1450,6 +1450,22 @@
    "new": false
   },
   {
+   "id": "O-b40dee472dd0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختام منافسات كأس اليوم الوطني لالتقاط الأوتاد",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477992/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-e1d25fd4c314",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1477,22 +1493,6 @@
    "lang": "ar",
    "title": "الحملة الوطنية للتوعية من مخاطر الأنواء المناخية تعزز الجاهزية للتعامل مع الحالات الطارئة",
    "url": "https://omannews.gov.om/topics/ar/125/show/477986/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8661930b56e4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "معهد السُّلطان قابوس لتعليم اللغة العربية للناطقين بغيرها يحتفل بختام دورته الـ/64/",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477984/ona",
    "published": "",
    "relevant": false,
    "new": false
