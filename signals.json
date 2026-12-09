@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T15:07:59+00:00",
+ "generatedAt": "2026-12-09T17:07:55+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -435,7 +435,7 @@
    "seenAt": "2026-12-09T15:07:59+00:00"
   }
  ],
- "newAlerts": 2,
+ "newAlerts": 0,
  "official": [
   {
    "id": "O-d24309987b17",
@@ -1098,6 +1098,38 @@
    "new": false
   },
   {
+   "id": "O-ea73a90c5771",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختام مبادرة \"جسور التكامل ونقل المعرفة\" بمحافظة مسندم",
+   "url": "https://omannews.gov.om/topics/ar/117/show/477993/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b40dee472dd0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختام منافسات كأس اليوم الوطني لالتقاط الأوتاد",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477992/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-6f55242a544b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1111,7 +1143,7 @@
    "url": "https://omannews.gov.om/topics/ar/87/show/477991/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3369e93a1a4a",
@@ -1127,7 +1159,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/477990/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bfc8d24e01cb",
@@ -1141,70 +1173,6 @@
    "lang": "ar",
    "title": "عدم ثبوت رؤية هلال شهر رجب لعام 1448هـ",
    "url": "https://omannews.gov.om/topics/ar/3/show/477989/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-bb079f0b55ad",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل أمين عام وزارة الدفاع النمساوي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477988/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e1d25fd4c314",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المؤتمر الدولي للسمعيات والبصريات يوصي بتدشين برنامج لإنقاذ الأرصدة المهددة بالاندثار",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477987/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-65950d26fafd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدقم توقع اتفاقية لإنشاء منشأة لإنتاج الحديد الأخضر بقيمة 1.5 مليار دولار أمريكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477931/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f7db1d3bf53a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "طرح أكثر من 3600 فرصة وظيفية للعُمانيين ضمن مبادرة \"نؤهل لنمكّن\" في نسختها الثانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477933/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1271,7 +1239,55 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477937/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-dd1611d781c0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد فلسطيني جراء غارة إسرائيلية على غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477938/ona",
+   "published": "",
+   "relevant": true,
    "new": true
+  },
+  {
+   "id": "O-e0c933d823d9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعةُ الشّرقية تحتفل بتخريج 615 من طلبة التأهيل التّربوي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477939/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bb079f0b55ad",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل أمين عام وزارة الدفاع النمساوي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477988/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-d5e934bd39ce",
@@ -1370,22 +1386,6 @@
    "new": false
   },
   {
-   "id": "O-4bf606d07478",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة الصحة تفتتح مركز الكشف المبكر لصحة المرأة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477950/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1450,6 +1450,22 @@
    "new": false
   },
   {
+   "id": "O-e1d25fd4c314",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المؤتمر الدولي للسمعيات والبصريات يوصي بتدشين برنامج لإنقاذ الأرصدة المهددة بالاندثار",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477987/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-771269c04e12",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1482,22 +1498,6 @@
    "new": false
   },
   {
-   "id": "O-dbffb4d64f5c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤتمر أيام مسقط للتحكيم والوساطة 2026 يوصي بتعزيز مكانة سلطنة عُمان في تسوية المنازعات",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477983/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-96b7db258892",
    "kind": "official",
    "source": "US Treasury OFAC",
@@ -1513,7 +1513,7 @@
    "url": "https://ofac.treasury.gov/recent-actions/20261209",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6d035bb4a080",
@@ -1691,7 +1691,7 @@
    "url": "https://www.spa.gov.sa/en/N2747386",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1b564ae3df83",
@@ -1707,7 +1707,7 @@
    "url": "https://www.spa.gov.sa/en/N2747376",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3225e7157c85",
@@ -1723,7 +1723,7 @@
    "url": "https://www.spa.gov.sa/en/N2747322",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d4f35536aeb1",
@@ -1739,7 +1739,7 @@
    "url": "https://www.spa.gov.sa/en/N2747281",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c22e497a34e9",
@@ -1788,22 +1788,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-7497ce1e2bb8",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kadi Plant in Jazan Region Preserves Cultural Heritage, Opens Horizons for Sustainable Economic Derivatives",
-   "url": "https://www.spa.gov.sa/en/N2743588",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1814,6 +1798,6 @@
   "qna": "ok but no items parsed",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 8 items"
+  "spa": "ok: 7 items"
  }
 }
