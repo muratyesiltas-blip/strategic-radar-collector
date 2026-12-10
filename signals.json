@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:07:23+00:00",
+ "generatedAt": "2026-12-10T09:07:38+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -369,23 +369,6 @@
   }
  },
  "alerts": [
-  {
-   "id": "T-8e36569de881",
-   "kind": "thermal",
-   "box": "gulf_north",
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "what": "New heat source of 53.67 MW near 29.01, 47.76 (modis, 2026-12-08 00:28Z)",
-   "lat": 29.01013,
-   "lon": 47.75787,
-   "frp": 53.67,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.75787,29.01013,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-08T07:07:32+00:00"
-  },
   {
    "id": "T-db5ad0906557",
    "kind": "thermal",
@@ -1098,7 +1081,7 @@
    "new": false
   },
   {
-   "id": "O-ead7c4d4e90e",
+   "id": "O-cec1410078d4",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1107,14 +1090,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Oil Prices Extend Decline Amid Ample Supply, Stronger Dollar",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/oil-prices-extend-decline-amid-ample-supply-stronger-dollar",
+   "title": "Real Estate Trading Volume Exceeds QR421 Million in One Week",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/real-estate-trading-volume-exceeds-qr421-million-in-one-week",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-aa0d668da710",
+   "id": "O-019b4802e09e",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1123,14 +1106,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "5.1-Magnitude Earthquake Strikes Tonga in South Pacific",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/51-magnitude-earthquake-strikes-tonga-in-south-pacific",
+   "title": "National Day/ Swedish Ambassador to QNA: Qatar’s National Day an Occasion to Take Pride in Country’s History, Heritage",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-day-swedish-ambassador-to-qna-qatars-national-day-an-occasion-to-take-pride-in-countrys-history-heritage",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c673e333188b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Occupation Forces Arrest 14 Palestinians in Raids Across West Bank",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/israeli-occupation-forces-arrest-14-palestinians-in-raids-across-west-bank",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-31c4a4f12912",
+   "id": "O-24351cf2e4a0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1139,14 +1138,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "China Launches New Remote Sensing Satellite Group",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/china-launches-new-remote-sensing-satellite-group",
+   "title": "Qatar Stock Exchange Index Falls 0.44 % in Early Thursday Trading",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-stock-exchange-index-falls-044-in-early-thursday-trading",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-40fe154b7355",
+   "id": "O-7d662bc96342",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1155,27 +1154,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "UK Met Office Forecasts 2027 to Be Hottest Year on Record Globally",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/uk-met-office-forecasts-2027-to-be-hottest-year-on-record-globally",
+   "title": "Botswana President Departs Doha",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/botswana-president-departs-doha",
    "published": "",
    "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-82581061ac01",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Bahrain Condemns Continued Houthi Attacks on Saudi Arabia",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/bahrain-condemns-continued-houthi-attacks-on-saudi-arabia",
-   "published": "",
-   "relevant": true,
-   "new": false
   },
   {
    "id": "O-368fe82ef224",
@@ -1207,7 +1190,167 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/478006/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52efdc652440",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض دولارًا أمريكيًّا و72 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478017/ona",
+   "published": "",
+   "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-8741b7d24b77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فتح باب التسجيل للنسخة الثالثة من جائزة الإجادة الرقمية في القطاع الحكومي 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478016/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-23216e7f9507",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق أولى منافسات سباق عُمان للجري الجبلي لمسافة 100 كيلومتر من ولاية الحمراء",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478015/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-69020ce06aba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إدراج صندوق المتحدة الإسلامي العُماني وصكوك طاقة عُمان ببورصة مسقط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478014/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-958c293ee641",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين مشروع \"شارع اللبان\" بولاية مرباط لزراعة 3000 شجرة",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477959/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c0a431bd31e4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ميناء صحار والمنطقة الحرة ينظم النسخة السادسة من معرض \"تكافؤ الفرص الوطنية\"",
+   "url": "https://omannews.gov.om/topics/ar/120/show/477964/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-25f3445725ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين خدمة (طب السموم) لتعزيز الرعاية التخصصية والجاهزية الطبية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477965/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d9fe98376ac1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة التقنية والعلوم التطبيقية تحتفي بتخريج 592 خريجًا وخريجة من فرعي إبراء وصور",
+   "url": "https://omannews.gov.om/topics/ar/126/show/477966/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-95054fdbebf3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يتراجع قليلًا مع ترقب قرار الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477967/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bfb8e19f1ce9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تؤكد تحقيق تقدم ملحوظ في تنفيذ الهدف السادس من أهداف التنمية المستدامة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477968/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-6c77bd615dbb",
@@ -1223,151 +1366,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478012/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-371ca2fa31d1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478011/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a50701048830",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذهب يتراجع بعد رفع الفائدة الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478010/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3ee9dc53cda9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عواصف رعدية تجتاح 25 إقليمًا في تايلاند",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478009/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-8b90d0af40ef",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "312 مشروعًا ممولًا من صندوق التنمية الزراعية والسمكية حتى نهاية سبتمبر 2026م",
-   "url": "https://omannews.gov.om/topics/ar/115/show/477951/ona",
-   "published": "",
-   "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-bb2ec3182ba8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بيت الصفاة بالحمراء يستقطب نحو 16 ألف زائر مستحضرًا 4 قرون من الحياة العُمانية الأصيلة",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477952/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9a7a916858a3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"التراث والسياحة\" تدعم المبادرات الأهلية لترميم المعالم التاريخية بجنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477953/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bbf3a23b18da",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ولاية رخيوت تسجّل الظهور الأول لسمكة شقائق النعمان العُمانية",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477954/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1a13d2d4bced",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء أعمال ملتقى الأتمتة الصناعية لتسريع وتيرة التحول نحو التصنيع الذكي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477955/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c8cecb664013",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في معرضي \"للصناعات الغذائية\" والتعبئة والتغليف بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477956/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
   },
   {
    "id": "O-bfc8d24e01cb",
@@ -1450,38 +1449,6 @@
    "new": false
   },
   {
-   "id": "O-bfb8e19f1ce9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تؤكد تحقيق تقدم ملحوظ في تنفيذ الهدف السادس من أهداف التنمية المستدامة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477968/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-25f3445725ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تدشين خدمة (طب السموم) لتعزيز الرعاية التخصصية والجاهزية الطبية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477965/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1541,6 +1508,22 @@
    "lang": "ar",
    "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
    "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-371ca2fa31d1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478011/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1774,6 +1757,22 @@
    "new": false
   },
   {
+   "id": "O-b96a5efebbe1",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Estidamah Introduces Rose Apple Trees to Research Fields in Jazan",
+   "url": "https://www.spa.gov.sa/en/N2747976",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-2e2bde424aca",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1878,6 +1877,6 @@
   "qna": "ok: 6 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 6 items"
+  "spa": "ok: 7 items"
  }
 }
