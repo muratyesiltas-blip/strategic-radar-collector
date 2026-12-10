@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:08:51+00:00",
+ "generatedAt": "2026-12-10T13:07:49+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,12 +9,22 @@
     "iran",
     "gulf"
    ],
-   "points": 14,
+   "points": 15,
    "persistentDropped": 14,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 5.4,
+   "top": [
+    {
+     "lat": 27.0875,
+     "lon": 56.9828,
+     "frp": 5.36,
+     "sensor": "viirs_n20",
+     "time": "2026-12-10 08:41Z",
+     "cell": "27.1,57.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.9828,27.0875,11z"
+    }
+   ]
   },
   "gulf_north": {
    "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
@@ -89,8 +99,8 @@
    "files": [
     "iran"
    ],
-   "points": 269,
-   "persistentDropped": 242,
+   "points": 275,
+   "persistentDropped": 248,
    "newPoints": 27,
    "newCells": 9,
    "frpNew": 592.7,
@@ -1081,7 +1091,7 @@
    "new": false
   },
   {
-   "id": "O-ea20d08dccb8",
+   "id": "O-2e9ea41239c7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1090,46 +1100,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Meta Brings Muse AI Agent to Messenger",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/meta-brings-muse-ai-agent-to-messenger",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f0257811528e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Amiri Guard Celebrates Graduation of Several Foundational Courses",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/amiri-guard-celebrates-graduation-of-several-foundational-courses",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c24b40fa9247",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Participates in 50th Conference of Arab Police and Security Leaders",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-participates-in-50th-conference-of-arab-police-and-security-leaders",
+   "title": "Qatar Wins First Place in Arab Security Awareness Film Competition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-wins-first-place-in-arab-security-awareness-film-competition",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-81cef3bd2344",
+   "id": "O-ff4b2bf87413",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1138,27 +1116,59 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Death Toll Rises to 74,826, with 176,485 Injured Since Start of Israeli Aggression in Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/death-toll-rises-to-74826-with-176485-injured-since-start-of-israeli-aggression-in-gaza",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-983d20a29cb4",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ RACA Director General to QNA: National Day Embodies Loyalty, Belonging, Promotes March of Giving and Development",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-day-raca-director-general-to-qna-national-day-embodies-loyalty-belonging-promotes-march-of-giving-and-development",
+   "title": "QDB and K-SURE Sign a Framework Agreement for Export Credit Reinsurance",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qdb-and-k-sure-sign-a-framework-agreement-for-export-credit-reinsurance",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-766cd707d96f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Omani Oil Price Falls to $83.41",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/omani-oil-price-falls-to-8341",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-255e9cf11856",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QIAF 2026 Celebrates Diverse Artistic Visions, Schools",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qiaf-2026-celebrates-diverse-artistic-visions-schools",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8927f8400aec",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QSE Index Closes Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qse-index-closes-lower",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-368fe82ef224",
@@ -1193,7 +1203,7 @@
    "new": false
   },
   {
-   "id": "O-a558d2ecccd1",
+   "id": "O-0d0c0fd28274",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1202,14 +1212,174 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74,826 والإصابات إلى 176,485 منذ بدء العدوان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478026/ona",
+   "title": "الأسهم اليابانية ترتفع 0.77 بالمئة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478036/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0524403c891d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين محطة التبريد المناطقي المستدام وبدء تشغيلها بمجمع الابتكار مسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478035/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-37b0b2040c5b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تبدأ تعاملاتها على انخفاض",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478033/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-04bbbf31110f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصين تطلق مجموعة جديدة من الأقمار الصناعية للاستشعار عن بعد",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478032/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e1d25fd4c314",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المؤتمر الدولي للسمعيات والبصريات يوصي بتدشين برنامج لإنقاذ الأرصدة المهددة بالاندثار",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477987/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bb079f0b55ad",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل أمين عام وزارة الدفاع النمساوي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477988/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bfc8d24e01cb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عدم ثبوت رؤية هلال شهر رجب لعام 1448هـ",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477989/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3369e93a1a4a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد ثلاثة فلسطينين في قصف للاحتلال الإسرائيلي شمال قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477990/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6f55242a544b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصحة العالمية: تسجيل 287 مليون إصابة و634 ألف حالة وفاة بسبب الملاريا عام 2025",
+   "url": "https://omannews.gov.om/topics/ar/87/show/477991/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b40dee472dd0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختام منافسات كأس اليوم الوطني لالتقاط الأوتاد",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477992/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8e65d6ed2c51",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وكيل الخارجية للشؤون السياسية يتسلم نسخة من أوراق اعتماد السفير الإيرلندي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478029/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-d98cb8d43c73",
+   "id": "O-d540b6c27556",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1218,138 +1388,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "برشلونة وريال مدريد يواصلان التنافس على صدارة الدوري الإسباني",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478025/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-001cf2f4c0ef",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
-   "url": "https://omannews.gov.om/topics/ar/125/show/478024/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f18fc8eb15a7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة الداخلية",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478023/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-958c293ee641",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تدشين مشروع \"شارع اللبان\" بولاية مرباط لزراعة 3000 شجرة",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477959/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d940ef8a30bd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اجتماع يبحث تطوير منظومة الامتياز التجاري في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477972/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0ddae5d6d56d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بلدي البريمي يناقش جهود توظيف الباحثين عن عمل وخطط التنمية الاجتماعية لعام 2027م",
-   "url": "https://omannews.gov.om/topics/ar/118/show/477973/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9c0127e7a971",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأوروبية ترتفع وسط ترقب لقرارات السياسة النقدية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477974/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-0b68e07b2061",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أوكرانيا تعلن إصابة 7 أشخاص في هجمات روسية وإسقاط 50 طائرة مسيرة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/477975/ona",
+   "title": "شرطة عُمان السلطانية تشارك في المؤتمر الخمسين لقادة الشرطة والأمن العرب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478028/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-c3a4c281ef59",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فرنسا تخفض توقعاتها للنمو الاقتصادي إلى 0.2% في 2026 و0.5% في 2027",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477976/ona",
-   "published": "",
-   "relevant": false,
    "new": true
   },
   {
@@ -1398,70 +1440,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478012/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bfc8d24e01cb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عدم ثبوت رؤية هلال شهر رجب لعام 1448هـ",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477989/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bb079f0b55ad",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل أمين عام وزارة الدفاع النمساوي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477988/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d5e934bd39ce",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة الداخلية تعلن القوائم النهائية للناخبين لانتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477985/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2b056dde86b8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجيش السلطاني العُماني يختتم مشاركته في التمرين العسكري الخليجي المشترك بالسعودية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477981/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1524,6 +1502,38 @@
    "lang": "ar",
    "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
    "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-001cf2f4c0ef",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
+   "url": "https://omannews.gov.om/topics/ar/125/show/478024/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f18fc8eb15a7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة الداخلية",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478023/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1870,7 +1880,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 685 points in watch boxes",
+  "viirs_n20": "ok: 692 points in watch boxes",
   "modis": "ok: 67 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
