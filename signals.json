@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T23:07:36+00:00",
+ "generatedAt": "2026-12-10T01:09:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 23,
-   "persistentDropped": 22,
+   "points": 31,
+   "persistentDropped": 30,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 1.5,
@@ -32,11 +32,11 @@
     "gulf",
     "iran"
    ],
-   "points": 563,
-   "persistentDropped": 558,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 7.1,
+   "points": 590,
+   "persistentDropped": 582,
+   "newPoints": 8,
+   "newCells": 6,
+   "frpNew": 11.8,
    "top": [
     {
      "lat": 29.78129,
@@ -46,6 +46,15 @@
      "time": "2026-12-08 09:19Z",
      "cell": "29.8,47.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.72021,29.78129,11z"
+    },
+    {
+     "lat": 27.74758,
+     "lon": 52.14923,
+     "frp": 2.34,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 21:25Z",
+     "cell": "27.7,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14923,27.74758,11z"
     },
     {
      "lat": 24.49556,
@@ -64,6 +73,24 @@
      "time": "2026-12-08 23:24Z",
      "cell": "30.4,50.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.74791,30.41273,11z"
+    },
+    {
+     "lat": 28.68664,
+     "lon": 52.08815,
+     "frp": 1.4,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 21:25Z",
+     "cell": "28.7,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.08815,28.68664,11z"
+    },
+    {
+     "lat": 28.68584,
+     "lon": 52.0896,
+     "frp": 0.97,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 21:25Z",
+     "cell": "28.7,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.0896,28.68584,11z"
     },
     {
      "lat": 29.51121,
@@ -90,11 +117,11 @@
    "files": [
     "iran"
    ],
-   "points": 163,
-   "persistentDropped": 129,
-   "newPoints": 34,
-   "newCells": 10,
-   "frpNew": 631.0,
+   "points": 204,
+   "persistentDropped": 168,
+   "newPoints": 36,
+   "newCells": 12,
+   "frpNew": 633.3,
    "top": [
     {
      "lat": 30.94748,
@@ -438,6 +465,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-759d91e96b5a",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Joint Press Statement on the Seventh U.S.-ROK Nuclear Consultative Group Meeting",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4672468/joint-press-statement-on-the-seventh-us-rok-nuclear-consultative-group-meeting/",
+   "published": "Wed, 09 Dec 2026 23:00:08 GMT",
+   "summary": "The United States and South Korea convened the seventh U.S.-South Korea Nuclear Consultative Group meeting at the Pentagon.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-d24309987b17",
    "kind": "official",
    "source": "US Department of War",
@@ -474,7 +514,7 @@
    "published": "Mon, 07 Dec 2026 21:32:00 GMT",
    "summary": "Representatives from the governments of the U.S., Denmark and Greenland met during the annual Permanent Committee at the Pentagon to discuss implementation of the 2026 U.S.-Denmark-Greenland Defense and Security Agreement, among other topics.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-37ee3b472b45",
@@ -685,19 +725,6 @@
    "new": false
   },
   {
-   "id": "O-0259dce6e87b",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Secretary of War General Officer Announcements for Nov. 16, 2026",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4649206/secretary-of-war-general-officer-announcements-for-nov-16-2026/",
-   "published": "Mon, 16 Nov 2026 19:36:54 GMT",
-   "summary": "Secretary of War Pete Hegseth announced general officer nominations made by the president.",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-fc312920f5fc",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -709,7 +736,7 @@
    "lang": "en",
    "title": "No: 242, 8 December 2026, Regarding the Attack on a Qatar-Owned Liquefied Natural Gas Tanker",
    "url": "http://www.mfa.gov.tr/no_-242_-katar-a-ait-sivilastirilmis-dogal-gaz-tankerine-yonelik-saldiri-hk.en.mfa",
-   "published": "Tue, 08 Dec 2026 21:32:10 GMT",
+   "published": "Wed, 09 Dec 2026 15:03:53 GMT",
    "relevant": true,
    "new": false
   },
@@ -725,7 +752,7 @@
    "lang": "en",
    "title": "No: 241, 8 December 2026, Regarding the Houthi Attacks Against Saudi Arabia",
    "url": "http://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
-   "published": "Tue, 08 Dec 2026 20:09:49 GMT",
+   "published": "Wed, 09 Dec 2026 15:02:41 GMT",
    "relevant": true,
    "new": false
   },
@@ -773,7 +800,7 @@
    "lang": "en",
    "title": "No: 240, 7 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Iraq",
    "url": "http://www.mfa.gov.tr/no_-240_-sayin-bakanimizin-irak-i-ziyareti-hk.en.mfa",
-   "published": "Mon, 07 Dec 2026 10:02:12 GMT",
+   "published": "Wed, 09 Dec 2026 09:31:24 GMT",
    "relevant": true,
    "new": false
   },
@@ -789,7 +816,7 @@
    "lang": "en",
    "title": "No: 239, 6 December 2026, Regarding the Elections Held in the Turkish Republic of Northern Cyprus",
    "url": "http://www.mfa.gov.tr/no_-239_-kuzey-kibris-turk-cumhuriyeti-nde-gerceklestirilen-secimler-hk.en.mfa",
-   "published": "Mon, 07 Dec 2026 09:57:25 GMT",
+   "published": "Wed, 09 Dec 2026 09:29:37 GMT",
    "relevant": true,
    "new": false
   },
@@ -1111,7 +1138,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/bahrain-condemns-continued-houthi-attacks-on-saudi-arabia",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-57e59dccda8a",
@@ -1127,7 +1154,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/jordans-king-calls-for-more-aid-to-gaza",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-117de9a85afa",
@@ -1143,7 +1170,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/saudi-central-bank-raises-interest-rates-by-25-basis-points",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-368fe82ef224",
@@ -1159,7 +1186,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/anoc-general-assembly-meetings-conclude-in-hong-kong",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e7872c7e832c",
@@ -1175,7 +1202,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/gold-falls-to-usd-372648-an-ounce-after-fed-rate-hike",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-59bdf2218f3f",
@@ -1191,7 +1218,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477994/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0fc1db43bbaf",
@@ -1871,7 +1898,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 718 points in watch boxes",
+  "viirs_n20": "ok: 794 points in watch boxes",
   "modis": "ok: 65 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
