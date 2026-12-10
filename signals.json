@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:08:09+00:00",
+ "generatedAt": "2026-12-10T17:07:34+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -33,10 +33,10 @@
     "iran"
    ],
    "points": 468,
-   "persistentDropped": 461,
-   "newPoints": 7,
-   "newCells": 7,
-   "frpNew": 19.3,
+   "persistentDropped": 462,
+   "newPoints": 6,
+   "newCells": 6,
+   "frpNew": 17.7,
    "top": [
     {
      "lat": 25.24975,
@@ -55,15 +55,6 @@
      "time": "2026-12-09 21:25Z",
      "cell": "27.7,52.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14923,27.74758,11z"
-    },
-    {
-     "lat": 28.49276,
-     "lon": 49.7143,
-     "frp": 1.66,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "28.5,49.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.7143,28.49276,11z"
     },
     {
      "lat": 24.16155,
@@ -487,7 +478,7 @@
    "seenAt": "2026-12-10T15:08:09+00:00"
   }
  ],
- "newAlerts": 2,
+ "newAlerts": 0,
  "official": [
   {
    "id": "O-759d91e96b5a",
@@ -1150,7 +1141,7 @@
    "new": false
   },
   {
-   "id": "O-9ab243601150",
+   "id": "O-ec2c71d87760",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1159,14 +1150,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QSL and FIFA Present Strategic Plans for Doha Bank Stars League Clubs",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qsl-and-fifa-present-strategic-plans-for-doha-bank-stars-league-clubs",
+   "title": "Education Ministry, National Library Sign MoU to Strengthen Cooperation in Education, Knowledge",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/education-ministry-national-library-sign-mou-to-strengthen-cooperation-in-education-knowledge",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c7764fe8dee0",
+   "id": "O-bef2ccacaf09",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1175,14 +1166,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Saudi Stock Index Closes Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/saudi-stock-index-closes-higher",
+   "title": "HH the Amir Discusses by Phone Bilateral Cooperation, Regional Developments with President of Kurdistan Democratic Party",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/hh-the-amir-discusses-by-phone-bilateral-cooperation-regional-developments-with-president-of-kurdistan-democratic-party",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-bb81e83d43ff",
+   "id": "O-c583bcb1b0a3",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1191,10 +1182,42 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Ministry of Culture Participates in Riyadh International Book Fair with Cultural, Intellectual Publications",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/ministry-of-culture-participates-in-riyadh-international-book-fair-with-cultural-intellectual-publications",
+   "title": "HH the Amir, Iraqi Prime Minister Discuss Bilateral Ties, Regional Developments by Phone",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/hh-the-amir-iraqi-prime-minister-discuss-bilateral-ties-regional-developments-by-phone",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-081de41eb21b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "US Stocks Open Lower on Inflation Concerns",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/us-stocks-open-lower-on-inflation-concerns",
    "published": "",
    "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cc731ccb3e0f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "GCC, CACE to Back Indonesia's Carbon Market Potential of USD 16.7 Billion a Year",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/gcc-cace-to-back-indonesias-carbon-market-potential-of-usd-167-billion-a-year",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1211,7 +1234,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/king-and-queen-of-the-netherlands-visit-syntys-data-center-meet-women-shaping-qatars-digital-future",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2a68d0d494dd",
@@ -1225,6 +1248,54 @@
    "lang": "en",
    "title": "National Day/ Sierra Leone Ambassador Hails Qatar's Development Journey and Global Standing",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-day-sierra-leone-ambassador-hails-qatars-development-journey-and-global-standing",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b5905edd5106",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/Aspire Zone Foundation Acting CEO to QNA: National Day Embodies Loyalty, Belonging .. Inspires Continued Sporting Excellence",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-dayaspire-zone-foundation-acting-ceo-to-qna-national-day-embodies-loyalty-belonging-inspires-continued-sporting-excellence",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b034bbd728af",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Arab Media Committee Adopts QNA's Proposals for Draft Laws on Regulating Digital Media, Content Creation",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/arab-media-committee-adopts-qnas-proposals-for-draft-laws-on-regulating-digital-media-content-creation",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2364c718aaf1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Lekhwiya Celebrates Graduation of \"Conventional Munitions Disposal\" Diploma",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/lekhwiya-celebrates-graduation-of-conventional-munitions-disposal-diploma",
    "published": "",
    "relevant": false,
    "new": true
@@ -1246,6 +1317,406 @@
    "new": false
   },
   {
+   "id": "O-121c89c411d7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالةُ السُّلطان المُعظّم يبدأ زيارةً تفقّديّةً لعدد من ولايات محافظتي جنوب وشمال الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478022/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4285595636d2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إسبانيا تهزم السنغال بركلات الترجيح وتتأهل لنهائي كأس العالم تحت 17 عامًا",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478040/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f2f597086c77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "منتخبا سلطنة عُمان للرجال والشباب يشاركان في البطولة لثلاثيات للسلة بقطر",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478039/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5056c227a777",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى /من القيم إلى الأثر/",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478038/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2f5932b81042",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جمعية المرأة العُمانية بمسقط تدشن مُبادرة (أبنائي مسؤوليتي)",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478037/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-6cd9feb13da0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أهمية الفحص الطبي قبل الزواج ودوره في حماية الأسرة والمجتمع",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477995/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9342bfca7c11",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأممُ ‌المُتحدة تدعو إلى وضع قواعد لتنظم الذّكاء الاصطناعي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477996/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fd137a96392e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدنماركي كريستيان إريكسن يعلن اعتزاله كرة القدم",
+   "url": "https://omannews.gov.om/topics/ar/8/show/477997/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-55cce7610bb8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشّرات الأسهم الأمريكيّة تستهل تعاملاتها على انخفاض",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477998/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-75c2c9b703f9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جوجل\" تطلق نموذجًا جديدًا لتوليد الصور وتحريرها بالذكاء الاصطناعي",
+   "url": "https://omannews.gov.om/topics/ar/86/show/477999/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8b18a4704837",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رفعُ سعر الفائدة على عمليّات إعادة الشّراء بمقدار 25 نقطة أساس",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478000/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0524403c891d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تدشين محطة التبريد المناطقي المستدام وبدء تشغيلها بمجمع الابتكار مسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478035/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8e65d6ed2c51",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وكيل الخارجية للشؤون السياسية يتسلم نسخة من أوراق اعتماد السفير الإيرلندي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478029/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-d540b6c27556",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "شرطة عُمان السلطانية تشارك في المؤتمر الخمسين لقادة الشرطة والأمن العرب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478028/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-926f944e4b97",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تحتفل باليوم العالمي لحقوق الإنسان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478020/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7c03395edb3c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا.. سلطنة عُمان تحتفي بذكرى يوم قوات السلطان المسلحة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478019/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6c77bd615dbb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اختتام أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478012/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bfc8d24e01cb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عدم ثبوت رؤية هلال شهر رجب لعام 1448هـ",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477989/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2a43aef0ff77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "7 مجالات متنوعة في مسابقة الأندية للإبداع الثقافي 2026/2027م",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477887/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-837e02ab238c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المتحف الوطني ومسرح البولشوي البيلاروسي يقدّمان أمسية \"روائع موسيقية خالدة\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477869/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d924642969a2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"الوزن غير المرئي\" معرض فني بصالة \"ستال للفنون\" بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477864/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4cd21829ef69",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب والألكسو تحتفيان بالشاعر العُماني الراحل أبي مسلم البهلاني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/477863/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-001cf2f4c0ef",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
+   "url": "https://omannews.gov.om/topics/ar/125/show/478024/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f18fc8eb15a7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة الداخلية",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478023/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3b2c1a9070a1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تعليمية مسقط تنظم مؤتمرًا للبحث العلمي والابتكار الرقمي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478021/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-c64a384bdb63",
    "kind": "official",
    "source": "US Treasury OFAC",
@@ -1261,7 +1732,7 @@
    "url": "https://ofac.treasury.gov/recent-actions/20261210",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-96b7db258892",
@@ -1543,8 +2014,8 @@
   "modis": "ok: 82 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 6 items",
-  "ona": "error: The read operation timed out",
+  "qna": "ok: 11 items",
+  "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 7 items"
  }
