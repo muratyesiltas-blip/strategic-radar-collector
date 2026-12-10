@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T21:07:40+00:00",
+ "generatedAt": "2026-12-10T23:07:58+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1141,6 +1141,102 @@
    "new": false
   },
   {
+   "id": "O-2802795d6cc8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Turkish-Arab Trade Reaches USD 95 Billion",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/turkish-arab-trade-reaches-usd-95-billion",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-18b0345a39f5",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Doha Finalizes Preparations for Gulf U21 3x3 Basketball Championship",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/doha-finalizes-preparations-for-gulf-u21-3x3-basketball-championship",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-bb3a96d9cc5e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UK Bans Eritreans Over Refusal to Accept Deportees",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/uk-bans-eritreans-over-refusal-to-accept-deportees",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e33bbb5ef0f6",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Turkiye, Azerbaijan and Georgia Launch Joint Security Mechanism",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/turkiye-azerbaijan-and-georgia-launch-joint-security-mechanism",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-93543b7d3203",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "University of Doha for Science and Technology Celebrates National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/university-of-doha-for-science-and-technology-celebrates-national-day",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-776e0c4b3e1c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "King and Queen of the Netherlands Visit Qatar National Library",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/king-and-queen-of-the-netherlands-visit-qatar-national-library",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-be21d55cf5af",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1154,55 +1250,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/culture-minister-opens-national-day-festivities-at-darb-al-saai",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-58be95e12a10",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Saudi FM, Palestinian Vice President Discuss Peace Efforts",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/saudi-fm-palestinian-vice-president-discuss-peace-efforts",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-ee21d4a14acf",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Close Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/european-stocks-close-lower",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9ded27ddd784",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Arab Parliament Launches Global Initiative for Palestine",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/arab-parliament-launches-global-initiative-for-palestine",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3c7a4287dd8a",
@@ -1216,38 +1264,6 @@
    "lang": "en",
    "title": "Shura Council Speaker Meets Egypt's Speaker of House of Representatives",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/shura-council-speaker-meets-egypts-speaker-of-house-of-representatives",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-237677b30ff7",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "King and Queen of Netherlands Visit Hassad Food's Farm in Al Shahaniya",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/king-and-queen-of-netherlands-visit-hassad-foods-farm-in-al-shahaniya",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2a68d0d494dd",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Sierra Leone Ambassador Hails Qatar's Development Journey and Global Standing",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-day-sierra-leone-ambassador-hails-qatars-development-journey-and-global-standing",
    "published": "",
    "relevant": false,
    "new": false
@@ -1285,7 +1301,7 @@
    "new": false
   },
   {
-   "id": "O-2364c718aaf1",
+   "id": "O-dc4ada3e96e0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1294,27 +1310,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Lekhwiya Celebrates Graduation of \"Conventional Munitions Disposal\" Diploma",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/lekhwiya-celebrates-graduation-of-conventional-munitions-disposal-diploma",
+   "title": "FIFA World Cup U-17: Spain and Italy Through to the Final",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/fifa-world-cup-u-17-spain-and-italy-through-to-the-final",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-368fe82ef224",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "ANOC General Assembly Meetings Conclude in Hong Kong",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/anoc-general-assembly-meetings-conclude-in-hong-kong",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-48070240d117",
@@ -1349,6 +1349,38 @@
    "new": false
   },
   {
+   "id": "O-9d1b51da5489",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Katara Announces Packed Program of Events Celebrating Qatar National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/katara-announces-packed-program-of-events-celebrating-qatar-national-day",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2364c718aaf1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Lekhwiya Celebrates Graduation of \"Conventional Munitions Disposal\" Diploma",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/lekhwiya-celebrates-graduation-of-conventional-munitions-disposal-diploma",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-121c89c411d7",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1378,7 +1410,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478048/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3257ca2fbc2c",
@@ -1394,7 +1426,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478047/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-27087fc775ed",
@@ -2046,7 +2078,7 @@
   "modis": "ok: 82 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 13 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 7 items"
