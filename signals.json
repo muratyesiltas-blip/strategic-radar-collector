@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T10:31:10+00:00",
+ "generatedAt": "2026-12-10T11:08:51+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1081,6 +1081,54 @@
    "new": false
   },
   {
+   "id": "O-ea20d08dccb8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Meta Brings Muse AI Agent to Messenger",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/meta-brings-muse-ai-agent-to-messenger",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f0257811528e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Amiri Guard Celebrates Graduation of Several Foundational Courses",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/amiri-guard-celebrates-graduation-of-several-foundational-courses",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c24b40fa9247",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Participates in 50th Conference of Arab Police and Security Leaders",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-participates-in-50th-conference-of-arab-police-and-security-leaders",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-81cef3bd2344",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1094,7 +1142,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/death-toll-rises-to-74826-with-176485-injured-since-start-of-israeli-aggression-in-gaza",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-983d20a29cb4",
@@ -1110,55 +1158,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-day-raca-director-general-to-qna-national-day-embodies-loyalty-belonging-promotes-march-of-giving-and-development",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ec824c569dc8",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QFZ, High-Level Dutch Delegation Discuss Strengthening Investment Cooperation in Strategic Sectors",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qfz-high-level-dutch-delegation-discuss-strengthening-investment-cooperation-in-strategic-sectors",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-78c025c3e811",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Gold Price in Qatari Market Falls by 0.19% This Week",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/gold-price-in-qatari-market-falls-by-019-this-week",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d277f4c0fbe6",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "DAAM, Organizing Committee for Qatar National Day Celebrations Sign Funding Agreement",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/daam-organizing-committee-for-qatar-national-day-celebrations-sign-funding-agreement",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-368fe82ef224",
@@ -1177,22 +1177,6 @@
    "new": false
   },
   {
-   "id": "O-829d7ec81bb3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالةُ السُّلطان المُعظّم /حفظهُ اللهُ ورعاهُ/ يزور عددًا من ولايات محافظتي جنوب وشمال الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478006/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-121c89c411d7",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1206,10 +1190,10 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/478022/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-3b2c1a9070a1",
+   "id": "O-a558d2ecccd1",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1218,14 +1202,30 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تعليمية مسقط تبحث توظيف الذكاء الاصطناعي والبحث العلمي",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478021/ona",
+   "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74,826 والإصابات إلى 176,485 منذ بدء العدوان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478026/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-d98cb8d43c73",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "برشلونة وريال مدريد يواصلان التنافس على صدارة الدوري الإسباني",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478025/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-926f944e4b97",
+   "id": "O-001cf2f4c0ef",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1234,14 +1234,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تحتفل باليوم العالمي لحقوق الإنسان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478020/ona",
+   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
+   "url": "https://omannews.gov.om/topics/ar/125/show/478024/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7c03395edb3c",
+   "id": "O-f18fc8eb15a7",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1250,8 +1250,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "غدًا.. سلطنة عُمان تحتفي بذكرى يوم قوات السلطان المسلحة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478019/ona",
+   "title": "بدء المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة الداخلية",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478023/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1273,70 +1273,6 @@
    "new": false
   },
   {
-   "id": "O-bfb8e19f1ce9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تؤكد تحقيق تقدم ملحوظ في تنفيذ الهدف السادس من أهداف التنمية المستدامة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477968/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7a5b5561d8d0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تدشين عدد من الخدمات الإلكترونية للحماية والسلامة العامة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477969/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8bdb1d5b69b0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ندوة علمية بإبراء تستعرض جهود علماء عُمان في خدمة علوم القرآن",
-   "url": "https://omannews.gov.om/topics/ar/126/show/477970/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7a20920e6c23",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استعراض مشروعات تطوير خدمات الكهرباء والمياه والصرف الصحي بمحافظة الداخلية",
-   "url": "https://omannews.gov.om/topics/ar/119/show/477971/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-d940ef8a30bd",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1350,7 +1286,103 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/477972/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0ddae5d6d56d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بلدي البريمي يناقش جهود توظيف الباحثين عن عمل وخطط التنمية الاجتماعية لعام 2027م",
+   "url": "https://omannews.gov.om/topics/ar/118/show/477973/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9c0127e7a971",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية ترتفع وسط ترقب لقرارات السياسة النقدية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477974/ona",
+   "published": "",
+   "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-0b68e07b2061",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أوكرانيا تعلن إصابة 7 أشخاص في هجمات روسية وإسقاط 50 طائرة مسيرة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/477975/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-c3a4c281ef59",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فرنسا تخفض توقعاتها للنمو الاقتصادي إلى 0.2% في 2026 و0.5% في 2027",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477976/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-926f944e4b97",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تحتفل باليوم العالمي لحقوق الإنسان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478020/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7c03395edb3c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا.. سلطنة عُمان تحتفي بذكرى يوم قوات السلطان المسلحة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478019/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-6c77bd615dbb",
@@ -1497,6 +1529,22 @@
    "new": false
   },
   {
+   "id": "O-3b2c1a9070a1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تعليمية مسقط تنظم مؤتمرًا للبحث العلمي والابتكار الرقمي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478021/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-305097b59682",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1510,7 +1558,7 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/478018/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-371ca2fa31d1",
@@ -1524,54 +1572,6 @@
    "lang": "ar",
    "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
    "url": "https://omannews.gov.om/topics/ar/116/show/478011/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6cd9feb13da0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أهمية الفحص الطبي قبل الزواج ودوره في حماية الأسرة والمجتمع",
-   "url": "https://omannews.gov.om/topics/ar/116/show/477995/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ea73a90c5771",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ختام مبادرة \"جسور التكامل ونقل المعرفة\" بمحافظة مسندم",
-   "url": "https://omannews.gov.om/topics/ar/117/show/477993/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b40dee472dd0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ختام منافسات كأس اليوم الوطني لالتقاط الأوتاد",
-   "url": "https://omannews.gov.om/topics/ar/121/show/477992/ona",
    "published": "",
    "relevant": false,
    "new": false
