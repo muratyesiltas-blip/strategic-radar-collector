@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:07:41+00:00",
+ "generatedAt": "2026-12-10T07:07:23+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,22 +9,12 @@
     "iran",
     "gulf"
    ],
-   "points": 35,
-   "persistentDropped": 34,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 1.5,
-   "top": [
-    {
-     "lat": 25.02757,
-     "lon": 55.08346,
-     "frp": 1.54,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 21:46Z",
-     "cell": "25.0,55.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.08346,25.02757,11z"
-    }
-   ]
+   "points": 14,
+   "persistentDropped": 14,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "gulf_north": {
    "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
@@ -32,11 +22,11 @@
     "gulf",
     "iran"
    ],
-   "points": 882,
-   "persistentDropped": 873,
-   "newPoints": 9,
-   "newCells": 8,
-   "frpNew": 21.3,
+   "points": 428,
+   "persistentDropped": 422,
+   "newPoints": 6,
+   "newCells": 6,
+   "frpNew": 17.7,
    "top": [
     {
      "lat": 25.24975,
@@ -57,24 +47,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14923,27.74758,11z"
     },
     {
-     "lat": 24.49556,
-     "lon": 47.14598,
-     "frp": 1.4,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 21:46Z",
-     "cell": "24.5,47.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.14598,24.49556,11z"
-    },
-    {
-     "lat": 30.41273,
-     "lon": 50.74791,
-     "frp": 1.4,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:24Z",
-     "cell": "30.4,50.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.74791,30.41273,11z"
-    },
-    {
      "lat": 24.16155,
      "lon": 49.09337,
      "frp": 0.85,
@@ -82,15 +54,6 @@
      "time": "2026-12-09 23:07Z",
      "cell": "24.2,49.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.09337,24.16155,11z"
-    },
-    {
-     "lat": 30.40858,
-     "lon": 50.74424,
-     "frp": 0.83,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:24Z",
-     "cell": "30.4,50.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.74424,30.40858,11z"
     },
     {
      "lat": 27.9464,
@@ -109,6 +72,15 @@
      "time": "2026-12-09 23:05Z",
      "cell": "25.5,50.8",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.79055,25.49678,11z"
+    },
+    {
+     "lat": 28.58522,
+     "lon": 51.59011,
+     "frp": 0.48,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 23:05Z",
+     "cell": "28.6,51.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.59011,28.58522,11z"
     }
    ]
   },
@@ -117,11 +89,11 @@
    "files": [
     "iran"
    ],
-   "points": 345,
-   "persistentDropped": 307,
-   "newPoints": 38,
-   "newCells": 11,
-   "frpNew": 617.6,
+   "points": 269,
+   "persistentDropped": 242,
+   "newPoints": 27,
+   "newCells": 9,
+   "frpNew": 592.7,
    "top": [
     {
      "lat": 30.94748,
@@ -203,21 +175,12 @@
     "mideast",
     "gulf"
    ],
-   "points": 8,
-   "persistentDropped": 5,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 5.3,
+   "points": 4,
+   "persistentDropped": 2,
+   "newPoints": 2,
+   "newCells": 1,
+   "frpNew": 2.5,
    "top": [
-    {
-     "lat": 17.28391,
-     "lon": 42.40495,
-     "frp": 2.88,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:28Z",
-     "cell": "17.3,42.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.40495,17.28391,11z"
-    },
     {
      "lat": 14.14396,
      "lon": 43.23269,
@@ -244,8 +207,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 27,
-   "persistentDropped": 23,
+   "points": 22,
+   "persistentDropped": 18,
    "newPoints": 4,
    "newCells": 4,
    "frpNew": 4.2,
@@ -294,11 +257,11 @@
     "syria",
     "pkk"
    ],
-   "points": 20,
-   "persistentDropped": 12,
-   "newPoints": 8,
-   "newCells": 7,
-   "frpNew": 22.2,
+   "points": 11,
+   "persistentDropped": 5,
+   "newPoints": 6,
+   "newCells": 5,
+   "frpNew": 21.4,
    "top": [
     {
      "lat": 37.0048,
@@ -353,24 +316,6 @@
      "time": "2026-12-09 10:45Z",
      "cell": "36.9,40.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.15828,36.9071,11z"
-    },
-    {
-     "lat": 37.01482,
-     "lon": 41.58255,
-     "frp": 0.56,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:22Z",
-     "cell": "37.0,41.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.58255,37.01482,11z"
-    },
-    {
-     "lat": 36.1652,
-     "lon": 41.0463,
-     "frp": 0.26,
-     "sensor": "viirs_n20",
-     "time": "2026-12-08 23:24Z",
-     "cell": "36.2,41.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.0463,36.1652,11z"
     }
    ]
   },
@@ -381,8 +326,8 @@
     "mideast",
     "syria"
    ],
-   "points": 5,
-   "persistentDropped": 4,
+   "points": 4,
+   "persistentDropped": 3,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 0.8,
@@ -403,8 +348,8 @@
    "files": [
     "russia"
    ],
-   "points": 3,
-   "persistentDropped": 3,
+   "points": 0,
+   "persistentDropped": 0,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -1153,55 +1098,103 @@
    "new": false
   },
   {
-   "id": "O-59bdf2218f3f",
+   "id": "O-ead7c4d4e90e",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "بتكليفٍ سامٍ.. سموّ السيد بلعرب يرعى تدشين مشروع وسط مسقط",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477994/ona",
+   "lang": "en",
+   "title": "Oil Prices Extend Decline Amid Ample Supply, Stronger Dollar",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/oil-prices-extend-decline-amid-ample-supply-stronger-dollar",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-1aec13078821",
+   "id": "O-aa0d668da710",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "المدينةُ الطبّيةُ للأجهزة العسكريّة والأمنيّة تنجح في زراعة جهاز إعادة التزامن القلبي (CRT-D)",
-   "url": "https://omannews.gov.om/topics/ar/87/show/478005/ona",
+   "lang": "en",
+   "title": "5.1-Magnitude Earthquake Strikes Tonga in South Pacific",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/51-magnitude-earthquake-strikes-tonga-in-south-pacific",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-0fc1db43bbaf",
+   "id": "O-31c4a4f12912",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "الفيدرالي الأمريكي يرفع أسعار الفائدة وتوقّعات بزيادة جديدة في 2027",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478004/ona",
+   "lang": "en",
+   "title": "China Launches New Remote Sensing Satellite Group",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/china-launches-new-remote-sensing-satellite-group",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-40fe154b7355",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UK Met Office Forecasts 2027 to Be Hottest Year on Record Globally",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/uk-met-office-forecasts-2027-to-be-hottest-year-on-record-globally",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-82581061ac01",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Bahrain Condemns Continued Houthi Attacks on Saudi Arabia",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/bahrain-condemns-continued-houthi-attacks-on-saudi-arabia",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-368fe82ef224",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "ANOC General Assembly Meetings Conclude in Hong Kong",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/anoc-general-assembly-meetings-conclude-in-hong-kong",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-adf9a68b44e2",
+   "id": "O-829d7ec81bb3",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1210,14 +1203,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاتحاد الأوروبي يفرض قيودًا جديدة على تصدير نفايات البطاريات",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478003/ona",
+   "title": "جلالةُ السُّلطان المُعظّم /حفظهُ اللهُ ورعاهُ/ يزور عددًا من ولايات محافظتي جنوب وشمال الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478006/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-dcf6b38e56cb",
+   "id": "O-6c77bd615dbb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1226,14 +1219,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم الأوروبية تغلق على ارتفاع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478002/ona",
+   "title": "اختتام أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478012/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-dd385d4684b9",
+   "id": "O-371ca2fa31d1",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1242,14 +1235,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تشارك دول العالم الاحتفال باليوم الدولي لمكافحة الفساد",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477947/ona",
+   "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478011/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-f1027197e3c3",
+   "id": "O-a50701048830",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1258,14 +1251,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع المؤشرات الرئيسة في وول ستريت مع تعافي أسهم التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477948/ona",
+   "title": "الذهب يتراجع بعد رفع الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478010/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-199139638c4c",
+   "id": "O-3ee9dc53cda9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1274,27 +1267,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلافيا براج يحقق فوزًا تاريخيًّا على بايرن ميونيخ في دوري أبطال أوروبا",
-   "url": "https://omannews.gov.om/topics/ar/8/show/477949/ona",
+   "title": "عواصف رعدية تجتاح 25 إقليمًا في تايلاند",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478009/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4bf606d07478",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة الصحة تفتتح مركز الكشف المبكر لصحة المرأة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/477950/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-8b90d0af40ef",
@@ -1310,7 +1287,7 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/477951/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bb2ec3182ba8",
@@ -1324,6 +1301,70 @@
    "lang": "ar",
    "title": "بيت الصفاة بالحمراء يستقطب نحو 16 ألف زائر مستحضرًا 4 قرون من الحياة العُمانية الأصيلة",
    "url": "https://omannews.gov.om/topics/ar/119/show/477952/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9a7a916858a3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"التراث والسياحة\" تدعم المبادرات الأهلية لترميم المعالم التاريخية بجنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/477953/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bbf3a23b18da",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ولاية رخيوت تسجّل الظهور الأول لسمكة شقائق النعمان العُمانية",
+   "url": "https://omannews.gov.om/topics/ar/116/show/477954/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1a13d2d4bced",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال ملتقى الأتمتة الصناعية لتسريع وتيرة التحول نحو التصنيع الذكي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477955/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c8cecb664013",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في معرضي \"للصناعات الغذائية\" والتعبئة والتغليف بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/477956/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1830,11 +1871,11 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 1260 points in watch boxes",
-  "modis": "ok: 65 points in watch boxes",
+  "viirs_n20": "ok: 685 points in watch boxes",
+  "modis": "ok: 67 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "error: The read operation timed out",
+  "qna": "ok: 6 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 6 items"
