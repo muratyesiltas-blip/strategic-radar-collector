@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:10:19+00:00",
+ "generatedAt": "2026-12-10T05:07:41+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -33,29 +33,11 @@
     "iran"
    ],
    "points": 882,
-   "persistentDropped": 865,
-   "newPoints": 17,
-   "newCells": 15,
-   "frpNew": 66.1,
+   "persistentDropped": 873,
+   "newPoints": 9,
+   "newCells": 8,
+   "frpNew": 21.3,
    "top": [
-    {
-     "lat": 25.25084,
-     "lon": 48.10184,
-     "frp": 14.19,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "25.3,48.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.10184,25.25084,11z"
-    },
-    {
-     "lat": 27.68346,
-     "lon": 52.25366,
-     "frp": 13.7,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "27.7,52.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.25366,27.68346,11z"
-    },
     {
      "lat": 25.24975,
      "lon": 48.10693,
@@ -64,15 +46,6 @@
      "time": "2026-12-09 23:07Z",
      "cell": "25.2,48.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.10693,25.24975,11z"
-    },
-    {
-     "lat": 28.97952,
-     "lon": 47.98742,
-     "frp": 9.97,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "29.0,48.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.98742,28.97952,11z"
     },
     {
      "lat": 27.74758,
@@ -84,31 +57,58 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14923,27.74758,11z"
     },
     {
-     "lat": 24.35474,
-     "lon": 48.99287,
-     "frp": 1.8,
+     "lat": 24.49556,
+     "lon": 47.14598,
+     "frp": 1.4,
      "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "24.4,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.99287,24.35474,11z"
+     "time": "2026-12-08 21:46Z",
+     "cell": "24.5,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.14598,24.49556,11z"
     },
     {
-     "lat": 24.04407,
-     "lon": 49.19815,
-     "frp": 1.75,
+     "lat": 30.41273,
+     "lon": 50.74791,
+     "frp": 1.4,
      "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "24.0,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.19815,24.04407,11z"
+     "time": "2026-12-08 23:24Z",
+     "cell": "30.4,50.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.74791,30.41273,11z"
     },
     {
-     "lat": 24.95611,
-     "lon": 51.5498,
-     "frp": 1.67,
+     "lat": 24.16155,
+     "lon": 49.09337,
+     "frp": 0.85,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 23:07Z",
+     "cell": "24.2,49.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.09337,24.16155,11z"
+    },
+    {
+     "lat": 30.40858,
+     "lon": 50.74424,
+     "frp": 0.83,
+     "sensor": "viirs_n20",
+     "time": "2026-12-08 23:24Z",
+     "cell": "30.4,50.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.74424,30.40858,11z"
+    },
+    {
+     "lat": 27.9464,
+     "lon": 52.07613,
+     "frp": 0.76,
      "sensor": "viirs_n20",
      "time": "2026-12-09 23:05Z",
-     "cell": "25.0,51.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.5498,24.95611,11z"
+     "cell": "27.9,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.07613,27.9464,11z"
+    },
+    {
+     "lat": 25.49678,
+     "lon": 50.79055,
+     "frp": 0.73,
+     "sensor": "viirs_n20",
+     "time": "2026-12-09 23:05Z",
+     "cell": "25.5,50.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.79055,25.49678,11z"
     }
    ]
   },
@@ -118,10 +118,10 @@
     "iran"
    ],
    "points": 345,
-   "persistentDropped": 304,
-   "newPoints": 41,
-   "newCells": 13,
-   "frpNew": 626.6,
+   "persistentDropped": 307,
+   "newPoints": 38,
+   "newCells": 11,
+   "frpNew": 617.6,
    "top": [
     {
      "lat": 30.94748,
@@ -245,20 +245,11 @@
     "mideast"
    ],
    "points": 27,
-   "persistentDropped": 21,
-   "newPoints": 6,
-   "newCells": 6,
-   "frpNew": 7.1,
+   "persistentDropped": 23,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 4.2,
    "top": [
-    {
-     "lat": 36.87064,
-     "lon": 43.48724,
-     "frp": 2.17,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.9,43.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.48724,36.87064,11z"
-    },
     {
      "lat": 36.73691,
      "lon": 42.91432,
@@ -285,15 +276,6 @@
      "time": "2026-12-09 23:05Z",
      "cell": "36.7,43.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.28055,36.73205,11z"
-    },
-    {
-     "lat": 36.00752,
-     "lon": 43.91769,
-     "frp": 0.74,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.0,43.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.91769,36.00752,11z"
     },
     {
      "lat": 37.07949,
@@ -400,38 +382,11 @@
     "syria"
    ],
    "points": 5,
-   "persistentDropped": 1,
-   "newPoints": 4,
-   "newCells": 3,
-   "frpNew": 4.7,
+   "persistentDropped": 4,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 0.8,
    "top": [
-    {
-     "lat": 33.62869,
-     "lon": 36.57081,
-     "frp": 1.54,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "33.6,36.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.57081,33.62869,11z"
-    },
-    {
-     "lat": 33.62845,
-     "lon": 36.57264,
-     "frp": 1.29,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "33.6,36.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.57264,33.62845,11z"
-    },
-    {
-     "lat": 32.21641,
-     "lon": 36.19954,
-     "frp": 1.06,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "32.2,36.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.19954,32.21641,11z"
-    },
     {
      "lat": 31.15561,
      "lon": 34.81066,
@@ -1214,6 +1169,22 @@
    "new": false
   },
   {
+   "id": "O-1aec13078821",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المدينةُ الطبّيةُ للأجهزة العسكريّة والأمنيّة تنجح في زراعة جهاز إعادة التزامن القلبي (CRT-D)",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478005/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-0fc1db43bbaf",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1257,70 +1228,6 @@
    "lang": "ar",
    "title": "الأسهم الأوروبية تغلق على ارتفاع",
    "url": "https://omannews.gov.om/topics/ar/7/show/478002/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d899c3a42334",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سان أنطونيو سبيرز يتأهل إلى نهائي دوري كرة السلة الأمريكي للمحترفين",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478001/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-040c31390f2b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم اليابانية تتراجع بضغط من أسهم شركات الرقائق",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477944/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b4359d1bcb50",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أسعار النفط تتراجع مع ارتفاع المخزونات الأمريكية ومخاوف اضطراب الإمدادات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477945/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-abfe7c75cb01",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار يستقر قرب أعلى مستوى له في 21 شهرًا ترقبًا لقرار الفائدة الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/477946/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1372,6 +1279,54 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-4bf606d07478",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الصحة تفتتح مركز الكشف المبكر لصحة المرأة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/477950/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8b90d0af40ef",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "312 مشروعًا ممولًا من صندوق التنمية الزراعية والسمكية حتى نهاية سبتمبر 2026م",
+   "url": "https://omannews.gov.om/topics/ar/115/show/477951/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-bb2ec3182ba8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بيت الصفاة بالحمراء يستقطب نحو 16 ألف زائر مستحضرًا 4 قرون من الحياة العُمانية الأصيلة",
+   "url": "https://omannews.gov.om/topics/ar/119/show/477952/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-bfc8d24e01cb",
@@ -1872,22 +1827,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-00804b499209",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Makkah's Tayrima: Architectural Legacy Bridging Past and Future",
-   "url": "https://www.spa.gov.sa/en/N2745482",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1898,6 +1837,6 @@
   "qna": "error: The read operation timed out",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 7 items"
+  "spa": "ok: 6 items"
  }
 }
