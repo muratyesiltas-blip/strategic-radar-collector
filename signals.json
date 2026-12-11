@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:58:20+00:00",
+ "generatedAt": "2026-12-11T07:09:32+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1130,6 +1130,38 @@
    "new": false
   },
   {
+   "id": "O-c43c5bf4dd71",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ QFSW Chief Executive to QNA: QFSW Strives to Advance Development of Social Work Ecosystem",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-qfsw-chief-executive-to-qna-qfsw-strives-to-advance-development-of-social-work-ecosystem",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-45024625dc3c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Declines in Early Trading, Set for Weekly Loss",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/gold-declines-in-early-trading-set-for-weekly-loss",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-0e7efa92e2bc",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1143,7 +1175,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/coalition-announces-interception-destruction-of-two-drones-launched-by-houthi-group-toward-riyadh-region-south-of-the-kingdom",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2802795d6cc8",
@@ -1175,38 +1207,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/doha-finalizes-preparations-for-gulf-u21-3x3-basketball-championship",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bb3a96d9cc5e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UK Bans Eritreans Over Refusal to Accept Deportees",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/uk-bans-eritreans-over-refusal-to-accept-deportees",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e33bbb5ef0f6",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Turkiye, Azerbaijan and Georgia Launch Joint Security Mechanism",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/turkiye-azerbaijan-and-georgia-launch-joint-security-mechanism",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1386,6 +1386,38 @@
    "new": false
   },
   {
+   "id": "O-861a1318b3bb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يتراجع ويتجه لخسارة أسبوعية تتجاوز 3 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478050/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-016594a1ef6e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478049/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-252f9afe393b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1418,118 +1450,6 @@
    "new": false
   },
   {
-   "id": "O-27087fc775ed",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشّرات الأسهم الأمريكيّة تبدأ التّعاملات على تراجع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478046/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-05b0b1dad748",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البشائر وضنك يستهلّان مشوارهما بالفوز في افتتاح دوري الدرجة الأولى للكرة الطائرة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478045/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c47b8eab9d27",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أسعار النفط تتراجع مع ارتفاع الدولار وبرنت يهبط إلى 89.55 دولار",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478008/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3ee9dc53cda9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عواصف رعدية تجتاح 25 إقليمًا في تايلاند",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478009/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a50701048830",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذهب يتراجع بعد رفع الفائدة الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478010/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-371ca2fa31d1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فعاليات متنوعة تجسّد الاهتمام بالأشخاص ذوي الإعاقة في ظفار",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478011/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6c77bd615dbb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اختتام أعمال مختبرات ملتقى مسقط للابتكار والتنمية 2026",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478012/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-1b60ed00585e",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1541,6 +1461,86 @@
    "lang": "ar",
    "title": "اللجنة الوطنية للتنافسية تناقش الخطط السنوية للفرق الوطنية",
    "url": "https://omannews.gov.om/topics/ar/7/show/478013/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-69020ce06aba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إدراج صندوق المتحدة الإسلامي العُماني وصكوك طاقة عُمان ببورصة مسقط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478014/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-23216e7f9507",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق أولى منافسات سباق عُمان للجري الجبلي لمسافة 100 كيلومتر من ولاية الحمراء",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478015/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8741b7d24b77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فتح باب التسجيل للنسخة الثالثة من جائزة الإجادة الرقمية في القطاع الحكومي 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478016/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52efdc652440",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض دولارًا أمريكيًّا و72 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478017/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-305097b59682",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤتمر وطني بإبراء يستعرض مستجدات الرضاعة الطبيعية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478018/ona",
    "published": "",
    "relevant": false,
    "new": false
