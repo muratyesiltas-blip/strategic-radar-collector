@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:08:04+00:00",
+ "generatedAt": "2026-12-11T17:07:52+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -451,7 +451,7 @@
    "published": "Fri, 11 Dec 2026 13:16:53 GMT",
    "summary": "The War Department published the ninth release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a3762f13e1ee",
@@ -714,7 +714,7 @@
    "url": "http://www.mfa.gov.tr/sc_-17_-disisleri-bakanligi-sozcusu-oncu-keceli-nin-kibris-konusunda-bm-genel-sekreteri-nin-uhdesinde-yapilan-uclu-gorusme-hk-sc.en.mfa",
    "published": "Fri, 11 Dec 2026 12:36:44 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fc312920f5fc",
@@ -1101,7 +1101,7 @@
    "new": false
   },
   {
-   "id": "O-e4682c73cd6a",
+   "id": "O-80fbc10ec7aa",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1110,14 +1110,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "IEA Lowers 2027 Oil Surplus Forecast",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/iea-lowers-2027-oil-surplus-forecast",
+   "title": "IEA Forecasts Higher Global Oil Supply in 2027",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/iea-forecasts-higher-global-oil-supply-in-2027",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-a6e14aefbbd0",
+   "id": "O-267b0e5ca458",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1126,14 +1126,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "75,000 Palestinians Pray at Al-Aqsa Mosque",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/75000-palestinians-pray-at-al-aqsa-mosque",
+   "title": "Ahmed Al Shammari Wins 50m Rifle Title at Meqdam Shooting Championship",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/ahmed-al-shammari-wins-50m-rifle-title-at-meqdam-shooting-championship",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7b606e8d792b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Palestinians Martyred in Israeli Strikes on Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/palestinians-martyred-in-israeli-strikes-on-gaza",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-cdf0697fdfdb",
+   "id": "O-d23d555a12f0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1142,14 +1158,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "French PM Survives No-Confidence Vote",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/french-pm-survives-no-confidence-vote",
+   "title": "Israeli Forces Renew Incursions into Southern Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/israeli-forces-renew-incursions-into-southern-syria",
    "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": true
   },
   {
-   "id": "O-34fa911eba2e",
+   "id": "O-76e7663374ab",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1158,24 +1174,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Ambassador of Chad: National Day a Historical Milestone, Source of Pride",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-ambassador-of-chad-national-day-a-historical-milestone-source-of-pride",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-577b398fde4c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ ACTA President to QNA: National Day Embodies Values ​​of Loyalty, Reinforces Responsibility to Protect Nation's Achievements.",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-acta-president-to-qna-national-day-embodies-values-of-loyalty-reinforces-responsibility-to-protect-nations-achievements",
+   "title": "CAF Announces Three Opening Ceremonies for 2027 Africa Cup of Nations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/caf-announces-three-opening-ceremonies-for-2027-africa-cup-of-nations",
    "published": "",
    "relevant": false,
    "new": true
@@ -1370,7 +1370,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478066/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f7bb0046f04e",
@@ -1386,7 +1386,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478065/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-14d2128a78a4",
@@ -1402,7 +1402,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478064/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-67e888c1177e",
@@ -1416,22 +1416,6 @@
    "lang": "ar",
    "title": "إعصار /كاني/ يضرب جنوب المالديف دون أضرار واسعة",
    "url": "https://omannews.gov.om/topics/ar/88/show/478063/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4285595636d2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إسبانيا تهزم السنغال بركلات الترجيح وتتأهل لنهائي كأس العالم تحت 17 عامًا",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478040/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1512,6 +1496,22 @@
    "lang": "ar",
    "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
    "url": "https://omannews.gov.om/topics/ar/3/show/478049/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-861a1318b3bb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يتراجع ويتجه لخسارة أسبوعية تتجاوز 3 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478050/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1722,7 +1722,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478062/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2b68ff4ea721",
@@ -1934,7 +1934,7 @@
    "url": "https://www.spa.gov.sa/en/N2749038",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-97968329ccca",
