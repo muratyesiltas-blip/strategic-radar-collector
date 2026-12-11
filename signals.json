@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T19:07:47+00:00",
+ "generatedAt": "2026-12-11T21:07:40+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -701,6 +701,22 @@
    "new": false
   },
   {
+   "id": "O-d9194ef0fbc6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 243, 11 December 2026, Regarding the Helicopter Crash in Somalia",
+   "url": "http://www.mfa.gov.tr/no_-243_-somali-de-meydana-gelen-helikopter-kazasi-hk.en.mfa",
+   "published": "Fri, 11 Dec 2026 20:31:36 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-ab4e4a3f9f3a",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -1085,23 +1101,23 @@
    "new": false
   },
   {
-   "id": "O-6b311657bc10",
+   "id": "O-c52aaae637b2",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "No: 223, 16 November 2026, Regarding the Visit of a Syrian Delegation to Türkiye",
-   "url": "http://www.mfa.gov.tr/no_-223_-suriye-heyetinin-ulkemizi-ziyareti-hk.en.mfa",
-   "published": "Thu, 26 Nov 2026 10:28:20 GMT",
+   "title": "Qatar Strongly Condemns Israeli Incursion into Syria's Quneitra and Daraa Countryside",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/qatar-strongly-condemns-israeli-incursion-into-syrias-quneitra-and-daraa-countryside",
+   "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-124753347002",
+   "id": "O-6e0996838866",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1110,14 +1126,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Minister of State for Foreign Trade Affairs, Dutch Economic Affairs Minister Co-chair Qatar-Netherlands Roundtable",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/minister-of-state-for-foreign-trade-affairs-dutch-economic-affairs-minister-co-chair-qatar-netherlands-roundtable",
+   "title": "Joint Statement by the State of Qatar and the Kingdom of the Netherlands",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/joint-statement-by-the-state-of-qatar-and-the-kingdom-of-the-netherlands",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-4603b85f8b21",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Bidda at Darb Al Saai: A Journey into Qatar's Maritime Heritage",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/al-bidda-at-darb-al-saai-a-journey-into-qatars-maritime-heritage",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-cdaf8fbc60fd",
+   "id": "O-6a263ded210b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1126,14 +1158,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Minister of Finance Meets British Chancellor of the Exchequer",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/minister-of-finance-meets-british-chancellor-of-the-exchequer",
+   "title": "King and Queen of the Netherlands Visit National Command Center",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/king-and-queen-of-the-netherlands-visit-national-command-center",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-351fcad78c9a",
+   "id": "O-e5f4f136b7a3",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1142,26 +1174,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Third Katara Falconry and Hunting Championship to Resume Tomorrow",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/third-katara-falconry-and-hunting-championship-to-resume-tomorrow",
+   "title": "Four Palestinians Martyred in Israeli Strikes on Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/four-palestinians-martyred-in-israeli-strikes-on-gaza",
    "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3677a34cb796",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Gold Prices Rise More Than 1 Percent",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/gold-prices-rise-more-than-1-percent",
-   "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": true
   },
   {
@@ -1178,26 +1194,10 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/king-of-the-netherlands-visits-qatar-foundation",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3c7a4287dd8a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Shura Council Speaker Meets Egypt's Speaker of House of Representatives",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/shura-council-speaker-meets-egypts-speaker-of-house-of-representatives",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
-   "id": "O-be21d55cf5af",
+   "id": "O-124753347002",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1206,8 +1206,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Culture Minister Opens National Day Festivities at Darb Al Saai",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/culture-minister-opens-national-day-festivities-at-darb-al-saai",
+   "title": "Minister of State for Foreign Trade Affairs, Dutch Economic Affairs Minister Co-chair Qatar-Netherlands Roundtable",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/minister-of-state-for-foreign-trade-affairs-dutch-economic-affairs-minister-co-chair-qatar-netherlands-roundtable",
    "published": "",
    "relevant": false,
    "new": false
@@ -1277,38 +1277,6 @@
    "new": false
   },
   {
-   "id": "O-48070240d117",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Calendar Joins Ooredoo Doha Marathon 2027 as Platinum Sponsor",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-calendar-joins-ooredoo-doha-marathon-2027-as-platinum-sponsor",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ec2c71d87760",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Education Ministry, National Library Sign MoU to Strengthen Cooperation in Education, Knowledge",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/education-ministry-national-library-sign-mou-to-strengthen-cooperation-in-education-knowledge",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-76e7663374ab",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1325,7 +1293,55 @@
    "new": false
   },
   {
-   "id": "O-658d4b69a84d",
+   "id": "O-351fcad78c9a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Third Katara Falconry and Hunting Championship to Resume Tomorrow",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/third-katara-falconry-and-hunting-championship-to-resume-tomorrow",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3fd8402f6903",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QFA Announces Departure of Coach Julen Lopetegui",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/qfa-announces-departure-of-coach-julen-lopetegui",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-48070240d117",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Calendar Joins Ooredoo Doha Marathon 2027 as Platinum Sponsor",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-calendar-joins-ooredoo-doha-marathon-2027-as-platinum-sponsor",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a41af2656449",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1334,11 +1350,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السلطان المعظم يهنئ رئيس جمهورية كينيا",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478055/ona",
+   "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478076/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-ac3de78d4ffb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في معرض الجيش الكوري الدولي للدفاع",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478075/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2aba756ce77c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 25 شخصا في ضربتين استهدفتا حافلتين في أوكرانيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478074/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-60e3e2abcc19",
@@ -1354,7 +1402,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478073/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b416d06756d9",
@@ -1370,39 +1418,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478072/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-ab7a712dea5b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قوات إسرائيلية تتوغل في ريفي القنيطرة ودرعا جنوب سوريا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478071/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-96df408eecbd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "العامرات بطلاً لدوري الناشئين لكرة السلة للموسم الرياضي 2026–2027",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478070/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-016594a1ef6e",
@@ -2049,7 +2065,7 @@
    "new": false
   },
   {
-   "id": "O-c22e497a34e9",
+   "id": "O-2c3b218def1d",
    "kind": "official",
    "source": "Saudi Press Agency",
    "domain": "spa.gov.sa",
@@ -2058,10 +2074,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Jeddah's Coastal Resorts, Chalets Offer Relaxation, Recreation Along Red Sea",
-   "url": "https://www.spa.gov.sa/en/N2747004",
+   "title": "Jeddah’s Environmental Diversity Reflects Its Geographical Richness and Strategic Location",
+   "url": "https://www.spa.gov.sa/en/N2745505",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": false
   }
  ],
@@ -2070,7 +2086,7 @@
   "modis": "ok: 75 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 10 items"
