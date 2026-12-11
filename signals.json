@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:07:37+00:00",
+ "generatedAt": "2026-12-11T15:08:04+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,12 +9,21 @@
     "iran",
     "gulf"
    ],
-   "points": 39,
-   "persistentDropped": 36,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 10.6,
+   "points": 42,
+   "persistentDropped": 38,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 18.6,
    "top": [
+    {
+     "lat": 27.35179,
+     "lon": 56.63794,
+     "frp": 7.94,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 10:02Z",
+     "cell": "27.4,56.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.63794,27.35179,11z"
+    },
     {
      "lat": 27.0875,
      "lon": 56.9828,
@@ -50,11 +59,11 @@
     "gulf",
     "iran"
    ],
-   "points": 340,
-   "persistentDropped": 330,
-   "newPoints": 10,
-   "newCells": 9,
-   "frpNew": 59.0,
+   "points": 399,
+   "persistentDropped": 387,
+   "newPoints": 12,
+   "newCells": 10,
+   "frpNew": 66.5,
    "top": [
     {
      "lat": 28.88213,
@@ -73,6 +82,24 @@
      "time": "2026-12-11 00:43Z",
      "cell": "28.9,48.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00229,28.88268,11z"
+    },
+    {
+     "lat": 28.88885,
+     "lon": 48.00692,
+     "frp": 4.4,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 10:04Z",
+     "cell": "28.9,48.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00692,28.88885,11z"
+    },
+    {
+     "lat": 26.60118,
+     "lon": 49.86013,
+     "frp": 3.09,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 10:02Z",
+     "cell": "26.6,49.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.86013,26.60118,11z"
     },
     {
      "lat": 28.93788,
@@ -109,24 +136,6 @@
      "time": "2026-12-10 22:48Z",
      "cell": "27.8,52.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14,27.76006,11z"
-    },
-    {
-     "lat": 26.27816,
-     "lon": 49.94532,
-     "frp": 1.47,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "26.3,49.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.94532,26.27816,11z"
-    },
-    {
-     "lat": 25.82319,
-     "lon": 50.13305,
-     "frp": 1.27,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "25.8,50.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.13305,25.82319,11z"
     }
    ]
   },
@@ -135,11 +144,11 @@
    "files": [
     "iran"
    ],
-   "points": 167,
-   "persistentDropped": 154,
-   "newPoints": 13,
-   "newCells": 5,
-   "frpNew": 888.6,
+   "points": 200,
+   "persistentDropped": 185,
+   "newPoints": 15,
+   "newCells": 6,
+   "frpNew": 913.6,
    "top": [
     {
      "lat": 30.97243,
@@ -221,12 +230,22 @@
     "mideast",
     "gulf"
    ],
-   "points": 2,
+   "points": 3,
    "persistentDropped": 2,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 9.0,
+   "top": [
+    {
+     "lat": 12.87585,
+     "lon": 44.04553,
+     "frp": 8.98,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 10:00Z",
+     "cell": "12.9,44.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.04553,12.87585,11z"
+    }
+   ]
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -387,38 +406,6 @@
  },
  "alerts": [
   {
-   "id": "T-b0377952e20c",
-   "kind": "thermal",
-   "box": "iran_south",
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "what": "New heat source of 129.65 MW near 30.95, 48.54 (modis, 2026-12-09 12:04Z)",
-   "lat": 30.94748,
-   "lon": 48.54241,
-   "frp": 129.65,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54241,30.94748,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-09T15:07:59+00:00"
-  },
-  {
-   "id": "T-4d84454656d5",
-   "kind": "thermal",
-   "box": "iran_south",
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "what": "New heat source of 86.59 MW near 31.03, 48.52 (viirs_n20, 2026-12-09 10:42Z)",
-   "lat": 31.02788,
-   "lon": 48.52065,
-   "frp": 86.59,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.52065,31.02788,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-09T15:07:59+00:00"
-  },
-  {
    "id": "T-31bff1fcc03a",
    "kind": "thermal",
    "box": "iran_south",
@@ -453,6 +440,19 @@
  ],
  "newAlerts": 0,
  "official": [
+  {
+   "id": "O-813e815486c8",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/",
+   "published": "Fri, 11 Dec 2026 13:16:53 GMT",
+   "summary": "The War Department published the ninth release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters.",
+   "relevant": false,
+   "new": true
+  },
   {
    "id": "O-a3762f13e1ee",
    "kind": "official",
@@ -701,17 +701,20 @@
    "new": false
   },
   {
-   "id": "O-74bd0813ba6d",
+   "id": "O-ab4e4a3f9f3a",
    "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
    "rel": "A",
-   "title": "Secretary of War Flag Officer Announcement for November 18, 2026",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4653285/secretary-of-war-flag-officer-announcement-for-november-18-2026/",
-   "published": "Wed, 18 Nov 2026 14:48:00 GMT",
-   "summary": "Secretary of War Pete Hegseth announced a flag officer nomination made by the president.",
-   "relevant": false,
-   "new": false
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "QA-17, 11 December 2026, Statement of the Spokesperson of the Ministry of Foreign Affairs, Öncü Keçeli, in Response to a Question Regarding the Trilateral Meeting on the Cyprus Issue Held under the Auspices of the UN Secretary-General",
+   "url": "http://www.mfa.gov.tr/sc_-17_-disisleri-bakanligi-sozcusu-oncu-keceli-nin-kibris-konusunda-bm-genel-sekreteri-nin-uhdesinde-yapilan-uclu-gorusme-hk-sc.en.mfa",
+   "published": "Fri, 11 Dec 2026 12:36:44 GMT",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-fc312920f5fc",
@@ -1098,23 +1101,7 @@
    "new": false
   },
   {
-   "id": "O-758b9c0cadbb",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 222, 15 November 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Second Ministerial Meeting on Cross-Regional Security and Connectivity to be Held on the Margins of the European Union Foreign Affairs Council",
-   "url": "http://www.mfa.gov.tr/no_-222_-sayin-bakanimizin-avrupa-birligi-dis-iliskiler-konseyi-kapsaminda-duzenlenecek-bolgelerarasi-guvenlik-ve-baglantisallik-konulu-ikinci-bakanlar-toplantisi-na-katilimi-hk.en.mfa",
-   "published": "Sun, 15 Nov 2026 14:08:59 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b2b392fcbedc",
+   "id": "O-e4682c73cd6a",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1123,14 +1110,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Inflation in France Retreats to 2.8 Percent",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/inflation-in-france-retreats-to-28-percent",
+   "title": "IEA Lowers 2027 Oil Surplus Forecast",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/iea-lowers-2027-oil-surplus-forecast",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3cc6c206e7a3",
+   "id": "O-a6e14aefbbd0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1139,46 +1126,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ ..Turkish Ambassador to Qatar to QNA: Qatar National Day Embodies Journey of Nation, Values ​​of its People, Pride in its Identity",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-turkish-ambassador-to-qatar-to-qna-qatar-national-day-embodies-journey-of-nation-values-of-its-people-pride-in-its-identity",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b23576f12d6a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kuwaiti Oil Prices Retreat to USD 74.46 a Barrel",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/kuwaiti-oil-prices-retreat-to-usd-7446-a-barrel",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-842f14ae0f64",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UN: Disruptions in Black Sea, Strait of Hormuz Worsen Plight of Developing Nations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/un-disruptions-in-black-sea-strait-of-hormuz-worsen-plight-of-developing-nations",
+   "title": "75,000 Palestinians Pray at Al-Aqsa Mosque",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/75000-palestinians-pray-at-al-aqsa-mosque",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-48d7935e8a6f",
+   "id": "O-cdf0697fdfdb",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1187,11 +1142,43 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "GCO, QF Organize Runway to Web Summit 2027",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/gco-qf-organize-runway-to-web-summit-2027",
+   "title": "French PM Survives No-Confidence Vote",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/french-pm-survives-no-confidence-vote",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-34fa911eba2e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Ambassador of Chad: National Day a Historical Milestone, Source of Pride",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-ambassador-of-chad-national-day-a-historical-milestone-source-of-pride",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-577b398fde4c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ ACTA President to QNA: National Day Embodies Values ​​of Loyalty, Reinforces Responsibility to Protect Nation's Achievements.",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-acta-president-to-qna-national-day-embodies-values-of-loyalty-reinforces-responsibility-to-protect-nations-achievements",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-776e0c4b3e1c",
@@ -1370,7 +1357,7 @@
    "new": false
   },
   {
-   "id": "O-24704d7c060a",
+   "id": "O-aca85aac9389",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1379,14 +1366,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أسعار النفط تتراجع بنحو 5 بالمئة إلى أدنى مستوياتها منذ أغسطس",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478061/ona",
+   "title": "ختام البطولة الخليجية للجولف بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478066/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3c12406b0cd7",
+   "id": "O-f7bb0046f04e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1395,14 +1382,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشرات الأسهم اليابانية تتراجع وسط خسائر لأسهم التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478060/ona",
+   "title": "الاتحاد العالمي للتنس يختار زفيريف وريباكينا الأفضل عالميًّا لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478065/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7843c51a25ff",
+   "id": "O-14d2128a78a4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1411,14 +1398,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جولدن ستيت وريورز يهزم دنفر ناجتس في دوري السلة الأمريكي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478059/ona",
+   "title": "تراجع إنتاج النفط الروسي بنحو 9 % خلال نوفمبر الماضي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478064/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-6080319669da",
+   "id": "O-67e888c1177e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1427,75 +1414,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم الأوروبية تتراجع وتتجه لتسجيل أول خسارة أسبوعية في ثلاثة أسابيع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478058/ona",
+   "title": "إعصار /كاني/ يضرب جنوب المالديف دون أضرار واسعة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478063/ona",
    "published": "",
    "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-e690770a0d14",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان توقّع اتفاقية محدثة لتوسيع أنشطة الاستكشاف والإنتاج في منطقة الامتياز 62",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478034/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-2f5932b81042",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جمعية المرأة العُمانية بمسقط تدشن مُبادرة (أبنائي مسؤوليتي)",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478037/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5056c227a777",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى /من القيم إلى الأثر/",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478038/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f2f597086c77",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "منتخبا سلطنة عُمان للرجال والشباب يشاركان في البطولة لثلاثيات للسلة بقطر",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478039/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-4285595636d2",
@@ -1530,7 +1453,7 @@
    "new": false
   },
   {
-   "id": "O-016594a1ef6e",
+   "id": "O-987886e4feb8",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1539,10 +1462,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478049/ona",
+   "title": "استشهادُ طفل فلسطيني بنيران الاحتلال الإسرائيلي في شمال قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478042/ona",
    "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": false
   },
   {
@@ -1559,6 +1482,54 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478043/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-e8552091a158",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478044/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-016594a1ef6e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478049/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5056c227a777",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى /من القيم إلى الأثر/",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478038/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1690,7 +1661,7 @@
    "new": false
   },
   {
-   "id": "O-e8552091a158",
+   "id": "O-2f5932b81042",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1699,8 +1670,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478044/ona",
+   "title": "جمعية المرأة العُمانية بمسقط تدشن مُبادرة (أبنائي مسؤوليتي)",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478037/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1738,7 +1709,7 @@
    "new": false
   },
   {
-   "id": "O-987886e4feb8",
+   "id": "O-ccec8b451016",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1747,8 +1718,24 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "استشهادُ طفل فلسطيني بنيران الاحتلال الإسرائيلي في شمال قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478042/ona",
+   "title": "مقتل ستة أشخاص في هجمات روسية على مناطق أوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478062/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2b68ff4ea721",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل شخص وإصابة 33 في هجوم روسي استهدف \"تشيرنيهيف\" بأوكرانيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478031/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1934,6 +1921,22 @@
    "new": false
   },
   {
+   "id": "O-a2ddeb5a4fd0",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "International Mountain Day: Jabal Al-Lith and Jabal Sirin Stand Out as Red Sea Landmarks",
+   "url": "https://www.spa.gov.sa/en/N2749038",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-97968329ccca",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1947,7 +1950,7 @@
    "url": "https://www.spa.gov.sa/en/N2749029",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-34702ceb540f",
@@ -1963,7 +1966,7 @@
    "url": "https://www.spa.gov.sa/en/N2749024",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-64547768b519",
@@ -2076,27 +2079,11 @@
    "published": "",
    "relevant": true,
    "new": false
-  },
-  {
-   "id": "O-2c3b218def1d",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah’s Environmental Diversity Reflects Its Geographical Richness and Strategic Location",
-   "url": "https://www.spa.gov.sa/en/N2745505",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 559 points in watch boxes",
-  "modis": "ok: 61 points in watch boxes",
+  "viirs_n20": "ok: 641 points in watch boxes",
+  "modis": "ok: 75 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 15 items",
