@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:07:40+00:00",
+ "generatedAt": "2026-12-11T23:07:23+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -441,6 +441,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-ceb8b5c485c5",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+   "published": "Fri, 11 Dec 2026 21:00:36 GMT",
+   "summary": "The War Department announced the results of the Autonomous Vehicle Orchestrator prize challenge, selecting Anduril Industries, Palantir Technologies and SpaceX. The winners demonstrated software designed to help a single operator command a mixed fleet of unmanned vehicles across multiple domains.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-813e815486c8",
    "kind": "official",
    "source": "US Department of War",
@@ -688,19 +701,6 @@
    "new": false
   },
   {
-   "id": "O-52dd153df3e0",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Secretary of War General Officer Announcements for November 18, 2026",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4653294/secretary-of-war-general-officer-announcements-for-november-18-2026/",
-   "published": "Wed, 18 Nov 2026 14:53:00 GMT",
-   "summary": "Secretary of War Pete Hegseth announced general officer nominations made by the president.",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-d9194ef0fbc6",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -714,7 +714,7 @@
    "url": "http://www.mfa.gov.tr/no_-243_-somali-de-meydana-gelen-helikopter-kazasi-hk.en.mfa",
    "published": "Fri, 11 Dec 2026 20:31:36 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ab4e4a3f9f3a",
@@ -1101,6 +1101,54 @@
    "new": false
   },
   {
+   "id": "O-9f0ce7405e75",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Foreign Ministers of Norway and Jordan Discuss Developments in Occupied Palestinian Territories",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/foreign-ministers-of-norway-and-jordan-discuss-developments-in-occupied-palestinian-territories",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-2bd242fbf9aa",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Coalition: Two Ballistic Missiles Launched toward Riyadh Intercepted and Destroyed",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/coalition-two-ballistic-missiles-launched-toward-riyadh-intercepted-and-destroyed",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-3fefef1479b5",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Visual Arts Center Presents Diverse Art Program at Darb Al Saai",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/visual-arts-center-presents-diverse-art-program-at-darb-al-saai",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-c52aaae637b2",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1114,7 +1162,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/qatar-strongly-condemns-israeli-incursion-into-syrias-quneitra-and-daraa-countryside",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6e0996838866",
@@ -1130,55 +1178,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/joint-statement-by-the-state-of-qatar-and-the-kingdom-of-the-netherlands",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-4603b85f8b21",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Bidda at Darb Al Saai: A Journey into Qatar's Maritime Heritage",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/al-bidda-at-darb-al-saai-a-journey-into-qatars-maritime-heritage",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-6a263ded210b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "King and Queen of the Netherlands Visit National Command Center",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/king-and-queen-of-the-netherlands-visit-national-command-center",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e5f4f136b7a3",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Four Palestinians Martyred in Israeli Strikes on Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/four-palestinians-martyred-in-israeli-strikes-on-gaza",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ce6b2ecb26f9",
@@ -1245,22 +1245,6 @@
    "new": false
   },
   {
-   "id": "O-80fbc10ec7aa",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "IEA Forecasts Higher Global Oil Supply in 2027",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/iea-forecasts-higher-global-oil-supply-in-2027",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-a6e14aefbbd0",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1274,22 +1258,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/75000-palestinians-pray-at-al-aqsa-mosque",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-76e7663374ab",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "CAF Announces Three Opening Ceremonies for 2027 Africa Cup of Nations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/caf-announces-three-opening-ceremonies-for-2027-africa-cup-of-nations",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1322,10 +1290,10 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/qfa-announces-departure-of-coach-julen-lopetegui",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-48070240d117",
+   "id": "O-76e7663374ab",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1334,8 +1302,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Calendar Joins Ooredoo Doha Marathon 2027 as Platinum Sponsor",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/qatar-calendar-joins-ooredoo-doha-marathon-2027-as-platinum-sponsor",
+   "title": "CAF Announces Three Opening Ceremonies for 2027 Africa Cup of Nations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/caf-announces-three-opening-ceremonies-for-2027-africa-cup-of-nations",
    "published": "",
    "relevant": false,
    "new": false
@@ -1354,7 +1322,7 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/478076/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ac3de78d4ffb",
@@ -1370,7 +1338,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478075/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2aba756ce77c",
@@ -1386,7 +1354,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478074/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-60e3e2abcc19",
@@ -2063,22 +2031,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-2c3b218def1d",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah’s Environmental Diversity Reflects Its Geographical Richness and Strategic Location",
-   "url": "https://www.spa.gov.sa/en/N2745505",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -2086,9 +2038,9 @@
   "modis": "ok: 75 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 13 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 10 items"
+  "spa": "ok: 9 items"
  }
 }
