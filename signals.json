@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:07:52+00:00",
+ "generatedAt": "2026-12-11T19:07:47+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1101,7 +1101,7 @@
    "new": false
   },
   {
-   "id": "O-80fbc10ec7aa",
+   "id": "O-124753347002",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1110,14 +1110,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "IEA Forecasts Higher Global Oil Supply in 2027",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/iea-forecasts-higher-global-oil-supply-in-2027",
+   "title": "Minister of State for Foreign Trade Affairs, Dutch Economic Affairs Minister Co-chair Qatar-Netherlands Roundtable",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/minister-of-state-for-foreign-trade-affairs-dutch-economic-affairs-minister-co-chair-qatar-netherlands-roundtable",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-267b0e5ca458",
+   "id": "O-cdaf8fbc60fd",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1126,14 +1126,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Ahmed Al Shammari Wins 50m Rifle Title at Meqdam Shooting Championship",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/ahmed-al-shammari-wins-50m-rifle-title-at-meqdam-shooting-championship",
+   "title": "Minister of Finance Meets British Chancellor of the Exchequer",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/minister-of-finance-meets-british-chancellor-of-the-exchequer",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7b606e8d792b",
+   "id": "O-351fcad78c9a",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1142,46 +1142,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Palestinians Martyred in Israeli Strikes on Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/palestinians-martyred-in-israeli-strikes-on-gaza",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-d23d555a12f0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Israeli Forces Renew Incursions into Southern Syria",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/israeli-forces-renew-incursions-into-southern-syria",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-76e7663374ab",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "CAF Announces Three Opening Ceremonies for 2027 Africa Cup of Nations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/caf-announces-three-opening-ceremonies-for-2027-africa-cup-of-nations",
+   "title": "Third Katara Falconry and Hunting Championship to Resume Tomorrow",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/third-katara-falconry-and-hunting-championship-to-resume-tomorrow",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-776e0c4b3e1c",
+   "id": "O-3677a34cb796",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1190,11 +1158,27 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "King and Queen of the Netherlands Visit Qatar National Library",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/king-and-queen-of-the-netherlands-visit-qatar-national-library",
+   "title": "Gold Prices Rise More Than 1 Percent",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/gold-prices-rise-more-than-1-percent",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-ce6b2ecb26f9",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "King of the Netherlands Visits Qatar Foundation",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/king-of-the-netherlands-visits-qatar-foundation",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-3c7a4287dd8a",
@@ -1229,7 +1213,7 @@
    "new": false
   },
   {
-   "id": "O-2a68d0d494dd",
+   "id": "O-34fa911eba2e",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1238,14 +1222,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Sierra Leone Ambassador Hails Qatar's Development Journey and Global Standing",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-day-sierra-leone-ambassador-hails-qatars-development-journey-and-global-standing",
+   "title": "National Day/ Ambassador of Chad: National Day a Historical Milestone, Source of Pride",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-ambassador-of-chad-national-day-a-historical-milestone-source-of-pride",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b5905edd5106",
+   "id": "O-267b0e5ca458",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1254,14 +1238,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/Aspire Zone Foundation Acting CEO to QNA: National Day Embodies Loyalty, Belonging .. Inspires Continued Sporting Excellence",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/national-dayaspire-zone-foundation-acting-ceo-to-qna-national-day-embodies-loyalty-belonging-inspires-continued-sporting-excellence",
+   "title": "Ahmed Al Shammari Wins 50m Rifle Title at Meqdam Shooting Championship",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/ahmed-al-shammari-wins-50m-rifle-title-at-meqdam-shooting-championship",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b034bbd728af",
+   "id": "O-80fbc10ec7aa",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1270,10 +1254,26 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Arab Media Committee Adopts QNA's Proposals for Draft Laws on Regulating Digital Media, Content Creation",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/arab-media-committee-adopts-qnas-proposals-for-draft-laws-on-regulating-digital-media-content-creation",
+   "title": "IEA Forecasts Higher Global Oil Supply in 2027",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/iea-forecasts-higher-global-oil-supply-in-2027",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a6e14aefbbd0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "75,000 Palestinians Pray at Al-Aqsa Mosque",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/75000-palestinians-pray-at-al-aqsa-mosque",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1309,7 +1309,7 @@
    "new": false
   },
   {
-   "id": "O-9d1b51da5489",
+   "id": "O-76e7663374ab",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1318,24 +1318,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Katara Announces Packed Program of Events Celebrating Qatar National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/katara-announces-packed-program-of-events-celebrating-qatar-national-day",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2364c718aaf1",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Lekhwiya Celebrates Graduation of \"Conventional Munitions Disposal\" Diploma",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/lekhwiya-celebrates-graduation-of-conventional-munitions-disposal-diploma",
+   "title": "CAF Announces Three Opening Ceremonies for 2027 Africa Cup of Nations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/caf-announces-three-opening-ceremonies-for-2027-africa-cup-of-nations",
    "published": "",
    "relevant": false,
    "new": false
@@ -1357,7 +1341,7 @@
    "new": false
   },
   {
-   "id": "O-aca85aac9389",
+   "id": "O-60e3e2abcc19",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1366,14 +1350,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ختام البطولة الخليجية للجولف بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478066/ona",
+   "title": "انطلاق منافسات كأس مسقط لقفز الحواجز الدولية",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478073/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-f7bb0046f04e",
+   "id": "O-b416d06756d9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1382,78 +1366,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاتحاد العالمي للتنس يختار زفيريف وريباكينا الأفضل عالميًّا لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478065/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-14d2128a78a4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع إنتاج النفط الروسي بنحو 9 % خلال نوفمبر الماضي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478064/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-67e888c1177e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إعصار /كاني/ يضرب جنوب المالديف دون أضرار واسعة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478063/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-60c12f247386",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478041/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-987886e4feb8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ طفل فلسطيني بنيران الاحتلال الإسرائيلي في شمال قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478042/ona",
+   "title": "مصرع 13 شخصًا إثر سقوط مروحية عسكرية في الصومال",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478072/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-ce0b61093f04",
+   "id": "O-ab7a712dea5b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1462,14 +1382,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنةُ عُمان تشارك في إطلاق المبادرة البرلمانية العالمية لنصرة القضية الفلسطينية بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478043/ona",
+   "title": "قوات إسرائيلية تتوغل في ريفي القنيطرة ودرعا جنوب سوريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478071/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-e8552091a158",
+   "id": "O-96df408eecbd",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1478,11 +1398,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478044/ona",
+   "title": "العامرات بطلاً لدوري الناشئين لكرة السلة للموسم الرياضي 2026–2027",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478070/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-016594a1ef6e",
@@ -1514,6 +1434,86 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478050/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a29ccdf5aea3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "دراسة: الذكاء الاصطناعي قد يتفوق على البشر في معظم المهام الإدراكية بحلول عام 2028",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478051/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-886cdef1b5d2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استمرار عمليات البحث عن مفقودين إثر تحطم طائرة قبالة السواحل الإسبانية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478052/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-04c13845866a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يقترب من أعلى مستوياته ويتجه لتحقيق مكاسب",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478053/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3696c86c0273",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و86 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478054/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ce0b61093f04",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان تشارك في إطلاق المبادرة البرلمانية العالمية لنصرة القضية الفلسطينية بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478043/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1661,6 +1661,38 @@
    "new": false
   },
   {
+   "id": "O-e8552091a158",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478044/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-60c12f247386",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478041/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-2f5932b81042",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1690,54 +1722,6 @@
    "url": "https://omannews.gov.om/topics/ar/125/show/478024/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f18fc8eb15a7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء المهرجان السنوي السابع للأشخاص ذوي الإعاقة بمحافظة الداخلية",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478023/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ccec8b451016",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل ستة أشخاص في هجمات روسية على مناطق أوكرانية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478062/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2b68ff4ea721",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل شخص وإصابة 33 في هجوم روسي استهدف \"تشيرنيهيف\" بأوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478031/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -2086,7 +2070,7 @@
   "modis": "ok: 75 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 10 items"
