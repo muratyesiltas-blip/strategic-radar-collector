@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T03:07:29+00:00",
+ "generatedAt": "2026-12-11T05:07:17+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -51,10 +51,10 @@
     "iran"
    ],
    "points": 736,
-   "persistentDropped": 718,
-   "newPoints": 18,
-   "newCells": 18,
-   "frpNew": 59.7,
+   "persistentDropped": 721,
+   "newPoints": 15,
+   "newCells": 15,
+   "frpNew": 58.6,
    "top": [
     {
      "lat": 28.88213,
@@ -136,10 +136,10 @@
     "iran"
    ],
    "points": 423,
-   "persistentDropped": 377,
-   "newPoints": 46,
-   "newCells": 16,
-   "frpNew": 1489.2,
+   "persistentDropped": 407,
+   "newPoints": 16,
+   "newCells": 6,
+   "frpNew": 893.1,
    "top": [
     {
      "lat": 30.97243,
@@ -158,15 +158,6 @@
      "time": "2026-12-10 10:21Z",
      "cell": "31.0,48.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.5729,30.97291,11z"
-    },
-    {
-     "lat": 30.94748,
-     "lon": 48.54241,
-     "frp": 129.65,
-     "sensor": "modis",
-     "time": "2026-12-09 12:04Z",
-     "cell": "30.9,48.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54241,30.94748,11z"
     },
     {
      "lat": 30.97339,
@@ -196,15 +187,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.57383,30.97804,11z"
     },
     {
-     "lat": 30.93781,
-     "lon": 48.54476,
-     "frp": 99.14,
-     "sensor": "modis",
-     "time": "2026-12-09 12:04Z",
-     "cell": "30.9,48.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54476,30.93781,11z"
-    },
-    {
      "lat": 30.95774,
      "lon": 48.43114,
      "frp": 91.05,
@@ -212,6 +194,24 @@
      "time": "2026-12-10 10:21Z",
      "cell": "31.0,48.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.43114,30.95774,11z"
+    },
+    {
+     "lat": 30.9554,
+     "lon": 48.43292,
+     "frp": 50.43,
+     "sensor": "viirs_n20",
+     "time": "2026-12-10 10:21Z",
+     "cell": "31.0,48.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.43292,30.9554,11z"
+    },
+    {
+     "lat": 30.97294,
+     "lon": 48.56544,
+     "frp": 45.37,
+     "sensor": "viirs_n20",
+     "time": "2026-12-10 10:21Z",
+     "cell": "31.0,48.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.56544,30.97294,11z"
     }
    ]
   },
@@ -222,30 +222,11 @@
     "gulf"
    ],
    "points": 6,
-   "persistentDropped": 4,
-   "newPoints": 2,
-   "newCells": 1,
-   "frpNew": 2.5,
-   "top": [
-    {
-     "lat": 14.14396,
-     "lon": 43.23269,
-     "frp": 1.35,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 10:38Z",
-     "cell": "14.1,43.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.23269,14.14396,11z"
-    },
-    {
-     "lat": 14.14342,
-     "lon": 43.22897,
-     "frp": 1.1,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 10:38Z",
-     "cell": "14.1,43.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.22897,14.14342,11z"
-    }
-   ]
+   "persistentDropped": 6,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -304,10 +285,10 @@
     "pkk"
    ],
    "points": 80,
-   "persistentDropped": 6,
-   "newPoints": 74,
-   "newCells": 32,
-   "frpNew": 381.6,
+   "persistentDropped": 22,
+   "newPoints": 58,
+   "newCells": 27,
+   "frpNew": 313.5,
    "top": [
     {
      "lat": 37.15579,
@@ -1497,22 +1478,6 @@
    "new": false
   },
   {
-   "id": "O-1aec13078821",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المدينةُ الطبّيةُ للأجهزة العسكريّة والأمنيّة تنجح في زراعة جهاز إعادة التزامن القلبي (CRT-D)",
-   "url": "https://omannews.gov.om/topics/ar/87/show/478005/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-c47b8eab9d27",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1591,6 +1556,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-1b60ed00585e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اللجنة الوطنية للتنافسية تناقش الخطط السنوية للفرق الوطنية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478013/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-ce0b61093f04",
@@ -1997,6 +1978,22 @@
    "new": false
   },
   {
+   "id": "O-64547768b519",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Night Lights Showcase Jeddah's Landmarks and Waterfront",
+   "url": "https://www.spa.gov.sa/en/N2748774",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b96a5efebbe1",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -2117,6 +2114,6 @@
   "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 7 items"
+  "spa": "ok: 8 items"
  }
 }
