@@ -1,401 +1,8 @@
 {
- "generatedAt": "2026-12-10T23:07:58+00:00",
+ "generatedAt": "2026-12-11T01:07:37+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
- "thermal": {
-  "hormuz": {
-   "label": "Strait of Hormuz and approaches",
-   "files": [
-    "iran",
-    "gulf"
-   ],
-   "points": 16,
-   "persistentDropped": 15,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 5.4,
-   "top": [
-    {
-     "lat": 27.0875,
-     "lon": 56.9828,
-     "frp": 5.36,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 08:41Z",
-     "cell": "27.1,57.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.9828,27.0875,11z"
-    }
-   ]
-  },
-  "gulf_north": {
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "points": 468,
-   "persistentDropped": 462,
-   "newPoints": 6,
-   "newCells": 6,
-   "frpNew": 17.7,
-   "top": [
-    {
-     "lat": 25.24975,
-     "lon": 48.10693,
-     "frp": 12.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "25.2,48.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.10693,25.24975,11z"
-    },
-    {
-     "lat": 27.74758,
-     "lon": 52.14923,
-     "frp": 2.34,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 21:25Z",
-     "cell": "27.7,52.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14923,27.74758,11z"
-    },
-    {
-     "lat": 24.16155,
-     "lon": 49.09337,
-     "frp": 0.85,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "24.2,49.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.09337,24.16155,11z"
-    },
-    {
-     "lat": 27.9464,
-     "lon": 52.07613,
-     "frp": 0.76,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "27.9,52.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.07613,27.9464,11z"
-    },
-    {
-     "lat": 25.49678,
-     "lon": 50.79055,
-     "frp": 0.73,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "25.5,50.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.79055,25.49678,11z"
-    },
-    {
-     "lat": 28.58522,
-     "lon": 51.59011,
-     "frp": 0.48,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "28.6,51.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.59011,28.58522,11z"
-    }
-   ]
-  },
-  "iran_south": {
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "points": 314,
-   "persistentDropped": 279,
-   "newPoints": 35,
-   "newCells": 11,
-   "frpNew": 1463.4,
-   "top": [
-    {
-     "lat": 30.97243,
-     "lon": 48.56843,
-     "frp": 179.12,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "31.0,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.56843,30.97243,11z"
-    },
-    {
-     "lat": 30.97291,
-     "lon": 48.5729,
-     "frp": 179.12,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "31.0,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.5729,30.97291,11z"
-    },
-    {
-     "lat": 30.94748,
-     "lon": 48.54241,
-     "frp": 129.65,
-     "sensor": "modis",
-     "time": "2026-12-09 12:04Z",
-     "cell": "30.9,48.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54241,30.94748,11z"
-    },
-    {
-     "lat": 30.97339,
-     "lon": 48.56992,
-     "frp": 108.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "31.0,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.56992,30.97339,11z"
-    },
-    {
-     "lat": 30.97384,
-     "lon": 48.5744,
-     "frp": 108.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "31.0,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.5744,30.97384,11z"
-    },
-    {
-     "lat": 30.97804,
-     "lon": 48.57383,
-     "frp": 108.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "31.0,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.57383,30.97804,11z"
-    },
-    {
-     "lat": 30.93781,
-     "lon": 48.54476,
-     "frp": 99.14,
-     "sensor": "modis",
-     "time": "2026-12-09 12:04Z",
-     "cell": "30.9,48.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.54476,30.93781,11z"
-    },
-    {
-     "lat": 30.95774,
-     "lon": 48.43114,
-     "frp": 91.05,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:21Z",
-     "cell": "31.0,48.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.43114,30.95774,11z"
-    }
-   ]
-  },
-  "red_sea_yemen": {
-   "label": "Hodeidah, the Yemeni Red Sea coast and Bab al-Mandeb",
-   "files": [
-    "mideast",
-    "gulf"
-   ],
-   "points": 4,
-   "persistentDropped": 2,
-   "newPoints": 2,
-   "newCells": 1,
-   "frpNew": 2.5,
-   "top": [
-    {
-     "lat": 14.14396,
-     "lon": 43.23269,
-     "frp": 1.35,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 10:38Z",
-     "cell": "14.1,43.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.23269,14.14396,11z"
-    },
-    {
-     "lat": 14.14342,
-     "lon": 43.22897,
-     "frp": 1.1,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 10:38Z",
-     "cell": "14.1,43.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.22897,14.14342,11z"
-    }
-   ]
-  },
-  "iraq_kurdistan": {
-   "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
-   "files": [
-    "pkk",
-    "mideast"
-   ],
-   "points": 22,
-   "persistentDropped": 18,
-   "newPoints": 4,
-   "newCells": 4,
-   "frpNew": 4.2,
-   "top": [
-    {
-     "lat": 36.73691,
-     "lon": 42.91432,
-     "frp": 1.37,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.7,42.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.91432,36.73691,11z"
-    },
-    {
-     "lat": 36.4416,
-     "lon": 42.93047,
-     "frp": 1.09,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.4,42.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.93047,36.4416,11z"
-    },
-    {
-     "lat": 36.73205,
-     "lon": 43.28055,
-     "frp": 1.03,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.7,43.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.28055,36.73205,11z"
-    },
-    {
-     "lat": 37.07949,
-     "lon": 42.55714,
-     "frp": 0.73,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "37.1,42.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.55714,37.07949,11z"
-    }
-   ]
-  },
-  "syria_ne": {
-   "label": "Northeast Syria",
-   "files": [
-    "syria",
-    "pkk"
-   ],
-   "points": 80,
-   "persistentDropped": 6,
-   "newPoints": 74,
-   "newCells": 32,
-   "frpNew": 381.6,
-   "top": [
-    {
-     "lat": 37.15579,
-     "lon": 40.69413,
-     "frp": 15.77,
-     "sensor": "modis",
-     "time": "2026-12-10 12:44Z",
-     "cell": "37.2,40.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.69413,37.15579,11z"
-    },
-    {
-     "lat": 37.03402,
-     "lon": 39.65145,
-     "frp": 13.25,
-     "sensor": "modis",
-     "time": "2026-12-10 12:44Z",
-     "cell": "37.0,39.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.65145,37.03402,11z"
-    },
-    {
-     "lat": 37.14842,
-     "lon": 39.7898,
-     "frp": 13.2,
-     "sensor": "modis",
-     "time": "2026-12-10 12:44Z",
-     "cell": "37.1,39.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.7898,37.14842,11z"
-    },
-    {
-     "lat": 36.77629,
-     "lon": 39.49071,
-     "frp": 13.13,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:23Z",
-     "cell": "36.8,39.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.49071,36.77629,11z"
-    },
-    {
-     "lat": 37.03225,
-     "lon": 39.64035,
-     "frp": 12.42,
-     "sensor": "modis",
-     "time": "2026-12-10 12:44Z",
-     "cell": "37.0,39.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.64035,37.03225,11z"
-    },
-    {
-     "lat": 37.0601,
-     "lon": 40.32435,
-     "frp": 12.25,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:25Z",
-     "cell": "37.1,40.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.32435,37.0601,11z"
-    },
-    {
-     "lat": 37.07024,
-     "lon": 40.60231,
-     "frp": 11.67,
-     "sensor": "modis",
-     "time": "2026-12-10 12:44Z",
-     "cell": "37.1,40.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.60231,37.07024,11z"
-    },
-    {
-     "lat": 37.14823,
-     "lon": 40.70696,
-     "frp": 11.31,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 10:25Z",
-     "cell": "37.1,40.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.70696,37.14823,11z"
-    }
-   ]
-  },
-  "levant": {
-   "label": "Gaza, Israel, Lebanon and southwest Syria",
-   "files": [
-    "israel",
-    "mideast",
-    "syria"
-   ],
-   "points": 4,
-   "persistentDropped": 3,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 0.8,
-   "top": [
-    {
-     "lat": 31.15561,
-     "lon": 34.81066,
-     "frp": 0.78,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "31.2,34.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.81066,31.15561,11z"
-    }
-   ]
-  },
-  "black_sea_crimea": {
-   "label": "Crimea, Novorossiysk and the Kerch Strait",
-   "files": [
-    "russia"
-   ],
-   "points": 0,
-   "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
-  },
-  "ukraine_east": {
-   "label": "The front line in eastern and southern Ukraine",
-   "files": [
-    "russia"
-   ],
-   "points": 0,
-   "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
-  }
- },
+ "thermal": {},
  "alerts": [
   {
    "id": "T-db5ad0906557",
@@ -1154,7 +761,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/turkish-arab-trade-reaches-usd-95-billion",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-18b0345a39f5",
@@ -1170,7 +777,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/doha-finalizes-preparations-for-gulf-u21-3x3-basketball-championship",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bb3a96d9cc5e",
@@ -1186,7 +793,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/uk-bans-eritreans-over-refusal-to-accept-deportees",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e33bbb5ef0f6",
@@ -1202,7 +809,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/turkiye-azerbaijan-and-georgia-launch-joint-security-mechanism",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-93543b7d3203",
@@ -1218,7 +825,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/university-of-doha-for-science-and-technology-celebrates-national-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-776e0c4b3e1c",
@@ -1234,7 +841,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/king-and-queen-of-the-netherlands-visit-qatar-national-library",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-be21d55cf5af",
@@ -1314,7 +921,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/10/fifa-world-cup-u-17-spain-and-italy-through-to-the-final",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-48070240d117",
@@ -2074,8 +1681,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 826 points in watch boxes",
-  "modis": "ok: 82 points in watch boxes",
+  "viirs_n20": "error: <urlopen error [Errno 101] Network is unreachable>",
+  "modis": "error: <urlopen error [Errno 101] Network is unreachable>",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 15 items",
