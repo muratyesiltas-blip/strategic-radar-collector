@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:07:17+00:00",
+ "generatedAt": "2026-12-11T05:58:20+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 52,
-   "persistentDropped": 49,
+   "points": 39,
+   "persistentDropped": 36,
    "newPoints": 3,
    "newCells": 3,
    "frpNew": 10.6,
@@ -50,11 +50,11 @@
     "gulf",
     "iran"
    ],
-   "points": 736,
-   "persistentDropped": 721,
-   "newPoints": 15,
-   "newCells": 15,
-   "frpNew": 58.6,
+   "points": 340,
+   "persistentDropped": 330,
+   "newPoints": 10,
+   "newCells": 9,
+   "frpNew": 59.0,
    "top": [
     {
      "lat": 28.88213,
@@ -66,13 +66,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00161,28.88213,11z"
     },
     {
-     "lat": 25.24975,
-     "lon": 48.10693,
-     "frp": 12.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:07Z",
-     "cell": "25.2,48.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.10693,25.24975,11z"
+     "lat": 28.88268,
+     "lon": 48.00229,
+     "frp": 18.03,
+     "sensor": "modis",
+     "time": "2026-12-11 00:43Z",
+     "cell": "28.9,48.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00229,28.88268,11z"
     },
     {
      "lat": 28.93788,
@@ -102,15 +102,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.26515,25.74162,11z"
     },
     {
-     "lat": 27.74758,
-     "lon": 52.14923,
-     "frp": 2.34,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 21:25Z",
-     "cell": "27.7,52.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.14923,27.74758,11z"
-    },
-    {
      "lat": 27.76006,
      "lon": 52.14,
      "frp": 1.73,
@@ -127,6 +118,15 @@
      "time": "2026-12-10 22:48Z",
      "cell": "26.3,49.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.94532,26.27816,11z"
+    },
+    {
+     "lat": 25.82319,
+     "lon": 50.13305,
+     "frp": 1.27,
+     "sensor": "viirs_n20",
+     "time": "2026-12-10 22:48Z",
+     "cell": "25.8,50.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.13305,25.82319,11z"
     }
    ]
   },
@@ -135,11 +135,11 @@
    "files": [
     "iran"
    ],
-   "points": 423,
-   "persistentDropped": 407,
-   "newPoints": 16,
-   "newCells": 6,
-   "frpNew": 893.1,
+   "points": 167,
+   "persistentDropped": 154,
+   "newPoints": 13,
+   "newCells": 5,
+   "frpNew": 888.6,
    "top": [
     {
      "lat": 30.97243,
@@ -221,8 +221,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 6,
-   "persistentDropped": 6,
+   "points": 2,
+   "persistentDropped": 2,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -234,49 +234,12 @@
     "pkk",
     "mideast"
    ],
-   "points": 23,
-   "persistentDropped": 19,
-   "newPoints": 4,
-   "newCells": 4,
-   "frpNew": 4.2,
-   "top": [
-    {
-     "lat": 36.73691,
-     "lon": 42.91432,
-     "frp": 1.37,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.7,42.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.91432,36.73691,11z"
-    },
-    {
-     "lat": 36.4416,
-     "lon": 42.93047,
-     "frp": 1.09,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.4,42.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.93047,36.4416,11z"
-    },
-    {
-     "lat": 36.73205,
-     "lon": 43.28055,
-     "frp": 1.03,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "36.7,43.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.28055,36.73205,11z"
-    },
-    {
-     "lat": 37.07949,
-     "lon": 42.55714,
-     "frp": 0.73,
-     "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "37.1,42.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.55714,37.07949,11z"
-    }
-   ]
+   "points": 1,
+   "persistentDropped": 1,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "syria_ne": {
    "label": "Northeast Syria",
@@ -284,8 +247,8 @@
     "syria",
     "pkk"
    ],
-   "points": 80,
-   "persistentDropped": 22,
+   "points": 69,
+   "persistentDropped": 11,
    "newPoints": 58,
    "newCells": 27,
    "frpNew": 313.5,
@@ -371,20 +334,29 @@
     "mideast",
     "syria"
    ],
-   "points": 4,
-   "persistentDropped": 3,
-   "newPoints": 1,
+   "points": 2,
+   "persistentDropped": 0,
+   "newPoints": 2,
    "newCells": 1,
-   "frpNew": 0.8,
+   "frpNew": 2.3,
    "top": [
     {
-     "lat": 31.15561,
-     "lon": 34.81066,
-     "frp": 0.78,
+     "lat": 31.91836,
+     "lon": 34.89464,
+     "frp": 1.38,
      "sensor": "viirs_n20",
-     "time": "2026-12-09 23:05Z",
-     "cell": "31.2,34.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.81066,31.15561,11z"
+     "time": "2026-12-11 00:28Z",
+     "cell": "31.9,34.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.89464,31.91836,11z"
+    },
+    {
+     "lat": 31.91987,
+     "lon": 34.89678,
+     "frp": 0.95,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 00:28Z",
+     "cell": "31.9,34.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.89678,31.91987,11z"
     }
    ]
   },
@@ -1158,6 +1130,22 @@
    "new": false
   },
   {
+   "id": "O-0e7efa92e2bc",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom.",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/coalition-announces-interception-destruction-of-two-drones-launched-by-houthi-group-toward-riyadh-region-south-of-the-kingdom",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-2802795d6cc8",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1219,22 +1207,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/turkiye-azerbaijan-and-georgia-launch-joint-security-mechanism",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-93543b7d3203",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "University of Doha for Science and Technology Celebrates National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/university-of-doha-for-science-and-technology-celebrates-national-day",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1571,7 +1543,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478013/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ce0b61093f04",
@@ -1991,7 +1963,7 @@
    "url": "https://www.spa.gov.sa/en/N2748774",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b96a5efebbe1",
@@ -2107,8 +2079,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 1242 points in watch boxes",
-  "modis": "ok: 82 points in watch boxes",
+  "viirs_n20": "ok: 559 points in watch boxes",
+  "modis": "ok: 61 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 15 items",
