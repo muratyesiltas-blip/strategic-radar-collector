@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:07:23+00:00",
+ "generatedAt": "2026-12-11T23:36:17+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -451,7 +451,7 @@
    "published": "Fri, 11 Dec 2026 21:00:36 GMT",
    "summary": "The War Department announced the results of the Autonomous Vehicle Orchestrator prize challenge, selecting Anduril Industries, Palantir Technologies and SpaceX. The winners demonstrated software designed to help a single operator command a mixed fleet of unmanned vehicles across multiple domains.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-813e815486c8",
@@ -1114,7 +1114,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/foreign-ministers-of-norway-and-jordan-discuss-developments-in-occupied-palestinian-territories",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2bd242fbf9aa",
@@ -1130,7 +1130,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/coalition-two-ballistic-missiles-launched-toward-riyadh-intercepted-and-destroyed",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3fefef1479b5",
@@ -1146,7 +1146,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/visual-arts-center-presents-diverse-art-program-at-darb-al-saai",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c52aaae637b2",
