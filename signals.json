@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:07:19+00:00",
+ "generatedAt": "2026-12-12T11:07:18+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -574,6 +574,22 @@
    "new": false
   },
   {
+   "id": "O-775e6526c7e4",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 245, 12 December 2026, Regarding the Attack Targeting the Islamic Center in the United States",
+   "url": "http://www.mfa.gov.tr/no_-245_-abd-deki-islam-merkezi-ne-yonelik-saldiri-hk.en.mfa",
+   "published": "Sat, 12 Dec 2026 09:00:49 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-fd3a50667c20",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -585,9 +601,9 @@
    "lang": "en",
    "title": "No: 244, 12 December 2026, Regarding Israel’s Violations in Southern Syria",
    "url": "http://www.mfa.gov.tr/no_-244_-israil-in-suriye-nin-guneyindeki-ihlalleri-hk.en.mfa",
-   "published": "Sat, 12 Dec 2026 08:02:13 GMT",
+   "published": "Sat, 12 Dec 2026 08:50:02 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d9194ef0fbc6",
@@ -601,7 +617,7 @@
    "lang": "en",
    "title": "No: 243, 11 December 2026, Regarding the Helicopter Crash in Somalia",
    "url": "http://www.mfa.gov.tr/no_-243_-somali-de-meydana-gelen-helikopter-kazasi-hk.en.mfa",
-   "published": "Fri, 11 Dec 2026 20:31:36 GMT",
+   "published": "Sat, 12 Dec 2026 08:38:16 GMT",
    "relevant": true,
    "new": false
   },
@@ -617,7 +633,7 @@
    "lang": "en",
    "title": "QA-17, 11 December 2026, Statement of the Spokesperson of the Ministry of Foreign Affairs, Öncü Keçeli, in Response to a Question Regarding the Trilateral Meeting on the Cyprus Issue Held under the Auspices of the UN Secretary-General",
    "url": "http://www.mfa.gov.tr/sc_-17_-disisleri-bakanligi-sozcusu-oncu-keceli-nin-kibris-konusunda-bm-genel-sekreteri-nin-uhdesinde-yapilan-uclu-gorusme-hk-sc.en.mfa",
-   "published": "Fri, 11 Dec 2026 12:36:44 GMT",
+   "published": "Fri, 11 Dec 2026 20:37:18 GMT",
    "relevant": true,
    "new": false
   },
@@ -958,23 +974,7 @@
    "new": false
   },
   {
-   "id": "O-b029c90ccfe1",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "Joint Statement by the Foreign Ministers of Türkiye, Algeria, Egypt, Indonesia, Jordan, Kuwait, Libya, Maldives, Niger, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, UAE, 19 November 2026",
-   "url": "http://www.mfa.gov.tr/joint-statement-19-november-2026.en.mfa",
-   "published": "Thu, 19 Nov 2026 19:17:52 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-63982ac2d7bd",
+   "id": "O-8ce67bd41e0d",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -983,8 +983,88 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "In a Talk Held by Qatar Museums, King and Queen of the Netherlands Highlight Importance of Cultural Cooperation Between Qatar and The Netherlands",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/in-a-talk-held-by-qatar-museums-king-and-queen-of-the-netherlands-highlight-importance-of-cultural-cooperation-between-qatar-and-the-netherlands",
+   "title": "Kuwaiti Oil Price Falls USD 3.88 a Barrel",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/kuwaiti-oil-price-falls-usd-388-a-barrel",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0bf5087aa2b7",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Deputy Prime Minister and Minister of State for Defense Affairs Crowns Winners of Second Meqdam Shooting Championship",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/deputy-prime-minister-and-minister-of-state-for-defense-affairs-crowns-winners-of-second-meqdam-shooting-championship",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-26b4e89eba28",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ NCSA President: National Day Highlights Qatar's Founding Legacy and Enduring Values",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-ncsa-president-national-day-highlights-qatars-founding-legacy-and-enduring-values",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-07c54feca7e4",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Ministry of Public Health Organizes Workshop on National Clinical Effectiveness Program 2027-2030",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/ministry-of-public-health-organizes-workshop-on-national-clinical-effectiveness-program-2027-2030",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4fec34c7d9e6",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Strategic Partnership Between Invest Qatar and High Tech NL",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/strategic-partnership-between-invest-qatar-and-high-tech-nl",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-078e186c3c9b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ German Ambassador to QNA: National Day Represents Strong Sense of National Identity, Shared Pride",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-german-ambassador-to-qna-national-day-represents-strong-sense-of-national-identity-shared-pride",
    "published": "",
    "relevant": false,
    "new": true
@@ -1003,7 +1083,23 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-dominican-republic-ambassador-to-qna-affirms-qatars-nation-building-and-development-journey",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-d0d247fca30d",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day / PHCC Managing Director to QNA: We Focus on a Comprehensive System of Programs and Projects to Deliver Safe and Integrated Care",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-phcc-managing-director-to-qna-we-focus-on-a-comprehensive-system-of-programs-and-projects-to-deliver-safe-and-integrated-care",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-cd03b2d602a7",
@@ -1019,118 +1115,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/qnb-expects-ecb-to-hike-rates-in-december",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f08e901faa4f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "The Prime Minister Sends Congratulations to President of Kenya",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/the-prime-minister-sends-congratulations-to-president-of-kenya",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4bfe32148684",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HH the Deputy Amir Sends Congratulations to President of Kenya",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/hh-the-deputy-amir-sends-congratulations-to-president-of-kenya",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ce6b2ecb26f9",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "King of the Netherlands Visits Qatar Foundation",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/king-of-the-netherlands-visits-qatar-foundation",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-124753347002",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Trade Affairs, Dutch Economic Affairs Minister Co-chair Qatar-Netherlands Roundtable",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/minister-of-state-for-foreign-trade-affairs-dutch-economic-affairs-minister-co-chair-qatar-netherlands-roundtable",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-34fa911eba2e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Ambassador of Chad: National Day a Historical Milestone, Source of Pride",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/national-day-ambassador-of-chad-national-day-a-historical-milestone-source-of-pride",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-267b0e5ca458",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Ahmed Al Shammari Wins 50m Rifle Title at Meqdam Shooting Championship",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/ahmed-al-shammari-wins-50m-rifle-title-at-meqdam-shooting-championship",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a6e14aefbbd0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "75,000 Palestinians Pray at Al-Aqsa Mosque",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/75000-palestinians-pray-at-al-aqsa-mosque",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1198,7 +1182,7 @@
    "new": false
   },
   {
-   "id": "O-a41af2656449",
+   "id": "O-85cb75aaf488",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1207,30 +1191,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السلطان يقيم حفل عشاء بمناسبة يوم قوات السلطان المسلحة",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478076/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4242db4d83b8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إصابة مئات الأشخاص جراء انفجار في منشأة صناعية قرب بلغراد",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478085/ona",
+   "title": "توقيع مذكرة تعاون لتشغيل أول حافلة بالهيدروجين الأخضر في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478098/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-5dfe03917dac",
+   "id": "O-a6cf633faea0",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1239,14 +1207,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "المستشفى السلطاني يوطّن فحصًا جزيئيًّا متقدمًا للأورام",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478084/ona",
+   "title": "بنك مسقط يحتفي بتخريج 210 من الكفاءات العُمانية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478097/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-e8a54fe2a4db",
+   "id": "O-917d8c920564",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1255,30 +1223,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مقتل شخص وإصابة آخر في هجوم استهدف مركزًا إسلاميًا بالولايات المتحدة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478083/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-ee04b6ab9dfd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ولاية بدية تحتضن فعاليات ركضة العرضة للهجن",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478082/ona",
+   "title": "مركز التواصل الحكومي يعلن تنفيذ مختبر لدعم صنّاع المحتوى بالتعاون مع مركز الشباب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478096/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-5920396099d6",
+   "id": "O-0637a5cda8b5",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1287,14 +1239,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أستون مارتن يعيّن البريطاني جوناثان ويتلي مديرًا للفريق",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478056/ona",
+   "title": "غدًا.. انطلاق أعمال النسخة الثانية من ملتقى نمو ريادي 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478095/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-1162a676d4f0",
+   "id": "O-e7e9fd2077cf",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1303,11 +1255,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع الإصابات بفيروس إيبولا في الكونجو الديمقراطية إلى أكثر من 13 ألف حالة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478057/ona",
+   "title": "ريسوت للأسمنت توقّع اتفاقية لاستكمال إنشاء محطة استغلال الطاقة الحرارية المفقودة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478094/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-6080319669da",
@@ -1369,6 +1321,86 @@
    "lang": "ar",
    "title": "أسعار النفط تتراجع بنحو 5 بالمئة إلى أدنى مستوياتها منذ أغسطس",
    "url": "https://omannews.gov.om/topics/ar/7/show/478061/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ccec8b451016",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل ستة أشخاص في هجمات روسية على مناطق أوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478062/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-67e888c1177e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إعصار /كاني/ يضرب جنوب المالديف دون أضرار واسعة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478063/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2363630c3da1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤتمر عُمان الدولي العاشر للأمراض الجلدية يوصي بتطوير استراتيجية وطنية لصحة الجلد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478088/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d96d16b5f9c8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسبوع القادم .. سلطنة عُمان تستضيف الملتقى العربي لحماية المحميات البحرية والتنمية المستدامة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478086/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-5dfe03917dac",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المستشفى السلطاني يوطّن فحصًا جزيئيًّا متقدمًا للأورام",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478084/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1438,54 +1470,6 @@
    "new": false
   },
   {
-   "id": "O-5056c227a777",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظم ملتقى /من القيم إلى الأثر/",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478038/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0524403c891d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تدشين محطة التبريد المناطقي المستدام وبدء تشغيلها بمجمع الابتكار مسقط",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478035/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8e65d6ed2c51",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وكيل الخارجية للشؤون السياسية يتسلم نسخة من أوراق اعتماد السفير الإيرلندي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478029/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-2a43aef0ff77",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1550,6 +1534,38 @@
    "new": false
   },
   {
+   "id": "O-0b42fb027fec",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤتمر التمريض بإبراء يستعرض الممارسات السريرية وسلامة المرضى",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478087/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ee04b6ab9dfd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ولاية بدية تحتضن فعاليات ركضة العرضة للهجن",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478082/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-e8552091a158",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1561,38 +1577,6 @@
    "lang": "ar",
    "title": "ثمانية أشواط في السباق الثامن لسباقات الخيل بمضمار الرحبة",
    "url": "https://omannews.gov.om/topics/ar/121/show/478044/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-60c12f247386",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعةُ ظفار تحتفي بتخريج دفعة من طلبة كليات التجارة والهندسة والحقوق",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478041/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2f5932b81042",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جمعية المرأة العُمانية بمسقط تدشن مُبادرة (أبنائي مسؤوليتي)",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478037/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1895,7 +1879,7 @@
   "modis": "ok: 63 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 13 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 7 items"
