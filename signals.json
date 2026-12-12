@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:36:17+00:00",
+ "generatedAt": "2026-12-12T01:06:57+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -441,6 +441,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-5b41f0782657",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of December 2026 U.S.-China Defense Policy Coordination Talks",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4674361/readout-of-december-2026-us-china-defense-policy-coordination-talks/",
+   "published": "Fri, 11 Dec 2026 23:29:00 GMT",
+   "summary": "Alvaro Smith, deputy assistant secretary of war for China, Taiwan and Mongolia, met with the deputy director of the Central Military Commission Office for International Military Cooperation, in Beijing, China.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-ceb8b5c485c5",
    "kind": "official",
    "source": "US Department of War",
@@ -684,19 +697,6 @@
    "url": "https://www.war.gov/News/Releases/Release/Article/4652907/readout-of-secretary-of-war-pete-hegseths-meeting-with-venezuelas-president-del/",
    "published": "Wed, 18 Nov 2026 22:29:00 GMT",
    "summary": "Secretary of War Pete Hegseth met with Venezuelan President Delcy Rodriguez at the Miraflores Palace in Caracas, where he reiterated his support of President Trump's three-phase plan for the country.",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-201361127c76",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Colombia's Minister of National Defense Jorge Mora",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4653417/readout-of-secretary-of-war-pete-hegseths-meeting-with-colombias-minister-of-na/",
-   "published": "Wed, 18 Nov 2026 15:46:00 GMT",
-   "summary": "Secretary of War Pete Hegseth met with his Colombian counterpart, Minister of National Defense Jorge Mora, and the Colombian Minister of Foreign Affairs Omar Bula Escobar in Bogotá, Colombia.",
    "relevant": false,
    "new": false
   },
