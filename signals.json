@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:07:26+00:00",
+ "generatedAt": "2026-12-12T07:07:05+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 63,
-   "persistentDropped": 59,
-   "newPoints": 4,
-   "newCells": 4,
-   "frpNew": 13.7,
+   "points": 24,
+   "persistentDropped": 22,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 8.5,
    "top": [
     {
      "lat": 27.35179,
@@ -23,24 +23,6 @@
      "time": "2026-12-11 10:02Z",
      "cell": "27.4,56.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.63794,27.35179,11z"
-    },
-    {
-     "lat": 25.06865,
-     "lon": 56.24778,
-     "frp": 4.54,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "25.1,56.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.24778,25.06865,11z"
-    },
-    {
-     "lat": 25.55467,
-     "lon": 56.22416,
-     "frp": 0.71,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "25.6,56.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.22416,25.55467,11z"
     },
     {
      "lat": 27.33523,
@@ -59,21 +41,12 @@
     "gulf",
     "iran"
    ],
-   "points": 690,
-   "persistentDropped": 666,
-   "newPoints": 24,
-   "newCells": 15,
-   "frpNew": 81.4,
+   "points": 386,
+   "persistentDropped": 371,
+   "newPoints": 15,
+   "newCells": 11,
+   "frpNew": 40.5,
    "top": [
-    {
-     "lat": 28.88213,
-     "lon": 48.00161,
-     "frp": 27.39,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "28.9,48.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00161,28.88213,11z"
-    },
     {
      "lat": 28.88268,
      "lon": 48.00229,
@@ -102,24 +75,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.86013,26.60118,11z"
     },
     {
-     "lat": 28.93788,
-     "lon": 47.94928,
-     "frp": 2.96,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "28.9,47.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.94928,28.93788,11z"
-    },
-    {
-     "lat": 29.19653,
-     "lon": 47.57652,
-     "frp": 2.41,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:48Z",
-     "cell": "29.2,47.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.57652,29.19653,11z"
-    },
-    {
      "lat": 25.74298,
      "lon": 49.26495,
      "frp": 2.4,
@@ -136,6 +91,33 @@
      "time": "2026-12-11 22:31Z",
      "cell": "25.7,49.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.26878,25.74239,11z"
+    },
+    {
+     "lat": 27.76226,
+     "lon": 52.13836,
+     "frp": 1.82,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 22:29Z",
+     "cell": "27.8,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.13836,27.76226,11z"
+    },
+    {
+     "lat": 26.53213,
+     "lon": 51.94929,
+     "frp": 1.56,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 22:29Z",
+     "cell": "26.5,51.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.94929,26.53213,11z"
+    },
+    {
+     "lat": 25.82626,
+     "lon": 50.13272,
+     "frp": 1.56,
+     "sensor": "viirs_n20",
+     "time": "2026-12-11 22:29Z",
+     "cell": "25.8,50.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.13272,25.82626,11z"
     }
    ]
   },
@@ -144,11 +126,11 @@
    "files": [
     "iran"
    ],
-   "points": 313,
-   "persistentDropped": 308,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 26.1,
+   "points": 158,
+   "persistentDropped": 155,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 23.3,
    "top": [
     {
      "lat": 31.10289,
@@ -160,15 +142,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.56659,31.10289,11z"
     },
     {
-     "lat": 29.39283,
-     "lon": 55.66457,
-     "frp": 1.95,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:46Z",
-     "cell": "29.4,55.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.66457,29.39283,11z"
-    },
-    {
      "lat": 29.36928,
      "lon": 52.61229,
      "frp": 1.6,
@@ -176,15 +149,6 @@
      "time": "2026-12-11 22:29Z",
      "cell": "29.4,52.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.61229,29.36928,11z"
-    },
-    {
-     "lat": 29.37144,
-     "lon": 52.61084,
-     "frp": 0.89,
-     "sensor": "viirs_n20",
-     "time": "2026-12-10 22:46Z",
-     "cell": "29.4,52.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.61084,29.37144,11z"
     },
     {
      "lat": 30.65553,
@@ -203,12 +167,21 @@
     "mideast",
     "gulf"
    ],
-   "points": 7,
-   "persistentDropped": 5,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 10.1,
+   "points": 6,
+   "persistentDropped": 3,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 20.8,
    "top": [
+    {
+     "lat": 16.73007,
+     "lon": 42.80305,
+     "frp": 10.69,
+     "sensor": "modis",
+     "time": "2026-12-12 01:24Z",
+     "cell": "16.7,42.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.80305,16.73007,11z"
+    },
     {
      "lat": 12.87585,
      "lon": 44.04553,
@@ -235,8 +208,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 3,
-   "persistentDropped": 3,
+   "points": 6,
+   "persistentDropped": 6,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -248,8 +221,8 @@
     "syria",
     "pkk"
    ],
-   "points": 70,
-   "persistentDropped": 70,
+   "points": 3,
+   "persistentDropped": 3,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -262,11 +235,11 @@
     "mideast",
     "syria"
    ],
-   "points": 2,
+   "points": 4,
    "persistentDropped": 0,
-   "newPoints": 2,
-   "newCells": 1,
-   "frpNew": 2.3,
+   "newPoints": 4,
+   "newCells": 3,
+   "frpNew": 3.8,
    "top": [
     {
      "lat": 31.91836,
@@ -285,6 +258,24 @@
      "time": "2026-12-11 00:28Z",
      "cell": "31.9,34.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.89678,31.91987,11z"
+    },
+    {
+     "lat": 32.8924,
+     "lon": 35.09114,
+     "frp": 0.81,
+     "sensor": "viirs_n20",
+     "time": "2026-12-12 00:07Z",
+     "cell": "32.9,35.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.09114,32.8924,11z"
+    },
+    {
+     "lat": 32.21567,
+     "lon": 36.20082,
+     "frp": 0.69,
+     "sensor": "viirs_n20",
+     "time": "2026-12-12 00:07Z",
+     "cell": "32.2,36.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.20082,32.21567,11z"
     }
    ]
   },
@@ -1010,6 +1001,70 @@
    "new": false
   },
   {
+   "id": "O-f08e901faa4f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "The Prime Minister Sends Congratulations to President of Kenya",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/the-prime-minister-sends-congratulations-to-president-of-kenya",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4bfe32148684",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Deputy Amir Sends Congratulations to President of Kenya",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/hh-the-deputy-amir-sends-congratulations-to-president-of-kenya",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-9c2676d34270",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Amir Sends Congratulations to President of Kenya",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/hh-the-amir-sends-congratulations-to-president-of-kenya",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d0d247fca30d",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day / PHCC Managing Director to QNA: We Focus on a Comprehensive System of Programs and Projects to Deliver Safe and Integrated Care",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-phcc-managing-director-to-qna-we-focus-on-a-comprehensive-system-of-programs-and-projects-to-deliver-safe-and-integrated-care",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-9f0ce7405e75",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1021,70 +1076,6 @@
    "lang": "en",
    "title": "Foreign Ministers of Norway and Jordan Discuss Developments in Occupied Palestinian Territories",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/foreign-ministers-of-norway-and-jordan-discuss-developments-in-occupied-palestinian-territories",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-2bd242fbf9aa",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Coalition: Two Ballistic Missiles Launched toward Riyadh Intercepted and Destroyed",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/coalition-two-ballistic-missiles-launched-toward-riyadh-intercepted-and-destroyed",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-3fefef1479b5",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Visual Arts Center Presents Diverse Art Program at Darb Al Saai",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/visual-arts-center-presents-diverse-art-program-at-darb-al-saai",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c52aaae637b2",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Strongly Condemns Israeli Incursion into Syria's Quneitra and Daraa Countryside",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/qatar-strongly-condemns-israeli-incursion-into-syrias-quneitra-and-daraa-countryside",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6e0996838866",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Joint Statement by the State of Qatar and the Kingdom of the Netherlands",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/11/joint-statement-by-the-state-of-qatar-and-the-kingdom-of-the-netherlands",
    "published": "",
    "relevant": true,
    "new": false
@@ -1170,6 +1161,22 @@
    "new": false
   },
   {
+   "id": "O-3fefef1479b5",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Visual Arts Center Presents Diverse Art Program at Darb Al Saai",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/visual-arts-center-presents-diverse-art-program-at-darb-al-saai",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-351fcad78c9a",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1234,6 +1241,38 @@
    "new": false
   },
   {
+   "id": "O-67c896535596",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "زخة شهب التوأميات تزيّن سماء سلطنة عُمان مساء غد الأحد وحتى فجر الاثنين المقبل",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478081/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c63d72e7ec25",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إنقاذ 10 أشخاص وفقدان 15 إثر غرق سفينة صيد قبالة سواحل البرازيل",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478080/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-8e199d0936a7",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1247,7 +1286,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478079/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c0e81e7dee4b",
@@ -1261,70 +1300,6 @@
    "lang": "ar",
    "title": "الاتحاد القطري لكرة القدم ينهي عقد مدرب المنتخب لوبتيجي بالتراضي",
    "url": "https://omannews.gov.om/topics/ar/8/show/478078/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-0c39d0d16ba9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأوروبية تتراجع إلى أدنى مستوى في أسبوعين",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478077/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ac3de78d4ffb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في معرض الجيش الكوري الدولي للدفاع",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478075/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-016594a1ef6e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478049/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-861a1318b3bb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذهب يتراجع ويتجه لخسارة أسبوعية تتجاوز 3 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478050/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1389,6 +1364,70 @@
    "lang": "ar",
    "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و86 سنتًا",
    "url": "https://omannews.gov.om/topics/ar/7/show/478054/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5920396099d6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أستون مارتن يعيّن البريطاني جوناثان ويتلي مديرًا للفريق",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478056/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1162a676d4f0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع الإصابات بفيروس إيبولا في الكونجو الديمقراطية إلى أكثر من 13 ألف حالة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478057/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ac3de78d4ffb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في معرض الجيش الكوري الدولي للدفاع",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478075/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-016594a1ef6e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال مؤتمر ومعرض عُمان الدولي العاشر للأمراض الجلدية والتجميل والليزر بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478049/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1471,22 +1510,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478028/ona",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-926f944e4b97",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تحتفل باليوم العالمي لحقوق الإنسان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478020/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1597,22 +1620,6 @@
    "lang": "ar",
    "title": "جمعية المرأة العُمانية بمسقط تدشن مُبادرة (أبنائي مسؤوليتي)",
    "url": "https://omannews.gov.om/topics/ar/115/show/478037/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-001cf2f4c0ef",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تسعة أشواط في منافسات سباق الهجن بولاية هيما",
-   "url": "https://omannews.gov.om/topics/ar/125/show/478024/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1798,6 +1805,38 @@
    "new": false
   },
   {
+   "id": "O-c4c522f4ad99",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Makkah's Mountains Stand as Living Witnesses to Islamic History, Natural Heritage",
+   "url": "https://www.spa.gov.sa/en/N2749455",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d975b97d4188",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "From Foothills to Peaks: 122 Mountain Passes Drive Connectivity and Development Across Saudi Arabia",
+   "url": "https://www.spa.gov.sa/en/N2749452",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-a2ddeb5a4fd0",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1879,13 +1918,13 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 1073 points in watch boxes",
-  "modis": "ok: 75 points in watch boxes",
+  "viirs_n20": "ok: 524 points in watch boxes",
+  "modis": "ok: 63 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 13 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
-  "spa": "ok: 5 items"
+  "spa": "ok: 7 items"
  }
 }
