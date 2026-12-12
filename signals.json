@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:07:05+00:00",
+ "generatedAt": "2026-12-12T09:07:19+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -168,20 +168,11 @@
     "gulf"
    ],
    "points": 6,
-   "persistentDropped": 3,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 20.8,
+   "persistentDropped": 4,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 10.1,
    "top": [
-    {
-     "lat": 16.73007,
-     "lon": 42.80305,
-     "frp": 10.69,
-     "sensor": "modis",
-     "time": "2026-12-12 01:24Z",
-     "cell": "16.7,42.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.80305,16.73007,11z"
-    },
     {
      "lat": 12.87585,
      "lon": 44.04553,
@@ -236,10 +227,10 @@
     "syria"
    ],
    "points": 4,
-   "persistentDropped": 0,
-   "newPoints": 4,
-   "newCells": 3,
-   "frpNew": 3.8,
+   "persistentDropped": 2,
+   "newPoints": 2,
+   "newCells": 1,
+   "frpNew": 2.3,
    "top": [
     {
      "lat": 31.91836,
@@ -258,24 +249,6 @@
      "time": "2026-12-11 00:28Z",
      "cell": "31.9,34.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.89678,31.91987,11z"
-    },
-    {
-     "lat": 32.8924,
-     "lon": 35.09114,
-     "frp": 0.81,
-     "sensor": "viirs_n20",
-     "time": "2026-12-12 00:07Z",
-     "cell": "32.9,35.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.09114,32.8924,11z"
-    },
-    {
-     "lat": 32.21567,
-     "lon": 36.20082,
-     "frp": 0.69,
-     "sensor": "viirs_n20",
-     "time": "2026-12-12 00:07Z",
-     "cell": "32.2,36.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.20082,32.21567,11z"
     }
    ]
   },
@@ -599,6 +572,22 @@
    "summary": "Secretary of War Pete Hegseth met with Venezuelan President Delcy Rodriguez at the Miraflores Palace in Caracas, where he reiterated his support of President Trump's three-phase plan for the country.",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-fd3a50667c20",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 244, 12 December 2026, Regarding Israel’s Violations in Southern Syria",
+   "url": "http://www.mfa.gov.tr/no_-244_-israil-in-suriye-nin-guneyindeki-ihlalleri-hk.en.mfa",
+   "published": "Sat, 12 Dec 2026 08:02:13 GMT",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-d9194ef0fbc6",
@@ -985,20 +974,52 @@
    "new": false
   },
   {
-   "id": "O-60e69231b426",
+   "id": "O-63982ac2d7bd",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "No: 224, 16 November 2026, Regarding Türkiye’s Reelection to the International Telecommunication Union Council",
-   "url": "http://www.mfa.gov.tr/no_-224_-ulkemizin-uluslararasi-telekomunikasyon-birligi-konsey-uyeligine-yeniden-secilmesi-hk.en.mfa",
-   "published": "Fri, 27 Nov 2026 09:09:05 GMT",
-   "relevant": true,
-   "new": false
+   "title": "In a Talk Held by Qatar Museums, King and Queen of the Netherlands Highlight Importance of Cultural Cooperation Between Qatar and The Netherlands",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/in-a-talk-held-by-qatar-museums-king-and-queen-of-the-netherlands-highlight-importance-of-cultural-cooperation-between-qatar-and-the-netherlands",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ca39e8d3efc4",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day / Dominican Republic Ambassador to QNA Affirms Qatar's Nation-Building and Development Journey",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-dominican-republic-ambassador-to-qna-affirms-qatars-nation-building-and-development-journey",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cd03b2d602a7",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNB Expects ECB to Hike Rates in December",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/qnb-expects-ecb-to-hike-rates-in-december",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-f08e901faa4f",
@@ -1014,7 +1035,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/the-prime-minister-sends-congratulations-to-president-of-kenya",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4bfe32148684",
@@ -1030,54 +1051,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/hh-the-deputy-amir-sends-congratulations-to-president-of-kenya",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9c2676d34270",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HH the Amir Sends Congratulations to President of Kenya",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/hh-the-amir-sends-congratulations-to-president-of-kenya",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d0d247fca30d",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day / PHCC Managing Director to QNA: We Focus on a Comprehensive System of Programs and Projects to Deliver Safe and Integrated Care",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/national-day-phcc-managing-director-to-qna-we-focus-on-a-comprehensive-system-of-programs-and-projects-to-deliver-safe-and-integrated-care",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9f0ce7405e75",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Foreign Ministers of Norway and Jordan Discuss Developments in Occupied Palestinian Territories",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/12/foreign-ministers-of-norway-and-jordan-discuss-developments-in-occupied-palestinian-territories",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1241,7 +1214,7 @@
    "new": false
   },
   {
-   "id": "O-67c896535596",
+   "id": "O-4242db4d83b8",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1250,14 +1223,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "زخة شهب التوأميات تزيّن سماء سلطنة عُمان مساء غد الأحد وحتى فجر الاثنين المقبل",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478081/ona",
+   "title": "إصابة مئات الأشخاص جراء انفجار في منشأة صناعية قرب بلغراد",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478085/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c63d72e7ec25",
+   "id": "O-5dfe03917dac",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1266,14 +1239,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إنقاذ 10 أشخاص وفقدان 15 إثر غرق سفينة صيد قبالة سواحل البرازيل",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478080/ona",
+   "title": "المستشفى السلطاني يوطّن فحصًا جزيئيًّا متقدمًا للأورام",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478084/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-8e199d0936a7",
+   "id": "O-e8a54fe2a4db",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1282,14 +1255,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم الأمريكية ترتفع بدعم من تراجع أسعار النفط",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478079/ona",
+   "title": "مقتل شخص وإصابة آخر في هجوم استهدف مركزًا إسلاميًا بالولايات المتحدة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478083/ona",
    "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
-   "id": "O-c0e81e7dee4b",
+   "id": "O-ee04b6ab9dfd",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1298,75 +1271,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاتحاد القطري لكرة القدم ينهي عقد مدرب المنتخب لوبتيجي بالتراضي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478078/ona",
+   "title": "ولاية بدية تحتضن فعاليات ركضة العرضة للهجن",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478082/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a29ccdf5aea3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "دراسة: الذكاء الاصطناعي قد يتفوق على البشر في معظم المهام الإدراكية بحلول عام 2028",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478051/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-886cdef1b5d2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استمرار عمليات البحث عن مفقودين إثر تحطم طائرة قبالة السواحل الإسبانية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478052/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-04c13845866a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار يقترب من أعلى مستوياته ويتجه لتحقيق مكاسب",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478053/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3696c86c0273",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض 3 دولارات أمريكية و86 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478054/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-5920396099d6",
@@ -1396,6 +1305,86 @@
    "lang": "ar",
    "title": "ارتفاع الإصابات بفيروس إيبولا في الكونجو الديمقراطية إلى أكثر من 13 ألف حالة",
    "url": "https://omannews.gov.om/topics/ar/88/show/478057/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6080319669da",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تتراجع وتتجه لتسجيل أول خسارة أسبوعية في ثلاثة أسابيع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478058/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7843c51a25ff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جولدن ستيت وريورز يهزم دنفر ناجتس في دوري السلة الأمريكي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478059/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3c12406b0cd7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشرات الأسهم اليابانية تتراجع وسط خسائر لأسهم التكنولوجيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478060/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-24704d7c060a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعار النفط تتراجع بنحو 5 بالمئة إلى أدنى مستوياتها منذ أغسطس",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478061/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-67c896535596",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "زخة شهب التوأميات تزيّن سماء سلطنة عُمان مساء غد الأحد وحتى فجر الاثنين المقبل",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478081/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1492,22 +1481,6 @@
    "lang": "ar",
    "title": "وكيل الخارجية للشؤون السياسية يتسلم نسخة من أوراق اعتماد السفير الإيرلندي",
    "url": "https://omannews.gov.om/topics/ar/3/show/478029/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-d540b6c27556",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "شرطة عُمان السلطانية تشارك في المؤتمر الخمسين لقادة الشرطة والأمن العرب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478028/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1818,7 +1791,7 @@
    "url": "https://www.spa.gov.sa/en/N2749455",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d975b97d4188",
@@ -1834,7 +1807,7 @@
    "url": "https://www.spa.gov.sa/en/N2749452",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a2ddeb5a4fd0",
