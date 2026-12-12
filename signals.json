@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T03:06:57+00:00",
+ "generatedAt": "2026-12-12T05:07:26+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -10,10 +10,10 @@
     "gulf"
    ],
    "points": 63,
-   "persistentDropped": 58,
-   "newPoints": 5,
-   "newCells": 5,
-   "frpNew": 14.7,
+   "persistentDropped": 59,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 13.7,
    "top": [
     {
      "lat": 27.35179,
@@ -32,15 +32,6 @@
      "time": "2026-12-10 22:48Z",
      "cell": "25.1,56.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.24778,25.06865,11z"
-    },
-    {
-     "lat": 25.29733,
-     "lon": 55.6179,
-     "frp": 0.98,
-     "sensor": "viirs_n20",
-     "time": "2026-12-11 22:29Z",
-     "cell": "25.3,55.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.6179,25.29733,11z"
     },
     {
      "lat": 25.55467,
@@ -69,10 +60,10 @@
     "iran"
    ],
    "points": 690,
-   "persistentDropped": 665,
-   "newPoints": 25,
-   "newCells": 16,
-   "frpNew": 82.2,
+   "persistentDropped": 666,
+   "newPoints": 24,
+   "newCells": 15,
+   "frpNew": 81.4,
    "top": [
     {
      "lat": 28.88213,
@@ -154,10 +145,10 @@
     "iran"
    ],
    "points": 313,
-   "persistentDropped": 307,
-   "newPoints": 6,
-   "newCells": 5,
-   "frpNew": 26.7,
+   "persistentDropped": 308,
+   "newPoints": 5,
+   "newCells": 4,
+   "frpNew": 26.1,
    "top": [
     {
      "lat": 31.10289,
@@ -194,15 +185,6 @@
      "time": "2026-12-10 22:46Z",
      "cell": "29.4,52.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.61084,29.37144,11z"
-    },
-    {
-     "lat": 29.88611,
-     "lon": 52.74563,
-     "frp": 0.54,
-     "sensor": "viirs_n20",
-     "time": "2026-12-11 22:29Z",
-     "cell": "29.9,52.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.74563,29.88611,11z"
     },
     {
      "lat": 30.65553,
@@ -1252,6 +1234,54 @@
    "new": false
   },
   {
+   "id": "O-8e199d0936a7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأمريكية ترتفع بدعم من تراجع أسعار النفط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478079/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c0e81e7dee4b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاتحاد القطري لكرة القدم ينهي عقد مدرب المنتخب لوبتيجي بالتراضي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478078/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0c39d0d16ba9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تتراجع إلى أدنى مستوى في أسبوعين",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478077/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-ac3de78d4ffb",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1265,54 +1295,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478075/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2aba756ce77c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل 25 شخصا في ضربتين استهدفتا حافلتين في أوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478074/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-60e3e2abcc19",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاق منافسات كأس مسقط لقفز الحواجز الدولية",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478073/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b416d06756d9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع 13 شخصًا إثر سقوط مروحية عسكرية في الصومال",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478072/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
