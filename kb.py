@@ -12,6 +12,11 @@ Builds the event archive the dashboard's Knowledge tab reads.
     merges the analyst desk's file-day developments into dk-YYYY-MM-x buckets, compares every bucket with
     the copy already in the dashboard database and prints the documents that need writing.
 
+  Trends (collector side, every run; or python kb.py trends --events <events.json>):
+    data/kb/trends.json  the last 14 full days against the 28 before, per file and per tracked topic (topics.json):
+    share of the agenda, violent share, conflict share of actor ties, mean importance, rising and falling actors,
+    event-type mix, the top events, 90-day daily series for sparklines, and the trend signals that cleared a threshold.
+
   Network signals (python kb.py network --kbdb <folder> ...):
     reads the kb buckets (feed stories and desk developments), folds leaders and state organs into their states,
     and prints the actor network's structural signals for a window: ties that rose or fell beyond what each
@@ -420,8 +425,205 @@ def write_outputs(kbs: dict, data: Path, now: datetime) -> dict:
         shutil.copyfile(Path(__file__), root / "kb.py")
     except OSError:
         pass
+    try:
+        trends = write_trends(kbs, data, now)
+    except Exception as ex:  # noqa: BLE001  (the archive matters more than the trend report)
+        trends = {"error": f"{type(ex).__name__}: {str(ex)[:160]}"}
     return {"events": len(kbs["events"]), "buckets": len(buckets), "storyDays": len(kbs.get("storyBuilds", {})),
-            "backfilled": kbs.get("backfilled", [])[-12:]}
+            "backfilled": kbs.get("backfilled", [])[-12:], "trends": trends}
+
+
+# ---------------------------------------------------------------- trends (collector side, also: python kb.py trends)
+TREND_RECENT = 14      # days in the recent window
+TREND_BASE = 28        # days in the baseline window just before it
+TREND_SERIES = 90      # days of daily series kept for sparklines
+VIOLENT = {"strike", "attack", "clash", "deployment"}
+COOPERATIVE = {"talks", "deal"}
+FILE_LABELS = {"turkey": "Türkiye", "syria": "Syria", "iran": "Iran", "israel": "Israel", "gulf": "Gulf", "pkk": "PKK",
+               "mideast": "Middle East", "russia": "Russia-Ukraine", "europe": "Europe"}
+
+
+def load_topics(path: Path) -> dict:
+    """topics.json: {"topics": {id: {"label", "any": [words], "all": [[words], ...]}}} -> compiled matchers."""
+    try:
+        spec = json.loads(path.read_text(encoding="utf-8")).get("topics", {})
+    except (OSError, json.JSONDecodeError):
+        return {}
+    rx = lambda words: re.compile(r"(?<![\w])(?:" + "|".join(re.escape(w) for w in sorted(set(words), key=len, reverse=True)) + r")(?![\w])", re.I)  # noqa: E731
+    out = {}
+    for tid, t in spec.items():
+        if not t.get("any"):
+            continue
+        out[tid] = {"label": t.get("label", tid), "any": rx(t["any"]), "all": [rx(g) for g in (t.get("all") or []) if g]}
+    return out
+
+
+def topic_hits(e: dict, topics: dict) -> list:
+    text = f"{e.get('h', '')}. {e.get('s', '')} {e.get('t', '')}"
+    return [tid for tid, m in topics.items() if m["any"].search(text) and all(r.search(text) for r in m["all"])]
+
+
+def _win_stats(E: list) -> dict:
+    n = len(E)
+    viol = sum(1 for e in E if e.get("y") in VIOLENT)
+    coop = sum(1 for e in E if e.get("y") in COOPERATIVE)
+    c = x = m = 0
+    for e in E:
+        for p in e.get("r") or []:
+            if len(p) >= 3:
+                c += p[2] == "c"
+                x += p[2] == "x"
+                m += p[2] == "m"
+    imp = round(sum(e.get("i", 3) for e in E) / n, 2) if n else 0.0
+    return {"n": n, "viol": viol, "coop": coop, "pairs": c + x + m, "conf": x, "imp": imp,
+            "violShare": round(100 * viol / n) if n else 0, "confShare": round(100 * x / (c + x + m)) if (c + x + m) else 0}
+
+
+def _actor_moves(R: list, B: list, nr: int, nb: int, min_n: int = 5, top: int = 6) -> tuple:
+    cr = {}
+    cb = {}
+    for e in R:
+        for a in set(e.get("a") or []):
+            cr[a] = cr.get(a, 0) + 1
+    for e in B:
+        for a in set(e.get("a") or []):
+            cb[a] = cb.get(a, 0) + 1
+    moves = []
+    for a in set(cr) | set(cb):
+        r, b = cr.get(a, 0), cb.get(a, 0)
+        if r + b < min_n:
+            continue
+        rr, rb = r / nr, b / nb  # per day
+        moves.append((rr - rb, a, r, b))
+    moves.sort()
+    up = [{"actor": a, "recent": r, "base": b} for d, a, r, b in reversed(moves[-top:]) if d > 0]
+    down = [{"actor": a, "recent": r, "base": b} for d, a, r, b in moves[:top] if d < 0]
+    new = sorted(({"actor": a, "recent": r, "base": b} for d, a, r, b in moves if r >= 6 and b <= 1), key=lambda x: -x["recent"])
+    return up, down, new
+
+
+def _signals(gid: str, label: str, R: dict, B: dict, nr: int, nb: int, new_actors: list) -> list:
+    out = []
+    rpd, bpd = R["n"] / nr, B["n"] / nb
+    if B["n"] >= 10 and R["n"] >= 8:
+        ch = (rpd / bpd - 1) * 100 if bpd else 0
+        if abs(ch) >= 30:
+            out.append({"type": "attention_up" if ch > 0 else "attention_down", "value": round(ch),
+                        "text": f"{label}: share of the news agenda {'up' if ch > 0 else 'down'} {abs(round(ch))}% on the previous four weeks",
+                        "strength": round(min(abs(ch) / 100, 1.5), 2)})
+    if R["n"] >= 12 and B["n"] >= 12:
+        dv = R["violShare"] - B["violShare"]
+        if abs(dv) >= 10:
+            out.append({"type": "violence_up" if dv > 0 else "violence_down", "value": dv,
+                        "text": f"{label}: violent events (strikes, attacks, clashes, deployments) {B['violShare']}% → {R['violShare']}% of events",
+                        "strength": round(min(abs(dv) / 30, 1.5), 2)})
+    if R["pairs"] >= 20 and B["pairs"] >= 20:
+        dc = R["confShare"] - B["confShare"]
+        if abs(dc) >= 10:
+            out.append({"type": "conflict_up" if dc > 0 else "conflict_down", "value": dc,
+                        "text": f"{label}: conflict share of actor-to-actor ties {B['confShare']}% → {R['confShare']}%",
+                        "strength": round(min(abs(dc) / 30, 1.5), 2)})
+        if bpd and (rpd / bpd - 1) <= -0.2 and dc >= 8:
+            out.append({"type": "fading_but_hardening", "value": dc,
+                        "text": f"{label}: less attention but harsher ties; a possible blind spot",
+                        "strength": 1.2})
+    if R["n"] >= 12 and B["n"] >= 12 and abs(R["imp"] - B["imp"]) >= 0.4:
+        di = round(R["imp"] - B["imp"], 2)
+        out.append({"type": "importance_up" if di > 0 else "importance_down", "value": di,
+                    "text": f"{label}: mean event importance {B['imp']} → {R['imp']} (1-5 scale)", "strength": round(min(abs(di), 1.5), 2)})
+    for a in new_actors[:2]:
+        before = "none" if not a["base"] else "one"
+        out.append({"type": "new_actor", "value": a["recent"], "text": f"{label}: {a['actor']} enters the picture ({a['recent']} events in two weeks, {before} in the four weeks before)",
+                    "strength": round(min(a["recent"] / 10, 1.0), 2)})
+    for s in out:
+        s["group"] = gid
+    return out
+
+
+def trend_report(kbs: dict, now: datetime, topics: dict | None = None) -> dict:
+    """Recent window (14 days) against the four weeks before it, per file and per tracked topic, plus 90-day daily series."""
+    end = (now - timedelta(days=1)).date()  # last full day
+    d = lambda k: (end - timedelta(days=k)).isoformat()  # noqa: E731
+    r_lo, b_lo, b_hi, s_lo = d(TREND_RECENT - 1), d(TREND_RECENT + TREND_BASE - 1), d(TREND_RECENT), d(TREND_SERIES - 1)
+    evs = [e for e in kbs["events"].values() if not e.get("desk") and s_lo <= e.get("d", "") <= end.isoformat()]
+    topics = topics or {}
+    for e in evs:
+        e["_tp"] = topic_hits(e, topics)
+    first_day = min((e["d"] for e in evs), default=end.isoformat())
+    days = [d(k) for k in range(TREND_SERIES - 1, -1, -1) if d(k) >= first_day]
+    groups = [("file", f, FILE_LABELS.get(f, f), lambda e, f=f: f in (e.get("f") or [])) for f in FILES]
+    groups += [("topic", t, m["label"], lambda e, t=t: t in e["_tp"]) for t, m in topics.items()]
+    all_days = {}
+    for e in evs:
+        all_days[e["d"]] = all_days.get(e["d"], 0) + 1
+    out_groups, signals = [], []
+    for kind, gid, label, pred in groups:
+        G = [e for e in evs if pred(e)]
+        R = [e for e in G if e["d"] >= r_lo]
+        B = [e for e in G if b_lo <= e["d"] <= b_hi]
+        nr = TREND_RECENT
+        nb = max(1, min(TREND_BASE, (datetime.fromisoformat(b_hi).date() - datetime.fromisoformat(max(b_lo, first_day)).date()).days + 1))
+        rs, bs = _win_stats(R), _win_stats(B)
+        up, down, new = _actor_moves(R, B, nr, nb)
+        sig = _signals(gid, label, rs, bs, nr, nb, new)
+        signals += sig
+        ser = {k: [] for k in ("n", "viol", "coop", "share")}
+        by = {}
+        for e in G:
+            by.setdefault(e["d"], []).append(e)
+        for day in days:
+            L = by.get(day, [])
+            ser["n"].append(len(L))
+            ser["viol"].append(sum(1 for e in L if e.get("y") in VIOLENT))
+            ser["coop"].append(sum(1 for e in L if e.get("y") in COOPERATIVE))
+            ser["share"].append(round(100 * len(L) / all_days[day]) if all_days.get(day) else 0)
+        types_r, types_b = {}, {}
+        for e in R:
+            types_r[e.get("y") or "other"] = types_r.get(e.get("y") or "other", 0) + 1
+        for e in B:
+            types_b[e.get("y") or "other"] = types_b.get(e.get("y") or "other", 0) + 1
+        top = sorted(R, key=lambda e: (-e.get("i", 3), e["d"]), reverse=False)[:5]
+        out_groups.append({
+            "id": gid, "kind": kind, "label": label,
+            "recent": dict(rs, perDay=round(rs["n"] / nr, 1)), "base": dict(bs, perDay=round(bs["n"] / nb, 1)),
+            "baseDays": nb, "actorsUp": up, "actorsDown": down,
+            "typesRecent": dict(sorted(types_r.items(), key=lambda kv: -kv[1])[:6]),
+            "typesBase": dict(sorted(types_b.items(), key=lambda kv: -kv[1])[:6]),
+            "top": [{"id": e["id"], "d": e["d"], "h": e.get("h", ""), "i": e.get("i", 3), "y": e.get("y", "")} for e in top],
+            "series": ser, "signals": len(sig),
+        })
+    for e in evs:
+        e.pop("_tp", None)
+    signals.sort(key=lambda s: -s["strength"])
+    return {"generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "end": end.isoformat(), "firstDay": first_day,
+            "windows": {"recent": [r_lo, end.isoformat()], "base": [max(b_lo, first_day), b_hi], "series": [days[0] if days else "", end.isoformat()]},
+            "days": days, "eventsPerDay": [all_days.get(x, 0) for x in days],
+            "note": "Counts are stories in the knowledge base (the collector clusters 25-45 a day), so they measure share of the agenda, not absolute volume. "
+                    "Recent = last 14 full days; base = the 28 days before. Violent = strike, attack, clash, deployment; ties come from coded actor pairs.",
+            "groups": out_groups, "signals": signals[:40]}
+
+
+def write_trends(kbs: dict, data: Path, now: datetime) -> dict:
+    topics = load_topics(Path(__file__).resolve().parent / "topics.json")
+    rep = trend_report(kbs, now, topics)
+    root = data / "kb"
+    root.mkdir(parents=True, exist_ok=True)
+    (root / "trends.json").write_text(json.dumps(rep, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return {"groups": len(rep["groups"]), "signals": len(rep["signals"]), "topics": len(topics)}
+
+
+def cmd_trends(args) -> int:
+    kbs = json.loads(Path(args.events).read_text(encoding="utf-8"))
+    now = datetime.fromisoformat(args.end + "T12:00:00+00:00") + timedelta(days=1) if args.end else datetime.now(timezone.utc)
+    topics = load_topics(Path(args.topics)) if args.topics else load_topics(Path(__file__).resolve().parent / "topics.json")
+    rep = trend_report(kbs, now, topics)
+    txt = json.dumps(rep, ensure_ascii=False, indent=None if args.out else 1)
+    if args.out:
+        Path(args.out).write_text(txt, encoding="utf-8")
+        print(json.dumps({"groups": len(rep["groups"]), "signals": len(rep["signals"])}))
+    else:
+        print(txt)
+    return 0
 
 
 # ---------------------------------------------------------------- desk developments (daily task side)
@@ -834,11 +1036,18 @@ def main(argv=None) -> int:
     n.add_argument("--out", default="")
     t = sub.add_parser("tag")
     t.add_argument("text")
+    tr = sub.add_parser("trends")
+    tr.add_argument("--events", required=True)
+    tr.add_argument("--end", default="")
+    tr.add_argument("--topics", default="")
+    tr.add_argument("--out", default="")
     a = ap.parse_args(argv)
     if a.cmd == "sync":
         return cmd_sync(a)
     if a.cmd == "network":
         return cmd_network(a)
+    if a.cmd == "trends":
+        return cmd_trends(a)
     if a.cmd == "tag":
         print(tag_actors(a.text))
         return 0
