@@ -1,0 +1,229 @@
+{
+ "topics": {
+  "syria-reconstruction": {
+   "label": "Syria: reconstruction and economy",
+   "all": [
+    [
+     "Syria",
+     "Syrian",
+     "Damascus",
+     "Sharaa"
+    ]
+   ],
+   "any": [
+    "reconstruction",
+    "investment",
+    "investor",
+    "economy",
+    "economic",
+    "sanctions relief",
+    "Caesar",
+    "central bank",
+    "currency",
+    "pound",
+    "World Bank",
+    "IMF",
+    "electricity",
+    "energy",
+    "oil",
+    "gas",
+    "pipeline",
+    "airport",
+    "port",
+    "loan",
+    "aid",
+    "donor",
+    "banking",
+    "SWIFT",
+    "trade"
+   ]
+  },
+  "deterrence": {
+   "label": "Deterrence",
+   "any": [
+    "deterrence",
+    "deter",
+    "deterrent",
+    "nuclear",
+    "missile defence",
+    "missile defense",
+    "air defence",
+    "air defense",
+    "S-400",
+    "F-35",
+    "Iron Dome",
+    "Patriot",
+    "THAAD",
+    "retaliation",
+    "ballistic",
+    "enrichment",
+    "warhead",
+    "arms race",
+    "Steel Dome",
+    "Çelik Kubbe"
+   ]
+  },
+  "intl-order": {
+   "label": "International order in transition",
+   "any": [
+    "world order",
+    "international order",
+    "multipolar",
+    "BRICS",
+    "G20",
+    "G7",
+    "Security Council",
+    "tariff",
+    "tariffs",
+    "WTO",
+    "ICJ",
+    "ICC",
+    "international law",
+    "rules-based",
+    "great power",
+    "Shanghai Cooperation",
+    "SCO"
+   ]
+  },
+  "critical-seas": {
+   "label": "Critical seas",
+   "any": [
+    "Hormuz",
+    "Red Sea",
+    "Bab el-Mandeb",
+    "Bab al-Mandab",
+    "Black Sea",
+    "Eastern Mediterranean",
+    "East Med",
+    "Baltic",
+    "tanker",
+    "tankers",
+    "shipping",
+    "maritime",
+    "naval",
+    "navy",
+    "mine",
+    "mines",
+    "UKMTO",
+    "JMIC",
+    "Suez",
+    "vessel",
+    "merchant ship",
+    "blockade",
+    "Montreux",
+    "Bosphorus"
+   ]
+  },
+  "azerbaijan": {
+   "label": "Azerbaijan and the South Caucasus",
+   "any": [
+    "Azerbaijan",
+    "Azerbaijani",
+    "Aliyev",
+    "Baku",
+    "Armenia",
+    "Armenian",
+    "Pashinyan",
+    "Zangezur",
+    "TRIPP",
+    "Nakhchivan",
+    "Karabakh",
+    "South Caucasus",
+    "Georgia"
+   ]
+  },
+  "tfp-2026": {
+   "label": "Turkish foreign policy 2026: visits, summits, statements",
+   "all": [
+    [
+     "Türkiye",
+     "Turkey",
+     "Turkish",
+     "Erdoğan",
+     "Erdogan",
+     "Fidan",
+     "Ankara"
+    ]
+   ],
+   "any": [
+    "visit",
+    "visits",
+    "summit",
+    "meets",
+    "met",
+    "talks",
+    "hosts",
+    "hosted",
+    "call",
+    "phone call",
+    "statement",
+    "agreement",
+    "signed",
+    "memorandum",
+    "delegation",
+    "forum"
+   ]
+  },
+  "turkey-eu-nato": {
+   "label": "Türkiye, EU defence and NATO",
+   "all": [
+    [
+     "Türkiye",
+     "Turkey",
+     "Turkish",
+     "Ankara",
+     "Erdoğan",
+     "Erdogan",
+     "Fidan",
+     "Güler"
+    ]
+   ],
+   "any": [
+    "EU",
+    "European Union",
+    "Brussels",
+    "NATO",
+    "SAFE",
+    "European defence",
+    "European defense",
+    "customs union",
+    "Rutte",
+    "Kallas",
+    "von der Leyen",
+    "ReArm"
+   ]
+  },
+  "un-reform": {
+   "label": "UN reform",
+   "any": [
+    "UN reform",
+    "Security Council reform",
+    "veto",
+    "General Assembly",
+    "United Nations reform",
+    "Guterres",
+    "UN Charter",
+    "Secretary-General"
+   ]
+  },
+  "mideast-order": {
+   "label": "Regional order in the Middle East",
+   "any": [
+    "normalisation",
+    "normalization",
+    "Abraham Accords",
+    "regional order",
+    "Board of Peace",
+    "Makkah pact",
+    "defence pact",
+    "defense pact",
+    "ceasefire",
+    "peace plan",
+    "security architecture",
+    "mediation",
+    "mediator"
+   ]
+  }
+ },
+ "_note": "Strategic Radar tracked topics (Benim Gündemim). The trend engine (kb.py) tags every knowledge-base event whose headline, summary or Türkiye note matches: one word from any, and one word from each group in all. Case-insensitive, word boundaries. Edit freely; the next collector run uses it."
+}
