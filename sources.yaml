@@ -138,9 +138,10 @@ feeds:
 
 gdelt:
   enabled: true
-  timespan: 4h
+  timespan: 8h            # with rotate 3 each file is asked every third run (6 hours), so the window overlaps
+  rotate: 3
   maxrecords: 120
-  pause_seconds: 6
+  pause_seconds: 10
   budget_seconds: 300
   turkish_query: (Erdoğan OR Fidan OR TBMM OR "AK Parti" OR CHP OR MHP OR "DEM Parti" OR PKK OR "Dışişleri" OR "Milli Savunma")
   domains:
