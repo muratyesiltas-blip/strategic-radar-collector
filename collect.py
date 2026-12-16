@@ -476,6 +476,10 @@ def main() -> int:
         queries = [(fid, spec["gdelt"] + " sourcelang:english") for fid, spec in cls_cfg["files"].items() if spec.get("gdelt")]
         if g.get("turkish_query"):
             queries.append(("turkey", g["turkish_query"].strip() + " sourcelang:turkish"))
+        rot = int(g.get("rotate", 1) or 1)
+        if rot > 1:  # GDELT rate-limits shared runner IPs: each run asks a third of the queries, each file every few runs
+            slot = (NOW.hour // 2) % rot
+            queries = [q_ for k, q_ in enumerate(queries) if k % rot == slot]
         deadline = time.monotonic() + g.get("budget_seconds", 360)
         for i, (fid, q) in enumerate(queries):
             rec = {"file": fid, "query": q, "ok": False, "items": 0, "kept": 0, "new": 0}
