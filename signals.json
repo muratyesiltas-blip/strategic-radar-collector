@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:06:29+00:00",
+ "generatedAt": "2026-12-17T11:06:14+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1007,7 +1007,7 @@
    "new": false
   },
   {
-   "id": "O-e01662067da2",
+   "id": "O-e016b1ef667d",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1016,14 +1016,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Minister of Environment and Climate Change: National Day Celebrates Qatar's Founding, Nation-Building and Enduring Values",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-environment-and-climate-change-national-day-celebrates-qatars-founding-nation-building-and-enduring-values",
+   "title": "Minister of Education and Higher Education to QNA: National Day is Occasion to Reflect on Nation's Journey, Renew Commitment to Nation-Building",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/minister-of-education-and-higher-education-to-qna-national-day-is-occasion-to-reflect-on-nations-journey-renew-commitment-to-nation-building",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-14e8b2e27384",
+   "id": "O-4c69c337fe2a",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1032,14 +1032,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ SJC President to QNA: National Day Opportunity to Renew Pride in National, Developmental Achievements",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-sjc-president-to-qna-national-day-opportunity-to-renew-pride-in-national-developmental-achievements",
+   "title": "National Day/ Minister of Sports and Youth to QNA: National Day Reflects Qatar's Achievements, Progress Toward Sustainable Sports System",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-sports-and-youth-to-qna-national-day-reflects-qatars-achievements-progress-toward-sustainable-sports-system",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-a9e4ab3c9786",
+   "id": "O-057e04cde90d",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1048,14 +1048,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Condemns Targeting of UN Position in Syria by Israeli Occupation Forces",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-condemns-targeting-of-un-position-in-syria-by-israeli-occupation-forces",
+   "title": "Deputy Prime Minister and Minister of State for Defense Meets Rwandan Chief of Defense Staff",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/deputy-prime-minister-and-minister-of-state-for-defense-meets-rwandan-chief-of-defense-staff",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-97bf4f843304",
+   "id": "O-cb3c86bcfa3f",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1064,8 +1064,40 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Interior Minister to QNA: National Day Honors Qatar's Founder, His Legacy of Nation-Building and Progress",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-interior-minister-to-qna-national-day-honors-qatars-founder-his-legacy-of-nation-building-and-progress",
+   "title": "Qatar Participates in Fifth Safer Skies Forum in Cairo",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-participates-in-fifth-safer-skies-forum-in-cairo",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d34ec35a2dc5",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/UAE's Ambassador: UAE Shares Qatar's National Day Celebrations in Recognition of Deep-rooted Fraternal Ties",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-dayuaes-ambassador-uae-shares-qatars-national-day-celebrations-in-recognition-of-deep-rooted-fraternal-ties",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8291110bf420",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar on National Day 2026: Comprehensive Progress Shaping Present and Future, Global Leader in Peacemaking",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-on-national-day-2026-comprehensive-progress-shaping-present-and-future-global-leader-in-peacemaking",
    "published": "",
    "relevant": false,
    "new": true
@@ -1084,103 +1116,71 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-shura-council-speaker-to-qna-national-day-commemorates-forefathers-sacrifices-renews-commitment-to-progress",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-97bf4f843304",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Interior Minister to QNA: National Day Honors Qatar's Founder, His Legacy of Nation-Building and Progress",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-interior-minister-to-qna-national-day-honors-qatars-founder-his-legacy-of-nation-building-and-progress",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-14e8b2e27384",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ SJC President to QNA: National Day Opportunity to Renew Pride in National, Developmental Achievements",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-sjc-president-to-qna-national-day-opportunity-to-renew-pride-in-national-developmental-achievements",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e01662067da2",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Minister of Environment and Climate Change: National Day Celebrates Qatar's Founding, Nation-Building and Enduring Values",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-environment-and-climate-change-national-day-celebrates-qatars-founding-nation-building-and-enduring-values",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-14ae241f2390",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Kuwaiti Ambassador to QNA: QND Commemorates Qatar's Achievements and Historical Journey",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-kuwaiti-ambassador-to-qna-qnd-commemorates-qatars-achievements-and-historical-journey",
+   "published": "",
+   "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-903a06dde0f0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Private Amiri Diwan Becomes First Heritage Building to Receive GSAS Certification",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/private-amiri-diwan-becomes-first-heritage-building-to-receive-gsas-certification",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8c5cd69f108b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar National Day Organizing Committee Announces National Parade at Doha Corniche Friday",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/qatar-national-day-organizing-committee-announces-national-parade-at-doha-corniche-friday",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4a4dcda37271",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ QNA Director-General: National Day Reaffirms Qatar's Enduring Values, Commitment to Nation-Building",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-qna-director-general-national-day-reaffirms-qatars-enduring-values-commitment-to-nation-building",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ebbf8d2a7116",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Argentina Ambassador to QNA: Qatar has Undergone Remarkable Development Journey",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-argentina-ambassador-to-qna-qatar-has-undergone-remarkable-development-journey",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9f2d90a75759",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Iraqi Ambassador to QNA: National Day Commemorates a Country's Journey of Building a Modern State",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-iraqi-ambassador-to-qna-national-day-commemorates-a-countrys-journey-of-building-a-modern-state",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a9beb4aee76e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Rwandan Ambassador to Qatar Tells QNA: The Festive Atmosphere in Doha Reflects a Sense of Pride, Devotion",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-rwandan-ambassador-to-qatar-tells-qna-the-festive-atmosphere-in-doha-reflects-a-sense-of-pride-devotion",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-4601470f56af",
@@ -1256,14 +1256,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالةُ السُّلطان المُعظّم يزور عددًا من ولايات مُحافظة جنوب الباطنة",
+   "title": "جلالةُ السُّلطان يزور عددًا من ولايات محافظة جنوب الباطنة في ختام جولته السامية الكريمة",
    "url": "https://omannews.gov.om/topics/ar/85/show/478355/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-901aad518bde",
+   "id": "O-c02aaf699c2e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1272,14 +1272,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالةُ السُّلطان يهنئ ملك بوتان",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478369/ona",
+   "title": "انطلاق منافسات النسخة الأولى من رالي عُمان باها الدولي بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-f3ebf1cfdf42",
+   "id": "O-b0033c547a86",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1288,8 +1288,152 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالةُ السُّلطان يهنئ أمير قطر",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478368/ona",
+   "title": "وزير الخارجية يلتقي نظيره القيرغيزي في بيشكيك",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478377/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-edffa12a1933",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيس جمهورية قيرغيزستان يستقبل وزير الخارجية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478376/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-8a50110a9319",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب تعلن أسماء المتأهلين لمهرجان الأغنية العُمانية في نسخته الـ 13",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478375/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ee56e8caa639",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اللجنة المالية والاقتصادية تبحث آفاق تطوير الاقتصاد الرقمي وتعزيز تنافسيته في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478316/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-54a0dba479bd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وباكستان تبحثان تعزيز التعاون التجاري وتنمية الصادرات غير النفطية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478318/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e2d3c8e2b573",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيسة وزراء اليابان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478319/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-478825d6a210",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تعليمية البريمي تحتفي بالمجيدين في مشروع \"من أجل الوطن.. تفاعل إيجابي وشعور بالمسؤولية\"",
+   "url": "https://omannews.gov.om/topics/ar/118/show/478320/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ee35f9852e32",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "لقاءات الأعمال العُمانية الباكستانية تناقش تعزيز العلاقات الاقتصادية والتجارية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478321/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-82a815ee69b5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تبدأ تعاملاتها على انخفاض",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478322/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f32b7401a030",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حلقة عمل وطنية حول بناء القدرات في مجالات ضمان الجودة والإطار الوطني للمؤهلات",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478373/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1306,118 +1450,6 @@
    "lang": "ar",
    "title": "جائزة بلعرب بن هيثم للتصميم المعماري تُطلق دورتها الرابعة لإحياء سوق حماسة القديم في البريمي",
    "url": "https://omannews.gov.om/topics/ar/3/show/478367/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a29ad43a5df4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 3 دولارات أمريكية و47 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478366/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-94e3aacd7163",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاعُ عدد قتلى انفجار منجم فحم بالهند إلى 18 شخصًا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478291/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e5628dfb10c0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلانُ عن الفائزين في مسابقة السُّلطان قابوس للقرآن الكريم في دورتها الـ34",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478301/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4f5352bba7b7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة التقنية والعلوم التطبيقية بصلالة تحتفل بتخريج 681 خريجًا وخريجة",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478302/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-368332e6e0f6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المجلس البلدي بمحافظة الداخلية يناقش أولويات التنمية العمرانية والخدمية",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478303/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-451624d5b363",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السلطان يبعث رسالة خطية للرئيس الطاجيكي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478304/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f790f11055a8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اعتماد 12 مشروعًا بحثيًّا ضمن برنامج كراسي السُّلطان قابوس العلميّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478305/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1503,38 +1535,6 @@
    "new": false
   },
   {
-   "id": "O-02e4847b2286",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وموريتانيا تبحثان تعزيز التعاون والشراكة في المجالات الصحية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478344/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c5b36b6b2c82",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة السُّلطان قابوس تحتفل بتخريج الدفعة الـ37 من طلبة الكليات الإنسانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478342/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-9b5bd650724b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1599,7 +1599,7 @@
    "new": false
   },
   {
-   "id": "O-5f55e24ad931",
+   "id": "O-0bbad8c857e2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1608,14 +1608,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "توقيع اتفاقية لدعم برنامج الحرفيات للعمل الإنتاجي",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478363/ona",
+   "title": "وضع حجر الأساس لمركز أمانة للتعافي بصلالة باستثمارات تقارب 6 ملايين ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478372/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-333ec800598e",
+   "id": "O-649ba9c3b395",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1624,14 +1624,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أوكيو للصناعات الأساسية توقّع 5 اتفاقيات لدعم التنمية المجتمعية بظفار",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478353/ona",
+   "title": "ختام منافسات السباق العام للهجن بولاية بركاء",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478371/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-2fa2f70ca221",
+   "id": "O-75b151037873",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1640,11 +1640,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إنطلاق مُلتقى \"من الدار\" بولاية ضنك",
-   "url": "https://omannews.gov.om/topics/ar/124/show/478347/ona",
+   "title": "جامعة نزوى تحتفل بيوم البحث العلمي تحت شعار \"من البحث إلى الأثر\"",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478370/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-c9a84f0a8fdd",
