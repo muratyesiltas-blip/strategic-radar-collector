@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:06:15+00:00",
+ "generatedAt": "2026-12-17T23:05:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1043,7 +1043,7 @@
    "new": false
   },
   {
-   "id": "O-b73d1a90f6ae",
+   "id": "O-02cb12e2ac26",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1052,30 +1052,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Participates in 7th Arab High-Level Conference on Child Rights",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-participates-in-7th-arab-high-level-conference-on-child-rights",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a8d931455094",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kuwait, Turkiye Discuss Defense Cooperation",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/kuwait-turkiye-discuss-defense-cooperation",
+   "title": "Palestinian, Moroccan Officials Discuss Regional Developments",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-moroccan-officials-discuss-regional-developments",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-74b23bdc045a",
+   "id": "O-229f61792add",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1084,14 +1068,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar's Nasser Al Kaabi Elected to Gulf Basketball Federation Board",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatars-nasser-al-kaabi-elected-to-gulf-basketball-federation-board",
+   "title": "Oil Prices Rise More Than 4 Percent at Settlement",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/oil-prices-rise-more-than-4-percent-at-settlement",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-990302775229",
+   "id": "O-9e5f494e3df7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1100,14 +1084,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Ministry of Social Development and Family Celebrates Senior Citizens on National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/ministry-of-social-development-and-family-celebrates-senior-citizens-on-national-day",
+   "title": "Qatar International Rally 2027 Details Announced",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-international-rally-2027-details-announced",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-44d7f3049700",
+   "id": "O-75d1302f6fd9",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1116,10 +1100,42 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Al Shamal Beat Shabab Al Ahli 4-2 to Win Qatar-UAE Super Cup Challenge Shield",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/al-shamal-beat-shabab-al-ahli-4-2-to-win-qatar-uae-super-cup-challenge-shield",
+   "title": "Palestinian Woman Martyred by Israeli Fire in Northern Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-woman-martyred-by-israeli-fire-in-northern-gaza",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-826e0bb46cea",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jordanian, Tunisian FMs Discuss Regional Developments",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/jordanian-tunisian-fms-discuss-regional-developments",
    "published": "",
    "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5dc87cfdb861",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Minister of State at Ministry of Foreign Affairs, Advisor to Saudi Foreign Minister on Lebanese Affairs Hold Phone Call",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/minister-of-state-at-ministry-of-foreign-affairs-advisor-to-saudi-foreign-minister-on-lebanese-affairs-hold-phone-call",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1153,6 +1169,38 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-e02a7a085670",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day.. Minister of Public Health: National Day Enduring Occasion Embodying Values of Loyalty, Belonging",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-public-health-national-day-enduring-occasion-embodying-values-of-loyalty-belonging",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c884036ff299",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Minister of Labour to QNA: National Day 2026 Slogan Embodies Value of Individual Role in Carrying National Development.",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-labour-to-qna-national-day-2026-slogan-embodies-value-of-individual-role-in-carrying-national-development",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-e01662067da2",
@@ -1634,7 +1682,7 @@
    "url": "https://ofac.treasury.gov/recent-actions/20261217",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c9a84f0a8fdd",
@@ -1964,7 +2012,7 @@
   "modis": "ok: 34 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 11 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 10 items"
