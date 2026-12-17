@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T23:05:24+00:00",
+ "generatedAt": "2026-12-17T23:43:16+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1056,7 +1056,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-moroccan-officials-discuss-regional-developments",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-229f61792add",
@@ -1072,7 +1072,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/oil-prices-rise-more-than-4-percent-at-settlement",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-9e5f494e3df7",
@@ -1088,7 +1088,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-international-rally-2027-details-announced",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-75d1302f6fd9",
@@ -1104,7 +1104,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-woman-martyred-by-israeli-fire-in-northern-gaza",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-826e0bb46cea",
@@ -1120,7 +1120,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/jordanian-tunisian-fms-discuss-regional-developments",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5dc87cfdb861",
@@ -1136,7 +1136,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/minister-of-state-at-ministry-of-foreign-affairs-advisor-to-saudi-foreign-minister-on-lebanese-affairs-hold-phone-call",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-8291110bf420",
@@ -1200,7 +1200,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-labour-to-qna-national-day-2026-slogan-embodies-value-of-individual-role-in-carrying-national-development",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e01662067da2",
