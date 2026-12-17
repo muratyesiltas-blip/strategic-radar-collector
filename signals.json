@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T03:05:50+00:00",
+ "generatedAt": "2026-12-17T05:05:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -51,10 +51,10 @@
     "iran"
    ],
    "points": 517,
-   "persistentDropped": 504,
-   "newPoints": 13,
-   "newCells": 11,
-   "frpNew": 36.2,
+   "persistentDropped": 505,
+   "newPoints": 12,
+   "newCells": 10,
+   "frpNew": 35.1,
    "top": [
     {
      "lat": 28.30266,
@@ -102,15 +102,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.60749,25.97274,11z"
     },
     {
-     "lat": 26.27923,
-     "lon": 49.945,
-     "frp": 1.16,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:35Z",
-     "cell": "26.3,49.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.945,26.27923,11z"
-    },
-    {
      "lat": 24.16358,
      "lon": 49.09274,
      "frp": 1.15,
@@ -127,6 +118,15 @@
      "time": "2026-12-16 22:33Z",
      "cell": "30.0,47.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.55563,29.97162,11z"
+    },
+    {
+     "lat": 29.97103,
+     "lon": 47.55984,
+     "frp": 0.85,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 22:33Z",
+     "cell": "30.0,47.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.55984,29.97103,11z"
     }
    ]
   },
@@ -1344,6 +1344,22 @@
    "new": false
   },
   {
+   "id": "O-bc0573237a08",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم اليابانية ترتفع في التعاملات الصباحية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478354/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-333ec800598e",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1387,22 +1403,6 @@
    "lang": "ar",
    "title": "باريس سان جيرمان يحتفظ بلقب كأس القارات للأندية لكرة القدم",
    "url": "https://omannews.gov.om/topics/ar/8/show/478351/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-18d7c2611b05",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأمريكية تفتتح تعاملاتها على ارتفاع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478350/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1908,6 +1908,22 @@
    "new": false
   },
   {
+   "id": "O-f0f8cd1fc0f7",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Hasawi Rice Harvest Renews Tradition, Highlights Opportunities to Improve Production",
+   "url": "https://www.spa.gov.sa/en/N2756660",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-214f56dac224",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -2047,22 +2063,6 @@
    "lang": "en",
    "title": "Al-Taysiyah Sees Biodiversity Recovery as Wildlife Returns to Natural Habitats",
    "url": "https://www.spa.gov.sa/en/N2750518",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e1e6e22d67a3",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "'Noura': The Traditional Craft That Shaped Makkah's Architecture",
-   "url": "https://www.spa.gov.sa/en/N2750470",
    "published": "",
    "relevant": false,
    "new": false
