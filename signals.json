@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:06:33+00:00",
+ "generatedAt": "2026-12-17T13:11:08+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1056,7 +1056,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/amiri-gesture-pardoning-prisoners-on-qatar-national-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4ac621fdf600",
@@ -1072,7 +1072,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qse-index-closes-lower",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d02b03a2009b",
@@ -1088,7 +1088,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/ahli-bank-announces-pricing-of-qar-500-million-three-year-notes",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-abdcae597a80",
@@ -1104,7 +1104,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/prime-minister-and-minister-of-foreign-affairs-bids-farewell-to-ambassador-of-jordan",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4e4c791e4be0",
@@ -1120,7 +1120,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-daymanateq-chairman-to-qna-qatar-national-day-is-occasion-to-renew-allegiance-take-pride-in-the-nations-journey",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-8291110bf420",
@@ -1328,7 +1328,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478383/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-22f13164b643",
@@ -1344,7 +1344,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478382/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4ff5375baf1c",
@@ -1360,7 +1360,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478381/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b8554cbe1aed",
@@ -1392,7 +1392,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478334/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-af4c01f7b03a",
@@ -1408,7 +1408,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478335/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-10f0995565ac",
@@ -1876,7 +1876,7 @@
    "url": "https://www.spa.gov.sa/en/N2756969",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c8d1153fa388",
@@ -1892,7 +1892,7 @@
    "url": "https://www.spa.gov.sa/en/N2756866",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f0f8cd1fc0f7",
