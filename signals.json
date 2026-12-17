@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:06:30+00:00",
+ "generatedAt": "2026-12-17T17:06:20+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -656,7 +656,7 @@
    "url": "http://www.mfa.gov.tr/no_-250_-sayin-bakanimizin-almanya-yi-ziyareti-hk.en.mfa",
    "published": "Thu, 17 Dec 2026 14:53:57 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-434c74176206",
@@ -1043,7 +1043,7 @@
    "new": false
   },
   {
-   "id": "O-6ef6cf590095",
+   "id": "O-60ab2ba51bd7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1052,14 +1052,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Qatar Businessmen Association Chairman to QNA: National Day is Occasion to Reflect on Nation's Journey, Developmental Achievements",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-qatar-businessmen-association-chairman-to-qna-national-day-is-occasion-to-reflect-on-nations-journey-developmental-achievements",
+   "title": "Qatar's Embassy in Indonesia Hosts National Day Reception",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatars-embassy-in-indonesia-hosts-national-day-reception",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-18a9016e9e41",
+   "id": "O-4cd6d5641afb",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1068,14 +1068,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Muscat Stock Exchange Main Index Closes Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/muscat-stock-exchange-main-index-closes-lower",
+   "title": "Al Jazeera Media Network Thwarts Sophisticated AI-Powered Cyberattacks",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/al-jazeera-media-network-thwarts-sophisticated-ai-powered-cyberattacks",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-adba3cbb5fdf",
+   "id": "O-e02a7a085670",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1084,14 +1084,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "HH the Amir Participates in Qatar's Arda",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/hh-the-amir-participates-in-qatars-arda",
+   "title": "National Day.. Minister of Public Health: National Day Enduring Occasion Embodying Values of Loyalty, Belonging",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-public-health-national-day-enduring-occasion-embodying-values-of-loyalty-belonging",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3374d5e7fa33",
+   "id": "O-31f9835959a0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1100,14 +1100,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Financial Market Analyst to QNA: QSE Liquidity Holds Within Narrow Range Despite Stronger Sessions",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/financial-market-analyst-to-qna-qse-liquidity-holds-within-narrow-range-despite-stronger-sessions",
+   "title": "Qatar Consulate General in Istanbul Holds Reception to Mark National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-consulate-general-in-istanbul-holds-reception-to-mark-national-day",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-ffc37a712c3e",
+   "id": "O-fa5048edf98b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1116,10 +1116,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Provides 2.7 Million Liters of Fuel Grant to Support Humanitarian Services and Health Sector in Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-provides-27-million-liters-of-fuel-grant-to-support-humanitarian-services-and-health-sector-in-gaza",
+   "title": "Minister of Municipality Meets Indian Ambassador",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/minister-of-municipality-meets-indian-ambassador-1",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
   },
   {
@@ -1171,6 +1171,22 @@
    "new": false
   },
   {
+   "id": "O-00994147db3f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ A Recurring Date for Major Football Finals",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-a-recurring-date-for-major-football-finals",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-4e4c791e4be0",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1200,22 +1216,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-qrcs-president-to-qna-qnd-embodies-values-of-solidarity-and-unity-affirms-people-are-the-nations-greatest-asset",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-45a79f8a0f44",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Tourism Awards 351 Establishments Three-Star Taste of Qatar Rating",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/qatar-tourism-awards-351-establishments-three-star-taste-of-qatar-rating",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1235,7 +1235,7 @@
    "new": false
   },
   {
-   "id": "O-0283602242a7",
+   "id": "O-52474d4d5192",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1244,94 +1244,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "معرض توعوي حول الطفولة بنزوى",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478386/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-16be4c062b43",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "دعوة إلى توظيف الذكاء الاصطناعي لتعزيز حضور اللغة العربية وترسيخ هويتها",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478385/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3b0d04351aa2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البنك المركزي العُماني يعقد اجتماعه السنوي مع المصارف المرخصة في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478384/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c02aaf699c2e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عقيل وماكينيس يتصدّران المرحلة التمهيدية لرالي باها عُمان الدولي بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ff58103e5b6a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة صحار تحتفل بتخريج ١١٠٢ خريج وخريجة من الفوج الثاني للدفعة الـ 25",
-   "url": "https://omannews.gov.om/topics/ar/120/show/478340/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5b1078bc959c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل شخصين وإصابة آخرين إثر استهداف إسرائيلي لموقع قوات الأمم المتحدة جنوب سوريا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478341/ona",
+   "title": "الصين تفتتح مراكز للاستجابة للطوارئ في مجال الأمن الفضائي",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478392/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-c5b36b6b2c82",
+   "id": "O-8bcd7c94c3ee",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1340,14 +1260,78 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة السُّلطان قابوس تحتفل بتخريج الدفعة الـ37 من طلبة الكليات الإنسانية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478342/ona",
+   "title": "تراجع معظم بورصات الخليج وسط مؤشرات الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478391/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c37bb8d51058",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاتحاد الأوروبي يقر الحزمة الـ22 من العقوبات ضد روسيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478390/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-a241aef9bda5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع معدل التضخم السنوي في منطقة اليورو",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478389/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a9011146f594",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روسيا تستهدف سفينة شحن تنقل معدّات عسكريّة إلى أوكرانيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478346/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-2fa2f70ca221",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إنطلاق مُلتقى \"من الدار\" بولاية ضنك",
+   "url": "https://omannews.gov.om/topics/ar/124/show/478347/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-dd0a79d8b309",
+   "id": "O-900ea066778b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1356,14 +1340,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "السفارة القطرية بمسقط تقيم حفل استقبال بمناسبة اليوم الوطني",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478343/ona",
+   "title": "الأمانة العامة للاحتفالات الوطنية تنظّم حفلًا فنيًّا احتفاءً باليوم الوطني لمملكة البحرين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478348/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-02e4847b2286",
+   "id": "O-208ec8d019eb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1372,14 +1356,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان وموريتانيا تبحثان تعزيز التعاون والشراكة في المجالات الصحية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478344/ona",
+   "title": "التعليم تحتفي بالفرق الفائزة في النسخة الأولى من مسابقة \"شارك بالخير\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478349/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-6d51a1915210",
+   "id": "O-18d7c2611b05",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1388,11 +1372,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الكونجرس الدولي للمستشفى السُّلطاني يواصل ترسيخ حضوره منصة علمية دولية للرعاية الصحية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478345/ona",
+   "title": "الأسهم الأمريكية تفتتح تعاملاتها على ارتفاع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478350/ona",
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-541e23d754d9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "4 قتلى في قصف إسرائيلي لموقع أممي جنوب سوريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478352/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a430737a4161",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليف سامٍ.. رئيس جهاز الاستثمار العُماني يرعى احتفال البحرية السلطانية العُمانية بتسمية سفينتين جديدتين بتايلاند",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478387/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-f32b7401a030",
@@ -1443,7 +1459,7 @@
    "new": false
   },
   {
-   "id": "O-208ec8d019eb",
+   "id": "O-dd0a79d8b309",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1452,14 +1468,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "التعليم تحتفي بالفرق الفائزة في النسخة الأولى من مسابقة \"شارك بالخير\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478349/ona",
+   "title": "السفارة القطرية بمسقط تقيم حفل استقبال بمناسبة اليوم الوطني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478343/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-900ea066778b",
+   "id": "O-16be4c062b43",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1468,8 +1484,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمانة العامة للاحتفالات الوطنية تنظّم حفلًا فنيًّا احتفاءً باليوم الوطني لمملكة البحرين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478348/ona",
+   "title": "دعوة إلى توظيف الذكاء الاصطناعي لتعزيز حضور اللغة العربية وترسيخ هويتها",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478385/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1523,7 +1539,7 @@
    "new": false
   },
   {
-   "id": "O-b5a8a1f91a43",
+   "id": "O-7df5c3c9887a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1532,8 +1548,40 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الحركة التشكيلية العُمانية.. تنوّع في التجارب الفنية وتفرّد في الهوية البصرية",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478189/ona",
+   "title": "جامعة صُحار تحتفل بتخريج الفوج الثالث من طلبة كليات إدارة الأعمال والهندسة والتربية والآداب",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478388/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0283602242a7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "معرض توعوي حول الطفولة بنزوى",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478386/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c02aaf699c2e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عقيل وماكينيس يتصدّران المرحلة التمهيدية لرالي باها عُمان الدولي بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1566,54 +1614,6 @@
    "lang": "ar",
    "title": "ختام منافسات السباق العام للهجن بولاية بركاء",
    "url": "https://omannews.gov.om/topics/ar/121/show/478371/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-75b151037873",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة نزوى تحتفل بيوم البحث العلمي تحت شعار \"من البحث إلى الأثر\"",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478370/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5f55e24ad931",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "توقيع اتفاقية لدعم برنامج الحرفيات للعمل الإنتاجي",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478363/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-333ec800598e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أوكيو للصناعات الأساسية توقّع 5 اتفاقيات لدعم التنمية المجتمعية بظفار",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478353/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1799,6 +1799,38 @@
    "new": false
   },
   {
+   "id": "O-e595bb6db17f",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Winter Nights at Moon Mountain Park Blend Natural Beauty, Social Gatherings, and Sustainability Efforts",
+   "url": "https://www.spa.gov.sa/en/N2757156",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-42afd122670c",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Wildlife Behavior Changes Ahead of Breeding Seasons",
+   "url": "https://www.spa.gov.sa/en/N2756994",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-793379afc46e",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1922,38 +1954,6 @@
    "lang": "en",
    "title": "HRH the Crown Prince Chairs Cabinet Session in Riyadh",
    "url": "https://www.spa.gov.sa/en/N2755385",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bf908343921e",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "AlUla's Winter Evenings Offer Outdoor Gatherings, Camping, and Stargazing",
-   "url": "https://www.spa.gov.sa/en/N2755248",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c1341a8e7634",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Wild Mallow Returns to Qassim After Rain",
-   "url": "https://www.spa.gov.sa/en/N2755188",
    "published": "",
    "relevant": false,
    "new": false
