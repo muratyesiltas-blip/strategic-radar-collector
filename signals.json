@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T05:56:47+00:00",
+ "generatedAt": "2026-12-17T07:07:08+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -51,20 +51,11 @@
     "iran"
    ],
    "points": 297,
-   "persistentDropped": 285,
-   "newPoints": 12,
-   "newCells": 10,
-   "frpNew": 49.6,
+   "persistentDropped": 286,
+   "newPoints": 11,
+   "newCells": 9,
+   "frpNew": 34.3,
    "top": [
-    {
-     "lat": 27.09653,
-     "lon": 49.32113,
-     "frp": 15.28,
-     "sensor": "modis",
-     "time": "2026-12-17 01:17Z",
-     "cell": "27.1,49.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.32113,27.09653,11z"
-    },
     {
      "lat": 28.30266,
      "lon": 49.57777,
@@ -127,6 +118,15 @@
      "time": "2026-12-16 22:33Z",
      "cell": "30.0,47.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.55563,29.97162,11z"
+    },
+    {
+     "lat": 29.97103,
+     "lon": 47.55984,
+     "frp": 0.85,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 22:33Z",
+     "cell": "30.0,47.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.55984,29.97103,11z"
     }
    ]
   },
@@ -1025,7 +1025,7 @@
    "new": false
   },
   {
-   "id": "O-a54528435e04",
+   "id": "O-f692030a3c2d",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1034,46 +1034,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Muslim World League Condemns Two Attacks in Pakistan",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/muslim-world-league-condemns-two-attacks-in-pakistan",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-1fd3024280b0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Syria Condemns Israeli Attack on UN Position in Golan Heights",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/syria-condemns-israeli-attack-on-un-position-in-golan-heights",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-4a3649149303",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Darb Al Saai's 2026 Activities Dedicates Considerable Attention to Children",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/darb-al-saais-2026-activities-dedicates-considerable-attention-to-children",
+   "title": "Dollar Steady Near 21-Month Peak Ahead of ECB, BoE Decisions",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/dollar-steady-near-21-month-peak-ahead-of-ecb-boe-decisions",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-ed253b92af72",
+   "id": "O-2417ac0b4ae3",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1082,14 +1050,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "FIFA Intercontinental Cup Qatar 2026.. LOC Chairman Voices Commitment to Strengthening Qatar's Sporting Legacy",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/fifa-intercontinental-cup-qatar-2026-loc-chairman-voices-commitment-to-strengthening-qatars-sporting-legacy",
+   "title": "Gold Holds Steady as Markets Assess Fed Rate Outlook",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/gold-holds-steady-as-markets-assess-fed-rate-outlook",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-210b0745313f",
+   "id": "O-65b615e7946d",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1098,11 +1066,43 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "President of Qatar Weightlifting Federation Praises Success of Qatar Weightlifting Cup",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/president-of-qatar-weightlifting-federation-praises-success-of-qatar-weightlifting-cup",
+   "title": "Prime Minister Sends Congratulations to His Counterpart in Bhutan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/prime-minister-sends-congratulations-to-his-counterpart-in-bhutan",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-e5c1de13840b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Deputy Amir Sends Congratulations to King of Bhutan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/hh-the-deputy-amir-sends-congratulations-to-king-of-bhutan",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b0a92dbc8f94",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Amir Sends Congratulations to King of Bhutan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/hh-the-amir-sends-congratulations-to-king-of-bhutan",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-903a06dde0f0",
@@ -1278,74 +1278,10 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/478355/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e33684e384b9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "النفط يرتفع مع تفاقم مخاوف الإمدادات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478358/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f58ce2f21dfe",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس النواب الأمريكي يقر مشروع قانون لتعزيز سلامة الطيران",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478357/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-cc7acc95ddc6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قتيل وأكثر من 20 مصابًا جراء ضربات روسية على جنوب أوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478356/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-bc0573237a08",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم اليابانية ترتفع في التعاملات الصباحية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478354/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
-   "id": "O-85d12c2870c0",
+   "id": "O-7a504c0b846c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1354,11 +1290,59 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "شي وترامب يتّفقان على التّعاون في قطاع أشباه الموصلات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478290/ona",
+   "title": "ارتفاع ضحايا انفجار منجم فحم بالهند إلى 33 شخصًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478362/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-bc6ea3e3160d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قطر تحتفل بيومها الوطني.. غدًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478361/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4cb4d7c9dc01",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يستقر مع ترقب الأسواق لتوقعات أسعار الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478360/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5cf89989f3fd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تحتفي باليوم العالمي للغة العربية .. غدًا",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478359/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-94e3aacd7163",
@@ -1377,38 +1361,6 @@
    "new": false
   },
   {
-   "id": "O-fa8884373e00",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم اليابانية تتراجع وسط موجة بيع عالميّة للأسهم",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478292/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-631ec918197b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجموعة العشرين يصدرون \"إعلان دورال\" ويؤكدون على أهمية استدامة النّمو الاقتصادي العالمي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478293/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-96b21bdb059f",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1422,7 +1374,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478294/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b6c9d2ef9c6f",
@@ -1436,6 +1388,54 @@
    "lang": "ar",
    "title": "هيئةُ الدّفاع المدني والإسعاف توقع على برنامج تعاون أكاديمي مع كلية عمان للعلوم الصحية",
    "url": "https://omannews.gov.om/topics/ar/3/show/478295/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-28c8e795f20c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "لقاء تعريفي بقانون تنظيم الاتصالات وتقنية المعلومات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478296/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bc7ed075d1d6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "زلزال بقوة 6 درجات يضرب قبالة ساحل جزر أوغاساوارا اليابانية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478297/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fb7a69ec66ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل شخص وإصابة 7 آخرين في هجمات أوكرانية على بيلغورود",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478298/ona",
    "published": "",
    "relevant": false,
    "new": false
