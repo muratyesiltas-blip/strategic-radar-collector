@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:11:08+00:00",
+ "generatedAt": "2026-12-17T15:06:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -77,8 +77,8 @@
     "gulf",
     "iran"
    ],
-   "points": 325,
-   "persistentDropped": 311,
+   "points": 328,
+   "persistentDropped": 314,
    "newPoints": 14,
    "newCells": 12,
    "frpNew": 68.9,
@@ -162,8 +162,8 @@
    "files": [
     "iran"
    ],
-   "points": 72,
-   "persistentDropped": 70,
+   "points": 79,
+   "persistentDropped": 77,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 16.3,
@@ -643,6 +643,22 @@
    "new": false
   },
   {
+   "id": "O-591087558d51",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 250, 17 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Germany",
+   "url": "http://www.mfa.gov.tr/no_-250_-sayin-bakanimizin-almanya-yi-ziyareti-hk.en.mfa",
+   "published": "Thu, 17 Dec 2026 14:53:57 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-434c74176206",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -1027,100 +1043,84 @@
    "new": false
   },
   {
-   "id": "O-8ff83e0899db",
+   "id": "O-6ef6cf590095",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "Second Meeting of the Strategic Political and Defence Committee (S-PDC) of the Makkah Alliance for Defence, Joint Statement, Islamabad, 27 November 2026",
-   "url": "http://www.mfa.gov.tr/second-meeting-of-the-strategic-political-and-defence-committee-s-pdc-of-the-makkah-alliance-for-defence-islamabad--27-november-2026.en.mfa",
-   "published": "Mon, 30 Nov 2026 07:58:59 GMT",
+   "title": "National Day/ Qatar Businessmen Association Chairman to QNA: National Day is Occasion to Reflect on Nation's Journey, Developmental Achievements",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-qatar-businessmen-association-chairman-to-qna-national-day-is-occasion-to-reflect-on-nations-journey-developmental-achievements",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-18a9016e9e41",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Muscat Stock Exchange Main Index Closes Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/muscat-stock-exchange-main-index-closes-lower",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-adba3cbb5fdf",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Amir Participates in Qatar's Arda",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/hh-the-amir-participates-in-qatars-arda",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3374d5e7fa33",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Financial Market Analyst to QNA: QSE Liquidity Holds Within Narrow Range Despite Stronger Sessions",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/financial-market-analyst-to-qna-qse-liquidity-holds-within-narrow-range-despite-stronger-sessions",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ffc37a712c3e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Provides 2.7 Million Liters of Fuel Grant to Support Humanitarian Services and Health Sector in Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-provides-27-million-liters-of-fuel-grant-to-support-humanitarian-services-and-health-sector-in-gaza",
+   "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-82c3748901fc",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Amiri Gesture Pardoning Prisoners on Qatar National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/amiri-gesture-pardoning-prisoners-on-qatar-national-day",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4ac621fdf600",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QSE Index Closes Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qse-index-closes-lower",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d02b03a2009b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Ahli Bank Announces Pricing of QAR 500 Million Three-year Notes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/ahli-bank-announces-pricing-of-qar-500-million-three-year-notes",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-abdcae597a80",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Prime Minister and Minister of Foreign Affairs Bids Farewell to Ambassador of Jordan",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/prime-minister-and-minister-of-foreign-affairs-bids-farewell-to-ambassador-of-jordan",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-4e4c791e4be0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/Manateq Chairman to QNA: Qatar National Day is Occasion to Renew Allegiance, Take Pride in the Nation's Journey",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-daymanateq-chairman-to-qna-qatar-national-day-is-occasion-to-renew-allegiance-take-pride-in-the-nations-journey",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-8291110bf420",
@@ -1134,22 +1134,6 @@
    "lang": "en",
    "title": "Qatar on National Day 2026: Comprehensive Progress Shaping Present and Future, Global Leader in Peacemaking",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-on-national-day-2026-comprehensive-progress-shaping-present-and-future-global-leader-in-peacemaking",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8fa608e54834",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Shura Council Speaker to QNA: National Day Commemorates Forefathers' Sacrifices, Renews Commitment to Progress",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-shura-council-speaker-to-qna-national-day-commemorates-forefathers-sacrifices-renews-commitment-to-progress",
    "published": "",
    "relevant": false,
    "new": false
@@ -1171,22 +1155,6 @@
    "new": false
   },
   {
-   "id": "O-14e8b2e27384",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ SJC President to QNA: National Day Opportunity to Renew Pride in National, Developmental Achievements",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-sjc-president-to-qna-national-day-opportunity-to-renew-pride-in-national-developmental-achievements",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-e01662067da2",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1203,7 +1171,7 @@
    "new": false
   },
   {
-   "id": "O-14ae241f2390",
+   "id": "O-4e4c791e4be0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1212,14 +1180,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Kuwaiti Ambassador to QNA: QND Commemorates Qatar's Achievements and Historical Journey",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-kuwaiti-ambassador-to-qna-qnd-commemorates-qatars-achievements-and-historical-journey",
+   "title": "National Day/Manateq Chairman to QNA: Qatar National Day is Occasion to Renew Allegiance, Take Pride in the Nation's Journey",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-daymanateq-chairman-to-qna-qatar-national-day-is-occasion-to-renew-allegiance-take-pride-in-the-nations-journey",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-4601470f56af",
+   "id": "O-17c57965ab5b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1228,43 +1196,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Awqaf Ministry Performs 26 Cochlear Implant Surgeries for Children with Hearing Loss in Syria",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/15/awqaf-ministry-performs-26-cochlear-implant-surgeries-for-children-with-hearing-loss-in-syria",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-a7b63feffeba",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Msheireb Downtown Steps Up National Day Celebrations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/msheireb-downtown-steps-up-national-day-celebrations",
+   "title": "National Day/ QRCS President to QNA: QND Embodies Values of Solidarity and Unity, Affirms People Are the Nation's Greatest Asset",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-qrcs-president-to-qna-qnd-embodies-values-of-solidarity-and-unity-affirms-people-are-the-nations-greatest-asset",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a4defa3f1386",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Katara Opens Its National Day Celebrations with Diverse Array of Heritage, Art Events",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/15/katara-opens-its-national-day-celebrations-with-diverse-array-of-heritage-art-events",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-45a79f8a0f44",
@@ -1299,6 +1235,54 @@
    "new": false
   },
   {
+   "id": "O-0283602242a7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "معرض توعوي حول الطفولة بنزوى",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478386/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-16be4c062b43",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "دعوة إلى توظيف الذكاء الاصطناعي لتعزيز حضور اللغة العربية وترسيخ هويتها",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478385/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3b0d04351aa2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البنك المركزي العُماني يعقد اجتماعه السنوي مع المصارف المرخصة في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478384/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-c02aaf699c2e",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1315,7 +1299,7 @@
    "new": false
   },
   {
-   "id": "O-28d4cf87aac8",
+   "id": "O-ff58103e5b6a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1324,14 +1308,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.30 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478383/ona",
+   "title": "جامعة صحار تحتفل بتخريج ١١٠٢ خريج وخريجة من الفوج الثاني للدفعة الـ 25",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478340/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-22f13164b643",
+   "id": "O-5b1078bc959c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1340,14 +1324,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاتحاد الأوروبي يعتمد حزمة العقوبات الـ٢٢ ضد روسيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478382/ona",
+   "title": "مقتل شخصين وإصابة آخرين إثر استهداف إسرائيلي لموقع قوات الأمم المتحدة جنوب سوريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478341/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-4ff5375baf1c",
+   "id": "O-c5b36b6b2c82",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1356,14 +1340,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم الأوروبية تفتتح تعاملاتها على ارتفاع بدعم من قطاع التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478381/ona",
+   "title": "جامعة السُّلطان قابوس تحتفل بتخريج الدفعة الـ37 من طلبة الكليات الإنسانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478342/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b8554cbe1aed",
+   "id": "O-dd0a79d8b309",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1372,30 +1356,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزير الخارجية يلتقي نظيره الطاجيكي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478333/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-7f24ff6ec165",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنتدى الصناعي والاستثماري العُماني الطاجيكي يستشرف آفاقًا جديدة للتعاون والشراكة الاقتصادية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478334/ona",
+   "title": "السفارة القطرية بمسقط تقيم حفل استقبال بمناسبة اليوم الوطني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478343/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-af4c01f7b03a",
+   "id": "O-02e4847b2286",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1404,14 +1372,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "البورصات الخليجية تتراجع بضغط من توقعات رفع الفائدة الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478335/ona",
+   "title": "سلطنة عُمان وموريتانيا تبحثان تعزيز التعاون والشراكة في المجالات الصحية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478344/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-10f0995565ac",
+   "id": "O-6d51a1915210",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1420,40 +1388,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان الثالثة خليجيًّا والـ 58 عالميًّا في مؤشر الجاهزية للذكاء الاصطناعي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478336/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-01661b0f9104",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وكيل الخارجية يستقبل مسؤولًا أمميًّا من برنامج الأغذية العالمي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478337/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-af95334f1d8d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفير سلطنة عُمان يقدم أوراق اعتماده للرئيس البيلاروسي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478338/ona",
+   "title": "الكونجرس الدولي للمستشفى السُّلطاني يواصل ترسيخ حضوره منصة علمية دولية للرعاية الصحية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478345/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1534,38 +1470,6 @@
    "lang": "ar",
    "title": "الأمانة العامة للاحتفالات الوطنية تنظّم حفلًا فنيًّا احتفاءً باليوم الوطني لمملكة البحرين",
    "url": "https://omannews.gov.om/topics/ar/3/show/478348/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dd0a79d8b309",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السفارة القطرية بمسقط تقيم حفل استقبال بمناسبة اليوم الوطني",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478343/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6d51a1915210",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الكونجرس الدولي للمستشفى السُّلطاني يواصل ترسيخ حضوره منصة علمية دولية للرعاية الصحية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478345/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1678,6 +1582,38 @@
    "lang": "ar",
    "title": "جامعة نزوى تحتفل بيوم البحث العلمي تحت شعار \"من البحث إلى الأثر\"",
    "url": "https://omannews.gov.om/topics/ar/119/show/478370/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5f55e24ad931",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "توقيع اتفاقية لدعم برنامج الحرفيات للعمل الإنتاجي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478363/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-333ec800598e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أوكيو للصناعات الأساسية توقّع 5 اتفاقيات لدعم التنمية المجتمعية بظفار",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478353/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -2025,10 +1961,10 @@
  ],
  "status": {
   "viirs_n20": "ok: 448 points in watch boxes",
-  "modis": "ok: 24 points in watch boxes",
+  "modis": "ok: 34 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 11 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 10 items"
