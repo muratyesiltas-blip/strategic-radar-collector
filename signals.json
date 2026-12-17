@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:09:57+00:00",
+ "generatedAt": "2026-12-17T01:06:50+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -150,10 +150,10 @@
     "gulf"
    ],
    "points": 6,
-   "persistentDropped": 3,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 13.1,
+   "persistentDropped": 4,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 9.5,
    "top": [
     {
      "lat": 17.44119,
@@ -172,15 +172,6 @@
      "time": "2026-12-16 10:06Z",
      "cell": "17.4,42.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.74632,17.44043,11z"
-    },
-    {
-     "lat": 14.00044,
-     "lon": 44.12934,
-     "frp": 3.56,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:23Z",
-     "cell": "14.0,44.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.12934,14.00044,11z"
     }
    ]
   },
@@ -191,29 +182,11 @@
     "mideast"
    ],
    "points": 14,
-   "persistentDropped": 11,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 6.0,
+   "persistentDropped": 13,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 0.4,
    "top": [
-    {
-     "lat": 36.67216,
-     "lon": 43.68019,
-     "frp": 4.98,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "36.7,43.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.68019,36.67216,11z"
-    },
-    {
-     "lat": 36.09827,
-     "lon": 43.6315,
-     "frp": 0.58,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 22:52Z",
-     "cell": "36.1,43.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.6315,36.09827,11z"
-    },
     {
      "lat": 36.69378,
      "lon": 44.06738,
@@ -232,47 +205,11 @@
     "pkk"
    ],
    "points": 79,
-   "persistentDropped": 61,
-   "newPoints": 18,
-   "newCells": 13,
-   "frpNew": 101.0,
+   "persistentDropped": 75,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 17.6,
    "top": [
-    {
-     "lat": 37.16764,
-     "lon": 40.29782,
-     "frp": 13.98,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "37.2,40.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.29782,37.16764,11z"
-    },
-    {
-     "lat": 37.16703,
-     "lon": 40.29338,
-     "frp": 13.98,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "37.2,40.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.29338,37.16703,11z"
-    },
-    {
-     "lat": 37.11526,
-     "lon": 40.83413,
-     "frp": 8.76,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "37.1,40.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.83413,37.11526,11z"
-    },
-    {
-     "lat": 37.16431,
-     "lon": 40.29854,
-     "frp": 7.31,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "37.2,40.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.29854,37.16431,11z"
-    },
     {
      "lat": 37.09193,
      "lon": 39.61335,
@@ -281,15 +218,6 @@
      "time": "2026-12-16 10:10Z",
      "cell": "37.1,39.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.61335,37.09193,11z"
-    },
-    {
-     "lat": 37.23594,
-     "lon": 40.64263,
-     "frp": 5.99,
-     "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "37.2,40.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.64263,37.23594,11z"
     },
     {
      "lat": 37.15919,
@@ -301,13 +229,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.53529,37.15919,11z"
     },
     {
-     "lat": 37.2508,
-     "lon": 39.97136,
-     "frp": 4.6,
+     "lat": 37.12076,
+     "lon": 41.04012,
+     "frp": 4.15,
      "sensor": "viirs_n20",
-     "time": "2026-12-15 10:32Z",
-     "cell": "37.3,40.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.97136,37.2508,11z"
+     "time": "2026-12-16 10:10Z",
+     "cell": "37.1,41.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.04012,37.12076,11z"
+    },
+    {
+     "lat": 37.12329,
+     "lon": 41.07612,
+     "frp": 2.16,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:10Z",
+     "cell": "37.1,41.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.07612,37.12329,11z"
     }
    ]
   },
