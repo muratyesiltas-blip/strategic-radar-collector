@@ -1,0 +1,2045 @@
+{
+ "generatedAt": "2026-12-17T00:09:57+00:00",
+ "version": 1,
+ "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
+ "thermal": {
+  "hormuz": {
+   "label": "Strait of Hormuz and approaches",
+   "files": [
+    "iran",
+    "gulf"
+   ],
+   "points": 36,
+   "persistentDropped": 35,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 17.4,
+   "top": [
+    {
+     "lat": 26.86423,
+     "lon": 57.02966,
+     "frp": 17.4,
+     "sensor": "modis",
+     "time": "2026-12-16 11:34Z",
+     "cell": "26.9,57.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.02966,26.86423,11z"
+    }
+   ]
+  },
+  "gulf_north": {
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "points": 270,
+   "persistentDropped": 267,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 17.7,
+   "top": [
+    {
+     "lat": 28.30266,
+     "lon": 49.57777,
+     "frp": 10.24,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:10Z",
+     "cell": "28.3,49.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.57777,28.30266,11z"
+    },
+    {
+     "lat": 25.47498,
+     "lon": 47.10666,
+     "frp": 6.74,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:08Z",
+     "cell": "25.5,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.10666,25.47498,11z"
+    },
+    {
+     "lat": 24.9498,
+     "lon": 47.06348,
+     "frp": 0.74,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:54Z",
+     "cell": "24.9,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.06348,24.9498,11z"
+    }
+   ]
+  },
+  "iran_south": {
+   "label": "Iran's Gulf coast and Khuzestan",
+   "files": [
+    "iran"
+   ],
+   "points": 115,
+   "persistentDropped": 108,
+   "newPoints": 7,
+   "newCells": 4,
+   "frpNew": 28.3,
+   "top": [
+    {
+     "lat": 28.66253,
+     "lon": 53.59542,
+     "frp": 15.14,
+     "sensor": "modis",
+     "time": "2026-12-16 11:34Z",
+     "cell": "28.7,53.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@53.59542,28.66253,11z"
+    },
+    {
+     "lat": 29.99436,
+     "lon": 55.84855,
+     "frp": 4.54,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84855,29.99436,11z"
+    },
+    {
+     "lat": 29.99511,
+     "lon": 55.84464,
+     "frp": 3.51,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 21:12Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84464,29.99511,11z"
+    },
+    {
+     "lat": 29.99203,
+     "lon": 55.84556,
+     "frp": 2.68,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 21:12Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84556,29.99203,11z"
+    },
+    {
+     "lat": 31.20165,
+     "lon": 48.74063,
+     "frp": 0.89,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "31.2,48.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.74063,31.20165,11z"
+    },
+    {
+     "lat": 31.20329,
+     "lon": 48.73875,
+     "frp": 0.89,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "31.2,48.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.73875,31.20329,11z"
+    },
+    {
+     "lat": 31.23558,
+     "lon": 51.28962,
+     "frp": 0.65,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "31.2,51.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.28962,31.23558,11z"
+    }
+   ]
+  },
+  "red_sea_yemen": {
+   "label": "Hodeidah, the Yemeni Red Sea coast and Bab al-Mandeb",
+   "files": [
+    "mideast",
+    "gulf"
+   ],
+   "points": 6,
+   "persistentDropped": 3,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 13.1,
+   "top": [
+    {
+     "lat": 17.44119,
+     "lon": 42.75039,
+     "frp": 4.82,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:06Z",
+     "cell": "17.4,42.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.75039,17.44119,11z"
+    },
+    {
+     "lat": 17.44043,
+     "lon": 42.74632,
+     "frp": 4.69,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:06Z",
+     "cell": "17.4,42.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.74632,17.44043,11z"
+    },
+    {
+     "lat": 14.00044,
+     "lon": 44.12934,
+     "frp": 3.56,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:23Z",
+     "cell": "14.0,44.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.12934,14.00044,11z"
+    }
+   ]
+  },
+  "iraq_kurdistan": {
+   "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
+   "files": [
+    "pkk",
+    "mideast"
+   ],
+   "points": 14,
+   "persistentDropped": 11,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 6.0,
+   "top": [
+    {
+     "lat": 36.67216,
+     "lon": 43.68019,
+     "frp": 4.98,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "36.7,43.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.68019,36.67216,11z"
+    },
+    {
+     "lat": 36.09827,
+     "lon": 43.6315,
+     "frp": 0.58,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "36.1,43.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.6315,36.09827,11z"
+    },
+    {
+     "lat": 36.69378,
+     "lon": 44.06738,
+     "frp": 0.39,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "36.7,44.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06738,36.69378,11z"
+    }
+   ]
+  },
+  "syria_ne": {
+   "label": "Northeast Syria",
+   "files": [
+    "syria",
+    "pkk"
+   ],
+   "points": 79,
+   "persistentDropped": 61,
+   "newPoints": 18,
+   "newCells": 13,
+   "frpNew": 101.0,
+   "top": [
+    {
+     "lat": 37.16764,
+     "lon": 40.29782,
+     "frp": 13.98,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "37.2,40.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.29782,37.16764,11z"
+    },
+    {
+     "lat": 37.16703,
+     "lon": 40.29338,
+     "frp": 13.98,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "37.2,40.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.29338,37.16703,11z"
+    },
+    {
+     "lat": 37.11526,
+     "lon": 40.83413,
+     "frp": 8.76,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "37.1,40.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.83413,37.11526,11z"
+    },
+    {
+     "lat": 37.16431,
+     "lon": 40.29854,
+     "frp": 7.31,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "37.2,40.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.29854,37.16431,11z"
+    },
+    {
+     "lat": 37.09193,
+     "lon": 39.61335,
+     "frp": 6.24,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:10Z",
+     "cell": "37.1,39.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.61335,37.09193,11z"
+    },
+    {
+     "lat": 37.23594,
+     "lon": 40.64263,
+     "frp": 5.99,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "37.2,40.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.64263,37.23594,11z"
+    },
+    {
+     "lat": 37.15919,
+     "lon": 39.53529,
+     "frp": 5.05,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:10Z",
+     "cell": "37.2,39.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.53529,37.15919,11z"
+    },
+    {
+     "lat": 37.2508,
+     "lon": 39.97136,
+     "frp": 4.6,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 10:32Z",
+     "cell": "37.3,40.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.97136,37.2508,11z"
+    }
+   ]
+  },
+  "levant": {
+   "label": "Gaza, Israel, Lebanon and southwest Syria",
+   "files": [
+    "israel",
+    "mideast",
+    "syria"
+   ],
+   "points": 2,
+   "persistentDropped": 1,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.5,
+   "top": [
+    {
+     "lat": 31.73019,
+     "lon": 35.28713,
+     "frp": 1.54,
+     "sensor": "viirs_n20",
+     "time": "2026-12-15 22:52Z",
+     "cell": "31.7,35.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.28713,31.73019,11z"
+    }
+   ]
+  },
+  "black_sea_crimea": {
+   "label": "Crimea, Novorossiysk and the Kerch Strait",
+   "files": [
+    "russia"
+   ],
+   "points": 1,
+   "persistentDropped": 0,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 5.3,
+   "top": [
+    {
+     "lat": 45.4271,
+     "lon": 36.87138,
+     "frp": 5.27,
+     "sensor": "viirs_n20",
+     "time": "2026-12-16 10:13Z",
+     "cell": "45.4,36.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.87138,45.4271,11z"
+    }
+   ]
+  },
+  "ukraine_east": {
+   "label": "The front line in eastern and southern Ukraine",
+   "files": [
+    "russia"
+   ],
+   "points": 0,
+   "persistentDropped": 0,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
+  }
+ },
+ "alerts": [
+  {
+   "id": "T-f17616bbce40",
+   "kind": "thermal",
+   "box": "gulf_north",
+   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
+   "files": [
+    "gulf",
+    "iran"
+   ],
+   "what": "New heat source of 66.49 MW near 30.37, 47.35 (modis, 2026-12-15 01:36Z)",
+   "lat": 30.3667,
+   "lon": 47.35329,
+   "frp": 66.49,
+   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.35329,30.3667,11z",
+   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
+   "seenAt": "2026-12-15T07:09:38+00:00"
+  }
+ ],
+ "newAlerts": 0,
+ "official": [
+  {
+   "id": "O-4cd29ed1b819",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "The Office of Religious Affairs Convenes Inaugural Summit With the Chiefs of Chaplains",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4679837/the-office-of-religious-affairs-convenes-inaugural-summit-with-the-chiefs-of-ch/",
+   "published": "Wed, 16 Dec 2026 21:32:00 GMT",
+   "summary": "In a significant step for the Department of War, the Office of Religious Affairs convened a first-of-its-kind leadership summit with the Army, Navy and Air Force chiefs of chaplains.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-01ce3d8095e8",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Joint Statement Between Secretary of War Pete Hegseth and Republic of Korea Minister of National Defense Kang Shin-chul",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4679776/joint-statement-between-secretary-of-war-pete-hegseth-and-republic-of-korea-min/",
+   "published": "Wed, 16 Dec 2026 15:00:00 GMT",
+   "summary": "Secretary of War Pete Hegseth and South Korean Minister of National Defense Kang Shin-chul affirmed their shared commitment to ensuring their nations' alliance remains relevant to today's threats.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-19d023eff33d",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War's Office of Strategic Capital Signs Conditional Loan Commitment of up to $1.125 Billion With Atomic Industries, Inc.",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4679701/department-of-wars-office-of-strategic-capital-signs-conditional-loan-commitmen/",
+   "published": "Wed, 16 Dec 2026 14:00:00 GMT",
+   "summary": "The Department of War's Office of Strategic Capital announced a conditional loan commitment of up to $1.125 billion to Atomic Industries.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b0a249ba2065",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Releases New Mypay Mobile App for all Military,  Retirees, Annuitants and Civilian Personnel",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4678371/department-of-war-releases-new-mypay-mobile-app-for-all-military-retirees-annui/",
+   "published": "Tue, 15 Dec 2026 18:32:36 GMT",
+   "summary": "The War Department announced the launch of the new DFAS myPay mobile application, enabling servicemembers, reservists, federal civilian employees, retirees, and other Defense Finance and Accounting Service customers to access important pay and tax information directly from their personal mobile devices.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5b41f0782657",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of December 2026 U.S.-China Defense Policy Coordination Talks",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4674361/readout-of-december-2026-us-china-defense-policy-coordination-talks/",
+   "published": "Fri, 11 Dec 2026 23:29:00 GMT",
+   "summary": "Alvaro Smith, deputy assistant secretary of war for China, Taiwan and Mongolia, met with the deputy director of the Central Military Commission Office for International Military Cooperation, in Beijing, China.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ceb8b5c485c5",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4674249/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results/",
+   "published": "Fri, 11 Dec 2026 21:00:36 GMT",
+   "summary": "The War Department announced the results of the Autonomous Vehicle Orchestrator prize challenge, selecting Anduril Industries, Palantir Technologies and SpaceX. The winners demonstrated software designed to help a single operator command a mixed fleet of unmanned vehicles across multiple domains.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-813e815486c8",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/",
+   "published": "Fri, 11 Dec 2026 13:16:53 GMT",
+   "summary": "The War Department published the ninth release of declassified and historical Unidentified Anomalous Phenomena files as part of the Presidential Unsealing and Reporting System for UAP Encounters.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a3762f13e1ee",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for December 10, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4673057/secretary-of-war-general-officer-announcements-for-december-10-2026/",
+   "published": "Thu, 10 Dec 2026 17:42:55 GMT",
+   "summary": "Secretary of War Pete Hegseth announced general officer nominations from the president.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f31793fef882",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "DOW Releases 2027 Basic Allowance for Housing Rates",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4673062/dow-releases-2027-basic-allowance-for-housing-rates/",
+   "published": "Thu, 10 Dec 2026 17:35:00 GMT",
+   "summary": "The basic allowance for housing rates will increase an average of 2.3 percent when the new rates take effect on Jan. 1, 2027.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-759d91e96b5a",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Joint Press Statement on the Seventh U.S.-ROK Nuclear Consultative Group Meeting",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4672468/joint-press-statement-on-the-seventh-us-rok-nuclear-consultative-group-meeting/",
+   "published": "Wed, 09 Dec 2026 23:00:08 GMT",
+   "summary": "The United States and South Korea convened the seventh U.S.-South Korea Nuclear Consultative Group meeting at the Pentagon.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d24309987b17",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Deputy Secretary of War Stephen A. Feinberg Releases Economic Analysis Report on President Trump's FY27 Budget Request",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4671741/deputy-secretary-of-war-stephen-a-feinberg-releases-economic-analysis-report-on/",
+   "published": "Tue, 08 Dec 2026 21:49:00 GMT",
+   "summary": "President Donald J. Trump's historic 2027 military budget increase funds the multiyear investments needed to rebuild the military and secure another generation of American military superiority.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9d232f1e1ea1",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "DOW Concludes States' Self-Nomination Phase of the Next Great American Base (NGAB) Competition",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4671621/dow-concludes-states-self-nomination-phase-of-the-next-great-american-base-ngab/",
+   "published": "Tue, 08 Dec 2026 21:39:00 GMT",
+   "summary": "The War Department announced the conclusion of the first phase of the Next Great American Base competition.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a2afba7b6b4e",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Permanent Committee of United States, Denmark, and Greenland Meets in Washington, D.C.",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4672553/permanent-committee-of-united-states-denmark-and-greenland-meets-in-washington/",
+   "published": "Mon, 07 Dec 2026 21:32:00 GMT",
+   "summary": "Representatives from the governments of the U.S., Denmark and Greenland met during the annual Permanent Committee at the Pentagon to discuss implementation of the 2026 U.S.-Denmark-Greenland Defense and Security Agreement, among other topics.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-37ee3b472b45",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for December 4, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4669098/secretary-of-war-general-officer-announcements-for-december-4-2026/",
+   "published": "Fri, 04 Dec 2026 17:47:24 GMT",
+   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-12bba1e86039",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Combined Space Operations Initiative Principals' Board Convenes in Norway",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4668721/combined-space-operations-initiative-principals-board-convenes-in-norway/",
+   "published": "Fri, 04 Dec 2026 15:10:00 GMT",
+   "summary": "Senior representatives from ten Combined Space Operations Initiative nations met in Oslo, Norway, to strengthen combined space operations and deterrence.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c5bb3f138a98",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4668362/project-agincourt-establishes-accelerated-milestones-to-launch-us-autonomous-wa/",
+   "published": "Thu, 03 Dec 2026 20:31:33 GMT",
+   "summary": "Moving on an urgent, fast-tracked timeline, the leadership of Project Agincourt has finalized the strategic roadmap to establish the U.S. Autonomous Warfare Command, with initial operational capability set for Oct. 1, 2027.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6aa18d3bc896",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for December 2, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4663109/secretary-of-war-general-officer-announcements-for-december-2-2026/",
+   "published": "Wed, 02 Dec 2026 20:59:52 GMT",
+   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5c254d636639",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Department of War and Seven Countries Pursue Common Battery Standards to Strengthen Military Readiness",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4662737/department-of-war-and-seven-countries-pursue-common-battery-standards-to-streng/",
+   "published": "Wed, 02 Dec 2026 16:13:00 GMT",
+   "summary": "The War Department and seven partner countries signed a nonbinding statement of intent to strengthen cooperation on advanced battery technologies for the warfighter, with a focus on securing supply chains, improving interoperability and reducing dependence on adversarial sources of components.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-50a021941290",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Readout of Secretary of War Pete Hegseth's Meeting With Turkish Minister of National Defense Yaşar Güler",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4661481/readout-of-secretary-of-war-pete-hegseths-meeting-with-turkish-minister-of-nati/",
+   "published": "Tue, 01 Dec 2026 00:04:00 GMT",
+   "summary": "Secretary of War Pete Hegseth met with Turkish Minister of National Defense Yaşar Güler at the Pentagon, and recognized Turkey's commitment to defense spending and war-fighting capabilities that advance a more sustainable NATO 3.0.",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f89d99f7988f",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Secretary of War General Officer Announcements for November 20, 2026",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4659055/secretary-of-war-general-officer-announcements-for-november-20-2026/",
+   "published": "Fri, 20 Nov 2026 14:39:00 GMT",
+   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-434c74176206",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 249, 16 December 2026, Regarding Israel’s Attack on an UNDOF Observation Post in Southern Syria",
+   "url": "http://www.mfa.gov.tr/no_-249_-israil-in-suriye-nin-guneyindeki-undof-gozlem-noktasini-hedef-alan-saldirisi-hk.en.mfa",
+   "published": "Wed, 16 Dec 2026 20:26:39 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-af46e75282e1",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 248, 16 December 2026, Regarding the Terrorist Attack in Pakistan",
+   "url": "http://www.mfa.gov.tr/no_-248_-pakistan-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
+   "published": "Wed, 16 Dec 2026 07:56:56 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b10a3af42a53",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "2026 MIKTA Leaders’ Gathering Statement",
+   "url": "http://www.mfa.gov.tr/2026-mikta-liderler-toplantisi-bildirisi.en.mfa",
+   "published": "Tue, 15 Dec 2026 17:02:40 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-3f423c929e60",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement by Türkiye, Saudi Arabia, Egypt, Kuwait, Oman, Pakistan, Somalia and Qatar, 15 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-15-december-2026.en.mfa",
+   "published": "Tue, 15 Dec 2026 09:46:59 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c54b35befaed",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement by the Foreign Ministers of Türkiye, Egypt, Indonesia, Jordan, Pakistan, Qatar, Saudi Arabia and the United Arab Emirates, 13 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-by-the-foreign-ministers-13-december-2026.en.mfa",
+   "published": "Sun, 13 Dec 2026 16:19:19 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-0be93f904780",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 247, 12 December 2026, Regarding Israel’s Attacks on the Gaza Strip",
+   "url": "http://www.mfa.gov.tr/no_-247_-israil-in-gazze-seridi-ne-yonelik-saldirilari-hk.en.mfa",
+   "published": "Mon, 14 Dec 2026 09:27:05 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-1283ba81c28c",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 246, 12 December 2026, Regarding the Explosions in Serbia",
+   "url": "http://www.mfa.gov.tr/no_-246_-sirbistan-da-meydana-gelen-patlamalar-hk.en.mfa",
+   "published": "Mon, 14 Dec 2026 09:23:47 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-775e6526c7e4",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 245, 12 December 2026, Regarding the Attack Targeting the Islamic Center in the United States",
+   "url": "http://www.mfa.gov.tr/no_-245_-abd-deki-islam-merkezi-ne-yonelik-saldiri-hk.en.mfa",
+   "published": "Tue, 15 Dec 2026 10:16:13 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-fd3a50667c20",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 244, 12 December 2026, Regarding Israel’s Violations in Southern Syria",
+   "url": "http://www.mfa.gov.tr/no_-244_-israil-in-suriye-nin-guneyindeki-ihlalleri-hk.en.mfa",
+   "published": "Tue, 15 Dec 2026 10:14:38 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-d9194ef0fbc6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 243, 11 December 2026, Regarding the Helicopter Crash in Somalia",
+   "url": "http://www.mfa.gov.tr/no_-243_-somali-de-meydana-gelen-helikopter-kazasi-hk.en.mfa",
+   "published": "Mon, 14 Dec 2026 15:01:34 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-ab4e4a3f9f3a",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "QA-17, 11 December 2026, Statement of the Spokesperson of the Ministry of Foreign Affairs, Öncü Keçeli, in Response to a Question Regarding the Trilateral Meeting on the Cyprus Issue Held under the Auspices of the UN Secretary-General",
+   "url": "http://www.mfa.gov.tr/sc_-17_-disisleri-bakanligi-sozcusu-oncu-keceli-nin-kibris-konusunda-bm-genel-sekreteri-nin-uhdesinde-yapilan-uclu-gorusme-hk-sc.en.mfa",
+   "published": "Mon, 14 Dec 2026 14:59:38 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-fc312920f5fc",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 242, 8 December 2026, Regarding the Attack on a Qatar-Owned Liquefied Natural Gas Tanker",
+   "url": "http://www.mfa.gov.tr/no_-242_-katar-a-ait-sivilastirilmis-dogal-gaz-tankerine-yonelik-saldiri-hk.en.mfa",
+   "published": "Wed, 09 Dec 2026 15:03:53 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-5569b5feae80",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 241, 8 December 2026, Regarding the Houthi Attacks Against Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
+   "published": "Wed, 09 Dec 2026 15:02:41 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-12c132e7a96b",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement Following the Positive Agenda Joint Action Plan Meeting Between the Deputy Foreign Ministers of the Republic of Türkiye and the Hellenic Republic, 8 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic--8-december-2026.en.mfa",
+   "published": "Tue, 08 Dec 2026 12:52:10 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-5f7d6b6ce6c7",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement Following the Political Dialogue Meeting between the Deputy Foreign Ministers of the Republic of Türkiye and the Hellenic Republic, 7 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-following-the-political-dialogue-meeting-between-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic-7-12-2026.en.mfa",
+   "published": "Mon, 07 Dec 2026 12:44:54 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-33db88a452fa",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 240, 7 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Iraq",
+   "url": "http://www.mfa.gov.tr/no_-240_-sayin-bakanimizin-irak-i-ziyareti-hk.en.mfa",
+   "published": "Wed, 09 Dec 2026 09:31:24 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-cd4d9567eac4",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 239, 6 December 2026, Regarding the Elections Held in the Turkish Republic of Northern Cyprus",
+   "url": "http://www.mfa.gov.tr/no_-239_-kuzey-kibris-turk-cumhuriyeti-nde-gerceklestirilen-secimler-hk.en.mfa",
+   "published": "Wed, 09 Dec 2026 09:29:37 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-25f6d98d19c3",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 238, 6 December 2026, Regarding the Terrorist Attack in Pakistan",
+   "url": "http://www.mfa.gov.tr/no_-238_-pakistan-da-meydana-gelen-teror-saldirisi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 14:54:02 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-806b538a3be6",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 237, 4 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in Doha Forum",
+   "url": "http://www.mfa.gov.tr/no_-237_-sayin-bakanimizin-doha-forumu-na-katilimi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 14:52:17 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f57c62f11f34",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 236, 3 December 2026, Regarding the Loss of Life Among Syrian Military Personnel in an Accident in Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-236_-suudi-arabistan-da-meydana-gelen-kazada-suriyeli-askeri-personelin-hayatini-kaybetmesi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 10:52:49 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-639bb3fd135e",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 235, 3 December 2026, Regarding the Inscription of Türkiye’s Multinational Nomination Files on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
+   "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
+   "published": "Fri, 04 Dec 2026 07:54:06 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c929b338797c",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 234, 2 December 2026, Regarding the Attacks by Israeli Illegal Settlers on Churches in the Occupied West Bank",
+   "url": "http://www.mfa.gov.tr/no_-234_-israilli-yasa-disi-yerlesimcilerin-isgal-altindaki-bati-seria-da-kiliselere-gerceklestirdigi-saldirilar-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 08:47:26 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-95d129716e18",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 233, 1 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Meeting of NATO Ministers of Foreign Affairs",
+   "url": "http://www.mfa.gov.tr/no_-233_-sayin-bakanimizin-nato-disisleri-bakanlari-toplantisi-na-katilimi-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 07:26:02 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8460c1aa6efe",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 232, 30 November 2026, Regarding the Elections for the Governor (Bashkan) and the People’s Assembly of the Autonomous Territorial Unit of Gagauzia in the Republic of Moldova",
+   "url": "http://www.mfa.gov.tr/no_-232_-moldova-cumhuriyeti-gagauz-ozerk-yeri-nde-duzenlenen-baskanlik-ve-halk-toplusu-secimleri-hk.en.mfa",
+   "published": "Mon, 07 Dec 2026 07:05:52 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8ff83e0899db",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Second Meeting of the Strategic Political and Defence Committee (S-PDC) of the Makkah Alliance for Defence, Joint Statement, Islamabad, 27 November 2026",
+   "url": "http://www.mfa.gov.tr/second-meeting-of-the-strategic-political-and-defence-committee-s-pdc-of-the-makkah-alliance-for-defence-islamabad--27-november-2026.en.mfa",
+   "published": "Mon, 30 Nov 2026 07:58:59 GMT",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a54528435e04",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Muslim World League Condemns Two Attacks in Pakistan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/muslim-world-league-condemns-two-attacks-in-pakistan",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-1fd3024280b0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Syria Condemns Israeli Attack on UN Position in Golan Heights",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/syria-condemns-israeli-attack-on-un-position-in-golan-heights",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-4a3649149303",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Darb Al Saai's 2026 Activities Dedicates Considerable Attention to Children",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/darb-al-saais-2026-activities-dedicates-considerable-attention-to-children",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ed253b92af72",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "FIFA Intercontinental Cup Qatar 2026.. LOC Chairman Voices Commitment to Strengthening Qatar's Sporting Legacy",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/fifa-intercontinental-cup-qatar-2026-loc-chairman-voices-commitment-to-strengthening-qatars-sporting-legacy",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-210b0745313f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "President of Qatar Weightlifting Federation Praises Success of Qatar Weightlifting Cup",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/president-of-qatar-weightlifting-federation-praises-success-of-qatar-weightlifting-cup",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-903a06dde0f0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Private Amiri Diwan Becomes First Heritage Building to Receive GSAS Certification",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/private-amiri-diwan-becomes-first-heritage-building-to-receive-gsas-certification",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8c5cd69f108b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar National Day Organizing Committee Announces National Parade at Doha Corniche Friday",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/qatar-national-day-organizing-committee-announces-national-parade-at-doha-corniche-friday",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4a4dcda37271",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ QNA Director-General: National Day Reaffirms Qatar's Enduring Values, Commitment to Nation-Building",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-qna-director-general-national-day-reaffirms-qatars-enduring-values-commitment-to-nation-building",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ebbf8d2a7116",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Argentina Ambassador to QNA: Qatar has Undergone Remarkable Development Journey",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-argentina-ambassador-to-qna-qatar-has-undergone-remarkable-development-journey",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9f2d90a75759",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Iraqi Ambassador to QNA: National Day Commemorates a Country's Journey of Building a Modern State",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-iraqi-ambassador-to-qna-national-day-commemorates-a-countrys-journey-of-building-a-modern-state",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a9beb4aee76e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ Rwandan Ambassador to Qatar Tells QNA: The Festive Atmosphere in Doha Reflects a Sense of Pride, Devotion",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/national-day-rwandan-ambassador-to-qatar-tells-qna-the-festive-atmosphere-in-doha-reflects-a-sense-of-pride-devotion",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4601470f56af",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Awqaf Ministry Performs 26 Cochlear Implant Surgeries for Children with Hearing Loss in Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/15/awqaf-ministry-performs-26-cochlear-implant-surgeries-for-children-with-hearing-loss-in-syria",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a7b63feffeba",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Msheireb Downtown Steps Up National Day Celebrations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/msheireb-downtown-steps-up-national-day-celebrations",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a4defa3f1386",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Katara Opens Its National Day Celebrations with Diverse Array of Heritage, Art Events",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/15/katara-opens-its-national-day-celebrations-with-diverse-array-of-heritage-art-events",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-45a79f8a0f44",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Tourism Awards 351 Establishments Three-Star Taste of Qatar Rating",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/16/qatar-tourism-awards-351-establishments-three-star-taste-of-qatar-rating",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ddfbbdb81ce1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السلطان يصدر مرسومًا سلطانيًّا",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478326/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-333ec800598e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أوكيو للصناعات الأساسية توقّع 5 اتفاقيات لدعم التنمية المجتمعية بظفار",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478353/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-541e23d754d9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "4 قتلى في قصف إسرائيلي لموقع أممي جنوب سوريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478352/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-11b7d454c33e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "باريس سان جيرمان يحتفظ بلقب كأس القارات للأندية لكرة القدم",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478351/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-18d7c2611b05",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأمريكية تفتتح تعاملاتها على ارتفاع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478350/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-59d1ea8653fc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذّهبُ يتراجعُ وسط توقّعات بمزيد من رفع الفائدة الأمريكيّة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478286/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-95a6b8a4267e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاعُ أسعار النّفط مع تراجع مخزونات الخام الأمريكيّة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478287/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c4a913598fc2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجعُ انبعاثات حرائق الغابات عالميًّا عام 2026 إلى أدنى مستوى في 24 عامًا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478288/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9b5bd650724b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فيلم \"ذي أوديسي\" يُهيمن على القوائم المُختصرة لجوائز الأوسكار",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478289/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-85d12c2870c0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "شي وترامب يتّفقان على التّعاون في قطاع أشباه الموصلات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478290/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-94e3aacd7163",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاعُ عدد قتلى انفجار منجم فحم بالهند إلى 18 شخصًا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478291/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-208ec8d019eb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "التعليم تحتفي بالفرق الفائزة في النسخة الأولى من مسابقة \"شارك بالخير\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478349/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-900ea066778b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمانة العامة للاحتفالات الوطنية تنظّم حفلًا فنيًّا احتفاءً باليوم الوطني لمملكة البحرين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478348/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-dd0a79d8b309",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السفارة القطرية بمسقط تقيم حفل استقبال بمناسبة اليوم الوطني",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478343/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6d51a1915210",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الكونجرس الدولي للمستشفى السُّلطاني يواصل ترسيخ حضوره منصة علمية دولية للرعاية الصحية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478345/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-02e4847b2286",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وموريتانيا تبحثان تعزيز التعاون والشراكة في المجالات الصحية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478344/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c5b36b6b2c82",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة السُّلطان قابوس تحتفل بتخريج الدفعة الـ37 من طلبة الكليات الإنسانية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478342/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-af95334f1d8d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سفير سلطنة عُمان يقدم أوراق اعتماده للرئيس البيلاروسي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478338/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1237b7e4cfa5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بالتعاون مع وزارة الإعلام.. ندوةٌ بالنادي الثقافي تتناول إسهامات وتاريخ مجلة الغدير الأدبية العُمانية",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478278/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b5a8a1f91a43",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الحركة التشكيلية العُمانية.. تنوّع في التجارب الفنية وتفرّد في الهوية البصرية",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478189/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1876aa4af766",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ما وراء الالتقاطة الضوئيّة.. قراءة في المعاني الخفيّة للصور",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478188/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2fa2f70ca221",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إنطلاق مُلتقى \"من الدار\" بولاية ضنك",
+   "url": "https://omannews.gov.om/topics/ar/124/show/478347/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ff58103e5b6a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة صحار تحتفل بتخريج ١١٠٢ خريج وخريجة من الفوج الثاني للدفعة الـ 25",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478340/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f8751d713b35",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بلدية مسقط تستعرض خطة تنفيذ مشروع النظام البلدي الموحد مع ممثلي المحافظات",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478330/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-478825d6a210",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تعليمية البريمي تحتفي بالمجيدين في مشروع \"من أجل الوطن.. تفاعل إيجابي وشعور بالمسؤولية\"",
+   "url": "https://omannews.gov.om/topics/ar/118/show/478320/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c9a84f0a8fdd",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
+   "url": "https://ofac.treasury.gov/recent-actions/20261216",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-f59429f68dd6",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Cyber-related Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261215",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-e91d3409919d",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post",
+   "url": "https://ofac.treasury.gov/recent-actions/20261214",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-c64a384bdb63",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+   "url": "https://ofac.treasury.gov/recent-actions/20261210",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-96b7db258892",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Counter Terrorism and Counter Narcotics Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261209",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6d035bb4a080",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
+   "url": "https://ofac.treasury.gov/recent-actions/20261208",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-728ad25d2894",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Designations Updates; Designations Removals",
+   "url": "https://ofac.treasury.gov/recent-actions/20261207",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6e66d508ac63",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran-related Designation",
+   "url": "https://ofac.treasury.gov/recent-actions/20261202",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-d7a50acdf770",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran-related Designations",
+   "url": "https://ofac.treasury.gov/recent-actions/20261123",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-83da8b1e677c",
+   "kind": "official",
+   "source": "US Treasury OFAC",
+   "domain": "ofac.treasury.gov",
+   "rel": "A",
+   "files": [
+    "iran",
+    "russia",
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iran Designations; Issuance of Cuba Frequently Asked Questions",
+   "url": "https://ofac.treasury.gov/recent-actions/20261120",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-214f56dac224",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al-Hadhan Village in Najran: Architectural Heritage Blends with Natural Beauty",
+   "url": "https://www.spa.gov.sa/en/N2756241",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bab6101a27bd",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qiblatain Mosque Expansion Enhances Visitor Experience during Umrah Season",
+   "url": "https://www.spa.gov.sa/en/N2756170",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2751198753b7",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Arabian Oryx: Saudi Arabia's Symbol of Wildlife Restoration",
+   "url": "https://www.spa.gov.sa/en/N2756100",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-14d4f7a86ed5",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Thara Island in Makkah Region: Red Sea Haven of Mangroves and Coral Reefs",
+   "url": "https://www.spa.gov.sa/en/N2756000",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-511ecd3696b2",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HRH the Crown Prince Chairs Cabinet Session in Riyadh",
+   "url": "https://www.spa.gov.sa/en/N2755385",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bf908343921e",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "AlUla's Winter Evenings Offer Outdoor Gatherings, Camping, and Stargazing",
+   "url": "https://www.spa.gov.sa/en/N2755248",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c1341a8e7634",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Wild Mallow Returns to Qassim After Rain",
+   "url": "https://www.spa.gov.sa/en/N2755188",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-721c3449ffee",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jeddah Waterfront Pier: Popular Destination for Sea Views and Sunsets",
+   "url": "https://www.spa.gov.sa/en/N2754300",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7db4096b4c84",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al-Taysiyah Sees Biodiversity Recovery as Wildlife Returns to Natural Habitats",
+   "url": "https://www.spa.gov.sa/en/N2750518",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e1e6e22d67a3",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "'Noura': The Traditional Craft That Shaped Makkah's Architecture",
+   "url": "https://www.spa.gov.sa/en/N2750470",
+   "published": "",
+   "relevant": false,
+   "new": false
+  }
+ ],
+ "status": {
+  "viirs_n20": "ok: 487 points in watch boxes",
+  "modis": "ok: 36 points in watch boxes",
+  "defense_rss": "ok: 20 items, 1 relevant",
+  "mfa_tr": "ok: 25 items",
+  "qna": "ok: 15 items",
+  "ona": "ok: 25 items",
+  "ofac": "ok: 10 items",
+  "spa": "ok: 10 items"
+ }
+}
