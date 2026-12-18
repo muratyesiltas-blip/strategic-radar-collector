@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T15:06:14+00:00",
+ "generatedAt": "2026-12-18T17:07:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -346,6 +346,19 @@
  "newAlerts": 0,
  "official": [
   {
+   "id": "O-5c15676d8834",
+   "kind": "official",
+   "source": "US Department of War",
+   "domain": "defense.gov",
+   "rel": "A",
+   "title": "Teaching Victory: The Full Report of America's Senior Service College Task Force",
+   "url": "https://www.war.gov/News/Releases/Release/Article/4681605/teaching-victory-the-full-report-of-americas-senior-service-college-task-force/",
+   "published": "Fri, 18 Dec 2026 15:15:30 GMT",
+   "summary": "The Department of War is releasing the Senior Service College Task Force's report to Congress and the public.",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-4cd29ed1b819",
    "kind": "official",
    "source": "US Department of War",
@@ -593,19 +606,6 @@
    "new": false
   },
   {
-   "id": "O-f89d99f7988f",
-   "kind": "official",
-   "source": "US Department of War",
-   "domain": "defense.gov",
-   "rel": "A",
-   "title": "Secretary of War General Officer Announcements for November 20, 2026",
-   "url": "https://www.war.gov/News/Releases/Release/Article/4659055/secretary-of-war-general-officer-announcements-for-november-20-2026/",
-   "published": "Fri, 20 Nov 2026 14:39:00 GMT",
-   "summary": "Secretary of War Pete Hegseth announced the president made general officer nominations.",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-500a3255b55d",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -619,7 +619,7 @@
    "url": "http://www.mfa.gov.tr/joint-statement-of-members-of-the-oic-arab-league-gaza-contact-group-in-berlin-on-18-december-2026.en.mfa",
    "published": "Fri, 18 Dec 2026 14:55:15 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a31694954ee8",
@@ -635,7 +635,7 @@
    "url": "http://www.mfa.gov.tr/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin.en.mfa",
    "published": "Fri, 18 Dec 2026 13:06:40 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-591087558d51",
@@ -649,7 +649,7 @@
    "lang": "en",
    "title": "No: 250, 17 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Germany",
    "url": "http://www.mfa.gov.tr/no_-250_-sayin-bakanimizin-almanya-yi-ziyareti-hk.en.mfa",
-   "published": "Thu, 17 Dec 2026 14:53:57 GMT",
+   "published": "Fri, 18 Dec 2026 10:42:37 GMT",
    "relevant": true,
    "new": false
   },
@@ -1006,7 +1006,7 @@
    "new": false
   },
   {
-   "id": "O-d7cff066a39b",
+   "id": "O-7851898a3f03",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1015,11 +1015,91 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Oman Oil Price Rises to USD 83.77 per Barrel",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/oman-oil-price-rises-to-usd-8377-per-barrel",
+   "title": "Two Palestinian Children Martyred in Israeli Strike on Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/two-palestinian-children-martyred-in-israeli-strike-on-gaza",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-7746e51ab3b0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Forces Advance in Southern Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/israeli-forces-advance-in-southern-syria",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-ef612d6fc806",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Lekhwiya Showcases Security Formations During National Day Parade",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/lekhwiya-showcases-security-formations-during-national-day-parade",
    "published": "",
    "relevant": false,
    "new": true
+  },
+  {
+   "id": "O-b2c6cba06689",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Iraqi PM Calls for All Armed Groups to Come Under State Authority",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/iraqi-pm-calls-for-all-armed-groups-to-come-under-state-authority",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-9aebfb15799e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Oman FM, Palestinian Vice President Discuss Occupied Territories",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/oman-fm-palestinian-vice-president-discuss-occupied-territories",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-2ce550bff32a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatari Embassies Abroad Celebrate State's National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatari-embassies-abroad-celebrate-states-national-day",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-fad35150c4a5",
@@ -1035,70 +1115,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/un-adopts-by-consensus-draft-resolution-by-qatar-on-protection-of-mediation-and-those-engaged-in-mediation",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ccde3674fa2a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Russia Reports Ukrainian Losses of 6,020 Personnel in One Week",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/russia-reports-ukrainian-losses-of-6020-personnel-in-one-week",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-756fd31bc7b7",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Palestinian Infant Dies from Cold in Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-infant-dies-from-cold-in-gaza",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-a57a79a2b1af",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "The Arab Parliament Praises Qatar's Developmental Achievements",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/the-arab-parliament-praises-qatars-developmental-achievements",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-5dc87cfdb861",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State at Ministry of Foreign Affairs, Advisor to Saudi Foreign Minister on Lebanese Affairs Hold Phone Call",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/minister-of-state-at-ministry-of-foreign-affairs-advisor-to-saudi-foreign-minister-on-lebanese-affairs-hold-phone-call",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1150,7 +1166,7 @@
    "new": false
   },
   {
-   "id": "O-c884036ff299",
+   "id": "O-b53771dd8e3b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1159,26 +1175,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Minister of Labour to QNA: National Day 2026 Slogan Embodies Value of Individual Role in Carrying National Development.",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-labour-to-qna-national-day-2026-slogan-embodies-value-of-individual-role-in-carrying-national-development",
+   "title": "GCC Secretary-General Applauds Qatar's Distinguished Civilizational Successes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/gcc-secretary-general-applauds-qatars-distinguished-civilizational-successes",
    "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e01662067da2",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Minister of Environment and Climate Change: National Day Celebrates Qatar's Founding, Nation-Building and Enduring Values",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-environment-and-climate-change-national-day-celebrates-qatars-founding-nation-building-and-enduring-values",
-   "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": false
   },
   {
@@ -1230,6 +1230,54 @@
    "new": false
   },
   {
+   "id": "O-5eab306fa3bc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالةُ السُّلطان يتلقّى اتصالًا هاتفيًّا من الرّئيس الفرنسي",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478427/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-511ddd6f714b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختامُ السّباقات المجتمعيّة المُصاحبة لسباق عُمان للجري الجبلي",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478426/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3628a154339e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرعُ 15 مهاجرًا بينهم 7 أطفال في حادث اصطدام قارب بالصّخور قبالة جزيرة لامبيدوزا الإيطالية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478425/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-af04bc52c430",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1243,7 +1291,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478424/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-673ea34476b4",
@@ -1259,10 +1307,10 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/478423/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-ce52f4cfcb48",
+   "id": "O-00e18ce7a067",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1271,30 +1319,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الدولار يتجه لأفضل أداء منذ 2023 ورفع الفائدة يدعم الين",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478422/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-35a85c7ac541",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر الأسهم اليابانية يغلق على ارتفاع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478421/ona",
+   "title": "الذهب يتجه لثاني خسارة أسبوعية وسط توقعات بمزيد من رفع الفائدة بأمريكا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478399/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-6ef8bdd1d274",
+   "id": "O-06041d2fca93",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1303,30 +1335,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أكثر من 550 مشاركًا في بطولة الرماية بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478420/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a430737a4161",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بتكليف سامٍ.. رئيس جهاز الاستثمار العُماني يرعى احتفال البحرية السلطانية العُمانية بتسمية سفينتين جديدتين بتايلاند",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478387/ona",
+   "title": "البنك المركزي الياباني يرفع سعر الفائدة القياسي إلى حوالي 5ر1%",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478400/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-7df5c3c9887a",
+   "id": "O-cbb9a6ae0701",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1335,14 +1351,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة صُحار تحتفل بتخريج الفوج الثالث من طلبة كليات إدارة الأعمال والهندسة والتربية والآداب",
-   "url": "https://omannews.gov.om/topics/ar/120/show/478388/ona",
+   "title": "علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478401/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-a241aef9bda5",
+   "id": "O-65bb8cb94fff",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1351,14 +1367,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تراجع معدل التضخم السنوي في منطقة اليورو",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478389/ona",
+   "title": "موافقة أمريكية لمشروع قانون يحظر استيراد السيارات الصينية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478402/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-c37bb8d51058",
+   "id": "O-367fee3add4f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1367,30 +1383,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاتحاد الأوروبي يقر الحزمة الـ22 من العقوبات ضد روسيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478390/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-8bcd7c94c3ee",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع معظم بورصات الخليج وسط مؤشرات الفائدة الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478391/ona",
+   "title": "تراجع طفيف للنفط نتيجة عمليات جني الأرباح من قبل المستثمرين",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478403/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-52474d4d5192",
+   "id": "O-2c6af0a6affb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1399,8 +1399,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الصين تفتتح مراكز للاستجابة للطوارئ في مجال الأمن الفضائي",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478392/ona",
+   "title": "اعتداءات إسرائيلية متواصلة على جنوب لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478404/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1433,6 +1433,22 @@
    "lang": "ar",
    "title": "الملك تشارلز الثالث يتوج اثنين من منتسبي سلاح الجو السلطاني العماني بجوائز دولية",
    "url": "https://omannews.gov.om/topics/ar/3/show/478412/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a430737a4161",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليف سامٍ.. رئيس جهاز الاستثمار العُماني يرعى احتفال البحرية السلطانية العُمانية بتسمية سفينتين جديدتين بتايلاند",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478387/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1566,6 +1582,22 @@
    "new": false
   },
   {
+   "id": "O-6ef8bdd1d274",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أكثر من 550 مشاركًا في بطولة الرماية بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478420/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-52a61c805ccb",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1593,38 +1625,6 @@
    "lang": "ar",
    "title": "المصري الشامي والبريطاني ماكينيس يتصدران رالي باها عُمان الدولي ببدية",
    "url": "https://omannews.gov.om/topics/ar/126/show/478414/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0283602242a7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "معرض توعوي حول الطفولة بنزوى",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478386/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c02aaf699c2e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عقيل وماكينيس يتصدّران المرحلة التمهيدية لرالي باها عُمان الدولي بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1787,24 +1787,6 @@
    "lang": "en",
    "title": "Iran-related Designation",
    "url": "https://ofac.treasury.gov/recent-actions/20261202",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-d7a50acdf770",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Iran-related Designations",
-   "url": "https://ofac.treasury.gov/recent-actions/20261123",
    "published": "",
    "relevant": true,
    "new": false
@@ -1977,7 +1959,7 @@
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 14 items",
   "ona": "ok: 25 items",
-  "ofac": "ok: 10 items",
+  "ofac": "ok: 9 items",
   "spa": "ok: 10 items"
  }
 }
