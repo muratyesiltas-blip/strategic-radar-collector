@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:04:32+00:00",
+ "generatedAt": "2026-12-18T05:05:54+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -283,10 +283,10 @@
     "syria"
    ],
    "points": 3,
-   "persistentDropped": 1,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 1.9,
+   "persistentDropped": 2,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.0,
    "top": [
     {
      "lat": 33.42352,
@@ -296,15 +296,6 @@
      "time": "2026-12-17 23:56Z",
      "cell": "33.4,36.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.69056,33.42352,11z"
-    },
-    {
-     "lat": 31.33503,
-     "lon": 36.12825,
-     "frp": 0.92,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 23:56Z",
-     "cell": "31.3,36.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.12825,31.33503,11z"
     }
    ]
   },
@@ -314,20 +305,11 @@
     "russia"
    ],
    "points": 3,
-   "persistentDropped": 1,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 1.3,
+   "persistentDropped": 2,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 0.6,
    "top": [
-    {
-     "lat": 44.8404,
-     "lon": 37.67955,
-     "frp": 0.7,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 23:52Z",
-     "cell": "44.8,37.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.67955,44.8404,11z"
-    },
     {
      "lat": 44.7731,
      "lon": 33.86221,
@@ -1250,22 +1232,6 @@
    "new": false
   },
   {
-   "id": "O-4b7af9045f95",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالةُ السُّلطان يزور عددًا من ولايات محافظة جنوب الباطنة في ختام جولته السامية الكريمة",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478355/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-19db8f77cd2b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1330,7 +1296,7 @@
    "new": false
   },
   {
-   "id": "O-bc0573237a08",
+   "id": "O-36ea276c518f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1339,11 +1305,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم اليابانية ترتفع في التعاملات الصباحية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478354/ona",
+   "title": "الأسهم الأمريكية تفتتح على ارتفاع بقيادة أسهم الرقائق",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478393/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-cc7acc95ddc6",
@@ -1421,6 +1387,22 @@
    "lang": "ar",
    "title": "الذهب يستقر مع ترقب الأسواق لتوقعات أسعار الفائدة الأمريكية",
    "url": "https://omannews.gov.om/topics/ar/7/show/478360/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bc6ea3e3160d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قطر تحتفل بيومها الوطني.. غدًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478361/ona",
    "published": "",
    "relevant": false,
    "new": false
