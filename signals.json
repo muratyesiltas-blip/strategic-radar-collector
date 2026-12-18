@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:09:23+00:00",
+ "generatedAt": "2026-12-18T21:06:01+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1006,6 +1006,70 @@
    "new": false
   },
   {
+   "id": "O-1a080e91eec8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Doha International Music and Marching Festival (Doha Tattoo 2026) Concludes Second Edition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/doha-international-music-and-marching-festival-doha-tattoo-2026-concludes-second-edition",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b941ef47c452",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Youth Council for Future-Making Launches Initiative to Mark National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-youth-council-for-future-making-launches-initiative-to-mark-national-day",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8af819d258e6",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Sadd Retain Qatar-UAE Super Shield Title for Second Consecutive Year",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/al-sadd-retain-qatar-uae-super-shield-title-for-second-consecutive-year",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-78e380377e91",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Ministry of Culture, Qatar Post Launch 2026 National Day Commemorative Stamp",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/ministry-of-culture-qatar-post-launch-2026-national-day-commemorative-stamp",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-590db08d195d",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1019,70 +1083,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/israeli-attacks-continue-in-southern-lebanon",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bceb030d49d0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Archives of Qatar Launches Its First Book Publications",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/national-archives-of-qatar-launches-its-first-book-publications",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3b53d3857a31",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Saudi Arabia, Egypt, Pakistan, Turkiye and Jordan Pledge Coordination to De-escalate Regional Tensions",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/saudi-arabia-egypt-pakistan-turkiye-and-jordan-pledge-coordination-to-de-escalate-regional-tensions",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-3558ff9f4b97",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar International Arabian Derby to Be Held Saturday",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-international-arabian-derby-to-be-held-saturday",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dd90921e2eba",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Katara Concludes National Day Celebrations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/katara-concludes-national-day-celebrations",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1134,54 +1134,6 @@
    "new": false
   },
   {
-   "id": "O-8291110bf420",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar on National Day 2026: Comprehensive Progress Shaping Present and Future, Global Leader in Peacemaking",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/qatar-on-national-day-2026-comprehensive-progress-shaping-present-and-future-global-leader-in-peacemaking",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-97bf4f843304",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ Interior Minister to QNA: National Day Honors Qatar's Founder, His Legacy of Nation-Building and Progress",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-interior-minister-to-qna-national-day-honors-qatars-founder-his-legacy-of-nation-building-and-progress",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e02a7a085670",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day.. Minister of Public Health: National Day Enduring Occasion Embodying Values of Loyalty, Belonging",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-minister-of-public-health-national-day-enduring-occasion-embodying-values-of-loyalty-belonging",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-b53771dd8e3b",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1195,6 +1147,54 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/gcc-secretary-general-applauds-qatars-distinguished-civilizational-successes",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-dd90921e2eba",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Katara Concludes National Day Celebrations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/katara-concludes-national-day-celebrations",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bceb030d49d0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Archives of Qatar Launches Its First Book Publications",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/national-archives-of-qatar-launches-its-first-book-publications",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3558ff9f4b97",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar International Arabian Derby to Be Held Saturday",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-international-arabian-derby-to-be-held-saturday",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1214,38 +1214,6 @@
    "new": false
   },
   {
-   "id": "O-4e4c791e4be0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/Manateq Chairman to QNA: Qatar National Day is Occasion to Renew Allegiance, Take Pride in the Nation's Journey",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-daymanateq-chairman-to-qna-qatar-national-day-is-occasion-to-renew-allegiance-take-pride-in-the-nations-journey",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-17c57965ab5b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "National Day/ QRCS President to QNA: QND Embodies Values of Solidarity and Unity, Affirms People Are the Nation's Greatest Asset",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/17/national-day-qrcs-president-to-qna-qnd-embodies-values-of-solidarity-and-unity-affirms-people-are-the-nations-greatest-asset",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-5eab306fa3bc",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1260,6 +1228,38 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-f777d8f6e56c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اتساع عجز الحساب الجاري الأميركي بشكل حاد في الربع الثالث",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478433/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a86317edccb6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأممُ المتّحدة تحذّر من تفاقم أعداد الوفيات جراء البرد القارس في قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478432/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-055495620049",
@@ -1291,38 +1291,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478430/ona",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-d3b5612f6ebb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ طفلين فلسطينيين في قصف الاحتلال الإسرائيلي مدينة غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478429/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b206550a58d7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الحصانُ \"لامع\" يُتوّج بكأس الديربي العُماني",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478428/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1973,7 +1941,7 @@
   "modis": "ok: 18 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 13 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 9 items",
   "spa": "ok: 10 items"
