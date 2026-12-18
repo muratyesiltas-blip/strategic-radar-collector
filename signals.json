@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:06:01+00:00",
+ "generatedAt": "2026-12-18T23:05:31+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1006,6 +1006,70 @@
    "new": false
   },
   {
+   "id": "O-af3f9d336257",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "MSDF Organizes Awareness Event to Promote Values Among Children",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/msdf-organizes-awareness-event-to-promote-values-among-children",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ba39dd73729b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Palestinian Martyred, Three Others Injured in Israeli Airstrikes on Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/palestinian-martyred-three-others-injured-in-israeli-airstrikes-on-gaza",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-972c203d637f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "European Stock Markets Close Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/european-stock-markets-close-higher",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-2ec3f4f3d873",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Embassy in Germany Celebrates Qatar National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-embassy-in-germany-celebrates-qatar-national-day",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-1a080e91eec8",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1019,70 +1083,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/doha-international-music-and-marching-festival-doha-tattoo-2026-concludes-second-edition",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b941ef47c452",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Youth Council for Future-Making Launches Initiative to Mark National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-youth-council-for-future-making-launches-initiative-to-mark-national-day",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-8af819d258e6",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Sadd Retain Qatar-UAE Super Shield Title for Second Consecutive Year",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/al-sadd-retain-qatar-uae-super-shield-title-for-second-consecutive-year",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-78e380377e91",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Ministry of Culture, Qatar Post Launch 2026 National Day Commemorative Stamp",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/ministry-of-culture-qatar-post-launch-2026-national-day-commemorative-stamp",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-590db08d195d",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Israeli Attacks Continue in Southern Lebanon",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/israeli-attacks-continue-in-southern-lebanon",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1134,7 +1134,7 @@
    "new": false
   },
   {
-   "id": "O-b53771dd8e3b",
+   "id": "O-78e380377e91",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1143,10 +1143,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "GCC Secretary-General Applauds Qatar's Distinguished Civilizational Successes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/gcc-secretary-general-applauds-qatars-distinguished-civilizational-successes",
+   "title": "Ministry of Culture, Qatar Post Launch 2026 National Day Commemorative Stamp",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/ministry-of-culture-qatar-post-launch-2026-national-day-commemorative-stamp",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": false
   },
   {
@@ -1163,6 +1163,22 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/katara-concludes-national-day-celebrations",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3b53d3857a31",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Saudi Arabia, Egypt, Pakistan, Turkiye and Jordan Pledge Coordination to De-escalate Regional Tensions",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/saudi-arabia-egypt-pakistan-turkiye-and-jordan-pledge-coordination-to-de-escalate-regional-tensions",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1243,7 +1259,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478433/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a86317edccb6",
@@ -1259,7 +1275,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478432/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-055495620049",
@@ -1941,7 +1957,7 @@
   "modis": "ok: 18 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 13 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 9 items",
   "spa": "ok: 10 items"
