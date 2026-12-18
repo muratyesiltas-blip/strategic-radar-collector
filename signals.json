@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:05:54+00:00",
+ "generatedAt": "2026-12-18T05:25:06+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1309,7 +1309,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478393/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-cc7acc95ddc6",
