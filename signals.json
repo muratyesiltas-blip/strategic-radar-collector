@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:25:06+00:00",
+ "generatedAt": "2026-12-18T07:06:26+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 51,
-   "persistentDropped": 44,
-   "newPoints": 7,
+   "points": 26,
+   "persistentDropped": 21,
+   "newPoints": 5,
    "newCells": 4,
-   "frpNew": 23.2,
+   "frpNew": 21.1,
    "top": [
     {
      "lat": 24.88446,
@@ -43,24 +43,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.02903,27.20179,11z"
     },
     {
-     "lat": 25.151,
-     "lon": 55.42884,
-     "frp": 1.33,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:35Z",
-     "cell": "25.2,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42884,25.151,11z"
-    },
-    {
-     "lat": 25.90452,
-     "lon": 54.53271,
-     "frp": 0.8,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:33Z",
-     "cell": "25.9,54.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.53271,25.90452,11z"
-    },
-    {
      "lat": 25.15112,
      "lon": 55.41994,
      "frp": 0.61,
@@ -86,11 +68,11 @@
     "gulf",
     "iran"
    ],
-   "points": 440,
-   "persistentDropped": 424,
-   "newPoints": 16,
-   "newCells": 13,
-   "frpNew": 59.9,
+   "points": 149,
+   "persistentDropped": 142,
+   "newPoints": 7,
+   "newCells": 6,
+   "frpNew": 42.6,
    "top": [
     {
      "lat": 25.14846,
@@ -111,15 +93,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.95808,26.4812,11z"
     },
     {
-     "lat": 28.99635,
-     "lon": 48.00846,
-     "frp": 7.69,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:33Z",
-     "cell": "29.0,48.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00846,28.99635,11z"
-    },
-    {
      "lat": 27.01154,
      "lon": 50.5743,
      "frp": 5.39,
@@ -127,15 +100,6 @@
      "time": "2026-12-17 09:49Z",
      "cell": "27.0,50.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.5743,27.01154,11z"
-    },
-    {
-     "lat": 28.99694,
-     "lon": 48.00444,
-     "frp": 3.99,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:33Z",
-     "cell": "29.0,48.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.00444,28.99694,11z"
     },
     {
      "lat": 30.43934,
@@ -163,6 +127,15 @@
      "time": "2026-12-17 22:16Z",
      "cell": "28.4,50.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.26168,28.44017,11z"
+    },
+    {
+     "lat": 25.11579,
+     "lon": 51.60929,
+     "frp": 0.52,
+     "sensor": "viirs_n20",
+     "time": "2026-12-17 22:16Z",
+     "cell": "25.1,51.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.60929,25.11579,11z"
     }
    ]
   },
@@ -171,21 +144,12 @@
    "files": [
     "iran"
    ],
-   "points": 169,
-   "persistentDropped": 167,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 1.4,
+   "points": 110,
+   "persistentDropped": 109,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 0.2,
    "top": [
-    {
-     "lat": 27.57867,
-     "lon": 52.52716,
-     "frp": 1.18,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:33Z",
-     "cell": "27.6,52.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.52716,27.57867,11z"
-    },
     {
      "lat": 31.27342,
      "lon": 48.57005,
@@ -203,11 +167,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 11,
-   "persistentDropped": 9,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 3.5,
+   "points": 2,
+   "persistentDropped": 1,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 2.6,
    "top": [
     {
      "lat": 13.4806,
@@ -217,15 +181,6 @@
      "time": "2026-12-17 09:45Z",
      "cell": "13.5,45.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@45.58869,13.4806,11z"
-    },
-    {
-     "lat": 13.06677,
-     "lon": 44.93935,
-     "frp": 0.87,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:39Z",
-     "cell": "13.1,44.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.93935,13.06677,11z"
     }
    ]
   },
@@ -235,22 +190,12 @@
     "pkk",
     "mideast"
    ],
-   "points": 20,
-   "persistentDropped": 19,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 0.7,
-   "top": [
-    {
-     "lat": 36.05009,
-     "lon": 44.00908,
-     "frp": 0.65,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:31Z",
-     "cell": "36.1,44.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.00908,36.05009,11z"
-    }
-   ]
+   "points": 11,
+   "persistentDropped": 11,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "syria_ne": {
    "label": "Northeast Syria",
@@ -258,22 +203,12 @@
     "syria",
     "pkk"
    ],
-   "points": 16,
-   "persistentDropped": 15,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 1.5,
-   "top": [
-    {
-     "lat": 36.96634,
-     "lon": 42.08073,
-     "frp": 1.48,
-     "sensor": "viirs_n20",
-     "time": "2026-12-16 22:31Z",
-     "cell": "37.0,42.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.08073,36.96634,11z"
-    }
-   ]
+   "points": 4,
+   "persistentDropped": 4,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "levant": {
    "label": "Gaza, Israel, Lebanon and southwest Syria",
@@ -304,8 +239,8 @@
    "files": [
     "russia"
    ],
-   "points": 3,
-   "persistentDropped": 2,
+   "points": 2,
+   "persistentDropped": 1,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 0.6,
@@ -1008,6 +943,22 @@
    "new": false
   },
   {
+   "id": "O-fb21c4349af2",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "National Day/ NHRC Secretary-General to QNA: National Day is Occasion to Recall Qatar's Founding, a Moment to Renew Allegiance and Loyalty",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/national-day-nhrc-secretary-general-to-qna-national-day-is-occasion-to-recall-qatars-founding-a-moment-to-renew-allegiance-and-loyalty",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-02cb12e2ac26",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1051,38 +1002,6 @@
    "lang": "en",
    "title": "Qatar International Rally 2027 Details Announced",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-international-rally-2027-details-announced",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-75d1302f6fd9",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Palestinian Woman Martyred by Israeli Fire in Northern Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-woman-martyred-by-israeli-fire-in-northern-gaza",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-826e0bb46cea",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jordanian, Tunisian FMs Discuss Regional Developments",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/jordanian-tunisian-fms-discuss-regional-developments",
    "published": "",
    "relevant": false,
    "new": false
@@ -1232,7 +1151,7 @@
    "new": false
   },
   {
-   "id": "O-19db8f77cd2b",
+   "id": "O-2c6af0a6affb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1241,94 +1160,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ناديا العامرات وقريات يتأهلان إلى نهائي كأس جلالة السُّلطان للهوكي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478397/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-beb49ce4ab18",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء بطولة البريمي الدولية الثانية للكاراتيه",
-   "url": "https://omannews.gov.om/topics/ar/118/show/478396/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f32c021180a2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع غير متوقع لأسعار الواردات الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478395/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-91c8c2a1499e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع 13 شخصًا في البيرو جراء انزلاق التربة في جبال الأنديز",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478394/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-36ea276c518f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأمريكية تفتتح على ارتفاع بقيادة أسهم الرقائق",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478393/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cc7acc95ddc6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قتيل وأكثر من 20 مصابًا جراء ضربات روسية على جنوب أوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478356/ona",
+   "title": "اعتداءات إسرائيلية متواصلة على جنوب لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478404/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-f58ce2f21dfe",
+   "id": "O-367fee3add4f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1337,14 +1176,78 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس النواب الأمريكي يقر مشروع قانون لتعزيز سلامة الطيران",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478357/ona",
+   "title": "تراجع طفيف للنفط نتيجة عمليات جني الأرباح من قبل المستثمرين",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478403/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-65bb8cb94fff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "موافقة أمريكية لمشروع قانون يحظر استيراد السيارات الصينية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478402/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cbb9a6ae0701",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478401/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-06041d2fca93",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "البنك المركزي الياباني يرفع سعر الفائدة القياسي إلى حوالي 5ر1%",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478400/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5f55e24ad931",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "توقيع اتفاقية لدعم برنامج الحرفيات للعمل الإنتاجي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478363/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-e33684e384b9",
+   "id": "O-2d00fc7c110f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1353,14 +1256,46 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "النفط يرتفع مع تفاقم مخاوف الإمدادات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478358/ona",
+   "title": "منتخب سلطنة عُمان للقدرة يشارك في بطولة العالم للقدرة ٢٠٢٦ بأبوظبي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478364/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cc26eb71fd71",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس النواب الأمريكي يرفض مشروع قانون الدفاع الوطني",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478365/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a29ad43a5df4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان يرتفع 3 دولارات أمريكية و47 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478366/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-5cf89989f3fd",
+   "id": "O-ece0d5d2e298",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1369,14 +1304,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تحتفي باليوم العالمي للغة العربية .. غدًا",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478359/ona",
+   "title": "جائزة بلعرب بن هيثم للتصميم المعماري تُطلق دورتها الرابعة لإحياء سوق حماسة القديم في البريمي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478367/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-4cb4d7c9dc01",
+   "id": "O-75b151037873",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1385,24 +1320,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الذهب يستقر مع ترقب الأسواق لتوقعات أسعار الفائدة الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478360/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bc6ea3e3160d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قطر تحتفل بيومها الوطني.. غدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478361/ona",
+   "title": "جامعة نزوى تحتفل بيوم البحث العلمي تحت شعار \"من البحث إلى الأثر\"",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478370/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1440,7 +1359,7 @@
    "new": false
   },
   {
-   "id": "O-ece0d5d2e298",
+   "id": "O-5cf89989f3fd",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1449,8 +1368,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جائزة بلعرب بن هيثم للتصميم المعماري تُطلق دورتها الرابعة لإحياء سوق حماسة القديم في البريمي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478367/ona",
+   "title": "سلطنة عُمان تحتفي باليوم العالمي للغة العربية .. غدًا",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478359/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1812,6 +1731,38 @@
    "new": false
   },
   {
+   "id": "O-fcbdf8791d7b",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Red Sea Islands Preserve Saudi Arabia's Maritime Heritage and Coastal Identity",
+   "url": "https://www.spa.gov.sa/en/N2757548",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-116bd039ebc1",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "King Abdulaziz Public Library Marks 40 Years of Promoting Arabic Language Globally on World Arabic Language Day",
+   "url": "https://www.spa.gov.sa/en/N2757544",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-e595bb6db17f",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1938,46 +1889,14 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-14d4f7a86ed5",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Thara Island in Makkah Region: Red Sea Haven of Mangroves and Coral Reefs",
-   "url": "https://www.spa.gov.sa/en/N2756000",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-511ecd3696b2",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HRH the Crown Prince Chairs Cabinet Session in Riyadh",
-   "url": "https://www.spa.gov.sa/en/N2755385",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 680 points in watch boxes",
-  "modis": "ok: 34 points in watch boxes",
+  "viirs_n20": "ok: 290 points in watch boxes",
+  "modis": "ok: 18 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 13 items",
   "ona": "ok: 25 items",
   "ofac": "ok: 10 items",
   "spa": "ok: 10 items"
