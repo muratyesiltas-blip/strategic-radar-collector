@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:50:12+00:00",
+ "generatedAt": "2026-12-18T13:07:04+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1019,7 +1019,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/frances-public-debt-rises-to-1196-of-gdp-in-q3-of-2026",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-867c4bf2a1e2",
@@ -1035,7 +1035,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/deputy-prime-minister-and-minister-of-state-for-defense-affairs-receives-phone-call-from-syrian-defense-minister",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2ce550bff32a",
@@ -1051,7 +1051,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatari-embassies-abroad-celebrate-states-national-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-470b2f884fde",
@@ -1067,7 +1067,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/national-day-georgias-ambassador-to-qatar-to-qna-national-day-an-embodiment-of-qatars-history-future-aspirations",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-debbcfe24814",
@@ -1083,7 +1083,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatars-embassy-in-rabat-holds-ceremony-celebrating-national-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5dc87cfdb861",
@@ -1243,7 +1243,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478419/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7b7a11150c15",
@@ -1259,7 +1259,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478418/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-52a61c805ccb",
@@ -1275,7 +1275,7 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/478417/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-15ba59ca7067",
@@ -1291,7 +1291,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478416/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3da627a8f271",
@@ -1307,7 +1307,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478415/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3b0d04351aa2",
@@ -1419,7 +1419,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478412/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f32b7401a030",
@@ -1563,7 +1563,7 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/478414/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c02aaf699c2e",
@@ -1823,7 +1823,7 @@
    "url": "https://www.spa.gov.sa/en/N2757707",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-43511944ba71",
