@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:07:04+00:00",
+ "generatedAt": "2026-12-18T15:06:14+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -606,6 +606,38 @@
    "new": false
   },
   {
+   "id": "O-500a3255b55d",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Statement of Members of the OIC-Arab League Gaza Contact Group in Berlin on 18 December 2026",
+   "url": "http://www.mfa.gov.tr/joint-statement-of-members-of-the-oic-arab-league-gaza-contact-group-in-berlin-on-18-december-2026.en.mfa",
+   "published": "Fri, 18 Dec 2026 14:55:15 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-a31694954ee8",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "Joint Press Release of the Meeting of the R4 Foreign Ministers in Berlin",
+   "url": "http://www.mfa.gov.tr/joint-press-release-of-the-meeting-of-the-r4-foreign-ministers-in-berlin.en.mfa",
+   "published": "Fri, 18 Dec 2026 13:06:40 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-591087558d51",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -974,39 +1006,7 @@
    "new": false
   },
   {
-   "id": "O-95d129716e18",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 233, 1 December 2026, Regarding the Participation of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, in the Meeting of NATO Ministers of Foreign Affairs",
-   "url": "http://www.mfa.gov.tr/no_-233_-sayin-bakanimizin-nato-disisleri-bakanlari-toplantisi-na-katilimi-hk.en.mfa",
-   "published": "Mon, 07 Dec 2026 07:26:02 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-8460c1aa6efe",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 232, 30 November 2026, Regarding the Elections for the Governor (Bashkan) and the People’s Assembly of the Autonomous Territorial Unit of Gagauzia in the Republic of Moldova",
-   "url": "http://www.mfa.gov.tr/no_-232_-moldova-cumhuriyeti-gagauz-ozerk-yeri-nde-duzenlenen-baskanlik-ve-halk-toplusu-secimleri-hk.en.mfa",
-   "published": "Mon, 07 Dec 2026 07:05:52 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-852f272bcfec",
+   "id": "O-d7cff066a39b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1015,14 +1015,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "France's Public Debt Rises to 119.6% of GDP in Q3 of 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/frances-public-debt-rises-to-1196-of-gdp-in-q3-of-2026",
+   "title": "Oman Oil Price Rises to USD 83.77 per Barrel",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/oman-oil-price-rises-to-usd-8377-per-barrel",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-867c4bf2a1e2",
+   "id": "O-fad35150c4a5",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1031,14 +1031,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Deputy Prime Minister and Minister of State for Defense Affairs Receives Phone Call from Syrian Defense Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/deputy-prime-minister-and-minister-of-state-for-defense-affairs-receives-phone-call-from-syrian-defense-minister",
+   "title": "UN Adopts by Consensus Draft Resolution by Qatar on Protection of Mediation and Those Engaged in Mediation",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/un-adopts-by-consensus-draft-resolution-by-qatar-on-protection-of-mediation-and-those-engaged-in-mediation",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ccde3674fa2a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Russia Reports Ukrainian Losses of 6,020 Personnel in One Week",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/russia-reports-ukrainian-losses-of-6020-personnel-in-one-week",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-2ce550bff32a",
+   "id": "O-756fd31bc7b7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1047,14 +1063,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatari Embassies Abroad Celebrate State's National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatari-embassies-abroad-celebrate-states-national-day",
+   "title": "Palestinian Infant Dies from Cold in Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-infant-dies-from-cold-in-gaza",
    "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
-   "id": "O-470b2f884fde",
+   "id": "O-a57a79a2b1af",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1063,27 +1079,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "National Day/ Georgia's Ambassador to Qatar to QNA: National Day an Embodiment of Qatar's History, Future Aspirations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/national-day-georgias-ambassador-to-qatar-to-qna-national-day-an-embodiment-of-qatars-history-future-aspirations",
+   "title": "The Arab Parliament Praises Qatar's Developmental Achievements",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/the-arab-parliament-praises-qatars-developmental-achievements",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-debbcfe24814",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar's Embassy in Rabat Holds Ceremony Celebrating National Day",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatars-embassy-in-rabat-holds-ceremony-celebrating-national-day",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-5dc87cfdb861",
@@ -1230,7 +1230,7 @@
    "new": false
   },
   {
-   "id": "O-0fa619e35a2a",
+   "id": "O-af04bc52c430",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1239,14 +1239,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزير الخارجية يتلقى اتصالًا هاتفيًّا من نائب رئيس دولة فلسطين",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478419/ona",
+   "title": "مقتل 3 مسلحين في عملية أمنية شمال غرب باكستان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478424/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-7b7a11150c15",
+   "id": "O-673ea34476b4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1255,14 +1255,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تباين مؤشرات الأسهم الأوروبية في مستهل التعاملات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478418/ona",
+   "title": "بدء كرنفال قرية السعادة للأشخاص ذوي الإعاقة بمسقط",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478423/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-52a61c805ccb",
+   "id": "O-ce52f4cfcb48",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1271,14 +1271,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إقامة تصفيات مهرجان مربط الشرق للفروسية بولاية إبراء",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478417/ona",
+   "title": "الدولار يتجه لأفضل أداء منذ 2023 ورفع الفائدة يدعم الين",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478422/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-15ba59ca7067",
+   "id": "O-35a85c7ac541",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1287,14 +1287,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مندوب سلطنة عُمان في فيينا يقدم أوراق اعتماده لدى منظمة حظر التجارب النووية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478416/ona",
+   "title": "مؤشر الأسهم اليابانية يغلق على ارتفاع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478421/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-3da627a8f271",
+   "id": "O-6ef8bdd1d274",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1303,59 +1303,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع معظم مؤشرات الأسهم الآسيوية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478415/ona",
+   "title": "أكثر من 550 مشاركًا في بطولة الرماية بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478420/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3b0d04351aa2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البنك المركزي العُماني يعقد اجتماعه السنوي مع المصارف المرخصة في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478384/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-16be4c062b43",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "دعوة إلى توظيف الذكاء الاصطناعي لتعزيز حضور اللغة العربية وترسيخ هويتها",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478385/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0283602242a7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "معرض توعوي حول الطفولة بنزوى",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478386/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-a430737a4161",
@@ -1401,6 +1353,70 @@
    "lang": "ar",
    "title": "تراجع معدل التضخم السنوي في منطقة اليورو",
    "url": "https://omannews.gov.om/topics/ar/7/show/478389/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c37bb8d51058",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاتحاد الأوروبي يقر الحزمة الـ22 من العقوبات ضد روسيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478390/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8bcd7c94c3ee",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع معظم بورصات الخليج وسط مؤشرات الفائدة الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478391/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52474d4d5192",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصين تفتتح مراكز للاستجابة للطوارئ في مجال الأمن الفضائي",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478392/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-15ba59ca7067",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مندوب سلطنة عُمان في فيينا يقدم أوراق اعتماده لدى منظمة حظر التجارب النووية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478416/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1486,7 +1502,7 @@
    "new": false
   },
   {
-   "id": "O-900ea066778b",
+   "id": "O-16be4c062b43",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1495,8 +1511,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمانة العامة للاحتفالات الوطنية تنظّم حفلًا فنيًّا احتفاءً باليوم الوطني لمملكة البحرين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478348/ona",
+   "title": "دعوة إلى توظيف الذكاء الاصطناعي لتعزيز حضور اللغة العربية وترسيخ هويتها",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478385/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1550,6 +1566,22 @@
    "new": false
   },
   {
+   "id": "O-52a61c805ccb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إقامة تصفيات مهرجان مربط الشرق للفروسية بولاية إبراء",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478417/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-f05f1ac3aa7a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1561,6 +1593,22 @@
    "lang": "ar",
    "title": "المصري الشامي والبريطاني ماكينيس يتصدران رالي باها عُمان الدولي ببدية",
    "url": "https://omannews.gov.om/topics/ar/126/show/478414/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0283602242a7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "معرض توعوي حول الطفولة بنزوى",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478386/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1579,54 +1627,6 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0bbad8c857e2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وضع حجر الأساس لمركز أمانة للتعافي بصلالة باستثمارات تقارب 6 ملايين ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478372/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c2f5c93a9af1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الأمن يناقش الاستيطان في الأراضي الفلسطينية المحتلة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478408/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-444ccf9a4087",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تصعيد ميداني متبادل بين روسيا وأوكرانيا وحراك دبلوماسي وأمني في أوروبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478406/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
