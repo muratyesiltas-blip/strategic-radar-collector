@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:05:31+00:00",
+ "generatedAt": "2026-12-18T23:46:34+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1019,7 +1019,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/msdf-organizes-awareness-event-to-promote-values-among-children",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ba39dd73729b",
@@ -1035,7 +1035,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/palestinian-martyred-three-others-injured-in-israeli-airstrikes-on-gaza",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-972c203d637f",
@@ -1051,7 +1051,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/european-stock-markets-close-higher",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2ec3f4f3d873",
@@ -1067,7 +1067,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/qatar-embassy-in-germany-celebrates-qatar-national-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1a080e91eec8",
@@ -1630,168 +1630,6 @@
    "new": false
   },
   {
-   "id": "O-d8e517bacb54",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Venezuela-related Designation Removal",
-   "url": "https://ofac.treasury.gov/recent-actions/20261217",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-c9a84f0a8fdd",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Counter Narcotics Designations; Counter Narcotics and North Korea Designations Removals",
-   "url": "https://ofac.treasury.gov/recent-actions/20261216",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f59429f68dd6",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Cyber-related Designations",
-   "url": "https://ofac.treasury.gov/recent-actions/20261215",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-e91d3409919d",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Issuance of Amended Russia-related General Licenses and Frequently Asked Questions; Publication of OFAC/OFSI Joint Blog Post",
-   "url": "https://ofac.treasury.gov/recent-actions/20261214",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-c64a384bdb63",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
-   "url": "https://ofac.treasury.gov/recent-actions/20261210",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-96b7db258892",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Counter Terrorism and Counter Narcotics Designations",
-   "url": "https://ofac.treasury.gov/recent-actions/20261209",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6d035bb4a080",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related Designations Removals",
-   "url": "https://ofac.treasury.gov/recent-actions/20261208",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-728ad25d2894",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Designations Updates; Designations Removals",
-   "url": "https://ofac.treasury.gov/recent-actions/20261207",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6e66d508ac63",
-   "kind": "official",
-   "source": "US Treasury OFAC",
-   "domain": "ofac.treasury.gov",
-   "rel": "A",
-   "files": [
-    "iran",
-    "russia",
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Iran-related Designation",
-   "url": "https://ofac.treasury.gov/recent-actions/20261202",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-f7a4a6979b85",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1959,7 +1797,7 @@
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 14 items",
   "ona": "ok: 25 items",
-  "ofac": "ok: 9 items",
+  "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
  }
 }
