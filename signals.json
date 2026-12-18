@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:06:03+00:00",
+ "generatedAt": "2026-12-18T11:06:13+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -943,6 +943,22 @@
    "new": false
   },
   {
+   "id": "O-64b8ba72176c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Amir: Celebrating National Day is Tribute to the Founder's Legacy, Expression of Pride in Nation's Leaders.",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/hh-the-amir-celebrating-national-day-is-tribute-to-the-founders-legacy-expression-of-pride-in-nations-leaders",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-1586219052d0",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -956,7 +972,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/hh-the-amir-attends-qatar-national-day-parade",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b53771dd8e3b",
@@ -972,7 +988,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/gcc-secretary-general-applauds-qatars-distinguished-civilizational-successes",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fb21c4349af2",
@@ -988,22 +1004,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/national-day-nhrc-secretary-general-to-qna-national-day-is-occasion-to-recall-qatars-founding-a-moment-to-renew-allegiance-and-loyalty",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-02cb12e2ac26",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Palestinian, Moroccan Officials Discuss Regional Developments",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/palestinian-moroccan-officials-discuss-regional-developments",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1151,6 +1151,22 @@
    "new": false
   },
   {
+   "id": "O-2099b160f3c4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المركزي الياباني يرفع معدلات الفائدة إلى أعلى مستوى منذ 31 سنة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478411/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-7ffda7db4d3b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1164,7 +1180,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478410/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2c7fdef028cf",
@@ -1180,7 +1196,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478409/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-444ccf9a4087",
@@ -1196,7 +1212,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478406/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c2f5c93a9af1",
@@ -1212,10 +1228,10 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478408/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-e76fe8abf549",
+   "id": "O-c02aaf699c2e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1224,30 +1240,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مطرح تستضيف منافسات الجولة الرابعة من الدوري العُماني للترايثلون 2026",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478407/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-75b151037873",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة نزوى تحتفل بيوم البحث العلمي تحت شعار \"من البحث إلى الأثر\"",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478370/ona",
+   "title": "عقيل وماكينيس يتصدّران المرحلة التمهيدية لرالي باها عُمان الدولي بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-649ba9c3b395",
+   "id": "O-0d5be77cb99e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1256,62 +1256,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ختام منافسات السباق العام للهجن بولاية بركاء",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478371/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0bbad8c857e2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وضع حجر الأساس لمركز أمانة للتعافي بصلالة باستثمارات تقارب 6 ملايين ريال عُماني",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478372/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f32b7401a030",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حلقة عمل وطنية حول بناء القدرات في مجالات ضمان الجودة والإطار الوطني للمؤهلات",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478373/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ea47ce88e0e1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا وأوكرانيا وروسيا تتبادلان أكثر من 500 أسير حرب",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478374/ona",
+   "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74 ألفًا و908 شهداء",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478379/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-8a50110a9319",
+   "id": "O-aafbebba3762",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1320,8 +1272,56 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزارة الثقافة والرياضة والشباب تعلن أسماء المتأهلين لمهرجان الأغنية العُمانية في نسخته الـ 13",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478375/ona",
+   "title": "استهداف روسي لمطارات عسكرية و148 موقعًا للقوات الأوكرانية خلال 24 ساعة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478380/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-4ff5375baf1c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تفتتح تعاملاتها على ارتفاع بدعم من قطاع التكنولوجيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478381/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-22f13164b643",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاتحاد الأوروبي يعتمد حزمة العقوبات الـ٢٢ ضد روسيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478382/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-28d4cf87aac8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.30 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478383/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1338,6 +1338,22 @@
    "lang": "ar",
    "title": "بتكليف سامٍ.. رئيس جهاز الاستثمار العُماني يرعى احتفال البحرية السلطانية العُمانية بتسمية سفينتين جديدتين بتايلاند",
    "url": "https://omannews.gov.om/topics/ar/3/show/478387/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f32b7401a030",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حلقة عمل وطنية حول بناء القدرات في مجالات ضمان الجودة والإطار الوطني للمؤهلات",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478373/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1439,6 +1455,22 @@
    "new": false
   },
   {
+   "id": "O-8a50110a9319",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب تعلن أسماء المتأهلين لمهرجان الأغنية العُمانية في نسخته الـ 13",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478375/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-9b5bd650724b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1503,7 +1535,7 @@
    "new": false
   },
   {
-   "id": "O-c02aaf699c2e",
+   "id": "O-0bbad8c857e2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1512,42 +1544,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "عقيل وماكينيس يتصدّران المرحلة التمهيدية لرالي باها عُمان الدولي بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478378/ona",
+   "title": "وضع حجر الأساس لمركز أمانة للتعافي بصلالة باستثمارات تقارب 6 ملايين ريال عُماني",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478372/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2c6af0a6affb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اعتداءات إسرائيلية متواصلة على جنوب لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478404/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-c37bb8d51058",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاتحاد الأوروبي يقر الحزمة الـ22 من العقوبات ضد روسيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478390/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1731,6 +1731,38 @@
    "new": false
   },
   {
+   "id": "O-43511944ba71",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "King Abdulaziz Public Library Unveils Rare 1907 Photographs of the Hejaz Railway",
+   "url": "https://www.spa.gov.sa/en/N2757686",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f65dc900413d",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Grand Mosque Calligraphy Highlights Arabic Heritage on World Arabic Language Day",
+   "url": "https://www.spa.gov.sa/en/N2757636",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-c2bec8ee5fdc",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1744,7 +1776,7 @@
    "url": "https://www.spa.gov.sa/en/N2757623",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fcbdf8791d7b",
@@ -1854,38 +1886,6 @@
    "lang": "en",
    "title": "Hasawi Rice Harvest Renews Tradition, Highlights Opportunities to Improve Production",
    "url": "https://www.spa.gov.sa/en/N2756660",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-214f56dac224",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al-Hadhan Village in Najran: Architectural Heritage Blends with Natural Beauty",
-   "url": "https://www.spa.gov.sa/en/N2756241",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bab6101a27bd",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qiblatain Mosque Expansion Enhances Visitor Experience during Umrah Season",
-   "url": "https://www.spa.gov.sa/en/N2756170",
    "published": "",
    "relevant": false,
    "new": false
