@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:08:01+00:00",
+ "generatedAt": "2026-12-19T03:07:57+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -10,56 +10,11 @@
     "gulf"
    ],
    "points": 41,
-   "persistentDropped": 31,
-   "newPoints": 10,
-   "newCells": 6,
-   "frpNew": 24.1,
+   "persistentDropped": 39,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 1.2,
    "top": [
-    {
-     "lat": 24.88446,
-     "lon": 57.49495,
-     "frp": 8.65,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:49Z",
-     "cell": "24.9,57.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.49495,24.88446,11z"
-    },
-    {
-     "lat": 24.88149,
-     "lon": 57.49454,
-     "frp": 7.16,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:49Z",
-     "cell": "24.9,57.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.49454,24.88149,11z"
-    },
-    {
-     "lat": 27.20179,
-     "lon": 57.02903,
-     "frp": 4.2,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:49Z",
-     "cell": "27.2,57.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.02903,27.20179,11z"
-    },
-    {
-     "lat": 25.15233,
-     "lon": 55.42083,
-     "frp": 0.66,
-     "sensor": "viirs_n20",
-     "time": "2026-12-18 21:59Z",
-     "cell": "25.2,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42083,25.15233,11z"
-    },
-    {
-     "lat": 25.15175,
-     "lon": 55.42501,
-     "frp": 0.66,
-     "sensor": "viirs_n20",
-     "time": "2026-12-18 21:59Z",
-     "cell": "25.2,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42501,25.15175,11z"
-    },
     {
      "lat": 25.54812,
      "lon": 55.98454,
@@ -70,22 +25,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.98454,25.54812,11z"
     },
     {
-     "lat": 25.15112,
-     "lon": 55.41994,
-     "frp": 0.61,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 22:16Z",
-     "cell": "25.2,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.41994,25.15112,11z"
-    },
-    {
-     "lat": 25.15117,
-     "lon": 55.42919,
-     "frp": 0.58,
+     "lat": 24.62697,
+     "lon": 54.67465,
+     "frp": 0.54,
      "sensor": "viirs_n20",
      "time": "2026-12-18 21:59Z",
-     "cell": "25.2,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.42919,25.15117,11z"
+     "cell": "24.6,54.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.67465,24.62697,11z"
     }
    ]
   },
@@ -95,39 +41,12 @@
     "gulf",
     "iran"
    ],
-   "points": 377,
-   "persistentDropped": 352,
-   "newPoints": 25,
-   "newCells": 20,
-   "frpNew": 97.1,
+   "points": 455,
+   "persistentDropped": 432,
+   "newPoints": 23,
+   "newCells": 16,
+   "frpNew": 54.9,
    "top": [
-    {
-     "lat": 25.14846,
-     "lon": 50.84433,
-     "frp": 16.32,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:49Z",
-     "cell": "25.1,50.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.84433,25.14846,11z"
-    },
-    {
-     "lat": 26.4812,
-     "lon": 49.95808,
-     "frp": 12.82,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:49Z",
-     "cell": "26.5,50.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.95808,26.4812,11z"
-    },
-    {
-     "lat": 29.97258,
-     "lon": 47.56037,
-     "frp": 11.34,
-     "sensor": "viirs_n20",
-     "time": "2026-12-18 09:32Z",
-     "cell": "30.0,47.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.56037,29.97258,11z"
-    },
     {
      "lat": 28.32011,
      "lon": 49.65677,
@@ -136,15 +55,6 @@
      "time": "2026-12-18 09:32Z",
      "cell": "28.3,49.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.65677,28.32011,11z"
-    },
-    {
-     "lat": 27.01154,
-     "lon": 50.5743,
-     "frp": 5.39,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:49Z",
-     "cell": "27.0,50.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.5743,27.01154,11z"
     },
     {
      "lat": 28.41597,
@@ -172,6 +82,42 @@
      "time": "2026-12-18 21:59Z",
      "cell": "24.3,49.2",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.15352,24.25867,11z"
+    },
+    {
+     "lat": 24.49174,
+     "lon": 47.14946,
+     "frp": 4.06,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 21:59Z",
+     "cell": "24.5,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.14946,24.49174,11z"
+    },
+    {
+     "lat": 30.43934,
+     "lon": 50.75934,
+     "frp": 3.1,
+     "sensor": "viirs_n20",
+     "time": "2026-12-17 22:16Z",
+     "cell": "30.4,50.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.75934,30.43934,11z"
+    },
+    {
+     "lat": 30.43874,
+     "lon": 50.76407,
+     "frp": 3.1,
+     "sensor": "viirs_n20",
+     "time": "2026-12-17 22:16Z",
+     "cell": "30.4,50.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.76407,30.43874,11z"
+    },
+    {
+     "lat": 24.2566,
+     "lon": 49.15309,
+     "frp": 2.61,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 21:59Z",
+     "cell": "24.3,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.15309,24.2566,11z"
     }
    ]
   },
@@ -180,11 +126,11 @@
    "files": [
     "iran"
    ],
-   "points": 279,
-   "persistentDropped": 269,
-   "newPoints": 10,
-   "newCells": 7,
-   "frpNew": 18.3,
+   "points": 349,
+   "persistentDropped": 337,
+   "newPoints": 12,
+   "newCells": 8,
+   "frpNew": 20.2,
    "top": [
     {
      "lat": 28.60265,
@@ -250,13 +196,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.56734,31.27694,11z"
     },
     {
-     "lat": 29.13918,
-     "lon": 55.37642,
-     "frp": 0.95,
+     "lat": 31.2516,
+     "lon": 49.16336,
+     "frp": 1.07,
      "sensor": "viirs_n20",
-     "time": "2026-12-18 21:57Z",
-     "cell": "29.1,55.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.37642,29.13918,11z"
+     "time": "2026-12-18 23:35Z",
+     "cell": "31.3,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.16336,31.2516,11z"
     }
    ]
   },
@@ -267,21 +213,11 @@
     "gulf"
    ],
    "points": 5,
-   "persistentDropped": 4,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 2.6,
-   "top": [
-    {
-     "lat": 13.4806,
-     "lon": 45.58869,
-     "frp": 2.59,
-     "sensor": "viirs_n20",
-     "time": "2026-12-17 09:45Z",
-     "cell": "13.5,45.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@45.58869,13.4806,11z"
-    }
-   ]
+   "persistentDropped": 5,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -289,12 +225,40 @@
     "pkk",
     "mideast"
    ],
-   "points": 11,
-   "persistentDropped": 11,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 27,
+   "persistentDropped": 24,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 2.1,
+   "top": [
+    {
+     "lat": 36.44195,
+     "lon": 42.92916,
+     "frp": 0.89,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:37Z",
+     "cell": "36.4,42.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.92916,36.44195,11z"
+    },
+    {
+     "lat": 36.73299,
+     "lon": 43.27967,
+     "frp": 0.72,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:37Z",
+     "cell": "36.7,43.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.27967,36.73299,11z"
+    },
+    {
+     "lat": 37.0773,
+     "lon": 42.55854,
+     "frp": 0.49,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:37Z",
+     "cell": "37.1,42.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.55854,37.0773,11z"
+    }
+   ]
   },
   "syria_ne": {
    "label": "Northeast Syria",
@@ -302,8 +266,8 @@
     "syria",
     "pkk"
    ],
-   "points": 4,
-   "persistentDropped": 4,
+   "points": 8,
+   "persistentDropped": 8,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -316,12 +280,21 @@
     "mideast",
     "syria"
    ],
-   "points": 3,
-   "persistentDropped": 2,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 1.0,
+   "points": 9,
+   "persistentDropped": 5,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 3.9,
    "top": [
+    {
+     "lat": 32.88845,
+     "lon": 35.09121,
+     "frp": 1.52,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:35Z",
+     "cell": "32.9,35.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.09121,32.88845,11z"
+    },
     {
      "lat": 33.42352,
      "lon": 36.69056,
@@ -330,6 +303,24 @@
      "time": "2026-12-17 23:56Z",
      "cell": "33.4,36.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.69056,33.42352,11z"
+    },
+    {
+     "lat": 31.84348,
+     "lon": 34.67749,
+     "frp": 0.73,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:37Z",
+     "cell": "31.8,34.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.67749,31.84348,11z"
+    },
+    {
+     "lat": 34.71618,
+     "lon": 36.63657,
+     "frp": 0.65,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:35Z",
+     "cell": "34.7,36.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.63657,34.71618,11z"
     }
    ]
   },
@@ -338,12 +329,21 @@
    "files": [
     "russia"
    ],
-   "points": 2,
-   "persistentDropped": 1,
-   "newPoints": 1,
+   "points": 4,
+   "persistentDropped": 2,
+   "newPoints": 2,
    "newCells": 1,
-   "frpNew": 0.6,
+   "frpNew": 1.5,
    "top": [
+    {
+     "lat": 44.77456,
+     "lon": 33.85809,
+     "frp": 0.89,
+     "sensor": "viirs_n20",
+     "time": "2026-12-18 23:35Z",
+     "cell": "44.8,33.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@33.85809,44.77456,11z"
+    },
     {
      "lat": 44.7731,
      "lon": 33.86221,
@@ -360,20 +360,20 @@
    "files": [
     "russia"
    ],
-   "points": 1,
-   "persistentDropped": 0,
+   "points": 2,
+   "persistentDropped": 1,
    "newPoints": 1,
    "newCells": 1,
-   "frpNew": 4.9,
+   "frpNew": 6.4,
    "top": [
     {
-     "lat": 46.72084,
-     "lon": 36.34441,
-     "frp": 4.88,
+     "lat": 47.11422,
+     "lon": 36.44889,
+     "frp": 6.43,
      "sensor": "viirs_n20",
-     "time": "2026-12-17 00:09Z",
-     "cell": "46.7,36.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.34441,46.72084,11z"
+     "time": "2026-12-18 23:33Z",
+     "cell": "47.1,36.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.44889,47.11422,11z"
     }
    ]
   }
@@ -1827,7 +1827,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 705 points in watch boxes",
+  "viirs_n20": "ok: 882 points in watch boxes",
   "modis": "ok: 18 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
