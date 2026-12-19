@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T03:07:57+00:00",
+ "generatedAt": "2026-12-19T05:05:37+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -127,10 +127,10 @@
     "iran"
    ],
    "points": 349,
-   "persistentDropped": 337,
-   "newPoints": 12,
-   "newCells": 8,
-   "frpNew": 20.2,
+   "persistentDropped": 339,
+   "newPoints": 10,
+   "newCells": 7,
+   "frpNew": 18.3,
    "top": [
     {
      "lat": 28.60265,
@@ -196,13 +196,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.56734,31.27694,11z"
     },
     {
-     "lat": 31.2516,
-     "lon": 49.16336,
-     "frp": 1.07,
+     "lat": 29.13918,
+     "lon": 55.37642,
+     "frp": 0.95,
      "sensor": "viirs_n20",
-     "time": "2026-12-18 23:35Z",
-     "cell": "31.3,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.16336,31.2516,11z"
+     "time": "2026-12-18 21:57Z",
+     "cell": "29.1,55.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.37642,29.13918,11z"
     }
    ]
   },
@@ -281,20 +281,11 @@
     "syria"
    ],
    "points": 9,
-   "persistentDropped": 5,
-   "newPoints": 4,
-   "newCells": 4,
-   "frpNew": 3.9,
+   "persistentDropped": 7,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 1.6,
    "top": [
-    {
-     "lat": 32.88845,
-     "lon": 35.09121,
-     "frp": 1.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-18 23:35Z",
-     "cell": "32.9,35.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.09121,32.88845,11z"
-    },
     {
      "lat": 33.42352,
      "lon": 36.69056,
@@ -303,15 +294,6 @@
      "time": "2026-12-17 23:56Z",
      "cell": "33.4,36.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.69056,33.42352,11z"
-    },
-    {
-     "lat": 31.84348,
-     "lon": 34.67749,
-     "frp": 0.73,
-     "sensor": "viirs_n20",
-     "time": "2026-12-18 23:37Z",
-     "cell": "31.8,34.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.67749,31.84348,11z"
     },
     {
      "lat": 34.71618,
@@ -1282,6 +1264,38 @@
    "new": false
   },
   {
+   "id": "O-590cd9a6c19b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نمو الإيرادات المالية للصين بنسبة 4.5% في 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478435/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7383584e3175",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد فلسطيني وإصابة 3 آخرين في قصف إسرائيلي جنوب قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478434/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-f777d8f6e56c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1309,38 +1323,6 @@
    "lang": "ar",
    "title": "الأممُ المتّحدة تحذّر من تفاقم أعداد الوفيات جراء البرد القارس في قطاع غزة",
    "url": "https://omannews.gov.om/topics/ar/5/show/478432/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-055495620049",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجنيه الاسترليني يرتفع مقابل الدّولار الأمريكي واليورو",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478431/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-912b3f27648c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلسُ الأمن يعتمد قرارًا بالانسحاب التدريجي للـ\"يونيفيل\" في لبنان بنهاية 2027",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478430/ona",
    "published": "",
    "relevant": true,
    "new": false
