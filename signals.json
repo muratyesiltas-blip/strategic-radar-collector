@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:11:45+00:00",
+ "generatedAt": "2026-12-19T13:06:58+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1025,6 +1025,70 @@
    "new": false
   },
   {
+   "id": "O-acbba0583b09",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Amir Receives Phone Call from French President",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/hh-the-amir-receives-phone-call-from-french-president",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-884c51614d80",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Strongly Condemns Houthi Group Attack on Electrical Load Distribution Station in Saudi Arabia's Jazan Region",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatar-strongly-condemns-houthi-group-attack-on-electrical-load-distribution-station-in-saudi-arabias-jazan-region",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-f4200f69834f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Oman's Inflation Averages 2.9% in First 11 Months of 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/omans-inflation-averages-29-in-first-11-months-of-2026",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-93d811f83e50",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "One Killed, Several Wounded in Israeli Shelling in Northern Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/one-killed-several-wounded-in-israeli-shelling-in-northern-gaza",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-fe9e4e3e99f4",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1038,71 +1102,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatar-presents-report-of-sixth-committee-legal-during-81st-session-of-un-general-assembly",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a8f84aa52c31",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar's Permanent Representative Holds Farewell Dinner for UN Secretary-General",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatars-permanent-representative-holds-farewell-dinner-for-un-secretary-general",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e4f070daf7e2",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Death Toll from Israeli Aggression against Gaza Rises to 74,933",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/death-toll-from-israeli-aggression-against-gaza-rises-to-74933",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-7687f7083c9b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Anthropic Tightens Safeguards on Claude AI Research Use",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/anthropic-tightens-safeguards-on-claude-ai-research-use",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-825207baead3",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kuwaiti Crude Chalks Up 84-Cent Gain to USD 74.99 a Barrel",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/kuwaiti-crude-chalks-up-84-cent-gain-to-usd-7499-a-barrel",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fe4bdf4ff6a4",
@@ -1148,6 +1148,22 @@
    "lang": "en",
    "title": "Lekhwiya Showcases Security Formations During National Day Parade",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/lekhwiya-showcases-security-formations-during-national-day-parade",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a8f84aa52c31",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar's Permanent Representative Holds Farewell Dinner for UN Secretary-General",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatars-permanent-representative-holds-farewell-dinner-for-un-secretary-general",
    "published": "",
    "relevant": false,
    "new": false
@@ -1233,6 +1249,22 @@
    "new": false
   },
   {
+   "id": "O-fbc893deacb1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تكريم الفائزين في مهرجان حمراء الدروع للإبل والموروث الشعبي في نسخته الـ 12 بعبري",
+   "url": "https://omannews.gov.om/topics/ar/124/show/478455/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-3936c4e26c30",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1246,7 +1278,7 @@
    "url": "https://omannews.gov.om/topics/ar/116/show/478454/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5c97c3a820d4",
@@ -1262,7 +1294,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478453/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1dc2dd68c323",
@@ -1278,7 +1310,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478452/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3f5a7e96a00c",
@@ -1294,38 +1326,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478451/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-abb15de86f9a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "العويدي يتأهّل إلى ربع نهائي البطولة العربيّة للبلياردو والسنوكر بطنجة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478450/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0fa619e35a2a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يتلقى اتصالًا هاتفيًّا من نائب رئيس دولة فلسطين",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478419/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1406,6 +1406,22 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478424/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-3628a154339e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرعُ 15 مهاجرًا بينهم 7 أطفال في حادث اصطدام قارب بالصّخور قبالة جزيرة لامبيدوزا الإيطالية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478425/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1798,7 +1814,7 @@
   "modis": "ok: 20 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 13 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
