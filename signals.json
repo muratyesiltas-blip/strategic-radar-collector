@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:06:58+00:00",
+ "generatedAt": "2026-12-19T15:04:42+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -41,8 +41,8 @@
     "gulf",
     "iran"
    ],
-   "points": 367,
-   "persistentDropped": 346,
+   "points": 373,
+   "persistentDropped": 352,
    "newPoints": 21,
    "newCells": 14,
    "frpNew": 53.0,
@@ -126,8 +126,8 @@
    "files": [
     "iran"
    ],
-   "points": 257,
-   "persistentDropped": 247,
+   "points": 259,
+   "persistentDropped": 249,
    "newPoints": 10,
    "newCells": 8,
    "frpNew": 22.3,
@@ -212,12 +212,22 @@
     "mideast",
     "gulf"
    ],
-   "points": 3,
+   "points": 4,
    "persistentDropped": 3,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 3.2,
+   "top": [
+    {
+     "lat": 16.92836,
+     "lon": 42.69747,
+     "frp": 3.19,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:49Z",
+     "cell": "16.9,42.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.69747,16.92836,11z"
+    }
+   ]
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -225,12 +235,21 @@
     "pkk",
     "mideast"
    ],
-   "points": 19,
-   "persistentDropped": 16,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 2.1,
+   "points": 24,
+   "persistentDropped": 20,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 4.4,
    "top": [
+    {
+     "lat": 36.69635,
+     "lon": 43.4175,
+     "frp": 2.34,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "36.7,43.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.4175,36.69635,11z"
+    },
     {
      "lat": 36.44195,
      "lon": 42.92916,
@@ -266,12 +285,21 @@
     "syria",
     "pkk"
    ],
-   "points": 8,
-   "persistentDropped": 6,
-   "newPoints": 2,
-   "newCells": 1,
-   "frpNew": 7.5,
+   "points": 34,
+   "persistentDropped": 17,
+   "newPoints": 17,
+   "newCells": 11,
+   "frpNew": 54.8,
    "top": [
+    {
+     "lat": 37.2835,
+     "lon": 39.80834,
+     "frp": 6.45,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "37.3,39.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.80834,37.2835,11z"
+    },
     {
      "lat": 37.16675,
      "lon": 40.82548,
@@ -282,13 +310,58 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.82548,37.16675,11z"
     },
     {
-     "lat": 37.16529,
-     "lon": 40.8287,
-     "frp": 2.89,
+     "lat": 36.87702,
+     "lon": 38.55094,
+     "frp": 4.18,
      "sensor": "viirs_n20",
-     "time": "2026-12-19 09:15Z",
-     "cell": "37.2,40.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.8287,37.16529,11z"
+     "time": "2026-12-19 10:55Z",
+     "cell": "36.9,38.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.55094,36.87702,11z"
+    },
+    {
+     "lat": 36.88058,
+     "lon": 38.54597,
+     "frp": 4.18,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "36.9,38.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.54597,36.88058,11z"
+    },
+    {
+     "lat": 37.09557,
+     "lon": 39.20921,
+     "frp": 3.59,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "37.1,39.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.20921,37.09557,11z"
+    },
+    {
+     "lat": 36.88458,
+     "lon": 38.54534,
+     "frp": 3.5,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "36.9,38.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.54534,36.88458,11z"
+    },
+    {
+     "lat": 37.14564,
+     "lon": 39.18903,
+     "frp": 3.46,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "37.1,39.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.18903,37.14564,11z"
+    },
+    {
+     "lat": 36.77751,
+     "lon": 38.95774,
+     "frp": 3.39,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:55Z",
+     "cell": "36.8,39.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.95774,36.77751,11z"
     }
    ]
   },
@@ -321,12 +394,39 @@
    "files": [
     "russia"
    ],
-   "points": 2,
+   "points": 5,
    "persistentDropped": 1,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 0.9,
+   "newPoints": 4,
+   "newCells": 2,
+   "frpNew": 33.2,
    "top": [
+    {
+     "lat": 44.98586,
+     "lon": 37.68159,
+     "frp": 10.78,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:57Z",
+     "cell": "45.0,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.68159,44.98586,11z"
+    },
+    {
+     "lat": 44.99053,
+     "lon": 37.68639,
+     "frp": 10.78,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:57Z",
+     "cell": "45.0,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.68639,44.99053,11z"
+    },
+    {
+     "lat": 44.9901,
+     "lon": 37.68105,
+     "frp": 10.78,
+     "sensor": "viirs_n20",
+     "time": "2026-12-19 10:57Z",
+     "cell": "45.0,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.68105,44.9901,11z"
+    },
     {
      "lat": 44.77456,
      "lon": 33.85809,
@@ -1025,6 +1125,70 @@
    "new": false
   },
   {
+   "id": "O-680b603aa740",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Syrian, Nepali FMs Discuss Fallout from Israeli Shelling of Peacekeeping Forces",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/syrian-nepali-fms-discuss-fallout-from-israeli-shelling-of-peacekeeping-forces",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-4163ce5730fd",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "IMF Pitches in with Almost USD 755 Million for DRC to Battle Ebola",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/imf-pitches-in-with-almost-usd-755-million-for-drc-to-battle-ebola",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0272f84a642e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Embassy of Qatar in Greece Celebrates National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/embassy-of-qatar-in-greece-celebrates-national-day",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c626cfcc0ec7",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar's Embassies, Consulates Continue Celebration of National Day",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatars-embassies-consulates-continue-celebration-of-national-day",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-acbba0583b09",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1038,55 +1202,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/hh-the-amir-receives-phone-call-from-french-president",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-884c51614d80",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Strongly Condemns Houthi Group Attack on Electrical Load Distribution Station in Saudi Arabia's Jazan Region",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatar-strongly-condemns-houthi-group-attack-on-electrical-load-distribution-station-in-saudi-arabias-jazan-region",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-f4200f69834f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Oman's Inflation Averages 2.9% in First 11 Months of 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/omans-inflation-averages-29-in-first-11-months-of-2026",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-93d811f83e50",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "One Killed, Several Wounded in Israeli Shelling in Northern Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/one-killed-several-wounded-in-israeli-shelling-in-northern-gaza",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fe9e4e3e99f4",
@@ -1116,38 +1232,6 @@
    "lang": "en",
    "title": "Qatar Embassy in Singapore Hosts Reception to Mark National Day",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatar-embassy-in-singapore-hosts-reception-to-mark-national-day",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fad35150c4a5",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UN Adopts by Consensus Draft Resolution by Qatar on Protection of Mediation and Those Engaged in Mediation",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/un-adopts-by-consensus-draft-resolution-by-qatar-on-protection-of-mediation-and-those-engaged-in-mediation",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ef612d6fc806",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Lekhwiya Showcases Security Formations During National Day Parade",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/18/lekhwiya-showcases-security-formations-during-national-day-parade",
    "published": "",
    "relevant": false,
    "new": false
@@ -1249,6 +1333,70 @@
    "new": false
   },
   {
+   "id": "O-70d4b145e709",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في الجلسة العامة الأولى لمجلس المنظمة العالمية للتعاون في الذكاء الاصطناعي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478459/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-75cd21323bbb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تقرير: التوحد قد يظهر بصورة مختلفة لدى الفتيات في سن مبكرة",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478458/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-890a5c097843",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد 4 فلسطينيين في غارة جوية لجيش الاحتلال بغزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478457/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-d7b314a7997b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "منصة \"أملاك\" تستقبل أكثر من 257 ألف طلب عقاري وسكني",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478456/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-fbc893deacb1",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1262,150 +1410,6 @@
    "url": "https://omannews.gov.om/topics/ar/124/show/478455/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3936c4e26c30",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تتويجُ الفائزين في منافسات ماراثون ظفار 2026 بمشاركة أكثر من 2000 متسابق",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478454/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5c97c3a820d4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بحثُ فرص الاستثمار والتّكامل اللّوجستي والصّناعي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478453/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1dc2dd68c323",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هجمات روسيّة جديدة تؤدّي إلى مقتل شخصين في عدّة مناطق بأوكرانيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478452/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-3f5a7e96a00c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الهيئةُ العُمانيّة لضمان جودة التّعليم تحصل على اعتراف دوليّ في \"التعليم العالي\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478451/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6ef8bdd1d274",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أكثر من 550 مشاركًا في بطولة الرماية بولاية بدية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478420/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-35a85c7ac541",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر الأسهم اليابانية يغلق على ارتفاع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478421/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ce52f4cfcb48",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار يتجه لأفضل أداء منذ 2023 ورفع الفائدة يدعم الين",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478422/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-673ea34476b4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء كرنفال قرية السعادة للأشخاص ذوي الإعاقة بمسقط",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478423/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-af04bc52c430",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل 3 مسلحين في عملية أمنية شمال غرب باكستان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478424/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1420,6 +1424,102 @@
    "lang": "ar",
    "title": "مصرعُ 15 مهاجرًا بينهم 7 أطفال في حادث اصطدام قارب بالصّخور قبالة جزيرة لامبيدوزا الإيطالية",
    "url": "https://omannews.gov.om/topics/ar/88/show/478425/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-511ddd6f714b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ختامُ السّباقات المجتمعيّة المُصاحبة لسباق عُمان للجري الجبلي",
+   "url": "https://omannews.gov.om/topics/ar/119/show/478426/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b206550a58d7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الحصانُ \"لامع\" يُتوّج بكأس الديربي العُماني",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478428/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d3b5612f6ebb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ طفلين فلسطينيين في قصف الاحتلال الإسرائيلي مدينة غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478429/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-912b3f27648c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلسُ الأمن يعتمد قرارًا بالانسحاب التدريجي للـ\"يونيفيل\" في لبنان بنهاية 2027",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478430/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-055495620049",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الجنيه الاسترليني يرتفع مقابل الدّولار الأمريكي واليورو",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478431/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3f5a7e96a00c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الهيئةُ العُمانيّة لضمان جودة التّعليم تحصل على اعتراف دوليّ في \"التعليم العالي\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478451/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1521,22 +1621,6 @@
    "new": false
   },
   {
-   "id": "O-ece0d5d2e298",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جائزة بلعرب بن هيثم للتصميم المعماري تُطلق دورتها الرابعة لإحياء سوق حماسة القديم في البريمي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478367/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-16be4c062b43",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1601,6 +1685,22 @@
    "new": false
   },
   {
+   "id": "O-3936c4e26c30",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تتويجُ الفائزين في منافسات ماراثون ظفار 2026 بمشاركة أكثر من 2000 متسابق",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478454/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-83d1f577c47a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1628,22 +1728,6 @@
    "lang": "ar",
    "title": "ختام بطولة الرماية بولاية بدية",
    "url": "https://omannews.gov.om/topics/ar/126/show/478446/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-511ddd6f714b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ختامُ السّباقات المجتمعيّة المُصاحبة لسباق عُمان للجري الجبلي",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478426/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1810,11 +1894,11 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 658 points in watch boxes",
-  "modis": "ok: 20 points in watch boxes",
+  "viirs_n20": "ok: 698 points in watch boxes",
+  "modis": "ok: 23 points in watch boxes",
   "defense_rss": "ok: 20 items, 1 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 13 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
