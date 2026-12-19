@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:07:11+00:00",
+ "generatedAt": "2026-12-19T09:04:43+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -606,6 +606,22 @@
    "new": false
   },
   {
+   "id": "O-1d54750ea47f",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 251, 19 December 2026, Regarding the XVII Ambassadors Conference",
+   "url": "http://www.mfa.gov.tr/no_-251_-xvii-buyukelciler-konferansi-hk.en.mfa",
+   "published": "Sat, 19 Dec 2026 08:27:19 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-b153a2799f01",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -990,20 +1006,20 @@
    "new": false
   },
   {
-   "id": "O-639bb3fd135e",
+   "id": "O-69bb0a8acdc1",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "No: 235, 3 December 2026, Regarding the Inscription of Türkiye’s Multinational Nomination Files on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
-   "url": "http://www.mfa.gov.tr/no_-235_-cok-uluslu-adaylik-dosyalarimizin-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesi-ne-kaydedilmesi-hk.en.mfa",
-   "published": "Fri, 04 Dec 2026 07:54:06 GMT",
-   "relevant": true,
-   "new": false
+   "title": "Qatar Chamber Participates in Bharat-Arab Business Conclave in New Delhi",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatar-chamber-participates-in-bharat-arab-business-conclave-in-new-delhi",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-fe4bdf4ff6a4",
@@ -1019,7 +1035,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qatar-embassy-in-singapore-hosts-reception-to-mark-national-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-dd3a3792f927",
@@ -1035,7 +1051,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/qnb-can-exports-keep-carrying-chinas-growth",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-af3f9d336257",
@@ -1067,22 +1083,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/palestinian-martyred-three-others-injured-in-israeli-airstrikes-on-gaza",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-972c203d637f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stock Markets Close Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/19/european-stock-markets-close-higher",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1262,7 +1262,7 @@
    "new": false
   },
   {
-   "id": "O-acc6961ce6f4",
+   "id": "O-7e322bbebf98",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1271,78 +1271,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس الأمن يمدد ولاية بعثة الأمم المتحدة في الكونجو الديمقراطية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478436/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-590cd9a6c19b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نمو الإيرادات المالية للصين بنسبة 4.5% في 2026",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478435/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7383584e3175",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهاد فلسطيني وإصابة 3 آخرين في قصف إسرائيلي جنوب قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478434/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f777d8f6e56c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اتساع عجز الحساب الجاري الأميركي بشكل حاد في الربع الثالث",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478433/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8238ddd349a2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "برشلونة وريال مدريد في اختبارين أمام ريال سوسيداد وديبورتيفو لا كورونيا بالدوري الإسباني",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478405/ona",
+   "title": "ختام بطولة الرماية بولاية بدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478446/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-444ccf9a4087",
+   "id": "O-3713e8b9779f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1351,14 +1287,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تصعيد ميداني متبادل بين روسيا وأوكرانيا وحراك دبلوماسي وأمني في أوروبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478406/ona",
+   "title": "سلطنةُ عُمان تحصد جائزتين سياحيتين في الصين",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478445/ona",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
   },
   {
-   "id": "O-e76fe8abf549",
+   "id": "O-f86f9d75ef81",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1367,14 +1303,46 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مطرح تستضيف منافسات الجولة الرابعة من الدوري العُماني للترايثلون 2026",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478407/ona",
+   "title": "سلطنةُ عُمان تعزّز حضورها الدّولي في صياغة مستقبل الذّكاء الاصطناعي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478444/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-36316e5838ea",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنظومةُ الوطنيّةُ للجودة تحقّق مؤشّرات متقدّمة في المُواصفات والمُطابقة والرّقابة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478443/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e65f33fdefd7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الملك تشارلز الثالث يتوج اثنين من منتسبي سلاح الجو السلطاني العماني بجوائز دولية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478412/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-c2f5c93a9af1",
+   "id": "O-a73ddb92834c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1383,14 +1351,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس الأمن يناقش الاستيطان في الأراضي الفلسطينية المحتلة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478408/ona",
+   "title": "روسيا: رفع أسعار صرف العملات الدولية مقابل الروبل",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478413/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-2c7fdef028cf",
+   "id": "O-f05f1ac3aa7a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1399,14 +1367,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 70 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478409/ona",
+   "title": "المصري الشامي والبريطاني ماكينيس يتصدران رالي باها عُمان الدولي ببدية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478414/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-7ffda7db4d3b",
+   "id": "O-3da627a8f271",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1415,8 +1383,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "حزمة تمويلية أممية بقيمة 83.6 مليون دولار لدعم التعافي المناخي في 5 دول نامية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478410/ona",
+   "title": "ارتفاع معظم مؤشرات الأسهم الآسيوية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478415/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1438,7 +1406,7 @@
    "new": false
   },
   {
-   "id": "O-e65f33fdefd7",
+   "id": "O-52a61c805ccb",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1447,11 +1415,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الملك تشارلز الثالث يتوج اثنين من منتسبي سلاح الجو السلطاني العماني بجوائز دولية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478412/ona",
+   "title": "إقامة تصفيات مهرجان مربط الشرق للفروسية بولاية إبراء",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478417/ona",
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-2065c0353439",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أكثر من 502 ألف طالب وطالبة يؤدون اختبارات نهاية الفصل الدراسي الأول بمدارس سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478438/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3b93f18c1d22",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا.. الناخبون العُمانيون بالخارج يصوتون في انتخابات أعضاء المجالس البلدية للفترة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478437/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-a430737a4161",
@@ -1497,38 +1497,6 @@
    "lang": "ar",
    "title": "جائزة بلعرب بن هيثم للتصميم المعماري تُطلق دورتها الرابعة لإحياء سوق حماسة القديم في البريمي",
    "url": "https://omannews.gov.om/topics/ar/3/show/478367/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5cf89989f3fd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تحتفي باليوم العالمي للغة العربية .. غدًا",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478359/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-208ec8d019eb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "التعليم تحتفي بالفرق الفائزة في النسخة الأولى من مسابقة \"شارك بالخير\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478349/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1643,6 +1611,38 @@
    "url": "https://omannews.gov.om/topics/ar/126/show/478420/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-acc6961ce6f4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الأمن يمدد ولاية بعثة الأمم المتحدة في الكونجو الديمقراطية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478436/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-7383584e3175",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد فلسطيني وإصابة 3 آخرين في قصف إسرائيلي جنوب قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478434/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
