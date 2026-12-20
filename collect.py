@@ -40,7 +40,7 @@ NEWS_WINDOW_H = 48
 TT_WINDOW_D = 5
 STORE_KEEP_H = 120
 ARCHIVE_KEEP_D = 30
-PER_FILE_CAP = 120
+PER_FILE_CAP = 150
 REL_W = {"A": 3, "B": 2, "C": 1, "D": 0, "E": -1, "F": 0}
 TRACKING = re.compile(r"^(utm_|fbclid|gclid|mc_|ocid|cmpid|at_|ref$|src$)", re.I)
 
@@ -558,17 +558,27 @@ def main() -> int:
         return out
 
     news = [x for x in items.values() if x["kind"] == "news" and not x.get("dupOf") and not x.get("aiDrop") and (parse_iso(x["time"]) or NOW) > NOW - timedelta(hours=NEWS_WINDOW_H)]
-    per_file = {}
+    per_file, totals = {}, {}
+
+    def importance(x):
+        # Haiku score (0-10) when present, else the source score scaled; plus 2 for the last 12 h, 1 for the last 24 h
+        imp = (x.get("ai") or {}).get("score", (x.get("score", 0) or 0) / 3)
+        age = NOW - (parse_iso(x["time"]) or NOW)
+        return imp + (2 if age <= timedelta(hours=12) else 1 if age <= timedelta(hours=24) else 0)
+
     for fid in FILES:
         L = [x for x in news if fid in x["files"]]
-        L.sort(key=lambda x: (x["time"], x["score"]), reverse=True)
-        per_file[fid] = [public(x) for x in L[:PER_FILE_CAP]]
+        totals[fid] = len(L)
+        L.sort(key=lambda x: (importance(x), x["time"]), reverse=True)  # most important first, so a busy file keeps its morning
+        keep = sorted(L[:PER_FILE_CAP], key=lambda x: (x["time"], x["score"]), reverse=True)
+        per_file[fid] = [public(x) for x in keep]
         dump_json(data / "files" / f"{fid}.json", {"generatedAt": iso(NOW), "file": fid, "windowHours": NEWS_WINDOW_H, "items": per_file[fid]}, compact=True)
     latest = {
         "generatedAt": iso(NOW), "windowHours": NEWS_WINDOW_H,
         "counts": {f: len(per_file[f]) for f in FILES},
+        "totals": totals,
         "newThisRun": len([i for i in new_ids if items.get(i, {}).get("kind") == "news"]),
-        "note": "Credible-source items of the last 48 hours, grouped by Strategic Radar file, newest first. When present, ai = Claude Haiku triage (score 0-10, desk, one-sentence sum, title_en, actors, event, place) and story = the stories.json cluster id; items the model scored below 2 are left out. rel = Admiralty source-reliability letter; the analyst sets the credibility number. firstSeen = when the collector first saw the item (use it to pick items since the last sweep). Summaries come from the feeds; open the url before citing a detail that is not in the title or summary. via = gnews marks an outlet read through Google News because its own feed was unreachable: the url is a Google redirect, so find and cite the outlet's own page for the headline (domain names the outlet).",
+        "note": "Credible-source items of the last 48 hours, grouped by Strategic Radar file: per file the 150 most important (Haiku score plus a recency bonus), listed newest first; totals = all items of the file in 48 hours. When present, ai = Claude Haiku triage (score 0-10, desk, one-sentence sum, title_en, actors, event, place) and story = the stories.json cluster id; items the model scored below 2 are left out. rel = Admiralty source-reliability letter; the analyst sets the credibility number. firstSeen = when the collector first saw the item (use it to pick items since the last sweep). Summaries come from the feeds; open the url before citing a detail that is not in the title or summary. via = gnews marks an outlet read through Google News because its own feed was unreachable: the url is a Google redirect, so find and cite the outlet's own page for the headline (domain names the outlet).",
         "files": per_file,
     }
     dump_json(data / "latest.json", latest, compact=True)
