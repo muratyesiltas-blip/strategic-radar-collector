@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:05:41+00:00",
+ "generatedAt": "2026-12-26T11:04:44+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1148,7 +1148,7 @@
    "new": false
   },
   {
-   "id": "O-7cbb8d5c1b80",
+   "id": "O-b452e012a718",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1157,14 +1157,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Russia Targets Ukrainian Power Plant after Ceasefire Concludes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/russia-targets-ukrainian-power-plant-after-ceasefire-concludes",
+   "title": "Qatar Strongly Condemns Renewed Drone Attacks on Kuwait",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-strongly-condemns-renewed-drone-attacks-on-kuwait",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-48d21ea2c264",
+   "id": "O-28006232fbf0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1173,14 +1173,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QNB: Global Economy Resilient in 2026 Despite Energy Shock",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnb-global-economy-resilient-in-2026-despite-energy-shock",
+   "title": "GCC Reiterates Concern Over Cross-Border Repercussions of EU Sustainability and Climate Legislation",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-reiterates-concern-over-cross-border-repercussions-of-eu-sustainability-and-climate-legislation",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-01e5ec0604ca",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UNA Launches Platform to Verify News, Combat Media Disinformation",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/una-launches-platform-to-verify-news-combat-media-disinformation",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-5ebcb754e046",
+   "id": "O-e758bf7b7238",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1189,59 +1205,27 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Dutch Police Frees Four Hostages at a Psychiatric Detention Center, Arrests Suspects",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/dutch-police-frees-four-hostages-at-a-psychiatric-detention-center-arrests-suspects",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-634075763b65",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Fire at a Nursing Home Kills 13 in Brazil",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/fire-at-a-nursing-home-kills-13-in-brazil",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cb1a373b135a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatari contestant Secures Second Place in 2026 Arab Parliament's Quran Memorization Competition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-contestant-secures-second-place-in-2026-arab-parliaments-quran-memorization-competition",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-10174a83c9b6",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Sends Two Identical Letters to UN, UNSC Over Iran's Targeting of Qatari LNG Carrier Al Shamal",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-sends-two-identical-letters-to-un-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal",
+   "title": "Arab League Condemns Attacks on Kuwait",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/arab-league-condemns-attacks-on-kuwait",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-dcdd88cba01e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Chad: Death Toll from Attack on Army Patrol Rises to 56",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/chad-death-toll-from-attack-on-army-patrol-rises-to-56",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-bded547de8ca",
@@ -1308,7 +1292,7 @@
    "new": false
   },
   {
-   "id": "O-314d7e658c97",
+   "id": "O-48d21ea2c264",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1317,26 +1301,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Winter Storm Disrupts US Holiday Travel",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/winter-storm-disrupts-us-holiday-travel",
+   "title": "QNB: Global Economy Resilient in 2026 Despite Energy Shock",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnb-global-economy-resilient-in-2026-despite-energy-shock",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4afaa7a84054",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Turkish President and UN Secretary-General Discuss Regional Developments by Phone",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/turkish-president-and-un-secretary-general-discuss-regional-developments-by-phone",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1420,6 +1388,38 @@
    "new": false
   },
   {
+   "id": "O-6e5c742f4e58",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4f9db47b1a2f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاعُ حصيلة الشهداء في قطاع غزة إلى 74,982 شهيدًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478778/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-57c7fc6f8b8e",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1433,7 +1433,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478777/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-cf4cd3224855",
@@ -1449,54 +1449,6 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478776/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-08d1f3a6bc23",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أسياد للحوض الجاف تنجز 173 مشروعًا خلال 11 شهرًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478775/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-fd5625479a9b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المًُستثمرون الأجانب يرفعون مشترياتهم ببورصة مسقط",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478774/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-8f001315d8d8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تسريب بيانات 300 ألف شخص إثر هجوم إلكتروني في اليابان",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478755/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1575,6 +1527,22 @@
    "lang": "ar",
    "title": "مهرجان مربط الشرق للفروسية بإبراء يشهد مشاركة واسعة ومنافسة قويّة",
    "url": "https://omannews.gov.om/topics/ar/126/show/478760/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4061aa7f6eec",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ظاهرة النينيو: تفاقم جفاف بحيرات الأمازون",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478761/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1969,7 +1937,7 @@
   "modis": "ok: 70 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
