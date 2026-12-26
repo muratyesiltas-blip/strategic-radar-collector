@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:07:54+00:00",
+ "generatedAt": "2026-12-26T23:06:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -773,7 +773,7 @@
    "url": "http://www.mfa.gov.tr/no_-259_-husilerin-suudi-arabistan-a-yonelik-saldirisi-hk.en.mfa",
    "published": "Sat, 26 Dec 2026 21:02:12 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f030f480fc3d",
@@ -1160,7 +1160,7 @@
    "new": false
   },
   {
-   "id": "O-14d6a3f96be3",
+   "id": "O-b87feaafca71",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1169,14 +1169,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "MWL Condemns Houthi Attack on Saudi Arabia's Riyadh Region",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/mwl-condemns-houthi-attack-on-saudi-arabias-riyadh-region",
+   "title": "15 People Killed in Military Helicopter Crash in South Sudan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/15-people-killed-in-military-helicopter-crash-in-south-sudan",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-8ce36f1c9538",
+   "id": "O-0a70dea7f2f0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1185,14 +1185,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Shura Council Discusses Palestine, Pan-Arab Cooperation at Arab Parliament Session",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-shura-council-discusses-palestine-pan-arab-cooperation-at-arab-parliament-session",
+   "title": "Al Sadd, Al Arabi Complete Qatar Men's Basketball League Semis Line-up",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/al-sadd-al-arabi-complete-qatar-mens-basketball-league-semis-line-up",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-1f8ec58b7c4b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Boko Haram Lake Chad Attack Leaves 56 Soldiers Killed, 145 Injured",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/boko-haram-lake-chad-attack-leaves-56-soldiers-killed-145-injured",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-04be85e09259",
+   "id": "O-e716d5bfe5be",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1201,14 +1217,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Win 2 Medals as GCC Golf Championship Wraps up",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-win-2-medals-as-gcc-golf-championship-wraps-up",
+   "title": "Qatar Honors Winners of North American International Quran Competition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-honors-winners-of-north-american-international-quran-competition",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
   },
   {
-   "id": "O-018904dd2783",
+   "id": "O-32ae9e78c04b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1217,27 +1233,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "GCC Secretary General Denounces Houthi Attack Targeting Riyadh Region",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-secretary-general-denounces-houthi-attack-targeting-riyadh-region",
+   "title": "Egyptian Foreign Minister Stresses Cairo's Support for Yemen's Unity, Sovereignty, Territorial Integrity",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/egyptian-foreign-minister-stresses-cairos-support-for-yemens-unity-sovereignty-territorial-integrity",
    "published": "",
    "relevant": true,
    "new": true
-  },
-  {
-   "id": "O-0c63c0a5bdb0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Erdogan Reaffirms Turkiye's Pursuit of Defense Industry Independence",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/erdogan-reaffirms-turkiyes-pursuit-of-defense-industry-independence",
-   "published": "",
-   "relevant": true,
-   "new": false
   },
   {
    "id": "O-48d21ea2c264",
@@ -1304,22 +1304,6 @@
    "new": false
   },
   {
-   "id": "O-337b72c7b06b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Bawasil International Camp for Children Living with Diabetes Concludes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/al-bawasil-international-camp-for-children-living-with-diabetes-concludes",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-d06d12d70f1b",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1349,6 +1333,22 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-israeli-offensives-on-gaza-since-dawn-hits-six",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-79f6f6f801a1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatari Camels Win Two Jatha'a Cups at 11th King Abdulaziz Camel Festival",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-camels-win-two-jathaa-cups-at-11th-king-abdulaziz-camel-festival",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1384,38 +1384,6 @@
    "new": false
   },
   {
-   "id": "O-e85b47080568",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Football: Al Rayyan Renews Contract of Three First-Team Players",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/football-al-rayyan-renews-contract-of-three-first-team-players",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-acb52fff06a6",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Preparations Complete for Founder's Cup Endurance Race",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/preparations-complete-for-founders-cup-endurance-race",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-30809bc86617",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1445,7 +1413,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478794/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b99d88c5c2a0",
@@ -1981,7 +1949,7 @@
   "modis": "ok: 87 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"

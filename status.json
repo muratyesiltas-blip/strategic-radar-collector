@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:01:12Z",
+ "generatedAt": "2026-12-26T23:01:15Z",
  "feeds": [
   {
    "id": "bbc-world",
@@ -8,7 +8,7 @@
    "ok": true,
    "items": 30,
    "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "bbc-me",
@@ -16,8 +16,8 @@
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
    "ok": true,
    "items": 29,
-   "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "bbc-europe",
@@ -26,7 +26,7 @@
    "ok": true,
    "items": 22,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "guardian-world",
@@ -37,7 +37,7 @@
    "new": 0,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 1)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "aljazeera",
@@ -45,8 +45,8 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
    "items": 25,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 2,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "almonitor",
@@ -54,8 +54,8 @@
    "url": "https://www.al-monitor.com/rss",
    "ok": true,
    "items": 20,
-   "new": 4,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 3,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "un-news",
@@ -64,7 +64,7 @@
    "ok": true,
    "items": 30,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "defensenews",
@@ -73,7 +73,7 @@
    "ok": true,
    "items": 10,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "breakingdefense",
@@ -82,7 +82,7 @@
    "ok": true,
    "items": 15,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "aa-en",
@@ -91,7 +91,7 @@
    "ok": true,
    "items": 30,
    "new": 5,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "aa-tr",
@@ -99,8 +99,8 @@
    "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
    "ok": true,
    "items": 30,
-   "new": 8,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 3,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "dailysabah",
@@ -109,7 +109,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "hdn",
@@ -119,7 +119,7 @@
    "items": 0,
    "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "turkiyetoday",
@@ -127,8 +127,8 @@
    "url": "https://www.turkiyetoday.com/rss",
    "ok": true,
    "items": 40,
-   "new": 2,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "turkishminute",
@@ -137,7 +137,7 @@
    "ok": true,
    "items": 10,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "t24",
@@ -148,7 +148,7 @@
    "new": 0,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 3)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "bianet-en",
@@ -157,7 +157,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "medyascope",
@@ -166,7 +166,7 @@
    "ok": true,
    "items": 12,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "trthaber",
@@ -174,8 +174,8 @@
    "url": "https://www.trthaber.com/manset_articles.rss",
    "ok": true,
    "items": 40,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 2,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "enab-en",
@@ -183,8 +183,8 @@
    "url": "https://english.enabbaladi.net/feed/",
    "ok": true,
    "items": 20,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "syriadirect",
@@ -193,7 +193,7 @@
    "ok": true,
    "items": 10,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "npa-en",
@@ -202,7 +202,7 @@
    "ok": true,
    "items": 10,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "sana-en",
@@ -212,7 +212,7 @@
    "items": 10,
    "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "anf-en",
@@ -221,18 +221,18 @@
    "ok": true,
    "items": 20,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "rudaw-en",
    "name": "Rudaw",
    "url": "https://www.rudaw.net/rss/english",
    "ok": true,
-   "items": 22,
-   "new": 2,
+   "items": 37,
+   "new": 3,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 2)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "k24-en",
@@ -240,19 +240,19 @@
    "url": "https://www.kurdistan24.net/en/rss.xml",
    "ok": true,
    "items": 40,
-   "new": 1,
+   "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "hawar-en",
    "name": "Hawar News (ANHA)",
    "url": "https://hawarnews.com/en/rss",
-   "ok": true,
-   "items": 40,
-   "new": 1,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "ValueError: no candidate url returned a feed (tried 2)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -262,7 +262,7 @@
    "ok": true,
    "items": 40,
    "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "iranwire",
@@ -271,7 +271,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tehrantimes",
@@ -279,8 +279,8 @@
    "url": "https://www.tehrantimes.com/rss",
    "ok": true,
    "items": 30,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "amwaj",
@@ -288,8 +288,8 @@
    "url": "https://amwaj.media/rss",
    "ok": true,
    "items": 40,
-   "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "irna-en",
@@ -297,19 +297,19 @@
    "url": "https://en.irna.ir/rss",
    "ok": true,
    "items": 30,
-   "new": 3,
+   "new": 4,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "toi",
    "name": "Times of Israel",
    "url": "https://www.timesofisrael.com/feed/",
-   "ok": true,
-   "items": 40,
-   "new": 6,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 1)",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "ValueError: no candidate url returned a feed (tried 1)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -318,8 +318,8 @@
    "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
    "ok": true,
    "items": 26,
-   "new": 6,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 5,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "haaretz",
@@ -328,7 +328,7 @@
    "ok": true,
    "items": 40,
    "new": 2,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "ynet-en",
@@ -336,8 +336,8 @@
    "url": "https://www.ynetnews.com/Integration/StoryRss3082.xml",
    "ok": true,
    "items": 30,
-   "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 4,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "arabnews",
@@ -347,7 +347,7 @@
    "items": 0,
    "new": 0,
    "error": "ValueError: no candidate url returned a feed (tried 1)",
-   "fails": 1,
+   "fails": 2,
    "lastOk": "2026-12-26T19:01:09Z"
   },
   {
@@ -357,7 +357,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "thenational",
@@ -365,17 +365,17 @@
    "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 40,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "gulfnews",
    "name": "Gulf News",
    "url": "https://gulfnews.com/feed",
    "ok": true,
-   "items": 12,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "items": 6,
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "dohanews",
@@ -384,28 +384,28 @@
    "ok": true,
    "items": 9,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "kuwaittimes",
    "name": "Kuwait Times",
    "url": "https://kuwaittimes.com/feed/",
    "ok": true,
-   "items": 16,
+   "items": 15,
    "new": 2,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 3)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "qna-en",
    "name": "Qatar News Agency",
    "url": "https://www.qna.org.qa/en/RSS-Feeds/General",
-   "ok": true,
-   "items": 1,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "error": "ValueError: no candidate url returned a feed (tried 2)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -414,21 +414,21 @@
    "url": "https://today.lorientlejour.com/rss",
    "ok": true,
    "items": 5,
-   "new": 1,
+   "new": 0,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 2)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "ahram",
    "name": "Ahram Online",
    "url": "https://english.ahram.org.eg/rss.ashx",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "ValueError: no candidate url returned a feed (tried 2)",
-   "fails": 2,
-   "lastOk": "2026-12-26T18:52:05Z"
+   "ok": true,
+   "items": 40,
+   "new": 6,
+   "via": "gnews",
+   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "kyivindependent",
@@ -436,8 +436,8 @@
    "url": "https://kyivindependent.com/news-archive/rss/",
    "ok": true,
    "items": 15,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "upravda-en",
@@ -446,7 +446,7 @@
    "ok": true,
    "items": 20,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "ukrinform",
@@ -454,8 +454,8 @@
    "url": "https://www.ukrinform.net/rss/block-lastnews",
    "ok": true,
    "items": 30,
-   "new": 2,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "meduza-en",
@@ -464,16 +464,16 @@
    "ok": true,
    "items": 30,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tass-en",
    "name": "TASS",
    "url": "https://tass.com/rss/v2.xml",
    "ok": true,
-   "items": 40,
-   "new": 3,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "items": 36,
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "novayagazeta-eu",
@@ -482,7 +482,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "interfax-ua",
@@ -491,7 +491,7 @@
    "ok": true,
    "items": 25,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "politico-eu",
@@ -503,7 +503,7 @@
    "discovered": true,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 1)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "euractiv",
@@ -512,7 +512,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "euobserver",
@@ -521,7 +521,7 @@
    "ok": true,
    "items": 20,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "euronews",
@@ -529,19 +529,19 @@
    "url": "https://www.euronews.com/rss?level=theme&name=news",
    "ok": true,
    "items": 40,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "kathimerini",
    "name": "Kathimerini",
    "url": "https://www.ekathimerini.com/rss",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 40,
    "new": 0,
-   "error": "ValueError: no candidate url returned a feed (tried 2)",
-   "fails": 1,
-   "lastOk": "2026-12-26T19:01:09Z"
+   "via": "gnews",
+   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "cyprusmail",
@@ -550,18 +550,18 @@
    "ok": true,
    "items": 20,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "nato",
    "name": "NATO",
    "url": "https://www.nato.int/cps/rss/en/natohq/rssFeed.xsl/rssFeed.xml",
    "ok": true,
-   "items": 14,
+   "items": 12,
    "new": 0,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 3)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "spa-en",
@@ -569,10 +569,10 @@
    "url": "",
    "ok": true,
    "items": 40,
-   "new": 4,
+   "new": 0,
    "via": "gnews",
    "directError": "ValueError: no feed url and auto-discovery found none",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "wam-en",
@@ -580,10 +580,10 @@
    "url": "",
    "ok": true,
    "items": 40,
-   "new": 4,
+   "new": 2,
    "via": "gnews",
    "directError": "ValueError: no feed url and auto-discovery found none",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "kuna-en",
@@ -591,20 +591,20 @@
    "url": "",
    "ok": true,
    "items": 40,
-   "new": 4,
+   "new": 1,
    "via": "gnews",
    "directError": "ValueError: no feed url and auto-discovery found none",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "bna-en",
    "name": "Bahrain News Agency",
    "url": "",
-   "ok": true,
-   "items": 40,
-   "new": 4,
-   "via": "gnews",
-   "directError": "ValueError: no feed url and auto-discovery found none",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "ValueError: no feed url and auto-discovery found none",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -612,21 +612,21 @@
    "name": "Oman News Agency",
    "url": "",
    "ok": true,
-   "items": 29,
+   "items": 31,
    "new": 0,
    "via": "gnews",
    "directError": "ValueError: no feed url and auto-discovery found none",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "saudigazette",
    "name": "Saudi Gazette",
    "url": "https://saudigazette.com.sa/rss",
-   "ok": true,
-   "items": 37,
-   "new": 1,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 1)",
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "ValueError: no candidate url returned a feed (tried 1)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -636,7 +636,7 @@
    "ok": true,
    "items": 40,
    "new": 2,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "france24-eu",
@@ -644,8 +644,8 @@
    "url": "https://www.france24.com/en/europe/rss",
    "ok": true,
    "items": 30,
-   "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "lemonde-en",
@@ -654,7 +654,7 @@
    "ok": true,
    "items": 14,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "spiegel-intl",
@@ -663,7 +663,7 @@
    "ok": true,
    "items": 20,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "ansa-en",
@@ -672,7 +672,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-csis",
@@ -681,18 +681,18 @@
    "ok": true,
    "items": 10,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-iiss",
    "name": "IISS",
    "url": "https://www.iiss.org/rss/",
-   "ok": false,
+   "ok": true,
    "items": 0,
    "new": 0,
-   "error": "ValueError: no candidate url returned a feed (tried 2)",
-   "fails": 1,
-   "lastOk": "2026-12-26T19:01:09Z"
+   "via": "gnews",
+   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-hudson",
@@ -700,19 +700,19 @@
    "url": "https://www.hudson.org/rss.xml",
    "ok": true,
    "items": 10,
-   "new": 0,
+   "new": 2,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-isw",
    "name": "ISW / CTP",
    "url": "https://understandingwar.org/feed/",
-   "ok": true,
-   "items": 3,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "error": "ValueError: no candidate url returned a feed (tried 2)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -722,7 +722,7 @@
    "ok": true,
    "items": 0,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-seta",
@@ -733,7 +733,7 @@
    "new": 0,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 3)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-rusi",
@@ -742,7 +742,7 @@
    "ok": true,
    "items": 20,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-swp",
@@ -752,7 +752,7 @@
    "items": 40,
    "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-cfr",
@@ -762,7 +762,7 @@
    "items": 24,
    "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-ecfr",
@@ -771,7 +771,7 @@
    "ok": true,
    "items": 25,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-icg",
@@ -781,7 +781,7 @@
    "items": 10,
    "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-inss",
@@ -790,17 +790,17 @@
    "ok": true,
    "items": 1,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-carnegie",
    "name": "Carnegie Endowment",
    "url": "https://carnegieendowment.org/rss/feeds/publications",
-   "ok": true,
-   "items": 1,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "error": "ValueError: no candidate url returned a feed (tried 2)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -813,7 +813,7 @@
    "discovered": true,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 1)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-chatham",
@@ -822,7 +822,7 @@
    "ok": true,
    "items": 40,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-atlantic",
@@ -830,18 +830,18 @@
    "url": "https://www.atlanticcouncil.org/feed/",
    "ok": true,
    "items": 40,
-   "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-twi",
    "name": "Washington Institute",
    "url": "https://www.washingtoninstitute.org/rss.xml",
-   "ok": true,
+   "ok": false,
    "items": 0,
    "new": 0,
-   "via": "gnews",
-   "directError": "ValueError: no candidate url returned a feed (tried 2)",
+   "error": "ValueError: no candidate url returned a feed (tried 2)",
+   "fails": 1,
    "lastOk": "2026-12-26T21:01:12Z"
   },
   {
@@ -851,7 +851,7 @@
    "ok": true,
    "items": 1,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-orsam",
@@ -860,7 +860,7 @@
    "ok": true,
    "items": 0,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-iram",
@@ -871,7 +871,7 @@
    "new": 0,
    "via": "gnews",
    "directError": "ValueError: no candidate url returned a feed (tried 2)",
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-majalla",
@@ -881,7 +881,7 @@
    "items": 10,
    "new": 0,
    "discovered": true,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tt-warontherocks",
@@ -889,8 +889,8 @@
    "url": "https://warontherocks.com/feed/",
    "ok": true,
    "items": 40,
-   "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 1,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "aljazeera-ar",
@@ -898,8 +898,8 @@
    "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
    "ok": true,
    "items": 25,
-   "new": 7,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 8,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "aawsat",
@@ -907,8 +907,8 @@
    "url": "https://aawsat.com/feed",
    "ok": true,
    "items": 40,
-   "new": 5,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 4,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "sana-ar",
@@ -917,7 +917,7 @@
    "ok": true,
    "items": 40,
    "new": 5,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "annahar",
@@ -925,8 +925,8 @@
    "url": "https://www.annahar.com/rss",
    "ok": true,
    "items": 40,
-   "new": 7,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 3,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "alquds",
@@ -934,8 +934,8 @@
    "url": "https://www.alquds.co.uk/feed/",
    "ok": true,
    "items": 10,
-   "new": 6,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 8,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "irna-fa",
@@ -943,8 +943,8 @@
    "url": "https://www.irna.ir/rss",
    "ok": true,
    "items": 30,
-   "new": 6,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 10,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "mehr-fa",
@@ -952,8 +952,8 @@
    "url": "https://www.mehrnews.com/rss",
    "ok": true,
    "items": 30,
-   "new": 9,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 5,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "isna-fa",
@@ -961,8 +961,8 @@
    "url": "https://www.isna.ir/rss",
    "ok": true,
    "items": 30,
-   "new": 12,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 5,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "bbc-persian",
@@ -971,7 +971,7 @@
    "ok": true,
    "items": 27,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "khabaronline",
@@ -979,8 +979,8 @@
    "url": "https://www.khabaronline.ir/rss",
    "ok": true,
    "items": 30,
-   "new": 8,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 0,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "ynet-he",
@@ -988,8 +988,8 @@
    "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
    "ok": true,
    "items": 30,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 4,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "maariv",
@@ -998,7 +998,7 @@
    "ok": true,
    "items": 20,
    "new": 2,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "haaretz-he",
@@ -1007,7 +1007,7 @@
    "ok": true,
    "items": 40,
    "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "walla",
@@ -1016,7 +1016,7 @@
    "ok": true,
    "items": 30,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "tass-ru",
@@ -1024,8 +1024,8 @@
    "url": "https://tass.ru/rss/v2.xml",
    "ok": true,
    "items": 40,
-   "new": 15,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 14,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "ria-ru",
@@ -1033,8 +1033,8 @@
    "url": "https://ria.ru/export/rss2/archive/index.xml",
    "ok": true,
    "items": 40,
-   "new": 14,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 12,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "interfax-ru",
@@ -1042,8 +1042,8 @@
    "url": "https://www.interfax.ru/rss.asp",
    "ok": true,
    "items": 25,
-   "new": 1,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "new": 3,
+   "lastOk": "2026-12-26T23:01:15Z"
   },
   {
    "id": "meduza",
@@ -1052,38 +1052,38 @@
    "ok": true,
    "items": 30,
    "new": 0,
-   "lastOk": "2026-12-26T21:01:12Z"
+   "lastOk": "2026-12-26T23:01:15Z"
   }
  ],
  "gdelt": [
   {
-   "file": "syria",
-   "query": "(Syria OR Damascus OR Sharaa OR SDF OR Aleppo OR Idlib) sourcelang:english",
+   "file": "iran",
+   "query": "(Iran OR Tehran OR Khamenei OR Pezeshkian OR Araghchi OR IRGC OR Hormuz) sourcelang:english",
    "ok": false,
    "items": 0,
    "kept": 0,
    "new": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Syria+OR+Damascus+OR+Sharaa+OR+SDF+OR+Aleppo+OR+Idlib%29+sourc"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Iran+OR+Tehran+OR+Khamenei+OR+Pezeshkian+OR+Araghchi+OR+IRGC+O"
   },
   {
-   "file": "gulf",
-   "query": "(\"Saudi Arabia\" OR Riyadh OR UAE OR \"Abu Dhabi\" OR Qatar OR Doha OR Kuwait OR Bahrain OR Oman OR GCC) sourcelang:english",
+   "file": "pkk",
+   "query": "(PKK OR Ocalan OR Qandil OR \"DEM Party\" OR KRG OR Erbil OR Sinjar OR YPG) sourcelang:english",
    "ok": false,
    "items": 0,
    "kept": 0,
    "new": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Saudi+Arabia%22+OR+Riyadh+OR+UAE+OR+%22Abu+Dhabi%22+OR+Qata"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28PKK+OR+Ocalan+OR+Qandil+OR+%22DEM+Party%22+OR+KRG+OR+Erbil+OR+"
   },
   {
-   "file": "russia",
-   "query": "(Russia OR Ukraine OR Putin OR Zelensky OR Kremlin OR Kyiv OR \"Black Sea\") sourcelang:english",
+   "file": "europe",
+   "query": "(\"European Union\" OR Brussels OR \"von der Leyen\" OR NATO OR Macron OR Merz OR Starmer OR Greece OR Cyprus) sourcelang:english",
    "ok": true,
-   "items": 0,
+   "items": 10,
    "kept": 0,
    "new": 0
   }
  ],
- "rssSeconds": 26.7,
+ "rssSeconds": 27.7,
  "ai": {
   "enabled": true,
   "mock": false,
@@ -1092,17 +1092,17 @@
    "sonnet": "claude-sonnet-5-6"
   },
   "items": {
-   "candidates": 172,
-   "enriched": 172
+   "candidates": 131,
+   "enriched": 131
   },
   "alerts": {
-   "candidates": 22,
-   "new": 2,
+   "candidates": 10,
+   "new": 0,
    "pushed": 0,
-   "queued": 2,
-   "repeats": 1,
+   "queued": 0,
+   "repeats": 3,
    "ntfy": true,
-   "alerts7d": 232,
+   "alerts7d": 235,
    "queue": 2
   },
   "briefs": {
@@ -1111,20 +1111,18 @@
    "fulltext": 0
   },
   "stories": {
-   "stories": 38,
-   "rawStories": 38,
-   "itemsIn": 420
+   "skipped": "not due",
+   "last": "2026-12-26T21:01:12Z"
   },
   "kb": {
-   "added": 38,
    "backfill": {
     "done": [],
     "skipped": []
    },
    "tone": {
-    "candidates": 38,
-    "coded": 38,
-    "pairs": 53,
+    "candidates": 0,
+    "coded": 0,
+    "pairs": 0,
     "single": 0,
     "left": 0
    },
@@ -1151,42 +1149,43 @@
     "topics": 9
    }
   },
-  "calls": 13,
-  "usdRun": 0.2014,
-  "usdToday": 0.3705,
-  "usdMonth": 14.4393,
+  "calls": 8,
+  "usdRun": 0.0129,
+  "usdToday": 0.3833,
+  "usdMonth": 14.4521,
   "caps": {
    "daily": 3,
    "monthly": 60
   },
-  "errors": [
-   "api: thinking parameter refused, retrying without it"
-  ],
-  "errorCounts": {
-   "api: thinking parameter refused, retrying wi": 1
-  },
+  "errors": [],
+  "errorCounts": {},
   "truncated": 0,
-  "thinkingParam": false
+  "thinkingParam": true
  },
  "summary": {
-  "feedsOk": 106,
+  "feedsOk": 101,
   "feedsTotal": 110,
   "gdeltOk": 1,
   "gdeltTotal": 3,
-  "newItems": 176,
-  "newsItems48h": 2819,
-  "thinktankItems": 150,
+  "newItems": 142,
+  "newsItems48h": 2841,
+  "thinktankItems": 146,
   "failing": [
+   "hawar-en",
+   "toi",
    "arabnews",
-   "ahram",
-   "kathimerini",
-   "tt-iiss"
+   "qna-en",
+   "bna-en",
+   "saudigazette",
+   "tt-isw",
+   "tt-carnegie",
+   "tt-twi"
   ],
-  "seconds": 401.1,
+  "seconds": 328.7,
   "ai": {
    "enabled": true,
-   "usdRun": 0.2014,
-   "usdMonth": 14.4393
+   "usdRun": 0.0129,
+   "usdMonth": 14.4521
   }
  }
 }
