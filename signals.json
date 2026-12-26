@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:06:54+00:00",
+ "generatedAt": "2026-12-26T13:13:09+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -51,10 +51,10 @@
     "iran"
    ],
    "points": 475,
-   "persistentDropped": 457,
-   "newPoints": 18,
-   "newCells": 12,
-   "frpNew": 79.3,
+   "persistentDropped": 458,
+   "newPoints": 17,
+   "newCells": 11,
+   "frpNew": 71.1,
    "top": [
     {
      "lat": 26.37669,
@@ -64,15 +64,6 @@
      "time": "2026-12-25 10:40Z",
      "cell": "26.4,52.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.07042,26.37669,11z"
-    },
-    {
-     "lat": 28.7687,
-     "lon": 52.08669,
-     "frp": 8.15,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:21Z",
-     "cell": "28.8,52.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.08669,28.7687,11z"
     },
     {
      "lat": 28.84841,
@@ -127,6 +118,15 @@
      "time": "2026-12-25 10:42Z",
      "cell": "29.3,52.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.4561,29.30142,11z"
+    },
+    {
+     "lat": 25.06669,
+     "lon": 47.51321,
+     "frp": 3.44,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:21Z",
+     "cell": "25.1,47.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.51321,25.06669,11z"
     }
    ]
   },
@@ -1206,7 +1206,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/msx-market-capitalization-rises-above-omr-395-billion-last-week",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a053ed90aa3c",
@@ -1222,6 +1222,22 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/coalition-intercepts-destroys-cruise-missile-targeting-riyadh",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-337b72c7b06b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Bawasil International Camp for Children Living with Diabetes Concludes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/al-bawasil-international-camp-for-children-living-with-diabetes-concludes",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
@@ -1238,7 +1254,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/health-benefits-of-sunlight-exposure-extend-beyond-vitamin-d-production-uk-study-finds",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-cd3b0c784a08",
@@ -1254,23 +1270,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/two-palestinians-killed-several-injured-in-israeli-attacks-on-gaza",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-042ed3af9f41",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Death Toll from DRC Ebola Outbreak Hits Over 7,000",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-drc-ebola-outbreak-hits-over-7000",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b452e012a718",
@@ -1478,7 +1478,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2c69305c4ea3",
@@ -1494,7 +1494,7 @@
    "url": "https://omannews.gov.om/topics/ar/86/show/478783/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-28c55103e3bc",
@@ -1510,7 +1510,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478782/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0bf478a0df10",
@@ -1526,7 +1526,7 @@
    "url": "https://omannews.gov.om/topics/ar/87/show/478781/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3967075ffb83",
@@ -1862,7 +1862,7 @@
    "url": "https://www.spa.gov.sa/en/N2765276",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e283fb890655",
@@ -1878,7 +1878,7 @@
    "url": "https://www.spa.gov.sa/en/N2765269",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4b561f3a276e",
@@ -1894,7 +1894,7 @@
    "url": "https://www.spa.gov.sa/en/N2765242",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-173080326365",
