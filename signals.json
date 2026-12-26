@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:13:09+00:00",
+ "generatedAt": "2026-12-26T15:06:53+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -176,12 +176,21 @@
     "mideast",
     "gulf"
    ],
-   "points": 15,
+   "points": 18,
    "persistentDropped": 6,
-   "newPoints": 9,
-   "newCells": 4,
-   "frpNew": 53.1,
+   "newPoints": 12,
+   "newCells": 5,
+   "frpNew": 101.5,
    "top": [
+    {
+     "lat": 15.4537,
+     "lon": 44.06636,
+     "frp": 19.84,
+     "sensor": "modis",
+     "time": "2026-12-26 12:55Z",
+     "cell": "15.5,44.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06636,15.4537,11z"
+    },
     {
      "lat": 15.45872,
      "lon": 44.06306,
@@ -190,6 +199,24 @@
      "time": "2026-12-26 10:17Z",
      "cell": "15.5,44.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06306,15.45872,11z"
+    },
+    {
+     "lat": 15.30493,
+     "lon": 42.64857,
+     "frp": 15.03,
+     "sensor": "modis",
+     "time": "2026-12-26 12:55Z",
+     "cell": "15.3,42.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.64857,15.30493,11z"
+    },
+    {
+     "lat": 15.45234,
+     "lon": 44.05684,
+     "frp": 13.51,
+     "sensor": "modis",
+     "time": "2026-12-26 12:55Z",
+     "cell": "15.5,44.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.05684,15.45234,11z"
     },
     {
      "lat": 15.27195,
@@ -226,33 +253,6 @@
      "time": "2026-12-26 10:17Z",
      "cell": "15.3,42.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65338,15.30613,11z"
-    },
-    {
-     "lat": 15.30975,
-     "lon": 42.65273,
-     "frp": 3.59,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:17Z",
-     "cell": "15.3,42.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65273,15.30975,11z"
-    },
-    {
-     "lat": 13.78473,
-     "lon": 45.12033,
-     "frp": 1.72,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:17Z",
-     "cell": "13.8,45.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@45.12033,13.78473,11z"
-    },
-    {
-     "lat": 17.16531,
-     "lon": 42.54323,
-     "frp": 0.67,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 23:09Z",
-     "cell": "17.2,42.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.54323,17.16531,11z"
     }
    ]
   },
@@ -303,12 +303,21 @@
     "syria",
     "pkk"
    ],
-   "points": 356,
-   "persistentDropped": 317,
-   "newPoints": 39,
-   "newCells": 29,
-   "frpNew": 180.6,
+   "points": 370,
+   "persistentDropped": 330,
+   "newPoints": 40,
+   "newCells": 30,
+   "frpNew": 193.0,
    "top": [
+    {
+     "lat": 36.73601,
+     "lon": 39.60033,
+     "frp": 12.47,
+     "sensor": "modis",
+     "time": "2026-12-26 13:01Z",
+     "cell": "36.7,39.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.60033,36.73601,11z"
+    },
     {
      "lat": 36.52747,
      "lon": 39.03017,
@@ -371,15 +380,6 @@
      "time": "2026-12-26 10:23Z",
      "cell": "37.1,41.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.52427,37.12272,11z"
-    },
-    {
-     "lat": 36.71099,
-     "lon": 38.85417,
-     "frp": 7.41,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "36.7,38.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.85417,36.71099,11z"
     }
    ]
   },
@@ -793,6 +793,22 @@
    "new": false
   },
   {
+   "id": "O-f030f480fc3d",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 258, 26 December 2026, Regarding the Terrorist Attack in Chad",
+   "url": "http://www.mfa.gov.tr/no_-258_-cad-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
+   "published": "Sat, 26 Dec 2026 14:55:55 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-0a5e692d4e58",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -1177,20 +1193,68 @@
    "new": false
   },
   {
-   "id": "O-12c132e7a96b",
+   "id": "O-bea5ed0b1a0c",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "Joint Statement Following the Positive Agenda Joint Action Plan Meeting Between the Deputy Foreign Ministers of the Republic of Türkiye and the Hellenic Republic, 8 December 2026",
-   "url": "http://www.mfa.gov.tr/joint-statement-the-deputy-foreign-ministers-of-the-republic-of-turkiye-and-the-hellenic-republic--8-december-2026.en.mfa",
-   "published": "Tue, 08 Dec 2026 12:52:10 GMT",
+   "title": "Iraqi PM Raises Security Alert Level Nationwide",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/iraqi-pm-raises-security-alert-level-nationwide",
+   "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-d06d12d70f1b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNL Recognizes Achievements of Murshidi Program",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnl-recognizes-achievements-of-murshidi-program",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-17e13b8c759c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Death Toll from Israeli Offensives on Gaza Since Dawn Hits Six",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-israeli-offensives-on-gaza-since-dawn-hits-six",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-6eba07c16e9d",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Justice Ministry: Youth Hackathon to Accelerate Modernization of Justice Technologies",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/justice-ministry-youth-hackathon-to-accelerate-modernization-of-justice-technologies",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-4abd6b016cd8",
@@ -1206,86 +1270,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/msx-market-capitalization-rises-above-omr-395-billion-last-week",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a053ed90aa3c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Coalition Intercepts, Destroys Cruise Missile Targeting Riyadh",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/coalition-intercepts-destroys-cruise-missile-targeting-riyadh",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-337b72c7b06b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Bawasil International Camp for Children Living with Diabetes Concludes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/al-bawasil-international-camp-for-children-living-with-diabetes-concludes",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-60a72f972e81",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Health Benefits of Sunlight Exposure Extend Beyond Vitamin D Production, UK Study Finds",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/health-benefits-of-sunlight-exposure-extend-beyond-vitamin-d-production-uk-study-finds",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cd3b0c784a08",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Two Palestinians Killed, Several Injured in Israeli Attacks on Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/two-palestinians-killed-several-injured-in-israeli-attacks-on-gaza",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b452e012a718",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Strongly Condemns Renewed Drone Attacks on Kuwait",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-strongly-condemns-renewed-drone-attacks-on-kuwait",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1305,7 +1289,7 @@
    "new": false
   },
   {
-   "id": "O-bded547de8ca",
+   "id": "O-337b72c7b06b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1314,56 +1298,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "MWL Condemns Explosion Targeting Security Checkpoint in Syria's Damascus",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/mwl-condemns-explosion-targeting-security-checkpoint-in-syrias-damascus",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f7c46c82e18d",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kuwait Condemns Iraqi Armed Groups' Attacks on its Territory",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/kuwait-condemns-iraqi-armed-groups-attacks-on-its-territory",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-79f6f6f801a1",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatari Camels Win Two Jatha'a Cups at 11th King Abdulaziz Camel Festival",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-camels-win-two-jathaa-cups-at-11th-king-abdulaziz-camel-festival",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f2a9f66a8c34",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Oil Tanker Targeted off Saudi Coast, UK Maritime Agency Reports",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/oil-tanker-targeted-off-saudi-coast-uk-maritime-agency-reports",
+   "title": "Al Bawasil International Camp for Children Living with Diabetes Concludes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/al-bawasil-international-camp-for-children-living-with-diabetes-concludes",
    "published": "",
    "relevant": false,
    "new": false
@@ -1383,6 +1319,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-3b0839a57e98",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "GCC Officials Underline Reliable Statistics as Core Pillar of Decision-Making, Advancing Development",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-officials-underline-reliable-statistics-as-core-pillar-of-decision-making-advancing-development",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-2c8fa714f65e",
@@ -1465,6 +1417,54 @@
    "new": false
   },
   {
+   "id": "O-8aef2de5e28d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "8 أشواط في السباق العاشر لسباقات الخيل بمضمار الرحبة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478787/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-95441430184b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انهيارٌ ثلجيٌّ وسقوط صخرة يودي بحياة 7 أشخاص في إقليم كشمير",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478786/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b96cf095c914",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-9aaf23d55898",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1476,102 +1476,6 @@
    "lang": "ar",
    "title": "سلطنةُ عُمان تشارك في أعمال الجلسة الثانية للبرلمان العربي بالقاهرة",
    "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2c69305c4ea3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رائدا فضاء يستعدان لتنفيذ مهمة ثانية خارج محطة الفضاء الدّولية لإبدال مضخة تبريد",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478783/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-28c55103e3bc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عواصف ثلجيّة في اليابان تتسبّب في إلغاء أكثر من 100 رحلة جوية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478782/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0bf478a0df10",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حصيلة ضحايا فيروس إيبولا تتجاوز عتبة 7 آلاف وفاة في الكونجو",
-   "url": "https://omannews.gov.om/topics/ar/87/show/478781/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3967075ffb83",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الفيلم العُماني «المِتك» يحصد جائزة أفضل إخراج سينمائي في المغرب",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478757/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7e8b39703d6e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الحصان «رزق الله» يُتوّج بلقب سباق اليوم الوطني للقدرة والتحمل ببركاء",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478758/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-906ba6756a9f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سفيرُ سلطنة عُمان يقدّم أوراق اعتماده إلى الرئيس السنغالي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478759/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1625,6 +1529,54 @@
    "new": false
   },
   {
+   "id": "O-ad493ef04a60",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اضطراباتٌ في حركة السّفر بالولايات المتحدة جرّاء عاصفة شتويّة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478763/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-d69ab44b27ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعٌ لمجلس الأمن بشأن التطوّرات على الحدود بين إثيوبيا والسودان الاثنين",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478770/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b0166932846a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا .. النّاخبون العُمانيون يُصوّتون لاختيار ممثّليهم في المجالس البلديّة للفترة الرّابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478771/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-6e5c742f4e58",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1657,7 +1609,7 @@
    "new": false
   },
   {
-   "id": "O-b0166932846a",
+   "id": "O-906ba6756a9f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1666,8 +1618,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "غدًا .. النّاخبون العُمانيون يُصوّتون لاختيار ممثّليهم في المجالس البلديّة للفترة الرّابعة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478771/ona",
+   "title": "سفيرُ سلطنة عُمان يقدّم أوراق اعتماده إلى الرئيس السنغالي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478759/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1700,6 +1652,22 @@
    "lang": "ar",
    "title": "وزيرُ الدّاخليّة يجتمع بالمُحافظين",
    "url": "https://omannews.gov.om/topics/ar/3/show/478728/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3967075ffb83",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الفيلم العُماني «المِتك» يحصد جائزة أفضل إخراج سينمائي في المغرب",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478757/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1748,6 +1716,22 @@
    "lang": "ar",
    "title": "النادي الثقافي يناقش توظيف الذّكاء الاصطناعي في الإبداع",
    "url": "https://omannews.gov.om/topics/ar/6/show/478644/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7e8b39703d6e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الحصان «رزق الله» يُتوّج بلقب سباق اليوم الوطني للقدرة والتحمل ببركاء",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478758/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1812,38 +1796,6 @@
    "lang": "ar",
    "title": "ارتفاعُ حصيلة الشهداء في قطاع غزة إلى 74,982 شهيدًا",
    "url": "https://omannews.gov.om/topics/ar/5/show/478778/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-d69ab44b27ed",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اجتماعٌ لمجلس الأمن بشأن التطوّرات على الحدود بين إثيوبيا والسودان الاثنين",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478770/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-4ef5ec95d995",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهاد فلسطيني في قصف الاحتلال الإسرائيلي بغزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478745/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1961,22 +1913,6 @@
    "new": false
   },
   {
-   "id": "O-aa7daad5a16b",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Camel Racing from Conditioning to the Finish Line",
-   "url": "https://www.spa.gov.sa/en/N2764689",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-01c959575586",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -2007,14 +1943,30 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-c58642df7e57",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Special Forces for Environmental Security Drive Saudi Arabia's Green Transformation and Biodiversity",
+   "url": "https://www.spa.gov.sa/en/N2764155",
+   "published": "",
+   "relevant": true,
+   "new": false
   }
  ],
  "status": {
   "viirs_n20": "ok: 1198 points in watch boxes",
-  "modis": "ok: 70 points in watch boxes",
+  "modis": "ok: 87 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 13 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
