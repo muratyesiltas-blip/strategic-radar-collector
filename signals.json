@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T03:06:59+00:00",
+ "generatedAt": "2026-12-26T05:05:22+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -60,10 +60,10 @@
     "iran"
    ],
    "points": 1002,
-   "persistentDropped": 976,
-   "newPoints": 26,
-   "newCells": 16,
-   "frpNew": 82.8,
+   "persistentDropped": 977,
+   "newPoints": 25,
+   "newCells": 15,
+   "frpNew": 82.1,
    "top": [
     {
      "lat": 26.37669,
@@ -145,10 +145,10 @@
     "iran"
    ],
    "points": 524,
-   "persistentDropped": 518,
-   "newPoints": 6,
-   "newCells": 6,
-   "frpNew": 21.5,
+   "persistentDropped": 519,
+   "newPoints": 5,
+   "newCells": 5,
+   "frpNew": 20.2,
    "top": [
     {
      "lat": 28.85379,
@@ -176,15 +176,6 @@
      "time": "2026-12-25 09:02Z",
      "cell": "30.5,50.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.32153,30.53309,11z"
-    },
-    {
-     "lat": 30.66427,
-     "lon": 50.30672,
-     "frp": 1.32,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 23:07Z",
-     "cell": "30.7,50.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.30672,30.66427,11z"
     },
     {
      "lat": 31.16485,
@@ -1410,6 +1401,22 @@
    "new": false
   },
   {
+   "id": "O-30809bc86617",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المجالس البلدية.. ركيزة لتعزيز التنمية المحلية والمشاركة المجتمعية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478769/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-797f2d425d06",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1469,22 +1476,6 @@
    "lang": "ar",
    "title": "الإعلانُ عن نتائج بطولة الرباطيّة لجمال الخيل العربية بنزوى",
    "url": "https://omannews.gov.om/topics/ar/119/show/478765/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d289b624c7d8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "40 فنّانًا ومبدعًا يحتفون بالعربية في فعالية / حروف على السور/ بنزوى",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478764/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1682,22 +1673,6 @@
    "new": false
   },
   {
-   "id": "O-f353fd9c4a19",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأكاديمية السلطانية للإدارة تختتم النسخة الرابعة من برنامج \"اعتماد\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478685/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-3967075ffb83",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1805,6 +1780,22 @@
    "lang": "ar",
    "title": "معرض وادي المعاول الزراعي والريفي يعزز تسويق المنتجات المحلية",
    "url": "https://omannews.gov.om/topics/ar/121/show/478742/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5c2197d84aa9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق فعاليات «ونترلاند مسقط» بمتنزه العامرات",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478741/ona",
    "published": "",
    "relevant": false,
    "new": false
