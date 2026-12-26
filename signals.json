@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:56:58+00:00",
+ "generatedAt": "2026-12-26T07:07:00+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1148,6 +1148,38 @@
    "new": false
   },
   {
+   "id": "O-5ebcb754e046",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Dutch Police Frees Four Hostages at a Psychiatric Detention Center, Arrests Suspects",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/dutch-police-frees-four-hostages-at-a-psychiatric-detention-center-arrests-suspects",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-634075763b65",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Fire at a Nursing Home Kills 13 in Brazil",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/fire-at-a-nursing-home-kills-13-in-brazil",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-cb1a373b135a",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1196,38 +1228,6 @@
    "new": false
   },
   {
-   "id": "O-79f6f6f801a1",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatari Camels Win Two Jatha'a Cups at 11th King Abdulaziz Camel Festival",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-camels-win-two-jathaa-cups-at-11th-king-abdulaziz-camel-festival",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ec06d1726fb1",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Death Toll from Peru Landslide Rises to 73",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/death-toll-from-peru-landslide-rises-to-73",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-bded547de8ca",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1257,6 +1257,22 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/kuwait-condemns-iraqi-armed-groups-attacks-on-its-territory",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-79f6f6f801a1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatari Camels Win Two Jatha'a Cups at 11th King Abdulaziz Camel Festival",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-camels-win-two-jathaa-cups-at-11th-king-abdulaziz-camel-festival",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1372,7 +1388,7 @@
    "new": false
   },
   {
-   "id": "O-797f2d425d06",
+   "id": "O-6748a1395a1c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1381,14 +1397,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشر بورصة موسكو يغلق على ارتفاع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478768/ona",
+   "title": "سلطنةُ عُمان أول دولة خليجيّة تبلغ المجموعة الثانية في الاتحاد الدولي للرّياضيات",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478773/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-c5b0cb417936",
+   "id": "O-a16e35d9018a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1397,91 +1413,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "قواتُ الاحتلال الإسرائيلي تعتقل 10 فلسطينيين في /طولكرم/",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478767/ona",
+   "title": "مصرع 17 شخصًا جرّاء فيضانات وانهيارات أرضيّة في الإكوادور",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478772/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b0166932846a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا .. النّاخبون العُمانيون يُصوّتون لاختيار ممثّليهم في المجالس البلديّة للفترة الرّابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478771/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d69ab44b27ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعٌ لمجلس الأمن بشأن التطوّرات على الحدود بين إثيوبيا والسودان الاثنين",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478770/ona",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-ae6c7c5c5bd8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انفجارٌ بمنجم للفحم في ولاية /مجهالايا/ الهندية يودي بحياة خمسة أشخاص",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478766/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1b86919ae9a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلانُ عن نتائج بطولة الرباطيّة لجمال الخيل العربية بنزوى",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478765/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fc3dc791506f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم اليابانية تتراجع بضغط من أسهم شركات التكنولوجيا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478750/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-58f6e4e50c63",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا الانهيار الطيني في بيرو إلى 64 شخصًا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478751/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5c18f6b87d1f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع اليوان الصيني أمام الدولار وسط مخاوف تجارية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478752/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-bc78c40868fe",
@@ -1529,6 +1497,54 @@
    "url": "https://omannews.gov.om/topics/ar/86/show/478755/ona",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-7853c4c783e9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روسيا ترفع سعر صرف الروبل أمام العملات الرئيسة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478756/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-3967075ffb83",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الفيلم العُماني «المِتك» يحصد جائزة أفضل إخراج سينمائي في المغرب",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478757/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7e8b39703d6e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الحصان «رزق الله» يُتوّج بلقب سباق اليوم الوطني للقدرة والتحمل ببركاء",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478758/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1628,22 +1644,6 @@
    "new": false
   },
   {
-   "id": "O-3967075ffb83",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الفيلم العُماني «المِتك» يحصد جائزة أفضل إخراج سينمائي في المغرب",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478757/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-549e14c0bc3f",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1708,22 +1708,6 @@
    "new": false
   },
   {
-   "id": "O-7e8b39703d6e",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الحصان «رزق الله» يُتوّج بلقب سباق اليوم الوطني للقدرة والتحمل ببركاء",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478758/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-ba7c614fc340",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1753,6 +1737,38 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/478741/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-825242449423",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ندوةٌ علميةٌ بصحار تناقش دور اللغة العربية في التواصل الحضاري العُماني",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478732/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4ef5ec95d995",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد فلسطيني في قصف الاحتلال الإسرائيلي بغزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478745/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1921,7 +1937,7 @@
   "modis": "ok: 70 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 13 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
