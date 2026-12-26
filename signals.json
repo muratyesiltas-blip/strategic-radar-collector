@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:04:44+00:00",
+ "generatedAt": "2026-12-26T13:06:54+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 45,
-   "persistentDropped": 42,
+   "points": 52,
+   "persistentDropped": 49,
    "newPoints": 3,
    "newCells": 3,
    "frpNew": 26.2,
@@ -50,11 +50,11 @@
     "gulf",
     "iran"
    ],
-   "points": 430,
-   "persistentDropped": 416,
-   "newPoints": 14,
-   "newCells": 10,
-   "frpNew": 60.0,
+   "points": 475,
+   "persistentDropped": 457,
+   "newPoints": 18,
+   "newCells": 12,
+   "frpNew": 79.3,
    "top": [
     {
      "lat": 26.37669,
@@ -64,6 +64,15 @@
      "time": "2026-12-25 10:40Z",
      "cell": "26.4,52.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.07042,26.37669,11z"
+    },
+    {
+     "lat": 28.7687,
+     "lon": 52.08669,
+     "frp": 8.15,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:21Z",
+     "cell": "28.8,52.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.08669,28.7687,11z"
     },
     {
      "lat": 28.84841,
@@ -102,6 +111,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.721,28.84839,11z"
     },
     {
+     "lat": 24.18476,
+     "lon": 49.03392,
+     "frp": 4.39,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:19Z",
+     "cell": "24.2,49.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.03392,24.18476,11z"
+    },
+    {
      "lat": 29.30142,
      "lon": 52.4561,
      "frp": 3.74,
@@ -109,24 +127,6 @@
      "time": "2026-12-25 10:42Z",
      "cell": "29.3,52.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.4561,29.30142,11z"
-    },
-    {
-     "lat": 24.18495,
-     "lon": 49.03749,
-     "frp": 2.92,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 10:40Z",
-     "cell": "24.2,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.03749,24.18495,11z"
-    },
-    {
-     "lat": 29.22206,
-     "lon": 52.42419,
-     "frp": 2.51,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 09:00Z",
-     "cell": "29.2,52.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.42419,29.22206,11z"
     }
    ]
   },
@@ -135,8 +135,8 @@
    "files": [
     "iran"
    ],
-   "points": 292,
-   "persistentDropped": 289,
+   "points": 343,
+   "persistentDropped": 340,
    "newPoints": 3,
    "newCells": 3,
    "frpNew": 17.9,
@@ -176,12 +176,21 @@
     "mideast",
     "gulf"
    ],
-   "points": 9,
-   "persistentDropped": 5,
-   "newPoints": 4,
-   "newCells": 2,
-   "frpNew": 17.8,
+   "points": 15,
+   "persistentDropped": 6,
+   "newPoints": 9,
+   "newCells": 4,
+   "frpNew": 53.1,
    "top": [
+    {
+     "lat": 15.45872,
+     "lon": 44.06306,
+     "frp": 18.53,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:17Z",
+     "cell": "15.5,44.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06306,15.45872,11z"
+    },
     {
      "lat": 15.27195,
      "lon": 42.65089,
@@ -201,6 +210,42 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65592,15.27105,11z"
     },
     {
+     "lat": 15.46212,
+     "lon": 44.06248,
+     "frp": 7.63,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:17Z",
+     "cell": "15.5,44.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06248,15.46212,11z"
+    },
+    {
+     "lat": 15.30613,
+     "lon": 42.65338,
+     "frp": 3.83,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:17Z",
+     "cell": "15.3,42.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65338,15.30613,11z"
+    },
+    {
+     "lat": 15.30975,
+     "lon": 42.65273,
+     "frp": 3.59,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:17Z",
+     "cell": "15.3,42.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65273,15.30975,11z"
+    },
+    {
+     "lat": 13.78473,
+     "lon": 45.12033,
+     "frp": 1.72,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:17Z",
+     "cell": "13.8,45.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@45.12033,13.78473,11z"
+    },
+    {
      "lat": 17.16531,
      "lon": 42.54323,
      "frp": 0.67,
@@ -208,15 +253,6 @@
      "time": "2026-12-25 23:09Z",
      "cell": "17.2,42.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.54323,17.16531,11z"
-    },
-    {
-     "lat": 17.16158,
-     "lon": 42.54252,
-     "frp": 0.67,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 23:09Z",
-     "cell": "17.2,42.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.54252,17.16158,11z"
     }
    ]
   },
@@ -226,12 +262,21 @@
     "pkk",
     "mideast"
    ],
-   "points": 13,
-   "persistentDropped": 11,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 3.8,
+   "points": 16,
+   "persistentDropped": 13,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 9.1,
    "top": [
+    {
+     "lat": 37.0442,
+     "lon": 42.65123,
+     "frp": 5.24,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:23Z",
+     "cell": "37.0,42.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65123,37.0442,11z"
+    },
     {
      "lat": 36.77825,
      "lon": 42.94613,
@@ -258,11 +303,11 @@
     "syria",
     "pkk"
    ],
-   "points": 135,
-   "persistentDropped": 124,
-   "newPoints": 11,
-   "newCells": 11,
-   "frpNew": 60.5,
+   "points": 356,
+   "persistentDropped": 317,
+   "newPoints": 39,
+   "newCells": 29,
+   "frpNew": 180.6,
    "top": [
     {
      "lat": 36.52747,
@@ -274,6 +319,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.03017,36.52747,11z"
     },
     {
+     "lat": 37.11941,
+     "lon": 41.52501,
+     "frp": 11.89,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:23Z",
+     "cell": "37.1,41.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.52501,37.11941,11z"
+    },
+    {
      "lat": 36.14982,
      "lon": 38.88906,
      "frp": 10.54,
@@ -281,6 +335,15 @@
      "time": "2026-12-25 10:45Z",
      "cell": "36.1,38.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.88906,36.14982,11z"
+    },
+    {
+     "lat": 35.88084,
+     "lon": 39.45969,
+     "frp": 9.42,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 10:23Z",
+     "cell": "35.9,39.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.45969,35.88084,11z"
     },
     {
      "lat": 37.0523,
@@ -292,49 +355,31 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.44495,37.0523,11z"
     },
     {
-     "lat": 36.11106,
-     "lon": 38.00367,
-     "frp": 5.05,
+     "lat": 37.26389,
+     "lon": 38.99625,
+     "frp": 7.73,
      "sensor": "viirs_n20",
-     "time": "2026-12-25 10:45Z",
-     "cell": "36.1,38.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.00367,36.11106,11z"
+     "time": "2026-12-26 10:23Z",
+     "cell": "37.3,39.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.99625,37.26389,11z"
     },
     {
-     "lat": 36.7581,
-     "lon": 39.44634,
-     "frp": 4.61,
+     "lat": 37.12272,
+     "lon": 41.52427,
+     "frp": 7.67,
      "sensor": "viirs_n20",
-     "time": "2026-12-25 10:45Z",
-     "cell": "36.8,39.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.44634,36.7581,11z"
+     "time": "2026-12-26 10:23Z",
+     "cell": "37.1,41.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.52427,37.12272,11z"
     },
     {
-     "lat": 36.0164,
-     "lon": 39.26247,
-     "frp": 4.18,
+     "lat": 36.71099,
+     "lon": 38.85417,
+     "frp": 7.41,
      "sensor": "viirs_n20",
-     "time": "2026-12-25 10:45Z",
-     "cell": "36.0,39.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.26247,36.0164,11z"
-    },
-    {
-     "lat": 36.12856,
-     "lon": 38.80531,
-     "frp": 3.91,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 10:45Z",
-     "cell": "36.1,38.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.80531,36.12856,11z"
-    },
-    {
-     "lat": 35.92863,
-     "lon": 38.96244,
-     "frp": 3.83,
-     "sensor": "viirs_n20",
-     "time": "2026-12-25 10:45Z",
-     "cell": "35.9,39.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.96244,35.92863,11z"
+     "time": "2026-12-26 10:23Z",
+     "cell": "36.7,38.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.85417,36.71099,11z"
     }
    ]
   },
@@ -1148,6 +1193,86 @@
    "new": false
   },
   {
+   "id": "O-4abd6b016cd8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "MSX Market Capitalization Rises Above OMR 39.5 Billion Last Week",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/msx-market-capitalization-rises-above-omr-395-billion-last-week",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a053ed90aa3c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Coalition Intercepts, Destroys Cruise Missile Targeting Riyadh",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/coalition-intercepts-destroys-cruise-missile-targeting-riyadh",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-60a72f972e81",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Health Benefits of Sunlight Exposure Extend Beyond Vitamin D Production, UK Study Finds",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/health-benefits-of-sunlight-exposure-extend-beyond-vitamin-d-production-uk-study-finds",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-cd3b0c784a08",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Two Palestinians Killed, Several Injured in Israeli Attacks on Gaza",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/two-palestinians-killed-several-injured-in-israeli-attacks-on-gaza",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-042ed3af9f41",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Death Toll from DRC Ebola Outbreak Hits Over 7,000",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-drc-ebola-outbreak-hits-over-7000",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b452e012a718",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1161,7 +1286,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-strongly-condemns-renewed-drone-attacks-on-kuwait",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-28006232fbf0",
@@ -1177,55 +1302,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-reiterates-concern-over-cross-border-repercussions-of-eu-sustainability-and-climate-legislation",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-01e5ec0604ca",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UNA Launches Platform to Verify News, Combat Media Disinformation",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/una-launches-platform-to-verify-news-combat-media-disinformation",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e758bf7b7238",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Arab League Condemns Attacks on Kuwait",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/arab-league-condemns-attacks-on-kuwait",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-dcdd88cba01e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Chad: Death Toll from Attack on Army Patrol Rises to 56",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/chad-death-toll-from-attack-on-army-patrol-rises-to-56",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bded547de8ca",
@@ -1388,7 +1465,7 @@
    "new": false
   },
   {
-   "id": "O-6e5c742f4e58",
+   "id": "O-9aaf23d55898",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1397,14 +1474,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
+   "title": "سلطنةُ عُمان تشارك في أعمال الجلسة الثانية للبرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-4f9db47b1a2f",
+   "id": "O-2c69305c4ea3",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1413,14 +1490,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاعُ حصيلة الشهداء في قطاع غزة إلى 74,982 شهيدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478778/ona",
+   "title": "رائدا فضاء يستعدان لتنفيذ مهمة ثانية خارج محطة الفضاء الدّولية لإبدال مضخة تبريد",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478783/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
   },
   {
-   "id": "O-57c7fc6f8b8e",
+   "id": "O-28c55103e3bc",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1429,14 +1506,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مسؤولون خليجيون: الإحصاءات الموثوق بها ركيزة لصناعة القرار ودعم التنمية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478777/ona",
+   "title": "عواصف ثلجيّة في اليابان تتسبّب في إلغاء أكثر من 100 رحلة جوية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478782/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-cf4cd3224855",
+   "id": "O-0bf478a0df10",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1445,27 +1522,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تتقدّم 5 مراتب عالميًّا في تنافسية الصّناعة و21 مرتبة في تركز الصّادرات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478776/ona",
+   "title": "حصيلة ضحايا فيروس إيبولا تتجاوز عتبة 7 آلاف وفاة في الكونجو",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478781/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7853c4c783e9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا ترفع سعر صرف الروبل أمام العملات الرئيسة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478756/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
+   "new": true
   },
   {
    "id": "O-3967075ffb83",
@@ -1548,6 +1609,38 @@
    "new": false
   },
   {
+   "id": "O-36e0b18f444d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نادي أستون فيلا يجدّد عقد بوينديا حتى عام 2029",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478762/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6e5c742f4e58",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-6748a1395a1c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1609,22 +1702,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478728/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-74dee1346124",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المُفتّشُ العام للشّرطة والجمارك يستقبل وفدًا من قوات الشّرطة الاتّحادية العراقيّة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478722/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1724,6 +1801,22 @@
    "new": false
   },
   {
+   "id": "O-4f9db47b1a2f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاعُ حصيلة الشهداء في قطاع غزة إلى 74,982 شهيدًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478778/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
    "id": "O-d69ab44b27ed",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1756,20 +1849,52 @@
    "new": false
   },
   {
-   "id": "O-03c32cea3c30",
+   "id": "O-9ca71ede86df",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تُدين الهجوم الذي وقع في إقليم خيبر بختونخوا بباكستان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478744/ona",
+   "lang": "en",
+   "title": "Environment Ministry Launches Year of Water 2027 Identity",
+   "url": "https://www.spa.gov.sa/en/N2765276",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e283fb890655",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Tunisia Honors Saudi Arabia's Five-Year ALECSO Executive Council Presidency in First Initiative Since Organization's Founding",
+   "url": "https://www.spa.gov.sa/en/N2765269",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4b561f3a276e",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Seasonal Rains Boost Early Green Sorghum Harvest in Jazan Region",
+   "url": "https://www.spa.gov.sa/en/N2765242",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-173080326365",
@@ -1882,62 +2007,14 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-c58642df7e57",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Special Forces for Environmental Security Drive Saudi Arabia's Green Transformation and Biodiversity",
-   "url": "https://www.spa.gov.sa/en/N2764155",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-073ec18e1acb",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Imam Turki bin Abdullah Royal Reserve Records 69 Arabian Sand Gazelle Births, Releases 90 into the Wild",
-   "url": "https://www.spa.gov.sa/en/N2763800",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bcbf38685661",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Juvenile Caspian Gull Spotted over Arar during Winter Migration",
-   "url": "https://www.spa.gov.sa/en/N2763687",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 865 points in watch boxes",
+  "viirs_n20": "ok: 1198 points in watch boxes",
   "modis": "ok: 70 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
