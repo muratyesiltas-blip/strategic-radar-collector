@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T07:07:00+00:00",
+ "generatedAt": "2026-12-26T09:05:41+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1148,6 +1148,38 @@
    "new": false
   },
   {
+   "id": "O-7cbb8d5c1b80",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Russia Targets Ukrainian Power Plant after Ceasefire Concludes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/russia-targets-ukrainian-power-plant-after-ceasefire-concludes",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-48d21ea2c264",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNB: Global Economy Resilient in 2026 Despite Energy Shock",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnb-global-economy-resilient-in-2026-despite-energy-shock",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-5ebcb754e046",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1161,7 +1193,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/dutch-police-frees-four-hostages-at-a-psychiatric-detention-center-arrests-suspects",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-634075763b65",
@@ -1177,7 +1209,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/fire-at-a-nursing-home-kills-13-in-brazil",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-cb1a373b135a",
@@ -1193,22 +1225,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-contestant-secures-second-place-in-2026-arab-parliaments-quran-memorization-competition",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4afaa7a84054",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Turkish President and UN Secretary-General Discuss Regional Developments by Phone",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/turkish-president-and-un-secretary-general-discuss-regional-developments-by-phone",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1308,6 +1324,22 @@
    "new": false
   },
   {
+   "id": "O-4afaa7a84054",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Turkish President and UN Secretary-General Discuss Regional Developments by Phone",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/turkish-president-and-un-secretary-general-discuss-regional-developments-by-phone",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
    "id": "O-2c8fa714f65e",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1388,7 +1420,7 @@
    "new": false
   },
   {
-   "id": "O-6748a1395a1c",
+   "id": "O-57c7fc6f8b8e",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1397,14 +1429,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنةُ عُمان أول دولة خليجيّة تبلغ المجموعة الثانية في الاتحاد الدولي للرّياضيات",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478773/ona",
+   "title": "مسؤولون خليجيون: الإحصاءات الموثوق بها ركيزة لصناعة القرار ودعم التنمية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478777/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-a16e35d9018a",
+   "id": "O-cf4cd3224855",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1413,14 +1445,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مصرع 17 شخصًا جرّاء فيضانات وانهيارات أرضيّة في الإكوادور",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478772/ona",
+   "title": "سلطنة عُمان تتقدّم 5 مراتب عالميًّا في تنافسية الصّناعة و21 مرتبة في تركز الصّادرات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478776/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-b0166932846a",
+   "id": "O-08d1f3a6bc23",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1429,14 +1461,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "غدًا .. النّاخبون العُمانيون يُصوّتون لاختيار ممثّليهم في المجالس البلديّة للفترة الرّابعة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478771/ona",
+   "title": "أسياد للحوض الجاف تنجز 173 مشروعًا خلال 11 شهرًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478775/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d69ab44b27ed",
+   "id": "O-fd5625479a9b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1445,43 +1477,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "اجتماعٌ لمجلس الأمن بشأن التطوّرات على الحدود بين إثيوبيا والسودان الاثنين",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478770/ona",
+   "title": "المًُستثمرون الأجانب يرفعون مشترياتهم ببورصة مسقط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478774/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-bc78c40868fe",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اليابان تقر موازنة قياسية بقيمة 937 مليار دولار للسنة المالية المقبلة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478753/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1fa28a19e841",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الثلوج تشل حركة المرور في النمسا وتحذيرات من مخاطر الانهيارات الثلجية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478754/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-8f001315d8d8",
@@ -1564,6 +1564,54 @@
    "new": false
   },
   {
+   "id": "O-dad61658e9c1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مهرجان مربط الشرق للفروسية بإبراء يشهد مشاركة واسعة ومنافسة قويّة",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478760/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6748a1395a1c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان أول دولة خليجيّة تبلغ المجموعة الثانية في الاتحاد الدولي للرّياضيات",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478773/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b0166932846a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غدًا .. النّاخبون العُمانيون يُصوّتون لاختيار ممثّليهم في المجالس البلديّة للفترة الرّابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478771/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-b29339d59e24",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1612,38 +1660,6 @@
    "new": false
   },
   {
-   "id": "O-17942d4c0169",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ختامُ النّسخة الرّابعة من برنامج \"تمكَن\" للعمل الحرّ المستقلّ",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478707/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1a0bea8ca699",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤتمر التوحد يختتم أعماله بشراكات تعزز التمكين الاجتماعي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478700/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-549e14c0bc3f",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1687,22 +1703,6 @@
    "lang": "ar",
    "title": "النادي الثقافي يناقش توظيف الذّكاء الاصطناعي في الإبداع",
    "url": "https://omannews.gov.om/topics/ar/6/show/478644/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dad61658e9c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مهرجان مربط الشرق للفروسية بإبراء يشهد مشاركة واسعة ومنافسة قويّة",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478760/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1756,6 +1756,22 @@
    "new": false
   },
   {
+   "id": "O-d69ab44b27ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اجتماعٌ لمجلس الأمن بشأن التطوّرات على الحدود بين إثيوبيا والسودان الاثنين",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478770/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
    "id": "O-4ef5ec95d995",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1767,6 +1783,22 @@
    "lang": "ar",
    "title": "استشهاد فلسطيني في قصف الاحتلال الإسرائيلي بغزة",
    "url": "https://omannews.gov.om/topics/ar/5/show/478745/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-03c32cea3c30",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تُدين الهجوم الذي وقع في إقليم خيبر بختونخوا بباكستان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478744/ona",
    "published": "",
    "relevant": true,
    "new": false
@@ -1937,7 +1969,7 @@
   "modis": "ok: 70 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
