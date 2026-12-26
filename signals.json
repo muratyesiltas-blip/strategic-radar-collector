@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:57:56+00:00",
+ "generatedAt": "2026-12-26T19:06:18+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1173,7 +1173,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/erdogan-reaffirms-turkiyes-pursuit-of-defense-industry-independence",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-8206fef6171b",
@@ -1189,7 +1189,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-strongly-condemns-deadly-houthi-attack-on-saudi-arabia",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c07b6e0cf77a",
@@ -1205,7 +1205,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/deputy-pm-state-minister-for-defense-holds-phone-talks-with-syria-defense-minister",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-658163a0177e",
@@ -1269,7 +1269,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-condemns-attacks-on-kuwait",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3b0839a57e98",
@@ -1445,7 +1445,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478793/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4b51b6648866",
