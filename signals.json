@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:07:11+00:00",
+ "generatedAt": "2026-12-26T18:57:56+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1160,6 +1160,54 @@
    "new": false
   },
   {
+   "id": "O-0c63c0a5bdb0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Erdogan Reaffirms Turkiye's Pursuit of Defense Industry Independence",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/erdogan-reaffirms-turkiyes-pursuit-of-defense-industry-independence",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-8206fef6171b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Strongly Condemns Deadly Houthi Attack on Saudi Arabia",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-strongly-condemns-deadly-houthi-attack-on-saudi-arabia",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-c07b6e0cf77a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Deputy PM, State Minister for Defense Holds Phone Talks with Syria Defense Minister",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/deputy-pm-state-minister-for-defense-holds-phone-talks-with-syria-defense-minister",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-658163a0177e",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1173,7 +1221,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/israeli-occupation-forces-storm-quneitra-and-daraa-countryside-in-southern-syria",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-77df3c0b5c10",
@@ -1189,102 +1237,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/israeli-occupation-army-kills-3-palestinians-including-boy-in-gaza-shelling",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-3a76b73f0046",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Saudi Civil Defense: Two Women Killed, 24 Injured by Falling Debris from Houthi Missile",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/saudi-civil-defense-two-women-killed-24-injured-by-falling-debris-from-houthi-missile",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-bea5ed0b1a0c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Iraqi PM Raises Security Alert Level Nationwide",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/iraqi-pm-raises-security-alert-level-nationwide",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-d06d12d70f1b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QNL Recognizes Achievements of Murshidi Program",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnl-recognizes-achievements-of-murshidi-program",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6eba07c16e9d",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Justice Ministry: Youth Hackathon to Accelerate Modernization of Justice Technologies",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/justice-ministry-youth-hackathon-to-accelerate-modernization-of-justice-technologies",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-28006232fbf0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "GCC Reiterates Concern Over Cross-Border Repercussions of EU Sustainability and Climate Legislation",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-reiterates-concern-over-cross-border-repercussions-of-eu-sustainability-and-climate-legislation",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-337b72c7b06b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Bawasil International Camp for Children Living with Diabetes Concludes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/al-bawasil-international-camp-for-children-living-with-diabetes-concludes",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1304,6 +1256,22 @@
    "new": false
   },
   {
+   "id": "O-54c955007541",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "GCC Condemns Attacks on Kuwait",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-condemns-attacks-on-kuwait",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-3b0839a57e98",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1317,6 +1285,54 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-officials-underline-reliable-statistics-as-core-pillar-of-decision-making-advancing-development",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6eba07c16e9d",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Justice Ministry: Youth Hackathon to Accelerate Modernization of Justice Technologies",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/justice-ministry-youth-hackathon-to-accelerate-modernization-of-justice-technologies",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-337b72c7b06b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Bawasil International Camp for Children Living with Diabetes Concludes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/al-bawasil-international-camp-for-children-living-with-diabetes-concludes",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d06d12d70f1b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNL Recognizes Achievements of Murshidi Program",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnl-recognizes-achievements-of-murshidi-program",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1416,6 +1432,22 @@
    "new": false
   },
   {
+   "id": "O-b99d88c5c2a0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تأهل الشباب والسيب والنصر والنهضة إلى نصف نهائي كأس جلالته لكرة القدم",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478793/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-4b51b6648866",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1429,7 +1461,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478792/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4cd2047fb044",
@@ -1445,7 +1477,7 @@
    "url": "https://omannews.gov.om/topics/ar/125/show/478791/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d21affc83b03",
@@ -1461,38 +1493,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478790/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c0675bcdcb39",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أستون فيلا يفوز على ليدز يونايتد ويواصل انطلاقته في الدوري الإنجليزي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478789/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ad493ef04a60",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اضطراباتٌ في حركة السّفر بالولايات المتحدة جرّاء عاصفة شتويّة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478763/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1571,6 +1571,22 @@
    "lang": "ar",
    "title": "المًُستثمرون الأجانب يرفعون مشترياتهم ببورصة مسقط",
    "url": "https://omannews.gov.om/topics/ar/7/show/478774/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-08d1f3a6bc23",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسياد للحوض الجاف تنجز 173 مشروعًا خلال 11 شهرًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478775/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1965,7 +1981,7 @@
   "modis": "ok: 87 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
