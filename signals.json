@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T15:06:53+00:00",
+ "generatedAt": "2026-12-26T17:07:11+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -496,40 +496,7 @@
    "top": []
   }
  },
- "alerts": [
-  {
-   "id": "T-f2517479115e",
-   "kind": "thermal",
-   "box": "iran_south",
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "what": "New heat source of 64.56 MW near 31.03, 48.58 (modis, 2026-12-24 11:44Z)",
-   "lat": 31.02968,
-   "lon": 48.58142,
-   "frp": 64.56,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.58142,31.02968,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-24T15:07:05+00:00"
-  },
-  {
-   "id": "T-e868bd0f5897",
-   "kind": "thermal",
-   "box": "iran_south",
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "what": "New heat source of 60.17 MW near 31.02, 48.43 (modis, 2026-12-24 11:44Z)",
-   "lat": 31.02497,
-   "lon": 48.42586,
-   "frp": 60.17,
-   "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.42586,31.02497,11z",
-   "caution": "A thermal anomaly is not a confirmed strike; check it against reporting and claims.",
-   "seenAt": "2026-12-24T15:07:05+00:00"
-  }
- ],
+ "alerts": [],
  "newAlerts": 0,
  "official": [
   {
@@ -806,7 +773,7 @@
    "url": "http://www.mfa.gov.tr/no_-258_-cad-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
    "published": "Sat, 26 Dec 2026 14:55:55 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0a5e692d4e58",
@@ -1193,6 +1160,54 @@
    "new": false
   },
   {
+   "id": "O-658163a0177e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Occupation Forces Storm Quneitra and Daraa Countryside in Southern Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/israeli-occupation-forces-storm-quneitra-and-daraa-countryside-in-southern-syria",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-77df3c0b5c10",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Occupation Army Kills 3 Palestinians, Including Boy, in Gaza Shelling",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/israeli-occupation-army-kills-3-palestinians-including-boy-in-gaza-shelling",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-3a76b73f0046",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Saudi Civil Defense: Two Women Killed, 24 Injured by Falling Debris from Houthi Missile",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/saudi-civil-defense-two-women-killed-24-injured-by-falling-debris-from-houthi-missile",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-bea5ed0b1a0c",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1206,7 +1221,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/iraqi-pm-raises-security-alert-level-nationwide",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d06d12d70f1b",
@@ -1222,23 +1237,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnl-recognizes-achievements-of-murshidi-program",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-17e13b8c759c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Death Toll from Israeli Offensives on Gaza Since Dawn Hits Six",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-israeli-offensives-on-gaza-since-dawn-hits-six",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6eba07c16e9d",
@@ -1252,22 +1251,6 @@
    "lang": "en",
    "title": "Justice Ministry: Youth Hackathon to Accelerate Modernization of Justice Technologies",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/justice-ministry-youth-hackathon-to-accelerate-modernization-of-justice-technologies",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4abd6b016cd8",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "MSX Market Capitalization Rises Above OMR 39.5 Billion Last Week",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/msx-market-capitalization-rises-above-omr-395-billion-last-week",
    "published": "",
    "relevant": false,
    "new": false
@@ -1334,7 +1317,23 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-officials-underline-reliable-statistics-as-core-pillar-of-decision-making-advancing-development",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-17e13b8c759c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Death Toll from Israeli Offensives on Gaza Since Dawn Hits Six",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-israeli-offensives-on-gaza-since-dawn-hits-six",
+   "published": "",
+   "relevant": true,
+   "new": false
   },
   {
    "id": "O-2c8fa714f65e",
@@ -1417,7 +1416,7 @@
    "new": false
   },
   {
-   "id": "O-8aef2de5e28d",
+   "id": "O-4b51b6648866",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1426,14 +1425,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "8 أشواط في السباق العاشر لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478787/ona",
+   "title": "افتتاح المركز الإعلامي لانتخابات أعضاء المجالس البلدية للفترة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478792/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-95441430184b",
+   "id": "O-4cd2047fb044",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1442,14 +1441,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انهيارٌ ثلجيٌّ وسقوط صخرة يودي بحياة 7 أشخاص في إقليم كشمير",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478786/ona",
+   "title": "افتتاح جامع الدقم بولاية الدقم",
+   "url": "https://omannews.gov.om/topics/ar/125/show/478791/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-b96cf095c914",
+   "id": "O-d21affc83b03",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1458,14 +1457,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
+   "title": "وزير الداخلية يدشّن منصة البيانات الانتخابية الذكية \"المستقبل\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478790/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-9aaf23d55898",
+   "id": "O-c0675bcdcb39",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1474,59 +1473,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنةُ عُمان تشارك في أعمال الجلسة الثانية للبرلمان العربي بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
+   "title": "أستون فيلا يفوز على ليدز يونايتد ويواصل انطلاقته في الدوري الإنجليزي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478789/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-dad61658e9c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مهرجان مربط الشرق للفروسية بإبراء يشهد مشاركة واسعة ومنافسة قويّة",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478760/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4061aa7f6eec",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ظاهرة النينيو: تفاقم جفاف بحيرات الأمازون",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478761/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-36e0b18f444d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نادي أستون فيلا يجدّد عقد بوينديا حتى عام 2029",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478762/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-ad493ef04a60",
@@ -1577,7 +1528,7 @@
    "new": false
   },
   {
-   "id": "O-6e5c742f4e58",
+   "id": "O-a16e35d9018a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1586,8 +1537,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
+   "title": "مصرع 17 شخصًا جرّاء فيضانات وانهيارات أرضيّة في الإكوادور",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478772/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1604,6 +1555,54 @@
    "lang": "ar",
    "title": "سلطنةُ عُمان أول دولة خليجيّة تبلغ المجموعة الثانية في الاتحاد الدولي للرّياضيات",
    "url": "https://omannews.gov.om/topics/ar/3/show/478773/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fd5625479a9b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المًُستثمرون الأجانب يرفعون مشترياتهم ببورصة مسقط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478774/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9aaf23d55898",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان تشارك في أعمال الجلسة الثانية للبرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6e5c742f4e58",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1636,22 +1635,6 @@
    "lang": "ar",
    "title": "8 مبادرات نوعيّة تقلّص قوائم الانتظار بمُستشفَيَي خولة والنّهضة",
    "url": "https://omannews.gov.om/topics/ar/3/show/478726/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-70426fc1d5fb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزيرُ الدّاخليّة يجتمع بالمُحافظين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478728/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1721,6 +1704,38 @@
    "new": false
   },
   {
+   "id": "O-b96cf095c914",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-dad61658e9c1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مهرجان مربط الشرق للفروسية بإبراء يشهد مشاركة واسعة ومنافسة قويّة",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478760/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-7e8b39703d6e",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1764,22 +1779,6 @@
    "lang": "ar",
    "title": "انطلاق فعاليات «ونترلاند مسقط» بمتنزه العامرات",
    "url": "https://omannews.gov.om/topics/ar/115/show/478741/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-825242449423",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ندوةٌ علميةٌ بصحار تناقش دور اللغة العربية في التواصل الحضاري العُماني",
-   "url": "https://omannews.gov.om/topics/ar/120/show/478732/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1966,7 +1965,7 @@
   "modis": "ok: 87 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 13 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
