@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:06:18+00:00",
+ "generatedAt": "2026-12-26T21:07:54+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -760,6 +760,22 @@
    "new": false
   },
   {
+   "id": "O-d55536b3db65",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 259, 26 December 2026, Regarding the Houthi Attack Targeting Saudi Arabia",
+   "url": "http://www.mfa.gov.tr/no_-259_-husilerin-suudi-arabistan-a-yonelik-saldirisi-hk.en.mfa",
+   "published": "Sat, 26 Dec 2026 21:02:12 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-f030f480fc3d",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -1144,20 +1160,68 @@
    "new": false
   },
   {
-   "id": "O-5569b5feae80",
+   "id": "O-14d6a3f96be3",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "No: 241, 8 December 2026, Regarding the Houthi Attacks Against Saudi Arabia",
-   "url": "http://www.mfa.gov.tr/no_-241_-husilerin-suudi-arabistan-a-yonelik-saldirilari-hk.en.mfa",
-   "published": "Wed, 16 Dec 2026 12:16:57 GMT",
+   "title": "MWL Condemns Houthi Attack on Saudi Arabia's Riyadh Region",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/mwl-condemns-houthi-attack-on-saudi-arabias-riyadh-region",
+   "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-8ce36f1c9538",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Shura Council Discusses Palestine, Pan-Arab Cooperation at Arab Parliament Session",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-shura-council-discusses-palestine-pan-arab-cooperation-at-arab-parliament-session",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-04be85e09259",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Win 2 Medals as GCC Golf Championship Wraps up",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-win-2-medals-as-gcc-golf-championship-wraps-up",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-018904dd2783",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "GCC Secretary General Denounces Houthi Attack Targeting Riyadh Region",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/gcc-secretary-general-denounces-houthi-attack-targeting-riyadh-region",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-0c63c0a5bdb0",
@@ -1171,70 +1235,6 @@
    "lang": "en",
    "title": "Erdogan Reaffirms Turkiye's Pursuit of Defense Industry Independence",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/erdogan-reaffirms-turkiyes-pursuit-of-defense-industry-independence",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-8206fef6171b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Strongly Condemns Deadly Houthi Attack on Saudi Arabia",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatar-strongly-condemns-deadly-houthi-attack-on-saudi-arabia",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-c07b6e0cf77a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Deputy PM, State Minister for Defense Holds Phone Talks with Syria Defense Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/deputy-pm-state-minister-for-defense-holds-phone-talks-with-syria-defense-minister",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-658163a0177e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Israeli Occupation Forces Storm Quneitra and Daraa Countryside in Southern Syria",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/israeli-occupation-forces-storm-quneitra-and-daraa-countryside-in-southern-syria",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-77df3c0b5c10",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Israeli Occupation Army Kills 3 Palestinians, Including Boy, in Gaza Shelling",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/israeli-occupation-army-kills-3-palestinians-including-boy-in-gaza-shelling",
    "published": "",
    "relevant": true,
    "new": false
@@ -1432,6 +1432,22 @@
    "new": false
   },
   {
+   "id": "O-6381817b8b8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تُدين الاعتداءات التي استهدفت السعودية والكويت",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478794/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b99d88c5c2a0",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1475,22 +1491,6 @@
    "lang": "ar",
    "title": "افتتاح جامع الدقم بولاية الدقم",
    "url": "https://omannews.gov.om/topics/ar/125/show/478791/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d21affc83b03",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الداخلية يدشّن منصة البيانات الانتخابية الذكية \"المستقبل\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478790/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1592,6 +1592,22 @@
    "new": false
   },
   {
+   "id": "O-d21affc83b03",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الداخلية يدشّن منصة البيانات الانتخابية الذكية \"المستقبل\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478790/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-9aaf23d55898",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1635,22 +1651,6 @@
    "lang": "ar",
    "title": "سفيرُ سلطنة عُمان يقدّم أوراق اعتماده إلى الرئيس السنغالي",
    "url": "https://omannews.gov.om/topics/ar/3/show/478759/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b29339d59e24",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "8 مبادرات نوعيّة تقلّص قوائم الانتظار بمُستشفَيَي خولة والنّهضة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478726/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1880,22 +1880,6 @@
    "new": false
   },
   {
-   "id": "O-e38e7589dc06",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Supermoon Lights Up Desert Skies for Stargazers and Photographers",
-   "url": "https://www.spa.gov.sa/en/N2765018",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-c9cd831592ae",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1971,6 +1955,22 @@
    "lang": "en",
    "title": "Special Forces for Environmental Security Drive Saudi Arabia's Green Transformation and Biodiversity",
    "url": "https://www.spa.gov.sa/en/N2764155",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-073ec18e1acb",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Imam Turki bin Abdullah Royal Reserve Records 69 Arabian Sand Gazelle Births, Releases 90 into the Wild",
+   "url": "https://www.spa.gov.sa/en/N2763800",
    "published": "",
    "relevant": true,
    "new": false
