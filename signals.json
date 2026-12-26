@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:05:22+00:00",
+ "generatedAt": "2026-12-26T05:56:58+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 70,
-   "persistentDropped": 66,
-   "newPoints": 4,
-   "newCells": 4,
-   "frpNew": 26.9,
+   "points": 45,
+   "persistentDropped": 42,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 26.2,
    "top": [
     {
      "lat": 26.33391,
@@ -41,15 +41,6 @@
      "time": "2026-12-25 09:00Z",
      "cell": "27.0,57.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.08269,26.99533,11z"
-    },
-    {
-     "lat": 24.98157,
-     "lon": 55.61819,
-     "frp": 0.68,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 21:46Z",
-     "cell": "25.0,55.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.61819,24.98157,11z"
     }
    ]
   },
@@ -59,11 +50,11 @@
     "gulf",
     "iran"
    ],
-   "points": 1002,
-   "persistentDropped": 977,
-   "newPoints": 25,
-   "newCells": 15,
-   "frpNew": 82.1,
+   "points": 430,
+   "persistentDropped": 416,
+   "newPoints": 14,
+   "newCells": 10,
+   "frpNew": 60.0,
    "top": [
     {
      "lat": 26.37669,
@@ -111,24 +102,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.721,28.84839,11z"
     },
     {
-     "lat": 29.29836,
-     "lon": 51.23117,
-     "frp": 3.82,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 21:44Z",
-     "cell": "29.3,51.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.23117,29.29836,11z"
-    },
-    {
-     "lat": 29.29801,
-     "lon": 51.23023,
-     "frp": 3.79,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 21:44Z",
-     "cell": "29.3,51.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.23023,29.29801,11z"
-    },
-    {
      "lat": 29.30142,
      "lon": 52.4561,
      "frp": 3.74,
@@ -136,6 +109,24 @@
      "time": "2026-12-25 10:42Z",
      "cell": "29.3,52.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.4561,29.30142,11z"
+    },
+    {
+     "lat": 24.18495,
+     "lon": 49.03749,
+     "frp": 2.92,
+     "sensor": "viirs_n20",
+     "time": "2026-12-25 10:40Z",
+     "cell": "24.2,49.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.03749,24.18495,11z"
+    },
+    {
+     "lat": 29.22206,
+     "lon": 52.42419,
+     "frp": 2.51,
+     "sensor": "viirs_n20",
+     "time": "2026-12-25 09:00Z",
+     "cell": "29.2,52.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.42419,29.22206,11z"
     }
    ]
   },
@@ -144,11 +135,11 @@
    "files": [
     "iran"
    ],
-   "points": 524,
-   "persistentDropped": 519,
-   "newPoints": 5,
-   "newCells": 5,
-   "frpNew": 20.2,
+   "points": 292,
+   "persistentDropped": 289,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 17.9,
    "top": [
     {
      "lat": 28.85379,
@@ -176,24 +167,6 @@
      "time": "2026-12-25 09:02Z",
      "cell": "30.5,50.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.32153,30.53309,11z"
-    },
-    {
-     "lat": 31.16485,
-     "lon": 48.04842,
-     "frp": 1.21,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 21:44Z",
-     "cell": "31.2,48.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.04842,31.16485,11z"
-    },
-    {
-     "lat": 31.2595,
-     "lon": 48.15162,
-     "frp": 1.15,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 23:24Z",
-     "cell": "31.3,48.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.15162,31.2595,11z"
     }
    ]
   },
@@ -203,11 +176,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 17,
-   "persistentDropped": 12,
-   "newPoints": 5,
-   "newCells": 3,
-   "frpNew": 19.1,
+   "points": 9,
+   "persistentDropped": 5,
+   "newPoints": 4,
+   "newCells": 2,
+   "frpNew": 17.8,
    "top": [
     {
      "lat": 15.27195,
@@ -226,15 +199,6 @@
      "time": "2026-12-25 23:09Z",
      "cell": "15.3,42.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65592,15.27105,11z"
-    },
-    {
-     "lat": 12.83612,
-     "lon": 43.92826,
-     "frp": 1.31,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 21:48Z",
-     "cell": "12.8,43.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.92826,12.83612,11z"
     },
     {
      "lat": 17.16531,
@@ -262,8 +226,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 36,
-   "persistentDropped": 34,
+   "points": 13,
+   "persistentDropped": 11,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 3.8,
@@ -294,8 +258,8 @@
     "syria",
     "pkk"
    ],
-   "points": 432,
-   "persistentDropped": 421,
+   "points": 135,
+   "persistentDropped": 124,
    "newPoints": 11,
    "newCells": 11,
    "frpNew": 60.5,
@@ -381,21 +345,12 @@
     "mideast",
     "syria"
    ],
-   "points": 14,
-   "persistentDropped": 11,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 8.6,
+   "points": 5,
+   "persistentDropped": 3,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 3.2,
    "top": [
-    {
-     "lat": 32.11525,
-     "lon": 34.989,
-     "frp": 5.46,
-     "sensor": "viirs_n20",
-     "time": "2026-12-24 23:24Z",
-     "cell": "32.1,35.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@34.989,32.11525,11z"
-    },
     {
      "lat": 31.85279,
      "lon": 35.6235,
@@ -1414,7 +1369,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478769/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-797f2d425d06",
@@ -1881,22 +1836,6 @@
    "new": false
   },
   {
-   "id": "O-2f5aea2bcc99",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Frost Blankets Great Nafud Sand Dunes, Creating Stunning Winter Scenery in Imam Turki bin Abdullah Royal Reserve",
-   "url": "https://www.spa.gov.sa/en/N2764603",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-01c959575586",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1959,11 +1898,27 @@
    "published": "",
    "relevant": true,
    "new": false
+  },
+  {
+   "id": "O-bcbf38685661",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Juvenile Caspian Gull Spotted over Arar during Winter Migration",
+   "url": "https://www.spa.gov.sa/en/N2763687",
+   "published": "",
+   "relevant": false,
+   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 2005 points in watch boxes",
-  "modis": "ok: 96 points in watch boxes",
+  "viirs_n20": "ok: 865 points in watch boxes",
+  "modis": "ok: 70 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 13 items",
