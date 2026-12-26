@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T23:06:45+00:00",
+ "generatedAt": "2026-12-26T23:44:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 52,
-   "persistentDropped": 49,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 26.2,
+   "points": 67,
+   "persistentDropped": 61,
+   "newPoints": 6,
+   "newCells": 4,
+   "frpNew": 29.2,
    "top": [
     {
      "lat": 26.33391,
@@ -41,6 +41,33 @@
      "time": "2026-12-25 09:00Z",
      "cell": "27.0,57.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.08269,26.99533,11z"
+    },
+    {
+     "lat": 27.04428,
+     "lon": 57.06,
+     "frp": 1.1,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 21:05Z",
+     "cell": "27.0,57.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@57.06,27.04428,11z"
+    },
+    {
+     "lat": 24.99341,
+     "lon": 55.61448,
+     "frp": 0.99,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 21:08Z",
+     "cell": "25.0,55.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.61448,24.99341,11z"
+    },
+    {
+     "lat": 24.997,
+     "lon": 55.61461,
+     "frp": 0.94,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 21:08Z",
+     "cell": "25.0,55.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.61461,24.997,11z"
     }
    ]
   },
@@ -1173,7 +1200,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/15-people-killed-in-military-helicopter-crash-in-south-sudan",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0a70dea7f2f0",
@@ -1189,7 +1216,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/al-sadd-al-arabi-complete-qatar-mens-basketball-league-semis-line-up",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1f8ec58b7c4b",
@@ -1205,7 +1232,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/boko-haram-lake-chad-attack-leaves-56-soldiers-killed-145-injured",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e716d5bfe5be",
@@ -1221,7 +1248,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-honors-winners-of-north-american-international-quran-competition",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-32ae9e78c04b",
@@ -1237,7 +1264,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/egyptian-foreign-minister-stresses-cairos-support-for-yemens-unity-sovereignty-territorial-integrity",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-48d21ea2c264",
@@ -1912,22 +1939,6 @@
    "new": false
   },
   {
-   "id": "O-c58642df7e57",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Special Forces for Environmental Security Drive Saudi Arabia's Green Transformation and Biodiversity",
-   "url": "https://www.spa.gov.sa/en/N2764155",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-073ec18e1acb",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1942,10 +1953,26 @@
    "published": "",
    "relevant": true,
    "new": false
+  },
+  {
+   "id": "O-bcbf38685661",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Juvenile Caspian Gull Spotted over Arar during Winter Migration",
+   "url": "https://www.spa.gov.sa/en/N2763687",
+   "published": "",
+   "relevant": false,
+   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 1198 points in watch boxes",
+  "viirs_n20": "ok: 1213 points in watch boxes",
   "modis": "ok: 87 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
