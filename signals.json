@@ -1,409 +1,8 @@
 {
- "generatedAt": "2026-12-27T19:06:44+00:00",
+ "generatedAt": "2026-12-27T21:08:11+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
- "thermal": {
-  "hormuz": {
-   "label": "Strait of Hormuz and approaches",
-   "files": [
-    "iran",
-    "gulf"
-   ],
-   "points": 45,
-   "persistentDropped": 44,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 1.3,
-   "top": [
-    {
-     "lat": 27.14382,
-     "lon": 56.11124,
-     "frp": 1.3,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 22:46Z",
-     "cell": "27.1,56.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.11124,27.14382,11z"
-    }
-   ]
-  },
-  "gulf_north": {
-   "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
-   "files": [
-    "gulf",
-    "iran"
-   ],
-   "points": 250,
-   "persistentDropped": 243,
-   "newPoints": 7,
-   "newCells": 7,
-   "frpNew": 27.8,
-   "top": [
-    {
-     "lat": 28.85106,
-     "lon": 52.42957,
-     "frp": 18.64,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:04Z",
-     "cell": "28.9,52.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.42957,28.85106,11z"
-    },
-    {
-     "lat": 25.06669,
-     "lon": 47.51321,
-     "frp": 3.44,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:21Z",
-     "cell": "25.1,47.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.51321,25.06669,11z"
-    },
-    {
-     "lat": 30.45919,
-     "lon": 50.51086,
-     "frp": 3.12,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:04Z",
-     "cell": "30.5,50.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.51086,30.45919,11z"
-    },
-    {
-     "lat": 26.64008,
-     "lon": 51.94907,
-     "frp": 0.86,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 22:48Z",
-     "cell": "26.6,51.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.94907,26.64008,11z"
-    },
-    {
-     "lat": 26.72037,
-     "lon": 52.13469,
-     "frp": 0.85,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 22:48Z",
-     "cell": "26.7,52.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.13469,26.72037,11z"
-    },
-    {
-     "lat": 25.14321,
-     "lon": 51.40262,
-     "frp": 0.58,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 22:48Z",
-     "cell": "25.1,51.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.40262,25.14321,11z"
-    },
-    {
-     "lat": 30.41604,
-     "lon": 50.53637,
-     "frp": 0.34,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 22:46Z",
-     "cell": "30.4,50.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.53637,30.41604,11z"
-    }
-   ]
-  },
-  "iran_south": {
-   "label": "Iran's Gulf coast and Khuzestan",
-   "files": [
-    "iran"
-   ],
-   "points": 202,
-   "persistentDropped": 202,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
-  },
-  "red_sea_yemen": {
-   "label": "Hodeidah, the Yemeni Red Sea coast and Bab al-Mandeb",
-   "files": [
-    "mideast",
-    "gulf"
-   ],
-   "points": 22,
-   "persistentDropped": 8,
-   "newPoints": 14,
-   "newCells": 6,
-   "frpNew": 117.8,
-   "top": [
-    {
-     "lat": 15.4537,
-     "lon": 44.06636,
-     "frp": 19.84,
-     "sensor": "modis",
-     "time": "2026-12-26 12:55Z",
-     "cell": "15.5,44.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06636,15.4537,11z"
-    },
-    {
-     "lat": 15.45872,
-     "lon": 44.06306,
-     "frp": 18.53,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:17Z",
-     "cell": "15.5,44.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06306,15.45872,11z"
-    },
-    {
-     "lat": 15.31485,
-     "lon": 42.65564,
-     "frp": 15.15,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:00Z",
-     "cell": "15.3,42.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65564,15.31485,11z"
-    },
-    {
-     "lat": 15.30493,
-     "lon": 42.64857,
-     "frp": 15.03,
-     "sensor": "modis",
-     "time": "2026-12-26 12:55Z",
-     "cell": "15.3,42.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.64857,15.30493,11z"
-    },
-    {
-     "lat": 15.45234,
-     "lon": 44.05684,
-     "frp": 13.51,
-     "sensor": "modis",
-     "time": "2026-12-26 12:55Z",
-     "cell": "15.5,44.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.05684,15.45234,11z"
-    },
-    {
-     "lat": 15.46212,
-     "lon": 44.06248,
-     "frp": 7.63,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:17Z",
-     "cell": "15.5,44.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.06248,15.46212,11z"
-    },
-    {
-     "lat": 14.90303,
-     "lon": 43.2246,
-     "frp": 7.25,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:00Z",
-     "cell": "14.9,43.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.2246,14.90303,11z"
-    },
-    {
-     "lat": 14.90343,
-     "lon": 43.22212,
-     "frp": 4.33,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:00Z",
-     "cell": "14.9,43.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.22212,14.90343,11z"
-    }
-   ]
-  },
-  "iraq_kurdistan": {
-   "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
-   "files": [
-    "pkk",
-    "mideast"
-   ],
-   "points": 10,
-   "persistentDropped": 5,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 10.4,
-   "top": [
-    {
-     "lat": 37.0442,
-     "lon": 42.65123,
-     "frp": 5.24,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "37.0,42.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.65123,37.0442,11z"
-    },
-    {
-     "lat": 36.34359,
-     "lon": 43.62291,
-     "frp": 2.0,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:06Z",
-     "cell": "36.3,43.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.62291,36.34359,11z"
-    },
-    {
-     "lat": 36.14918,
-     "lon": 43.70683,
-     "frp": 1.78,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:06Z",
-     "cell": "36.1,43.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.70683,36.14918,11z"
-    },
-    {
-     "lat": 36.14586,
-     "lon": 43.70767,
-     "frp": 0.96,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:06Z",
-     "cell": "36.1,43.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.70767,36.14586,11z"
-    },
-    {
-     "lat": 36.05079,
-     "lon": 44.01175,
-     "frp": 0.44,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 22:46Z",
-     "cell": "36.1,44.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.01175,36.05079,11z"
-    }
-   ]
-  },
-  "syria_ne": {
-   "label": "Northeast Syria",
-   "files": [
-    "syria",
-    "pkk"
-   ],
-   "points": 389,
-   "persistentDropped": 359,
-   "newPoints": 30,
-   "newCells": 23,
-   "frpNew": 162.6,
-   "top": [
-    {
-     "lat": 37.13764,
-     "lon": 40.86353,
-     "frp": 18.79,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:06Z",
-     "cell": "37.1,40.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@40.86353,37.13764,11z"
-    },
-    {
-     "lat": 36.73601,
-     "lon": 39.60033,
-     "frp": 12.47,
-     "sensor": "modis",
-     "time": "2026-12-26 13:01Z",
-     "cell": "36.7,39.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.60033,36.73601,11z"
-    },
-    {
-     "lat": 37.11941,
-     "lon": 41.52501,
-     "frp": 11.89,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "37.1,41.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.52501,37.11941,11z"
-    },
-    {
-     "lat": 35.88084,
-     "lon": 39.45969,
-     "frp": 9.42,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "35.9,39.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@39.45969,35.88084,11z"
-    },
-    {
-     "lat": 37.03548,
-     "lon": 41.8695,
-     "frp": 7.85,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:06Z",
-     "cell": "37.0,41.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.8695,37.03548,11z"
-    },
-    {
-     "lat": 37.26389,
-     "lon": 38.99625,
-     "frp": 7.73,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "37.3,39.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.99625,37.26389,11z"
-    },
-    {
-     "lat": 37.12272,
-     "lon": 41.52427,
-     "frp": 7.67,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "37.1,41.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@41.52427,37.12272,11z"
-    },
-    {
-     "lat": 36.71099,
-     "lon": 38.85417,
-     "frp": 7.41,
-     "sensor": "viirs_n20",
-     "time": "2026-12-26 10:23Z",
-     "cell": "36.7,38.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@38.85417,36.71099,11z"
-    }
-   ]
-  },
-  "levant": {
-   "label": "Gaza, Israel, Lebanon and southwest Syria",
-   "files": [
-    "israel",
-    "mideast",
-    "syria"
-   ],
-   "points": 13,
-   "persistentDropped": 11,
-   "newPoints": 2,
-   "newCells": 1,
-   "frpNew": 14.0,
-   "top": [
-    {
-     "lat": 33.0651,
-     "lon": 35.63905,
-     "frp": 11.59,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 10:06Z",
-     "cell": "33.1,35.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.63905,33.0651,11z"
-    },
-    {
-     "lat": 33.06512,
-     "lon": 35.6385,
-     "frp": 2.44,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 11:46Z",
-     "cell": "33.1,35.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.6385,33.06512,11z"
-    }
-   ]
-  },
-  "black_sea_crimea": {
-   "label": "Crimea, Novorossiysk and the Kerch Strait",
-   "files": [
-    "russia"
-   ],
-   "points": 0,
-   "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
-  },
-  "ukraine_east": {
-   "label": "The front line in eastern and southern Ukraine",
-   "files": [
-    "russia"
-   ],
-   "points": 0,
-   "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
-  }
- },
+ "thermal": {},
  "alerts": [],
  "newAlerts": 0,
  "official": [
@@ -1068,6 +667,38 @@
    "new": false
   },
   {
+   "id": "O-960700e7a186",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Russian President: Moscow Ready to Restore Ties with Europe",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/russian-president-moscow-ready-to-restore-ties-with-europe",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-c72fcb49f217",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Bids Farewell to Pioneer Visual Artist Hassan Al Mulla, Who Blended Tradition, Modernity in Capturing National Identity",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-bids-farewell-to-pioneer-visual-artist-hassan-al-mulla-who-blended-tradition-modernity-in-capturing-national-identity",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-678582d6701f",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1111,38 +742,6 @@
    "lang": "en",
    "title": "Lebanese Army: Israeli Airstrikes Target Eastern Lebanon",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/lebanese-army-israeli-airstrikes-target-eastern-lebanon",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-142d92cb5b87",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Wins Second Place in Arab Parliament's Quran Memorization and Sciences Competition in Cairo",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-wins-second-place-in-arab-parliaments-quran-memorization-and-sciences-competition-in-cairo",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bc38884c6362",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "MWL Condemns Attack Targeting Military Patrol in Chad",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/mwl-condemns-attack-targeting-military-patrol-in-chad",
    "published": "",
    "relevant": true,
    "new": false
@@ -1340,7 +939,7 @@
    "new": false
   },
   {
-   "id": "O-52087b0ca659",
+   "id": "O-f7b4cc0f041f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1349,14 +948,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مانشستر يونايتد يفوز على نوتنجهام فوريست 2 / صفر في الدوري الإنجليزي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478835/ona",
+   "title": "مصرع 6 أشخاص وفقدان 3 آخرين إثر غرق زورق قبالة سواحل الإكوادور",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478839/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-8395585e322a",
+   "id": "O-7734978e5342",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1365,46 +964,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "استشهاد 4 فلسطينيين في ضربات إسرائيلية على قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478834/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-7792eeb5165f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا الهجمات الإسرائيلية على لبنان إلى 4397 قتيلًا و12450 مصابًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478833/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-5c1f49f2e443",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انتهاء تصويت الناخبين داخل سلطنة عُمان في انتخابات أعضاء المجالس البلدية للفترة الرابعة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478827/ona",
+   "title": "الأسواق العالمية تترقب بيانات أمريكية حاسمة في ختام 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478838/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-6381817b8b8b",
+   "id": "O-e873e2b442e6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1413,11 +980,27 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان تُدين الاعتداءات التي استهدفت السعودية والكويت",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478794/ona",
+   "title": "جوجل تتيح إنشاء تطبيقات متكاملة بالذكاء الاصطناعي دون خبرة برمجية",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478837/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-eb4a1aee0d99",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رائدا فضاء ينفذان مهمة ثانية خارج محطة الفضاء الدولية لإصلاح نظام التبريد",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478836/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-eb5d25d42be2",
@@ -1500,6 +1083,38 @@
    "new": false
   },
   {
+   "id": "O-22a164754a9b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اتفاقٌ على تولّي النّرويج رئاسة منظّمة الأمن والتّعاون في أوروبا عام 2027",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478800/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-5c1f49f2e443",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انتهاء تصويت الناخبين داخل سلطنة عُمان في انتخابات أعضاء المجالس البلدية للفترة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478827/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-05d97c8b1684",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1575,22 +1190,6 @@
    "lang": "ar",
    "title": "وكيل وزارة النقل والاتصالات وتقنية المعلومات: التجربة الانتخابية الرقمية تُعد رائدة على مستوى دول العالم",
    "url": "https://omannews.gov.om/topics/ar/3/show/478822/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-9a820021c18b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عقد الاجتماع الرابع لمجلس التنسيق العُماني السعودي في الرياض",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478821/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1885,8 +1484,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 870 points in watch boxes",
-  "modis": "ok: 61 points in watch boxes",
+  "viirs_n20": "error: <urlopen error [Errno 101] Network is unreachable>",
+  "modis": "error: <urlopen error [Errno 101] Network is unreachable>",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 16 items",
