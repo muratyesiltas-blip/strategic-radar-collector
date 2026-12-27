@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:05:48+00:00",
+ "generatedAt": "2026-12-27T17:06:46+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1068,7 +1068,7 @@
    "new": false
   },
   {
-   "id": "O-6080f355a2f8",
+   "id": "O-e496d6a0e1d8",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1077,14 +1077,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Real Estate Sales Surge 17.7% as Aqarat Reports Mixed Weekly Trends",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-real-estate-sales-surge-177-as-aqarat-reports-mixed-weekly-trends",
+   "title": "Qatar, Five Arab and Islamic States Voice Deep Concern Over Latest Developments on Sudan's Eastern Border",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-five-arab-and-islamic-states-voice-deep-concern-over-latest-developments-on-sudans-eastern-border",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-141f7a173c92",
+   "id": "O-b55ce4f3f1e8",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1093,30 +1093,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Israeli Airstrikes on Khan Yunis Kill Two Palestinians",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/israeli-airstrikes-on-khan-yunis-kill-two-palestinians",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-f727c5a4a71f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Rafic Hariri Int'l Airport Resumes Flights After Protest-Related Shutdown",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/rafic-hariri-intl-airport-resumes-flights-after-protest-related-shutdown",
+   "title": "Winners Crowned at Founder's Cup Endurance",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/winners-crowned-at-founders-cup-endurance",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-df623380afaa",
+   "id": "O-182c05bde953",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1125,14 +1109,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Five Slain, Five Injured in Russian Offensives Across Ukraine",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/five-slain-five-injured-in-russian-offensives-across-ukraine",
+   "title": "Saudi and Omani FMs Discuss Bilateral Relations and Regional Developments",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/saudi-and-omani-fms-discuss-bilateral-relations-and-regional-developments",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
   },
   {
-   "id": "O-f0dec04e2757",
+   "id": "O-0942548e03e7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1141,8 +1125,24 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Jordan's 2027 Budget Sets Investment Spending at JD 2.4B, Up 18%",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/jordans-2027-budget-sets-investment-spending-at-jd-24b-up-18",
+   "title": "BilAraby Opens Submissions for 2027 Annual Summit",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/bilaraby-opens-submissions-for-2027-annual-summit",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7969324c1743",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Indonesia's Mount Semeru Erupts Four Times, Spewing Volcanic Ash Skyward",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/indonesias-mount-semeru-erupts-four-times-spewing-volcanic-ash-skyward",
    "published": "",
    "relevant": false,
    "new": true
@@ -1241,7 +1241,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-marks-end-of-2026-year-of-culture-with-canada-and-mexico",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-23cd2c42456a",
@@ -1324,6 +1324,70 @@
    "new": false
   },
   {
+   "id": "O-05d97c8b1684",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نتائج انتخابات أعضاء المجالس البلدية للفترة الرابعة 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478829/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-083543fee6d5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قتيلان و27 جريحًا في ضربات روسية على مناطق متفرقة أوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478830/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-79d772e5d8fb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصين تطلق 12 قمرًا اصطناعيًا إلى المدار على متن صاروخ «سمارت دراغون-3»",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478828/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-5c1f49f2e443",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انتهاء تصويت الناخبين داخل سلطنة عُمان في انتخابات أعضاء المجالس البلدية للفترة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478827/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-571edf921aba",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1335,118 +1399,6 @@
    "lang": "ar",
    "title": "اللجنة الرئيسة: انتهاء التصويت في انتخابات أعضاء المجالس البلدية في موعده المحدد",
    "url": "https://omannews.gov.om/topics/ar/3/show/478826/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-7a5318241eaf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع معظم بورصات الخليج وسط توتر المنطقة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478825/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9a1d0e60b6ac",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مركز اتصالات انتخابات المجالس البلدية يستقبل استفسارات الناخبين وملاحظاتهم",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478824/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4f2ade658364",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إعلان نتائج مسابقة اقرأ للناشئة في نسختها الخامسة عشرة لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478823/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f92ce4372cea",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وكيل وزارة النقل والاتصالات وتقنية المعلومات: التجربة الانتخابية الرقمية تُعد رائدة على مستوى دول العالم",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478822/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-9cae0e00f1aa",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تراجع عملة /بيتكوين/ وتتجه لتسجيل ثالث خسارة شهرية على التوالي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478788/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c0675bcdcb39",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أستون فيلا يفوز على ليدز يونايتد ويواصل انطلاقته في الدوري الإنجليزي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478789/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d21affc83b03",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الداخلية يدشّن منصة البيانات الانتخابية الذكية \"المستقبل\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478790/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1500,6 +1452,102 @@
    "new": false
   },
   {
+   "id": "O-27256b88f1dc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النّاخبون في صربيا يتوجّهون إلى صناديق الاقتراع لاختيار رئيس لبلادهم",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478797/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-46829f3280a9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصّين تطلق مجموعة من الأقمار الصّناعية للفضاء للاستشعار عن بعد",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478798/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1fbad6143206",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إعصارٌ استوائيٌّ يتشكّل قبالة سواحل ولاية كوينزلاند بأستراليا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478799/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9a1d0e60b6ac",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مركز اتصالات انتخابات المجالس البلدية يستقبل استفسارات الناخبين وملاحظاتهم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478824/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4f2ade658364",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إعلان نتائج مسابقة اقرأ للناشئة في نسختها الخامسة عشرة لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478823/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f92ce4372cea",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وكيل وزارة النقل والاتصالات وتقنية المعلومات: التجربة الانتخابية الرقمية تُعد رائدة على مستوى دول العالم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478822/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-9a820021c18b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1543,54 +1591,6 @@
    "lang": "ar",
    "title": "اللجنة الرئيسة للانتخابات تستعرض سير عملية التصويت داخل سلطنة عُمان",
    "url": "https://omannews.gov.om/topics/ar/3/show/478819/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a101faf58edf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إقبال ملحوظ من المواطنين على التصويت في انتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478818/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-aed08f140ce0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إعلاميون من دول شقيقة وصديقة: التصويت الإلكتروني في سلطنة عُمان تجربة متقدمة في توظيف التكنولوجيا لخدمة المواطنين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478816/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7c6b41ba31e8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الإعلانُ عن المشروعات الابتكارية المتأهّلة لتمثيل سلطنة عُمان في المعرض الدّولي للاختراعات الـ52 بجنيف",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478807/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1724,6 +1724,38 @@
    "new": false
   },
   {
+   "id": "O-0ba317e8d963",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jeddah's Waterfronts Offer Scenic Views amid Mild Winter Weather",
+   "url": "https://www.spa.gov.sa/en/N2766078",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3519f3168e17",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Majaheem Camels: A Heritage Breed Distinguished by Its Temperament and Color",
+   "url": "https://www.spa.gov.sa/en/N2766031",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-96e05d0a74de",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1737,7 +1769,7 @@
    "url": "https://www.spa.gov.sa/en/N2765997",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0d0664211b59",
@@ -1753,7 +1785,7 @@
    "url": "https://www.spa.gov.sa/en/N2765981",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-9d33d1fb2360",
@@ -1847,38 +1879,6 @@
    "lang": "en",
    "title": "Jizan's Sunset Waterfront Blends Coastal Beauty with Recreation",
    "url": "https://www.spa.gov.sa/en/N2765052",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c9cd831592ae",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "What Traditional Winter Garment Defines Al-Baha's Cultural Heritage?",
-   "url": "https://www.spa.gov.sa/en/N2764785",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ae35ff0e3b3f",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Holy Quran Museum in Makkah Displays Rare 13th-Century Pink Quran Pages",
-   "url": "https://www.spa.gov.sa/en/N2764783",
    "published": "",
    "relevant": false,
    "new": false
