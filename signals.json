@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:06:49+00:00",
+ "generatedAt": "2026-12-27T23:58:22+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1081,7 +1081,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/russia-ukraine-exchange-strikes-on-military-facilities-in-both-countries",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-488b1816a0d9",
@@ -1097,7 +1097,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/palestinian-man-seriously-wounded-by-israeli-gunfire-in-occupied-west-bank",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f14980233bdd",
@@ -1113,7 +1113,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/lebanons-casualty-toll-from-israeli-aggression-rises-to-8964-killed-30000-injured",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5d34397a418a",
@@ -1129,7 +1129,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qatars-handball-team-lose-to-tunisia-in-friendly",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b43438ee3700",
@@ -1145,7 +1145,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/palestinian-girl-killed-by-israeli-gunfire-in-central-gaza",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e5adf6c2720c",
