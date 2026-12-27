@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T09:05:47+00:00",
+ "generatedAt": "2026-12-27T11:06:03+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1004,7 +1004,7 @@
    "new": false
   },
   {
-   "id": "O-d56c75186154",
+   "id": "O-45a7d3d2e30c",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1013,14 +1013,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QSE Index Opens Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qse-index-opens-higher",
+   "title": "4 People Killed in Helicopter Crash in Nepal",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/4-people-killed-in-helicopter-crash-in-nepal",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-36abbb57a540",
+   "id": "O-7ccdfbe48048",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1029,14 +1029,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Food Safety Authority Organizes National Training Course on Proficiency Testing, Interlaboratory Comparisons",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/food-safety-authority-organizes-national-training-course-on-proficiency-testing-interlaboratory-comparisons",
+   "title": "Over 200 Flights Cancelled in Japan Due to Blizzards",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/over-200-flights-cancelled-in-japan-due-to-blizzards",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-e5adf6c2720c",
+   "id": "O-b9537c8711c3",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1045,30 +1045,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QNA Director-General Meets Ambassador of Djibouti",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qna-director-general-meets-ambassador-of-djibouti",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-5d9c52f0e35f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QLA Director to QNA: QLA Working to Develop Educational Model to Combine Academic Excellence with Military and Leadership Training",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qla-director-to-qna-qla-working-to-develop-educational-model-to-combine-academic-excellence-with-military-and-leadership-training",
+   "title": "Coalition Announces Interception and Destruction of 2 Drones Launched by Houthi Group Towards West Saudi Arabia",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/coalition-announces-interception-and-destruction-of-2-drones-launched-by-houthi-group-towards-west-saudi-arabia",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-aa096ac57a43",
+   "id": "O-d873019b1ac7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1077,10 +1061,26 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Australia Warns of Tropical Cyclone Off Coast of Queensland",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/australia-warns-of-tropical-cyclone-off-coast-of-queensland",
+   "title": "Two Palestinians Martyred in Israeli bombardment of Gaza City and Khan Yunis",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/two-palestinians-martyred-in-israeli-bombardment-of-gaza-city-and-khan-yunis",
    "published": "",
-   "relevant": false,
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-1b06e5f46cc5",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Occupation Arrests Freed Captives Among 18 Palestinians Across West Bank",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/israeli-occupation-arrests-freed-captives-among-18-palestinians-across-west-bank",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1132,7 +1132,7 @@
    "new": false
   },
   {
-   "id": "O-e716d5bfe5be",
+   "id": "O-36abbb57a540",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1141,14 +1141,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Honors Winners of North American International Quran Competition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-honors-winners-of-north-american-international-quran-competition",
+   "title": "Food Safety Authority Organizes National Training Course on Proficiency Testing, Interlaboratory Comparisons",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/food-safety-authority-organizes-national-training-course-on-proficiency-testing-interlaboratory-comparisons",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-6eba07c16e9d",
+   "id": "O-5d9c52f0e35f",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1157,42 +1157,26 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Justice Ministry: Youth Hackathon to Accelerate Modernization of Justice Technologies",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/justice-ministry-youth-hackathon-to-accelerate-modernization-of-justice-technologies",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d06d12d70f1b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QNL Recognizes Achievements of Murshidi Program",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnl-recognizes-achievements-of-murshidi-program",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-17e13b8c759c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Death Toll from Israeli Offensives on Gaza Since Dawn Hits Six",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/death-toll-from-israeli-offensives-on-gaza-since-dawn-hits-six",
+   "title": "QLA Director to QNA: QLA Working to Develop Educational Model to Combine Academic Excellence with Military and Leadership Training",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qla-director-to-qna-qla-working-to-develop-educational-model-to-combine-academic-excellence-with-military-and-leadership-training",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-e5adf6c2720c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QNA Director-General Meets Ambassador of Djibouti",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qna-director-general-meets-ambassador-of-djibouti",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1276,7 +1260,7 @@
    "new": false
   },
   {
-   "id": "O-2dd37206f88b",
+   "id": "O-8475bdf37421",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1285,14 +1269,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع إجمالي القروض والتمويل في سلطنة عُمان إلى 39.7 مليار ريال عُماني بنهاية أكتوبر 2026",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478804/ona",
+   "title": "افتتاح أعمال ملتقى الخضراء الدولي الرّابع للنحت بولاية المضيبي",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478809/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-cc0f25eec823",
+   "id": "O-4e8f5ca79cef",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1301,14 +1285,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مشاركة مجتمعية واسعة وتجربة تصويت إلكترونية سهلة في انتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478803/ona",
+   "title": "إطلاق نسخة 2027 من برنامج \"صُنّاع الأفكار – هامات\"",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478808/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3233186215bd",
+   "id": "O-7c6b41ba31e8",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1317,30 +1301,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "شهيدان في قصف الاحتلال الإسرائيلي قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478802/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-212f97fd23c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أوكيو للاستكشاف والإنتاج تعزّز استثماراتها وتوسّع محفظتها لتنمية الإنتاج والاحتياطات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478801/ona",
+   "title": "الإعلانُ عن المشروعات الابتكارية المتأهّلة لتمثيل سلطنة عُمان في المعرض الدّولي للاختراعات الـ52 بجنيف",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478807/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-4f9db47b1a2f",
+   "id": "O-e69c8bcd8e31",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1349,27 +1317,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاعُ حصيلة الشهداء في قطاع غزة إلى 74,982 شهيدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478778/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6e5c742f4e58",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
+   "title": "وزيرُ الدّاخلية يزور عددًا من الجهات الدّاعمة لمنظومة التّصويت",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478806/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-9d05b94df90f",
@@ -1385,7 +1337,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478780/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0bf478a0df10",
@@ -1431,6 +1383,70 @@
    "lang": "ar",
    "title": "رائدا فضاء يستعدان لتنفيذ مهمة ثانية خارج محطة الفضاء الدّولية لإبدال مضخة تبريد",
    "url": "https://omannews.gov.om/topics/ar/86/show/478783/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9aaf23d55898",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان تشارك في أعمال الجلسة الثانية للبرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b96cf095c914",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-8592b746ad58",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل وفدًا عسكريًّا جزائريًّا",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478805/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-cc0f25eec823",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مشاركة مجتمعية واسعة وتجربة تصويت إلكترونية سهلة في انتخابات أعضاء المجالس البلدية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478803/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1484,7 +1500,7 @@
    "new": false
   },
   {
-   "id": "O-9aaf23d55898",
+   "id": "O-6e5c742f4e58",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1493,40 +1509,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنةُ عُمان تشارك في أعمال الجلسة الثانية للبرلمان العربي بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478784/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6748a1395a1c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنةُ عُمان أول دولة خليجيّة تبلغ المجموعة الثانية في الاتحاد الدولي للرّياضيات",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478773/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b0166932846a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "غدًا .. النّاخبون العُمانيون يُصوّتون لاختيار ممثّليهم في المجالس البلديّة للفترة الرّابعة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478771/ona",
+   "title": "مجلسُ الدّولة يشارك في اجتماعات البرلمان العربي بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478779/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1596,22 +1580,6 @@
    "new": false
   },
   {
-   "id": "O-b96cf095c914",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-dad61658e9c1",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1655,6 +1623,22 @@
    "lang": "ar",
    "title": "معرض وادي المعاول الزراعي والريفي يعزز تسويق المنتجات المحلية",
    "url": "https://omannews.gov.om/topics/ar/121/show/478742/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5c2197d84aa9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق فعاليات «ونترلاند مسقط» بمتنزه العامرات",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478741/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1825,7 +1809,7 @@
   "modis": "ok: 43 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
