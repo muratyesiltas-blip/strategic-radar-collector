@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:20:56+00:00",
+ "generatedAt": "2026-12-27T15:05:48+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 44,
-   "persistentDropped": 43,
+   "points": 45,
+   "persistentDropped": 44,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 1.3,
@@ -32,8 +32,8 @@
     "gulf",
     "iran"
    ],
-   "points": 248,
-   "persistentDropped": 241,
+   "points": 250,
+   "persistentDropped": 243,
    "newPoints": 7,
    "newCells": 7,
    "frpNew": 27.8,
@@ -108,8 +108,8 @@
    "files": [
     "iran"
    ],
-   "points": 187,
-   "persistentDropped": 187,
+   "points": 202,
+   "persistentDropped": 202,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -353,11 +353,11 @@
     "mideast",
     "syria"
    ],
-   "points": 12,
+   "points": 13,
    "persistentDropped": 11,
-   "newPoints": 1,
+   "newPoints": 2,
    "newCells": 1,
-   "frpNew": 11.6,
+   "frpNew": 14.0,
    "top": [
     {
      "lat": 33.0651,
@@ -367,6 +367,15 @@
      "time": "2026-12-27 10:06Z",
      "cell": "33.1,35.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.63905,33.0651,11z"
+    },
+    {
+     "lat": 33.06512,
+     "lon": 35.6385,
+     "frp": 2.44,
+     "sensor": "viirs_n20",
+     "time": "2026-12-27 11:46Z",
+     "cell": "33.1,35.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.6385,33.06512,11z"
     }
    ]
   },
@@ -1059,7 +1068,7 @@
    "new": false
   },
   {
-   "id": "O-3865703f8198",
+   "id": "O-6080f355a2f8",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1068,14 +1077,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Al Jasra Club Hosts Talk by Qatari Novelist Abdulaziz Al Sheikh",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/al-jasra-club-hosts-talk-by-qatari-novelist-abdulaziz-al-sheikh",
+   "title": "Qatar Real Estate Sales Surge 17.7% as Aqarat Reports Mixed Weekly Trends",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-real-estate-sales-surge-177-as-aqarat-reports-mixed-weekly-trends",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-dd9098200b55",
+   "id": "O-141f7a173c92",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1084,30 +1093,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Stock Exchange Closes Marginally Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-stock-exchange-closes-marginally-lower",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5f521e272956",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "President Aoun Condemns Israeli Overnight Raid in Mount Lebanon Governorate",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/president-aoun-condemns-israeli-overnight-raid-in-mount-lebanon-governorate",
+   "title": "Israeli Airstrikes on Khan Yunis Kill Two Palestinians",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/israeli-airstrikes-on-khan-yunis-kill-two-palestinians",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-23cd2c42456a",
+   "id": "O-f727c5a4a71f",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1116,27 +1109,43 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Gaza Death Toll From Israeli Genocide Reaches 74,993, Medical Sources Say",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/gaza-death-toll-from-israeli-genocide-reaches-74993-medical-sources-say",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-6433c84932a0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Striking Success, Record-Breaking Feats as FIFA U-17 World Cup Qatar 2026 Comes to a Close",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/striking-success-record-breaking-feats-as-fifa-u-17-world-cup-qatar-2026-comes-to-a-close",
+   "title": "Rafic Hariri Int'l Airport Resumes Flights After Protest-Related Shutdown",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/rafic-hariri-intl-airport-resumes-flights-after-protest-related-shutdown",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-df623380afaa",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Five Slain, Five Injured in Russian Offensives Across Ukraine",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/five-slain-five-injured-in-russian-offensives-across-ukraine",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-f0dec04e2757",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Jordan's 2027 Budget Sets Investment Spending at JD 2.4B, Up 18%",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/jordans-2027-budget-sets-investment-spending-at-jd-24b-up-18",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-e5adf6c2720c",
@@ -1150,22 +1159,6 @@
    "lang": "en",
    "title": "QNA Director-General Meets Ambassador of Djibouti",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qna-director-general-meets-ambassador-of-djibouti",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-48d21ea2c264",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QNB: Global Economy Resilient in 2026 Despite Energy Shock",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qnb-global-economy-resilient-in-2026-despite-energy-shock",
    "published": "",
    "relevant": false,
    "new": false
@@ -1219,7 +1212,7 @@
    "new": false
   },
   {
-   "id": "O-d873019b1ac7",
+   "id": "O-6433c84932a0",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1228,10 +1221,74 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Two Palestinians Martyred in Israeli bombardment of Gaza City and Khan Yunis",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/two-palestinians-martyred-in-israeli-bombardment-of-gaza-city-and-khan-yunis",
+   "title": "Striking Success, Record-Breaking Feats as FIFA U-17 World Cup Qatar 2026 Comes to a Close",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/striking-success-record-breaking-feats-as-fifa-u-17-world-cup-qatar-2026-comes-to-a-close",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f429f6951f24",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Marks End of 2026 Year of Culture with Canada and Mexico",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-marks-end-of-2026-year-of-culture-with-canada-and-mexico",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-23cd2c42456a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gaza Death Toll From Israeli Genocide Reaches 74,993, Medical Sources Say",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/gaza-death-toll-from-israeli-genocide-reaches-74993-medical-sources-say",
    "published": "",
    "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-3865703f8198",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Jasra Club Hosts Talk by Qatari Novelist Abdulaziz Al Sheikh",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/al-jasra-club-hosts-talk-by-qatari-novelist-abdulaziz-al-sheikh",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e716d5bfe5be",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Honors Winners of North American International Quran Competition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-honors-winners-of-north-american-international-quran-competition",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1246,38 +1303,6 @@
    "lang": "en",
    "title": "Qatari Camels Win Two Jatha'a Cups at 11th King Abdulaziz Camel Festival",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-camels-win-two-jathaa-cups-at-11th-king-abdulaziz-camel-festival",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2c8fa714f65e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Basketball League: Al Sadd to Take on Al Gharafa and Al Arabi to Face Al Ahli",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/basketball-league-al-sadd-to-take-on-al-gharafa-and-al-arabi-to-face-al-ahli",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c53b807a03c5",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Sixth Day of Founder's Festival for Purebred Arabian Camels Sees 4 Silver Trophies Awarded",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/25/sixth-day-of-founders-festival-for-purebred-arabian-camels-sees-4-silver-trophies-awarded",
    "published": "",
    "relevant": false,
    "new": false
@@ -1299,7 +1324,7 @@
    "new": false
   },
   {
-   "id": "O-9a820021c18b",
+   "id": "O-571edf921aba",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1308,14 +1333,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "عقد الاجتماع الرابع لمجلس التنسيق العُماني السعودي في الرياض",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478821/ona",
+   "title": "اللجنة الرئيسة: انتهاء التصويت في انتخابات أعضاء المجالس البلدية في موعده المحدد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478826/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-49a60411d1ed",
+   "id": "O-7a5318241eaf",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1324,14 +1349,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وكيل وزارة الإعلام: الإعلام العُماني يعزز الوعي الانتخابي والمشاركة المجتمعية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478820/ona",
+   "title": "تراجع معظم بورصات الخليج وسط توتر المنطقة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478825/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-fbcf678c90a4",
+   "id": "O-9a1d0e60b6ac",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1340,14 +1365,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "اللجنة الرئيسة للانتخابات تستعرض سير عملية التصويت داخل سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478819/ona",
+   "title": "مركز اتصالات انتخابات المجالس البلدية يستقبل استفسارات الناخبين وملاحظاتهم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478824/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-a101faf58edf",
+   "id": "O-4f2ade658364",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1356,14 +1381,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إقبال ملحوظ من المواطنين على التصويت في انتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478818/ona",
+   "title": "إعلان نتائج مسابقة اقرأ للناشئة في نسختها الخامسة عشرة لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478823/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-47c175658eee",
+   "id": "O-f92ce4372cea",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1372,59 +1397,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا انزلاق للتربة في جنوب شرق بيرو إلى 73 شخصًا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478817/ona",
+   "title": "وكيل وزارة النقل والاتصالات وتقنية المعلومات: التجربة الانتخابية الرقمية تُعد رائدة على مستوى دول العالم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478822/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b96cf095c914",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-95441430184b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انهيارٌ ثلجيٌّ وسقوط صخرة يودي بحياة 7 أشخاص في إقليم كشمير",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478786/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8aef2de5e28d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "8 أشواط في السباق العاشر لسباقات الخيل بمضمار الرحبة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478787/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-9cae0e00f1aa",
@@ -1475,6 +1452,118 @@
    "new": false
   },
   {
+   "id": "O-6381817b8b8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تُدين الاعتداءات التي استهدفت السعودية والكويت",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478794/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-eb5d25d42be2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدءُ تصويت الناخبين العُمانيين لاختيار ممثّليهم في المجالس البلدية للفترة الرابعة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478795/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a7ac303c25e6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تجهيزات فنية وتقنية متكاملة لعملية التصويت في انتخابات أعضاء المجالس البلدية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478796/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-9a820021c18b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عقد الاجتماع الرابع لمجلس التنسيق العُماني السعودي في الرياض",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478821/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-49a60411d1ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وكيل وزارة الإعلام: الإعلام العُماني يعزز الوعي الانتخابي والمشاركة المجتمعية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478820/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-fbcf678c90a4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اللجنة الرئيسة للانتخابات تستعرض سير عملية التصويت داخل سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478819/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a101faf58edf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إقبال ملحوظ من المواطنين على التصويت في انتخابات أعضاء المجالس البلدية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478818/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-aed08f140ce0",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1502,70 +1591,6 @@
    "lang": "ar",
    "title": "الإعلانُ عن المشروعات الابتكارية المتأهّلة لتمثيل سلطنة عُمان في المعرض الدّولي للاختراعات الـ52 بجنيف",
    "url": "https://omannews.gov.om/topics/ar/3/show/478807/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e69c8bcd8e31",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزيرُ الدّاخلية يزور عددًا من الجهات الدّاعمة لمنظومة التّصويت",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478806/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-8592b746ad58",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس أكاديمية الدراسات الإستراتيجية والدفاعية يستقبل وفدًا عسكريًّا جزائريًّا",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478805/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-cc0f25eec823",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مشاركة مجتمعية واسعة وتجربة تصويت إلكترونية سهلة في انتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478803/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a7ac303c25e6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تجهيزات فنية وتقنية متكاملة لعملية التصويت في انتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478796/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1651,6 +1676,22 @@
    "new": false
   },
   {
+   "id": "O-b96cf095c914",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فعالية فنية تبرز المقومات التاريخية والتراثية للرستاق",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478785/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-dad61658e9c1",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1683,20 +1724,36 @@
    "new": false
   },
   {
-   "id": "O-ba7c614fc340",
+   "id": "O-96e05d0a74de",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "معرض وادي المعاول الزراعي والريفي يعزز تسويق المنتجات المحلية",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478742/ona",
+   "lang": "en",
+   "title": "Traditional Gypsum Craft Reflects Artisans' Creativity, Architectural Heritage of Qassim",
+   "url": "https://www.spa.gov.sa/en/N2765997",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-0d0664211b59",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Camels Maintain Strong Presence in Qassim's Economic, Cultural Landscape",
+   "url": "https://www.spa.gov.sa/en/N2765981",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-9d33d1fb2360",
@@ -1825,46 +1882,14 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-01c959575586",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "From Mexico’s Pyramids to the Eiffel Tower and Samarkand’s Domes: World-Famous Landmarks Come Together at Boulevard World During Riyadh Season",
-   "url": "https://www.spa.gov.sa/en/N2764371",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bc58f1cb3db1",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Hasawi Rice Winnowing Carries On Generations-Old Farming Tradition in Al-Ahsa",
-   "url": "https://www.spa.gov.sa/en/N2764187",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 869 points in watch boxes",
-  "modis": "ok: 43 points in watch boxes",
+  "viirs_n20": "ok: 870 points in watch boxes",
+  "modis": "ok: 61 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
