@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T03:05:52+00:00",
+ "generatedAt": "2026-12-28T05:05:16+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -42,10 +42,10 @@
     "iran"
    ],
    "points": 477,
-   "persistentDropped": 459,
-   "newPoints": 18,
-   "newCells": 16,
-   "frpNew": 34.5,
+   "persistentDropped": 463,
+   "newPoints": 14,
+   "newCells": 12,
+   "frpNew": 29.4,
    "top": [
     {
      "lat": 28.85106,
@@ -66,15 +66,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.51086,30.45919,11z"
     },
     {
-     "lat": 28.47386,
-     "lon": 48.93103,
-     "frp": 2.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "28.5,48.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.93103,28.47386,11z"
-    },
-    {
      "lat": 25.83061,
      "lon": 50.13073,
      "frp": 1.13,
@@ -82,24 +73,6 @@
      "time": "2026-12-27 22:29Z",
      "cell": "25.8,50.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.13073,25.83061,11z"
-    },
-    {
-     "lat": 24.14684,
-     "lon": 48.99203,
-     "frp": 1.03,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:31Z",
-     "cell": "24.1,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.99203,24.14684,11z"
-    },
-    {
-     "lat": 29.9277,
-     "lon": 50.84425,
-     "frp": 0.92,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "29.9,50.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.84425,29.9277,11z"
     },
     {
      "lat": 26.64008,
@@ -118,6 +91,33 @@
      "time": "2026-12-26 22:48Z",
      "cell": "26.7,52.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.13469,26.72037,11z"
+    },
+    {
+     "lat": 30.36384,
+     "lon": 49.86163,
+     "frp": 0.75,
+     "sensor": "viirs_n20",
+     "time": "2026-12-27 22:29Z",
+     "cell": "30.4,49.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.86163,30.36384,11z"
+    },
+    {
+     "lat": 28.62243,
+     "lon": 49.62977,
+     "frp": 0.63,
+     "sensor": "viirs_n20",
+     "time": "2026-12-27 22:29Z",
+     "cell": "28.6,49.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.62977,28.62243,11z"
+    },
+    {
+     "lat": 25.14321,
+     "lon": 51.40262,
+     "frp": 0.58,
+     "sensor": "viirs_n20",
+     "time": "2026-12-26 22:48Z",
+     "cell": "25.1,51.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.40262,25.14321,11z"
     }
    ]
   },
@@ -1051,6 +1051,38 @@
    "new": false
   },
   {
+   "id": "O-259b79f48ed8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "5.6 Magnitude Earthquake Strikes Northwestern Pakistan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/56-magnitude-earthquake-strikes-northwestern-pakistan",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-8b55f4992ceb",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Falls 1%",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/gold-falls-1",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-f7f4e0944b8e",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1094,38 +1126,6 @@
    "lang": "en",
    "title": "Lebanon's Casualty Toll From Israeli Aggression Rises to 8,964 Killed, 30,000 Injured",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/lebanons-casualty-toll-from-israeli-aggression-rises-to-8964-killed-30000-injured",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-5d34397a418a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar's Handball Team Lose to Tunisia in Friendly",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qatars-handball-team-lose-to-tunisia-in-friendly",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b43438ee3700",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Palestinian Girl Killed by Israeli Gunfire in Central Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/palestinian-girl-killed-by-israeli-gunfire-in-central-gaza",
    "published": "",
    "relevant": true,
    "new": false
@@ -1387,38 +1387,6 @@
    "new": false
   },
   {
-   "id": "O-eb5d25d42be2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدءُ تصويت الناخبين العُمانيين لاختيار ممثّليهم في المجالس البلدية للفترة الرابعة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478795/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a7ac303c25e6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تجهيزات فنية وتقنية متكاملة لعملية التصويت في انتخابات أعضاء المجالس البلدية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478796/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-27256b88f1dc",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1478,6 +1446,38 @@
    "lang": "ar",
    "title": "اتفاقٌ على تولّي النّرويج رئاسة منظّمة الأمن والتّعاون في أوروبا عام 2027",
    "url": "https://omannews.gov.om/topics/ar/5/show/478800/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-212f97fd23c1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أوكيو للاستكشاف والإنتاج تعزّز استثماراتها وتوسّع محفظتها لتنمية الإنتاج والاحتياطات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478801/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3233186215bd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "شهيدان في قصف الاحتلال الإسرائيلي قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478802/ona",
    "published": "",
    "relevant": true,
    "new": false
