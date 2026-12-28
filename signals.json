@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:38:35+00:00",
+ "generatedAt": "2026-12-28T07:06:28+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -319,10 +319,10 @@
     "syria"
    ],
    "points": 11,
-   "persistentDropped": 8,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 14.9,
+   "persistentDropped": 9,
+   "newPoints": 2,
+   "newCells": 1,
+   "frpNew": 14.0,
    "top": [
     {
      "lat": 33.0651,
@@ -341,15 +341,6 @@
      "time": "2026-12-27 11:46Z",
      "cell": "33.1,35.6",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@35.6385,33.06512,11z"
-    },
-    {
-     "lat": 31.3339,
-     "lon": 36.1284,
-     "frp": 0.85,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 00:07Z",
-     "cell": "31.3,36.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.1284,31.3339,11z"
     }
    ]
   },
@@ -1311,7 +1302,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478852/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0d837a7660b8",
@@ -1327,7 +1318,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478851/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-676a7215a232",
@@ -1343,7 +1334,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478850/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-08eb52ccb4ea",
@@ -1359,7 +1350,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478849/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-089a85b78b30",
@@ -1375,7 +1366,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478848/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-212f97fd23c1",
@@ -1599,7 +1590,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478847/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3967075ffb83",
