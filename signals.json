@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:06:48+00:00",
+ "generatedAt": "2026-12-28T19:12:47+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -700,7 +700,7 @@
    "url": "http://www.mfa.gov.tr/no_-262_-kuba-da-yasanan-gelismeler-hk.en.mfa",
    "published": "Mon, 28 Dec 2026 16:17:02 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-1c2e19ce5e8b",
@@ -1100,7 +1100,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/eu-urges-restraint-after-us-strikes-on-cuba",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-868fd26468a1",
@@ -1116,7 +1116,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/msdf-marks-arab-civil-society-organizations-day",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c2f92e4de0e2",
@@ -1132,7 +1132,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/sudanese-libyan-foreign-ministers-discuss-bilateral-ties-regional-developments",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-27ccc0cfe0de",
@@ -1148,7 +1148,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/uae-foreign-minister-us-presidential-advisor-discuss-regional-developments",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-dce073518c01",
@@ -1164,7 +1164,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/lebanons-president-our-priority-is-to-establish-lebanons-sovereignty-its-territory-independence-of-its-decision-making",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5d507f574970",
@@ -1372,7 +1372,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478895/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f37216e455a7",
@@ -1388,7 +1388,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478891/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b9b3058fffbb",
@@ -1404,7 +1404,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478894/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-78d66b5457f1",
@@ -1420,7 +1420,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478893/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e873e2b442e6",
@@ -1484,7 +1484,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478840/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-30c7a4a4a0bb",
@@ -1500,7 +1500,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478841/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-64b14dccd62a",
@@ -1516,7 +1516,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478842/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0fd0fc84df93",
