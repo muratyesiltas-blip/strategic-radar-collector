@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:06:25+00:00",
+ "generatedAt": "2026-12-28T23:05:50+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1087,7 +1087,7 @@
    "new": false
   },
   {
-   "id": "O-865e4c80a4f2",
+   "id": "O-231d705e9e2a",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1096,30 +1096,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Four Killed in Russian Drone Attack on Ukraine's Kharkiv",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/four-killed-in-russian-drone-attack-on-ukraines-kharkiv",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-eb346c86b819",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Close Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/european-stocks-close-higher",
+   "title": "Musetti Beats Alcaraz to Reach Six Kings Slam Final",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/musetti-beats-alcaraz-to-reach-six-kings-slam-final",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-6cf3303744e0",
+   "id": "O-b85debead9a9",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1128,10 +1112,74 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "EU Urges Restraint After US Strikes on Cuba",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/eu-urges-restraint-after-us-strikes-on-cuba",
+   "title": "Palestinian Injured by Israeli Occupation Forces in West Bank",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/palestinian-injured-by-israeli-occupation-forces-in-west-bank",
    "published": "",
    "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-81e5f5aa6865",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Russian Defense Ministry Says Forces Seized Two More Settlements in Southeastern Ukraine",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/russian-defense-ministry-says-forces-seized-two-more-settlements-in-southeastern-ukraine",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-a83dde9962b2",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Sudan's Chairman of Transitional Sovereignty Council Receives Written Message from Libya's Prime Minister",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/sudans-chairman-of-transitional-sovereignty-council-receives-written-message-from-libyas-prime-minister",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-625af28ed535",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Ahli, Al Khor Reach Qatar Handball Federation Cup Final",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/al-ahli-al-khor-reach-qatar-handball-federation-cup-final",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5d507f574970",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Council of Ministers' General Secretariat Earns ISO/IEC 20000-1 Certification",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/council-of-ministers-general-secretariat-earns-isoiec-20000-1-certification",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1151,7 +1199,7 @@
    "new": false
   },
   {
-   "id": "O-c2f92e4de0e2",
+   "id": "O-bb665b700c64",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1160,42 +1208,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Sudanese, Libyan Foreign Ministers Discuss Bilateral Ties, Regional Developments",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/sudanese-libyan-foreign-ministers-discuss-bilateral-ties-regional-developments",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-5d507f574970",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Council of Ministers' General Secretariat Earns ISO/IEC 20000-1 Certification",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/council-of-ministers-general-secretariat-earns-isoiec-20000-1-certification",
+   "title": "Minister of State for Foreign Affairs Holds Phone Call with Thailand's Vice Minister for Foreign Affairs",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/minister-of-state-for-foreign-affairs-holds-phone-call-with-thailands-vice-minister-for-foreign-affairs",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-44c2d5dcf0fc",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Phone Call with Egyptian Deputy Foreign Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/minister-of-state-for-foreign-affairs-holds-phone-call-with-egyptian-deputy-foreign-minister",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1231,7 +1247,7 @@
    "new": false
   },
   {
-   "id": "O-4ff02ac3c7a4",
+   "id": "O-bc96ea6d1509",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1240,30 +1256,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Kuwaiti Foreign Minister, OPEC Secretary-General Discuss Oil Market Developments",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/kuwaiti-foreign-minister-opec-secretary-general-discuss-oil-market-developments",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-8abff037bf78",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "MOCI Unveils Inaugural Phase of Establishment 360 Feature on Single Window Platform",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/moci-unveils-inaugural-phase-of-establishment-360-feature-on-single-window-platform",
+   "title": "Old Doha Port Welcomes Over 9 Million Visitors in 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/old-doha-port-welcomes-over-9-million-visitors-in-2026",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-e1e81fbf9a56",
+   "id": "O-65bb92a7744b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1272,11 +1272,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QM Continues Architectural Conservation Works at Umm Qarn Archaeological Village, Heritage Sites in Smaisma",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qm-continues-architectural-conservation-works-at-umm-qarn-archaeological-village-heritage-sites-in-smaisma",
+   "title": "Qatar's Marmi 2027 Championships to Begin Friday",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qatars-marmi-2027-championships-to-begin-friday",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-3865703f8198",
@@ -1484,7 +1484,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478843/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-928c1509aeff",
@@ -1500,7 +1500,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478844/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-15d10a3c17c2",
@@ -1516,7 +1516,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478845/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0fd0fc84df93",
