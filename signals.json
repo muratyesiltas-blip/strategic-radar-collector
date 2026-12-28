@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:12:47+00:00",
+ "generatedAt": "2026-12-28T21:06:25+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1087,6 +1087,38 @@
    "new": false
   },
   {
+   "id": "O-865e4c80a4f2",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Four Killed in Russian Drone Attack on Ukraine's Kharkiv",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/four-killed-in-russian-drone-attack-on-ukraines-kharkiv",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-eb346c86b819",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "European Stocks Close Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/european-stocks-close-higher",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-6cf3303744e0",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1130,38 +1162,6 @@
    "lang": "en",
    "title": "Sudanese, Libyan Foreign Ministers Discuss Bilateral Ties, Regional Developments",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/sudanese-libyan-foreign-ministers-discuss-bilateral-ties-regional-developments",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-27ccc0cfe0de",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UAE Foreign Minister, US Presidential Advisor Discuss Regional Developments",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/uae-foreign-minister-us-presidential-advisor-discuss-regional-developments",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-dce073518c01",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Lebanon's President: Our Priority Is to Establish Lebanon's Sovereignty, Its Territory, Independence of Its Decision-Making",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/lebanons-president-our-priority-is-to-establish-lebanons-sovereignty-its-territory-independence-of-its-decision-making",
    "published": "",
    "relevant": true,
    "new": false
@@ -1423,54 +1423,6 @@
    "new": false
   },
   {
-   "id": "O-e873e2b442e6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جوجل تتيح إنشاء تطبيقات متكاملة بالذكاء الاصطناعي دون خبرة برمجية",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478837/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7734978e5342",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسواق العالمية تترقب بيانات أمريكية حاسمة في ختام 2026",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478838/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f7b4cc0f041f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع 6 أشخاص وفقدان 3 آخرين إثر غرق زورق قبالة سواحل الإكوادور",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478839/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-71e8140673fd",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1517,6 +1469,54 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-b6a6fa712685",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهبُ يتراجعُ تحت تأثير قوّة الدّولار وتوقّعات برفع الفائدة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478843/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-928c1509aeff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشرات الأسهم اليابانية تتراجعُ بضغط من أسهم شركات الرقائق الإلكترونية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478844/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-15d10a3c17c2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "غرقُ 3 مهاجرين وإنقاذ 45 آخرين قبالة السواحل اليونانية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478845/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-0fd0fc84df93",
