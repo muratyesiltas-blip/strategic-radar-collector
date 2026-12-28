@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T11:06:40+00:00",
+ "generatedAt": "2026-12-28T13:07:05+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 28,
-   "persistentDropped": 27,
+   "points": 30,
+   "persistentDropped": 29,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 1.6,
@@ -32,8 +32,8 @@
     "gulf",
     "iran"
    ],
-   "points": 272,
-   "persistentDropped": 262,
+   "points": 295,
+   "persistentDropped": 285,
    "newPoints": 10,
    "newCells": 9,
    "frpNew": 26.8,
@@ -117,12 +117,48 @@
    "files": [
     "iran"
    ],
-   "points": 159,
-   "persistentDropped": 156,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 2.8,
+   "points": 168,
+   "persistentDropped": 161,
+   "newPoints": 7,
+   "newCells": 6,
+   "frpNew": 13.4,
    "top": [
+    {
+     "lat": 30.96141,
+     "lon": 48.91278,
+     "frp": 3.76,
+     "sensor": "viirs_n20",
+     "time": "2026-12-28 09:45Z",
+     "cell": "31.0,48.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.91278,30.96141,11z"
+    },
+    {
+     "lat": 29.16951,
+     "lon": 54.61853,
+     "frp": 2.74,
+     "sensor": "viirs_n20",
+     "time": "2026-12-28 09:43Z",
+     "cell": "29.2,54.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.61853,29.16951,11z"
+    },
+    {
+     "lat": 28.73329,
+     "lon": 54.31306,
+     "frp": 2.43,
+     "sensor": "viirs_n20",
+     "time": "2026-12-28 09:43Z",
+     "cell": "28.7,54.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.31306,28.73329,11z"
+    },
+    {
+     "lat": 28.91985,
+     "lon": 54.04254,
+     "frp": 1.72,
+     "sensor": "viirs_n20",
+     "time": "2026-12-28 09:43Z",
+     "cell": "28.9,54.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.04254,28.91985,11z"
+    },
     {
      "lat": 26.30166,
      "lon": 52.54729,
@@ -158,8 +194,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 11,
-   "persistentDropped": 6,
+   "points": 14,
+   "persistentDropped": 9,
    "newPoints": 5,
    "newCells": 3,
    "frpNew": 18.6,
@@ -646,7 +682,7 @@
    "url": "http://www.mfa.gov.tr/no_-261_-kamerun-da-bir-konserde-meydana-gelen-can-kayiplari-hk.en.mfa",
    "published": "Mon, 28 Dec 2026 09:18:04 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b7586625054f",
@@ -1033,7 +1069,7 @@
    "new": false
   },
   {
-   "id": "O-345e0b9a01b9",
+   "id": "O-c3f0329f8190",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1042,14 +1078,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "FAA Bars US Aircraft From Flying Over Cuba",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/faa-bars-us-aircraft-from-flying-over-cuba",
+   "title": "5.2-Magnitude Earthquake Hits Off Greece's Crete Island",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/52-magnitude-earthquake-hits-off-greeces-crete-island",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-0809ecef6cbd",
+   "id": "O-910c84cfe0f5",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1058,46 +1094,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "One Palestinian Killed, Another Injured in Israeli Attacks on Gaza Strip",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/one-palestinian-killed-another-injured-in-israeli-attacks-on-gaza-strip",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-0b271049902a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Shura Council Holds Weekly Session, Condemns Iran's Targeting of LNG Carrier \"Al Shamal\"",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/shura-council-holds-weekly-session-condemns-irans-targeting-of-lng-carrier-al-shamal",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-4e32e6a8bbef",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Open Marginally Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/european-stocks-open-marginally-higher",
+   "title": "Muscat Stock Exchange Closes Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/muscat-stock-exchange-closes-lower",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-bda1df44d020",
+   "id": "O-e1e81fbf9a56",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1106,11 +1110,75 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "US Secretary of War: Military Operation in Cuba Targeted Classified Attack Drone Program",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/us-secretary-of-war-military-operation-in-cuba-targeted-classified-attack-drone-program",
+   "title": "QM Continues Architectural Conservation Works at Umm Qarn Archaeological Village, Heritage Sites in Smaisma",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qm-continues-architectural-conservation-works-at-umm-qarn-archaeological-village-heritage-sites-in-smaisma",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8abff037bf78",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "MOCI Unveils Inaugural Phase of Establishment 360 Feature on Single Window Platform",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/moci-unveils-inaugural-phase-of-establishment-360-feature-on-single-window-platform",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-efdc2485fd1c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Stock Exchange Closes Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qatar-stock-exchange-closes-higher",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5d507f574970",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Council of Ministers' General Secretariat Earns ISO/IEC 20000-1 Certification",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/council-of-ministers-general-secretariat-earns-isoiec-20000-1-certification",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-44c2d5dcf0fc",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Minister of State for Foreign Affairs Holds Phone Call with Egyptian Deputy Foreign Minister",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/minister-of-state-for-foreign-affairs-holds-phone-call-with-egyptian-deputy-foreign-minister",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e5adf6c2720c",
@@ -1161,38 +1229,6 @@
    "new": false
   },
   {
-   "id": "O-f429f6951f24",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Marks End of 2026 Year of Culture with Canada and Mexico",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-marks-end-of-2026-year-of-culture-with-canada-and-mexico",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-44c2d5dcf0fc",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Phone Call with Egyptian Deputy Foreign Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/minister-of-state-for-foreign-affairs-holds-phone-call-with-egyptian-deputy-foreign-minister",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
    "id": "O-c5cfc5c20d8c",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1206,7 +1242,23 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/us-president-announces-strikes-against-cuba",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-bda1df44d020",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "US Secretary of War: Military Operation in Cuba Targeted Classified Attack Drone Program",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/us-secretary-of-war-military-operation-in-cuba-targeted-classified-attack-drone-program",
+   "published": "",
+   "relevant": true,
+   "new": false
   },
   {
    "id": "O-3865703f8198",
@@ -1273,7 +1325,7 @@
    "new": false
   },
   {
-   "id": "O-b0e1a3d6ca4d",
+   "id": "O-d3ef2cdbdf02",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1282,14 +1334,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "المؤتمر الصحفي لانتخابات أعضاء المجالس البلدية يستعرض مجريات العملية الانتخابية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478856/ona",
+   "title": "جلالةُ السُّلطان يطمئن على صحة حاكم الشارقة هاتفيًّا",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478877/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-029a886eec00",
+   "id": "O-0fd0fc84df93",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1298,14 +1350,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "زلزال بقوة 5.6 درجة يضرب شمال غرب باكستان",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478874/ona",
+   "title": "إجراء أول عملية لاستئصال العقدة اللمفاوية الحارسة في منطقة الأربية بسلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478882/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c23d94dfdb76",
+   "id": "O-542d83232cf6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1314,14 +1366,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "فقدان 11 شخصًا إثر انهيار مبنى سكني في ألمانيا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478873/ona",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.08 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478881/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-966ff3640fff",
+   "id": "O-5d7aab47aec6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1330,14 +1382,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ملتقى بالمضيبي يستعرض التشريعات المنظمة لقطاع تربية النحل",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478872/ona",
+   "title": "هزات أرضية بقوة 5.2 درجة تضرب قبالة جزيرة كريت اليونانية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478880/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-64e099ca87ef",
+   "id": "O-428c09fe5bd3",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1346,14 +1398,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "المديرية العامة للثقافة والرياضة والشباب بظفار تحتفل بختام أنشطتها وبرامجها لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478864/ona",
+   "title": "عدد من أبطال كأس العالم يعلنون اعتزالهم كرة القدم خلال عام 2026",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478879/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-597c92c64a89",
+   "id": "O-9a820021c18b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1362,14 +1414,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "صندوق عُمان المستقبل يعزّز النمو والاستثمار والتنويع الاقتصادي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478810/ona",
+   "title": "عقد الاجتماع الرابع لمجلس التنسيق العُماني السعودي في الرياض",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478821/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-9b71dd6edf55",
+   "id": "O-f92ce4372cea",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1378,14 +1430,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.57 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478811/ona",
+   "title": "وكيل وزارة النقل والاتصالات وتقنية المعلومات: التجربة الانتخابية الرقمية تُعد رائدة على مستوى دول العالم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478822/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-ae995885ec68",
+   "id": "O-4f2ade658364",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1394,14 +1446,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مصرع أربعة أشخاص في تحطم مروحية شرقي النيبال",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478812/ona",
+   "title": "إعلان نتائج مسابقة اقرأ للناشئة في نسختها الخامسة عشرة لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478823/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-817c47ce3675",
+   "id": "O-9a1d0e60b6ac",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1410,14 +1462,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تجاوز الإصابات المؤكدة بفيروس إيبولا في الكونغو الديمقراطية 14 ألف حالة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478813/ona",
+   "title": "مركز اتصالات انتخابات المجالس البلدية يستقبل استفسارات الناخبين وملاحظاتهم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478824/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-c1c79574eb48",
+   "id": "O-7a5318241eaf",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1426,14 +1478,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إسرائيل تشن غارات جوية على مناطق شرق لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478814/ona",
+   "title": "تراجع معظم بورصات الخليج وسط توتر المنطقة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478825/ona",
    "published": "",
-   "relevant": true,
-   "new": true
+   "relevant": false,
+   "new": false
   },
   {
-   "id": "O-7c70f12a2e60",
+   "id": "O-571edf921aba",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1442,8 +1494,24 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "كريت اليونانية ترفع حالة التأهب القصوى تحسبًا لفيضانات ورياح عاتية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478815/ona",
+   "title": "اللجنة الرئيسة: انتهاء التصويت في انتخابات أعضاء المجالس البلدية في موعده المحدد",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478826/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7c2eadd974bd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اللجنة العُمانية لحقوق الإنسان تؤكد إسهام المنظومة الانتخابية الرقمية في توسيع نطاق المشاركة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478878/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1462,7 +1530,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478869/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f2e3b066a285",
@@ -1478,7 +1546,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478867/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-da4037bdf78f",
@@ -1494,7 +1562,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478866/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-96606a303b88",
@@ -1510,7 +1578,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478863/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d7351640971a",
@@ -1526,7 +1594,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478860/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d138a27446a5",
@@ -1542,23 +1610,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478859/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c93d4a037940",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وتتارستان تبحثان تعزيز التعاون في مجالات الأوقاف والشؤون الدينية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478857/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-153ec7a82dbb",
@@ -1625,6 +1677,22 @@
    "new": false
   },
   {
+   "id": "O-966ff3640fff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى بالمضيبي يستعرض التشريعات المنظمة لقطاع تربية النحل",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478872/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-1d429e2f3055",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1638,10 +1706,10 @@
    "url": "https://omannews.gov.om/topics/ar/119/show/478871/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-ce8db47355a4",
+   "id": "O-64e099ca87ef",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1650,24 +1718,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء أعمال ملتقى حوكمة التشغيل بشمال الشرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478862/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-8475bdf37421",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح أعمال ملتقى الخضراء الدولي الرّابع للنحت بولاية المضيبي",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478809/ona",
+   "title": "المديرية العامة للثقافة والرياضة والشباب بظفار تحتفل بختام أنشطتها وبرامجها لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478864/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1686,7 +1738,7 @@
    "url": "https://www.spa.gov.sa/en/N2766504",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0ba317e8d963",
@@ -1834,11 +1886,11 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 610 points in watch boxes",
+  "viirs_n20": "ok: 647 points in watch boxes",
   "modis": "ok: 31 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
