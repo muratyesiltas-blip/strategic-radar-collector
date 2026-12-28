@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:06:34+00:00",
+ "generatedAt": "2026-12-28T17:05:02+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1087,7 +1087,7 @@
    "new": false
   },
   {
-   "id": "O-f50cd170dbf1",
+   "id": "O-ba6259c6e3fa",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1096,14 +1096,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Man City and Everton Set to Open Premier League's Matchweek 18 on Tuesday",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/man-city-and-everton-set-to-open-premier-leagues-matchweek-18-on-tuesday",
+   "title": "Syrian President Meets Egyptian FM to Discuss Enhancing Bilateral Relations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/syrian-president-meets-egyptian-fm-to-discuss-enhancing-bilateral-relations",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-304a35c7f103",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Cuba Severs Diplomatic Relations with Washington",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/cuba-severs-diplomatic-relations-with-washington",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d407050f83d0",
+   "id": "O-bc96ea6d1509",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1112,14 +1128,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Football Australia Parts Ways with Coach Tony Popovic",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/football-australia-parts-ways-with-coach-tony-popovic",
+   "title": "Old Doha Port Welcomes Over 9 Million Visitors in 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/old-doha-port-welcomes-over-9-million-visitors-in-2026",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-9587fae94bd3",
+   "id": "O-b3ff4490b49f",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1128,14 +1144,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QSFA, QTRI Club to Organize Sporting Events",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qsfa-qtri-club-to-organize-sporting-events",
+   "title": "Saudi FM, Arab League Chief Hold Call on Sudan Developments",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/saudi-fm-arab-league-chief-hold-call-on-sudan-developments",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d0c46f86a7c5",
+   "id": "O-31e75094d37e",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1144,24 +1160,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Jordan, Oman FMs Talk Regional Developments in Phone Call",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/jordan-oman-fms-talk-regional-developments-in-phone-call",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4ff02ac3c7a4",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Kuwaiti Foreign Minister, OPEC Secretary-General Discuss Oil Market Developments",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/kuwaiti-foreign-minister-opec-secretary-general-discuss-oil-market-developments",
+   "title": "Pakistani Security Forces Take Out Three Militants in Northwestern Operation",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/pakistani-security-forces-take-out-three-militants-in-northwestern-operation",
    "published": "",
    "relevant": true,
    "new": true
@@ -1226,6 +1226,22 @@
    "lang": "en",
    "title": "US Secretary of War: Military Operation in Cuba Targeted Classified Attack Drone Program",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/us-secretary-of-war-military-operation-in-cuba-targeted-classified-attack-drone-program",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-4ff02ac3c7a4",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Kuwaiti Foreign Minister, OPEC Secretary-General Discuss Oil Market Developments",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/kuwaiti-foreign-minister-opec-secretary-general-discuss-oil-market-developments",
    "published": "",
    "relevant": true,
    "new": false
@@ -1343,7 +1359,7 @@
    "new": false
   },
   {
-   "id": "O-2b27426ddb20",
+   "id": "O-ee381ebe668f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1352,30 +1368,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة الشرقية تحتفل بافتتاح حرمها الجامعي الجديد بولاية صور",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478886/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b98c7e7869db",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تباين بورصات الخليج وسط تقييم آفاق الدبلوماسية بين أمريكا وإيران",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478885/ona",
+   "title": "مقتل 4 أشخاص في هجوم بمسيّرات روسية على خاركيف الأوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478890/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-516f1908bcd3",
+   "id": "O-f5fe0f436f72",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1384,14 +1384,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "45 مليون ريال عُماني إجمالي قيمة أذون الخزانة الحكومية المخصصة لهذا الأسبوع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478884/ona",
+   "title": "تراجع الأسهم الأمريكية في بداية تعاملات الأسبوع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478889/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7a5dcd314832",
+   "id": "O-746ca6e94bea",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1400,8 +1400,24 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "رئيس جمهورية تتارستان يزور جهاز الاستثمار العُماني ويبحث تعزيز التعاون الاستثماري بين البلدين",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478883/ona",
+   "title": "النادي الثقافي ينظّم ندوة حول التخطيط الحضري ومستقبل المدن في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ff26fc8399ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق النسخة الأولى من مهرجان الفيلم العُماني بمشاركة 40 فيلمًا",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478887/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1418,54 +1434,6 @@
    "lang": "ar",
    "title": "انتهاء تصويت الناخبين داخل سلطنة عُمان في انتخابات أعضاء المجالس البلدية للفترة الرابعة",
    "url": "https://omannews.gov.om/topics/ar/3/show/478827/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-79d772e5d8fb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصين تطلق 12 قمرًا اصطناعيًا إلى المدار على متن صاروخ «سمارت دراغون-3»",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478828/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-05d97c8b1684",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نتائج انتخابات أعضاء المجالس البلدية للفترة الرابعة 2026",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478829/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-083543fee6d5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قتيلان و27 جريحًا في ضربات روسية على مناطق متفرقة أوكرانية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478830/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1500,7 +1468,55 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478832/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-7792eeb5165f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا الهجمات الإسرائيلية على لبنان إلى 4397 قتيلًا و12450 مصابًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478833/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-8395585e322a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد 4 فلسطينيين في ضربات إسرائيلية على قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478834/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-52087b0ca659",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مانشستر يونايتد يفوز على نوتنجهام فوريست 2 / صفر في الدوري الإنجليزي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478835/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-0fd0fc84df93",
@@ -1679,6 +1695,22 @@
    "new": false
   },
   {
+   "id": "O-2b27426ddb20",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة الشرقية تحتفل بافتتاح حرمها الجامعي الجديد بولاية صور",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478886/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-966ff3640fff",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1706,22 +1738,6 @@
    "lang": "ar",
    "title": "إدارة التجارة والصناعة وترويج الاستثمار بالداخلية تعقد لقاءً مع مراكز سند",
    "url": "https://omannews.gov.om/topics/ar/119/show/478871/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-64e099ca87ef",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المديرية العامة للثقافة والرياضة والشباب بظفار تحتفل بختام أنشطتها وبرامجها لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478864/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1892,7 +1908,7 @@
   "modis": "ok: 31 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
