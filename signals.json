@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:58:22+00:00",
+ "generatedAt": "2026-12-28T01:08:10+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
