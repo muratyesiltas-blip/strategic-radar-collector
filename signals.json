@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:18:24+00:00",
+ "generatedAt": "2026-12-29T23:03:57+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -896,7 +896,7 @@
    "new": false
   },
   {
-   "id": "O-16d38630fbd3",
+   "id": "O-b3f6987bf591",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -905,14 +905,94 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Coalition to Restore Legitimacy Intercepts Houthi Ballistic Missiles",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/coalition-to-restore-legitimacy-intercepts-houthi-ballistic-missiles",
+   "title": "Gold Falls More Than 1 Percent",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gold-falls-more-than-1-percent",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b779a164a5c0",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "China Hits New Record in 2026 for Space Launches",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/china-hits-new-record-in-2026-for-space-launches",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a97294720a2e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Arab Media Conference to Be Held in Tunisia in January",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/arab-media-conference-to-be-held-in-tunisia-in-january",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-07368ed37ee4",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Oil Prices Fall 1 percent at Settlement",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/oil-prices-fall-1-percent-at-settlement",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7a8bb4df0632",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Longines Hathab Announces Rider, Team Rankings After Ninth Round",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/longines-hathab-announces-rider-team-rankings-after-ninth-round",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-fc8d5eeea45e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Minister of Interior Meets Commander of Turkiye's Gendarmerie General Command",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/minister-of-interior-meets-commander-of-turkiyes-gendarmerie-general-command",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-8288775be404",
+   "id": "O-43a5541ef9a5",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -921,58 +1001,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Russia Says 1040 Ukrainian Soldiers Killed in Past 24 Hours",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/russia-says-1040-ukrainian-soldiers-killed-in-past-24-hours",
+   "title": "Minister of State for Foreign Affairs Holds Call with Georgia's Deputy Prime Minister, Foreign Minister",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-state-for-foreign-affairs-holds-call-with-georgias-deputy-prime-minister-foreign-minister",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-4a7c720be533",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Saudi King Receives Letter from Chinese President",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/saudi-king-receives-letter-from-chinese-president",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e99dd265a0ed",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Ecuador's Vice President Meets Qatar's Ambassador",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/ecuadors-vice-president-meets-qatars-ambassador",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b97c940210d8",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Close Mixed",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/european-stocks-close-mixed",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -992,22 +1024,6 @@
    "new": false
   },
   {
-   "id": "O-43a5541ef9a5",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Call with Georgia's Deputy Prime Minister, Foreign Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-state-for-foreign-affairs-holds-call-with-georgias-deputy-prime-minister-foreign-minister",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-bbf2322a2791",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1019,6 +1035,22 @@
    "lang": "en",
    "title": "MOPH Launches Health Research Regulation Department's Online Portal",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/moph-launches-health-research-regulation-departments-online-portal",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e99dd265a0ed",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Ecuador's Vice President Meets Qatar's Ambassador",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/ecuadors-vice-president-meets-qatars-ambassador",
    "published": "",
    "relevant": false,
    "new": false
@@ -1051,22 +1083,6 @@
    "lang": "en",
    "title": "Qatari Anti-Doping Expert Appointed to WADA's Education Committee",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatari-anti-doping-expert-appointed-to-wadas-education-committee",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ced7c664523c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar's Awqaf Ministry Recognizes Four Teachers in Inaugural Research Competition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatars-awqaf-ministry-recognizes-four-teachers-in-inaugural-research-competition",
    "published": "",
    "relevant": false,
    "new": false
@@ -1701,7 +1717,7 @@
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
