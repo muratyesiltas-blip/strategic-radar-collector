@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:04:48+00:00",
+ "generatedAt": "2026-12-29T21:18:24+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -909,7 +909,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/coalition-to-restore-legitimacy-intercepts-houthi-ballistic-missiles",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-8288775be404",
@@ -925,7 +925,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/russia-says-1040-ukrainian-soldiers-killed-in-past-24-hours",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4a7c720be533",
@@ -941,7 +941,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/saudi-king-receives-letter-from-chinese-president",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e99dd265a0ed",
@@ -957,7 +957,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/ecuadors-vice-president-meets-qatars-ambassador",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b97c940210d8",
@@ -973,7 +973,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/european-stocks-close-mixed",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fb1e87c4456e",
@@ -1165,7 +1165,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478943/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ac9a8dab4352",
@@ -1181,7 +1181,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478942/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-edcbb560cd4b",
@@ -1197,7 +1197,7 @@
    "url": "https://omannews.gov.om/topics/ar/86/show/478941/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-06fa01957658",
@@ -1213,7 +1213,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478940/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fd6ee05a1889",
