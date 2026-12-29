@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:05:21+00:00",
+ "generatedAt": "2026-12-29T11:07:21+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -849,6 +849,54 @@
    "new": false
   },
   {
+   "id": "O-72cfc7d0a39e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Palestinian Martyred, Others Wounded by Israeli Occupation Forces' Attack in Central Gaza Strip",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/palestinian-martyred-others-wounded-by-israeli-occupation-forces-attack-in-central-gaza-strip",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-83c1ddd31972",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "ASBU to Reorganize Arab Song Festival",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/asbu-to-reorganize-arab-song-festival",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-97eb4817985c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "European Stocks Open Slightly Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/european-stocks-open-slightly-higher",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-957e4b4be2e2",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -862,7 +910,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/private-sector-contributes-omr-125b-to-omanas-gdp",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a73ae608dfd9",
@@ -876,54 +924,6 @@
    "lang": "en",
    "title": "QSE Index Opens Higher",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qse-index-opens-higher",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-00a0964e347f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UN: Escalating Bombing in Gaza Causes Civilian Casualties and Damages UN Facilities",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/un-escalating-bombing-in-gaza-causes-civilian-casualties-and-damages-un-facilities",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-94c287921362",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Nakilat Says Its Bu Samra Vessel Had Incident in Strait of Hormuz",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-231d705e9e2a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Musetti Beats Alcaraz to Reach Six Kings Slam Final",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/musetti-beats-alcaraz-to-reach-six-kings-slam-final",
    "published": "",
    "relevant": false,
    "new": false
@@ -1105,7 +1105,7 @@
    "new": false
   },
   {
-   "id": "O-011c76f6e3de",
+   "id": "O-291c135e33c2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1114,14 +1114,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 35 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478913/ona",
+   "title": "سلطنة عُمان وتتارستان تبحثان التعاون في القطاع البلدي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478921/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c57056697e31",
+   "id": "O-4d899689219c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1130,158 +1130,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الثقافة والرياضة والشباب تتوّج الفائزين في مسابقة \"سراج عُمان\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478912/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f29bca85921d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "العامرات ونادي عُمان يتقاسمان الصدارة بدوري الدرجة الأولى لكرة اليد",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478911/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b733127da55d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بتكليفٍ سامٍ.. وزيرة التعليم ترعى غدًا حفل تسليم جائزة السلطان قابوس للثقافة والفنون والآداب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478910/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-041c6e795804",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع أربعة أشخاص في حادث تحطم طائرة في نيجيريا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478909/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b0e1a3d6ca4d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المؤتمر الصحفي لانتخابات أعضاء المجالس البلدية يستعرض مجريات العملية الانتخابية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478856/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c93d4a037940",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وتتارستان تبحثان تعزيز التعاون في مجالات الأوقاف والشؤون الدينية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478857/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e5d48550c8ca",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أمريكا تقصف أهدافًا في كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478858/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d138a27446a5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظّم ملتقى «ثراء» للتثقيف المالي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478859/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d7351640971a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انتخابُ عُماني نائبًا لرئيس اللجنة الهيدروغرافية لمنطقة روبمى البحرية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478860/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b635b66435a5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهادُ فلسطيني متأثراً بإصابته بقصف على مخيم جباليا شمال قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478861/ona",
+   "title": "إدانات دولية ودعوات للجوء إلى الحوار بعد الهجوم العسكري على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478920/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-0fd0fc84df93",
+   "id": "O-6deaffc59d77",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1290,11 +1146,75 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إجراء أول عملية لاستئصال العقدة اللمفاوية الحارسة في منطقة الأربية بسلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478882/ona",
+   "title": "الأمم المتحدة تحذر من اتساع نطاق النزاع في السودان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478919/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-4cb6eccabd7d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاحتلال الاسرائيلي يهدم منشآت تجارية ويعتقل فلسطينيين بالضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478918/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-3d657522e368",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بعد غدٍ.. بدء امتحانات دبلوم التعليم العام للفصل الدراسي الأول",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478917/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ff366727102c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74 ألفًا و999 شهيدًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478875/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-e724f9058172",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاحتلالُ الإسرائيلي يعتقل 46 فلسطينيًّا بالضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478876/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-7c2eadd974bd",
@@ -1313,6 +1233,134 @@
    "new": false
   },
   {
+   "id": "O-428c09fe5bd3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عدد من أبطال كأس العالم يعلنون اعتزالهم كرة القدم خلال عام 2026",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478879/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-5d7aab47aec6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هزات أرضية بقوة 5.2 درجة تضرب قبالة جزيرة كريت اليونانية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478880/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-542d83232cf6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.08 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478881/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-977a791c0213",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء أعمال ملتقى الذكاء الاصطناعي في العمل الدبلوماسي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478915/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ca1f9096dbbf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فريق بحثي بجامعة السلطان قابوس يكتشف ستة أنواع جديدة من الفطريات على مستوى العالم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478914/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c57056697e31",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الثقافة والرياضة والشباب تتوّج الفائزين في مسابقة \"سراج عُمان\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478912/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b733127da55d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. وزيرة التعليم ترعى غدًا حفل تسليم جائزة السلطان قابوس للثقافة والفنون والآداب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478910/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0fd0fc84df93",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إجراء أول عملية لاستئصال العقدة اللمفاوية الحارسة في منطقة الأربية بسلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478882/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-a0b38c47ae2d",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1324,54 +1372,6 @@
    "lang": "ar",
    "title": "\"فرعية الاجتماعية\" بمجلس الدولة تستضيف رئيس هيئة البيئة لمناقشة مشروع \"القانون البيئي\"",
    "url": "https://omannews.gov.om/topics/ar/3/show/478869/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f2e3b066a285",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "حلقة عمل تبحث جاهزية منظومة الأمن الغذائي في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478867/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-da4037bdf78f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قطاع الخدمات الأساسية يعقد اجتماعه الدوري الثاني لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478866/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-96606a303b88",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الدولة يعقد جلسته الرابعة لمناقشة عدد من مشروعات القوانين والاتفاقيات",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478863/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1441,6 +1441,22 @@
    "new": false
   },
   {
+   "id": "O-f0c4a50f4fa2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المتحف الوطني يفتتح معرض «على درب اللُّبان: مجموعة الصباح الآثارية»",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478916/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-2b27426ddb20",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1484,22 +1500,6 @@
    "lang": "ar",
    "title": "إدارة التجارة والصناعة وترويج الاستثمار بالداخلية تعقد لقاءً مع مراكز سند",
    "url": "https://omannews.gov.om/topics/ar/119/show/478871/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-64e099ca87ef",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المديرية العامة للثقافة والرياضة والشباب بظفار تحتفل بختام أنشطتها وبرامجها لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478864/ona",
    "published": "",
    "relevant": false,
    "new": false
