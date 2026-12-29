@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T05:05:57+00:00",
+ "generatedAt": "2026-12-29T07:05:27+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 39,
-   "persistentDropped": 39,
+   "points": 11,
+   "persistentDropped": 11,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -22,87 +22,23 @@
     "gulf",
     "iran"
    ],
-   "points": 310,
-   "persistentDropped": 303,
-   "newPoints": 7,
-   "newCells": 6,
-   "frpNew": 4.5,
-   "top": [
-    {
-     "lat": 25.83061,
-     "lon": 50.13073,
-     "frp": 1.13,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "25.8,50.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.13073,25.83061,11z"
-    },
-    {
-     "lat": 30.36384,
-     "lon": 49.86163,
-     "frp": 0.75,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "30.4,49.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.86163,30.36384,11z"
-    },
-    {
-     "lat": 28.62243,
-     "lon": 49.62977,
-     "frp": 0.63,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "28.6,49.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.62977,28.62243,11z"
-    },
-    {
-     "lat": 26.67148,
-     "lon": 52.0139,
-     "frp": 0.57,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "26.7,52.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.0139,26.67148,11z"
-    },
-    {
-     "lat": 26.73031,
-     "lon": 52.02549,
-     "frp": 0.55,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "26.7,52.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.02549,26.73031,11z"
-    },
-    {
-     "lat": 26.53184,
-     "lon": 51.94873,
-     "frp": 0.5,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "26.5,51.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@51.94873,26.53184,11z"
-    },
-    {
-     "lat": 25.00292,
-     "lon": 49.14988,
-     "frp": 0.37,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:31Z",
-     "cell": "25.0,49.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.14988,25.00292,11z"
-    }
-   ]
+   "points": 44,
+   "persistentDropped": 44,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "iran_south": {
    "label": "Iran's Gulf coast and Khuzestan",
    "files": [
     "iran"
    ],
-   "points": 173,
-   "persistentDropped": 166,
-   "newPoints": 7,
-   "newCells": 6,
-   "frpNew": 13.4,
+   "points": 20,
+   "persistentDropped": 16,
+   "newPoints": 4,
+   "newCells": 4,
+   "frpNew": 10.7,
    "top": [
     {
      "lat": 30.96141,
@@ -139,33 +75,6 @@
      "time": "2026-12-28 09:43Z",
      "cell": "28.9,54.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.04254,28.91985,11z"
-    },
-    {
-     "lat": 26.30166,
-     "lon": 52.54729,
-     "frp": 1.33,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "26.3,52.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.54729,26.30166,11z"
-    },
-    {
-     "lat": 29.17359,
-     "lon": 54.61444,
-     "frp": 0.91,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "29.2,54.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.61444,29.17359,11z"
-    },
-    {
-     "lat": 31.45422,
-     "lon": 48.58882,
-     "frp": 0.52,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:29Z",
-     "cell": "31.5,48.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.58882,31.45422,11z"
     }
    ]
   },
@@ -175,11 +84,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 34,
-   "persistentDropped": 31,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 5.6,
+   "points": 25,
+   "persistentDropped": 23,
+   "newPoints": 2,
+   "newCells": 1,
+   "frpNew": 5.3,
    "top": [
     {
      "lat": 14.19239,
@@ -198,15 +107,6 @@
      "time": "2026-12-28 11:21Z",
      "cell": "14.2,43.1",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.09147,14.19101,11z"
-    },
-    {
-     "lat": 14.17716,
-     "lon": 43.45895,
-     "frp": 0.32,
-     "sensor": "viirs_n20",
-     "time": "2026-12-27 22:31Z",
-     "cell": "14.2,43.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.45895,14.17716,11z"
     }
    ]
   },
@@ -216,8 +116,8 @@
     "pkk",
     "mideast"
    ],
-   "points": 6,
-   "persistentDropped": 6,
+   "points": 0,
+   "persistentDropped": 0,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -229,8 +129,8 @@
     "syria",
     "pkk"
    ],
-   "points": 154,
-   "persistentDropped": 154,
+   "points": 0,
+   "persistentDropped": 0,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -243,8 +143,8 @@
     "mideast",
     "syria"
    ],
-   "points": 14,
-   "persistentDropped": 13,
+   "points": 6,
+   "persistentDropped": 5,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 0.8,
@@ -949,6 +849,38 @@
    "new": false
   },
   {
+   "id": "O-00a0964e347f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UN: Escalating Bombing in Gaza Causes Civilian Casualties and Damages UN Facilities",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/un-escalating-bombing-in-gaza-causes-civilian-casualties-and-damages-un-facilities",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-94c287921362",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Nakilat Says Its Bu Samra Vessel Had Incident in Strait of Hormuz",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-231d705e9e2a",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -994,38 +926,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/russian-defense-ministry-says-forces-seized-two-more-settlements-in-southeastern-ukraine",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-a83dde9962b2",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Sudan's Chairman of Transitional Sovereignty Council Receives Written Message from Libya's Prime Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/sudans-chairman-of-transitional-sovereignty-council-receives-written-message-from-libyas-prime-minister",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-625af28ed535",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Ahli, Al Khor Reach Qatar Handball Federation Cup Final",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/al-ahli-al-khor-reach-qatar-handball-federation-cup-final",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1205,7 +1105,7 @@
    "new": false
   },
   {
-   "id": "O-d3ef2cdbdf02",
+   "id": "O-d672bad78c09",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1214,14 +1114,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالةُ السُّلطان يطمئن على صحة حاكم الشارقة هاتفيًّا",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478877/ona",
+   "title": "12.5 مليار ريال عُماني مساهمة المؤسسات الخاصة في الناتج المحلي لسلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478901/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-fd6ee05a1889",
+   "id": "O-d3f6f4a74330",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1230,14 +1130,62 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "وزير الخارجية ونظيره الإيراني يتبادلان هاتفيًّا الرؤى بشأن تطوّرات المشهد الإقليمي",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478896/ona",
+   "title": "الصين تحثّ أمريكا على مراعاة المخاوف المتعلقة بتشريعات الرقابة على الصادرات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478900/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-02846d9a1106",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يرتفع مع ترقب محضر اجتماع الاحتياطي الاتحادي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478899/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7a7bbf2f1145",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النفط يرتفع مع تزايد المخاوف بشأن الإمدادات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478898/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-696b7b75708a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس الروسي: خلل تقني وراء سقوط الصاروخ في فنلندا.. والحادث لم يكن متعمدًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478897/ona",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-b7e1ef9bfd71",
+   "id": "O-615f196d0798",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1246,30 +1194,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "كوبا تدعو لاجتماع طارئ لمجلس الأمن الدولي ردًّا على الضربة الجوية الأمريكية في هافانا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478895/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f37216e455a7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الكتب الصوتية في منصة عين تفوز بجائزة الإسكوا للمحتوى الرقمي العربي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478891/ona",
+   "title": "ولاية صور تحتضن النسخة الثامنة من سباق الخيل السنوي",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478853/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b9b3058fffbb",
+   "id": "O-ce2e973e360f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1278,30 +1210,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مقتل 3 مسلحين في عملية أمنية مسلحة شمال غرب باكستان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478894/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-71e8140673fd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيسُ الأمريكي يلمّح إلى أنه لن يوقّع على قانون تقييد تصدير الرقائق الإلكترونيّة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478840/ona",
+   "title": "بدء أعمال النسخة الثانية من برنامج \"مواءمة\"",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478854/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-30c7a4a4a0bb",
+   "id": "O-88a9458284e2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1310,30 +1226,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "رئيسُ الحكومة اللبنانية يؤكّد على تمسّك بلاده بالدبلوماسيّة لوقف الاعتداءات الإسرائيلية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478841/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-64b14dccd62a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيسُ الرّوسي: موسكو مستعدّة لاستعادة العلاقات مع أوروبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478842/ona",
+   "title": "سعر نفط عُمان يرتفع 52 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478855/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b6a6fa712685",
+   "id": "O-b0e1a3d6ca4d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1342,14 +1242,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الذهبُ يتراجعُ تحت تأثير قوّة الدّولار وتوقّعات برفع الفائدة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478843/ona",
+   "title": "المؤتمر الصحفي لانتخابات أعضاء المجالس البلدية يستعرض مجريات العملية الانتخابية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478856/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-928c1509aeff",
+   "id": "O-c93d4a037940",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1358,14 +1258,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشرات الأسهم اليابانية تتراجعُ بضغط من أسهم شركات الرقائق الإلكترونية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478844/ona",
+   "title": "سلطنة عُمان وتتارستان تبحثان تعزيز التعاون في مجالات الأوقاف والشؤون الدينية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478857/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-15d10a3c17c2",
+   "id": "O-e5d48550c8ca",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1374,11 +1274,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "غرقُ 3 مهاجرين وإنقاذ 45 آخرين قبالة السواحل اليونانية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478845/ona",
+   "title": "أمريكا تقصف أهدافًا في كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478858/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-0fd0fc84df93",
@@ -1766,8 +1666,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 699 points in watch boxes",
-  "modis": "ok: 31 points in watch boxes",
+  "viirs_n20": "ok: 92 points in watch boxes",
+  "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 16 items",
