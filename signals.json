@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:05:50+00:00",
+ "generatedAt": "2026-12-29T01:07:03+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 30,
-   "persistentDropped": 29,
+   "points": 39,
+   "persistentDropped": 38,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 1.6,
@@ -32,8 +32,8 @@
     "gulf",
     "iran"
    ],
-   "points": 295,
-   "persistentDropped": 285,
+   "points": 310,
+   "persistentDropped": 300,
    "newPoints": 10,
    "newCells": 9,
    "frpNew": 26.8,
@@ -117,8 +117,8 @@
    "files": [
     "iran"
    ],
-   "points": 168,
-   "persistentDropped": 161,
+   "points": 173,
+   "persistentDropped": 166,
    "newPoints": 7,
    "newCells": 6,
    "frpNew": 13.4,
@@ -194,11 +194,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 19,
-   "persistentDropped": 12,
-   "newPoints": 7,
-   "newCells": 4,
-   "frpNew": 24.0,
+   "points": 34,
+   "persistentDropped": 25,
+   "newPoints": 9,
+   "newCells": 5,
+   "frpNew": 25.5,
    "top": [
     {
      "lat": 14.90303,
@@ -255,13 +255,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.09147,14.19101,11z"
     },
     {
-     "lat": 14.17716,
-     "lon": 43.45895,
-     "frp": 0.32,
+     "lat": 17.16779,
+     "lon": 42.54049,
+     "frp": 0.9,
      "sensor": "viirs_n20",
-     "time": "2026-12-27 22:31Z",
-     "cell": "14.2,43.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.45895,14.17716,11z"
+     "time": "2026-12-28 22:12Z",
+     "cell": "17.2,42.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.54049,17.16779,11z"
+    },
+    {
+     "lat": 17.16601,
+     "lon": 42.5388,
+     "frp": 0.66,
+     "sensor": "viirs_n20",
+     "time": "2026-12-28 22:12Z",
+     "cell": "17.2,42.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@42.5388,17.16601,11z"
     }
    ]
   },
@@ -1100,7 +1109,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/musetti-beats-alcaraz-to-reach-six-kings-slam-final",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b85debead9a9",
@@ -1116,7 +1125,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/palestinian-injured-by-israeli-occupation-forces-in-west-bank",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-81e5f5aa6865",
@@ -1132,7 +1141,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/russian-defense-ministry-says-forces-seized-two-more-settlements-in-southeastern-ukraine",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a83dde9962b2",
@@ -1148,7 +1157,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/sudans-chairman-of-transitional-sovereignty-council-receives-written-message-from-libyas-prime-minister",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-625af28ed535",
@@ -1164,7 +1173,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/al-ahli-al-khor-reach-qatar-handball-federation-cup-final",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5d507f574970",
@@ -1276,7 +1285,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/28/qatars-marmi-2027-championships-to-begin-friday",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3865703f8198",
@@ -1904,7 +1913,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 652 points in watch boxes",
+  "viirs_n20": "ok: 696 points in watch boxes",
   "modis": "ok: 31 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
