@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:37:31+00:00",
+ "generatedAt": "2026-12-29T13:06:05+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -909,7 +909,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/kuwait-bourse-closes-higher",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c31618ea0edb",
@@ -925,7 +925,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/saudi-arabia-will-continue-defending-its-security-against-attacks-says-saudi-cabinet",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-31a79fa3f4e2",
@@ -941,7 +941,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/egyptian-foreign-minister-lebanese-prime-minister-discuss-lebanon-updates",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-435cdb6efc48",
@@ -957,7 +957,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-taekwondo-squad-completes-tunisia-camp-for-2027-season",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-11bd2522e441",
@@ -973,7 +973,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/oil-prices-rise-following-hormuz-shipping-attacks",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-5d507f574970",
@@ -1165,6 +1165,38 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/478923/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bd4843167873",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الدولة يناقش عددًا من مشروعات القوانين والاتفاقيات والدراسات",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478929/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-28f769bbbf95",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصين تسجل رقمًا قياسيًّا في المهمات الفضائية لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478928/ona",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
@@ -1181,7 +1213,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478927/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bd85b6709ab9",
@@ -1197,39 +1229,7 @@
    "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3397379129c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يلتقي رئيس جمهورية تتارستان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478925/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-5ce1c4c85f32",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.45 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478924/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7a5dcd314832",
@@ -1325,6 +1325,22 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3397379129c1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية يلتقي رئيس جمهورية تتارستان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478925/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1469,7 +1485,7 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/478922/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-291c135e33c2",
@@ -1536,22 +1552,6 @@
    "new": false
   },
   {
-   "id": "O-6deaffc59d77",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمم المتحدة تحذر من اتساع نطاق النزاع في السودان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478919/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-e39af0d2d0c5",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1565,7 +1565,7 @@
    "url": "https://www.spa.gov.sa/en/N2767400",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c84d6f319153",
