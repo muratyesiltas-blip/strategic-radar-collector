@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:09:30+00:00",
+ "generatedAt": "2026-12-29T05:05:57+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1221,6 +1221,22 @@
    "new": false
   },
   {
+   "id": "O-fd6ee05a1889",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية ونظيره الإيراني يتبادلان هاتفيًّا الرؤى بشأن تطوّرات المشهد الإقليمي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478896/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-b7e1ef9bfd71",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1266,22 +1282,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478894/ona",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-78d66b5457f1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "طفرة الذكاء الاصطناعي تقفز بعجز تجارة السلع الأمريكية إلى مستوى قياسي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478893/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
