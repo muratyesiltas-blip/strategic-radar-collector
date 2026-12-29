@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:06:35+00:00",
+ "generatedAt": "2026-12-29T19:06:39+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -896,6 +896,86 @@
    "new": false
   },
   {
+   "id": "O-778484674dd8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Poland Ready to Host Permanent US Military Base, Prime Minister Says",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/poland-ready-to-host-permanent-us-military-base-prime-minister-says",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-f02a9e170177",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Somalia Calls on US to Reconsider Ban on Remittances",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/somalia-calls-on-us-to-reconsider-ban-on-remittances",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-58b936820ac7",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Al Khor Win Its First-Ever Handball Federation Cup Title",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/al-khor-win-its-first-ever-handball-federation-cup-title",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-1ad9b963202e",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Prime Minister and Minister of Foreign Affairs, Saudi Foreign Minister Hold Phone Call",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/prime-minister-and-minister-of-foreign-affairs-saudi-foreign-minister-hold-phone-call",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-a1ed554e5969",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Minister of Interior Meets Turkish Counterpart",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-interior-meets-turkish-counterpart",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-fb1e87c4456e",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -909,71 +989,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-sports-and-youth-honors-winners-of-founder-sheikh-jassim-bin-mohammed-bin-thani-festival-for-purebred-arabian-camels",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f2d791bee29f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "US Stock Indexes Open Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/us-stock-indexes-open-lower",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c99ef49bf54e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UKMTO Says Two Oil Tankers Hit by Unidentified Projectiles Off Iraq, Strait of Hormuz",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/ukmto-says-two-oil-tankers-hit-by-unidentified-projectiles-off-iraq-strait-of-hormuz",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-ced7c664523c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar's Awqaf Ministry Recognizes Four Teachers in Inaugural Research Competition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatars-awqaf-ministry-recognizes-four-teachers-in-inaugural-research-competition",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-6b1b5a788607",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Calendar Concludes Doha Outdoors Event at Al Bidda Park",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-calendar-concludes-doha-outdoors-event-at-al-bidda-park",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-43a5541ef9a5",
@@ -989,7 +1005,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-state-for-foreign-affairs-holds-call-with-georgias-deputy-prime-minister-foreign-minister",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bbf2322a2791",
@@ -1021,7 +1037,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-post-ahlibank-sign-agreement-to-use-electric-vehicles-in-delivery-services-to-support-sustainability",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bc50a9995cfa",
@@ -1037,7 +1053,23 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatari-anti-doping-expert-appointed-to-wadas-education-committee",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-ced7c664523c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar's Awqaf Ministry Recognizes Four Teachers in Inaugural Research Competition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatars-awqaf-ministry-recognizes-four-teachers-in-inaugural-research-competition",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-83c1ddd31972",
@@ -1136,6 +1168,38 @@
    "new": false
   },
   {
+   "id": "O-bf4655a730dd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اعتقالاتٌ واسعةٌ للاحتلال الإسرائيلي تطال 30 فلسطينيًّا في الضّفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478939/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-e8ae612badec",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلسُ الأمن الدولي يناقش الهجوم الأمريكي على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478937/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-899834ad5b6c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1149,7 +1213,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478936/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e6eb36a9ff19",
@@ -1165,54 +1229,6 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478935/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4cac3bc765a8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل ثلاثة أشخاص في هجوم روسي على منطقة زابوريجيا الأوكرانية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478934/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-3e439047672b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا وأوكرانيا ستجريان عملية تبادل أسرى حرب هذا الأسبوع",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478933/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-a0546f2207f1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية ونظيره الأردني يبحثان مستجدات الأوضاع الإقليمية والدولية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478892/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1291,6 +1307,22 @@
    "lang": "ar",
    "title": "الصين تحثّ أمريكا على مراعاة المخاوف المتعلقة بتشريعات الرقابة على الصادرات",
    "url": "https://omannews.gov.om/topics/ar/7/show/478900/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d672bad78c09",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "12.5 مليار ريال عُماني مساهمة المؤسسات الخاصة في الناتج المحلي لسلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478901/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1421,7 +1453,7 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-746ca6e94bea",
@@ -1533,7 +1565,7 @@
    "url": "https://www.spa.gov.sa/en/N2767604",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e50c1452f1a0",
@@ -1549,7 +1581,7 @@
    "url": "https://www.spa.gov.sa/en/N2767575",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-25c873a5a6a6",
@@ -1685,7 +1717,7 @@
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
