@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T11:07:21+00:00",
+ "generatedAt": "2026-12-29T12:37:31+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,12 +9,22 @@
     "iran",
     "gulf"
    ],
-   "points": 11,
-   "persistentDropped": 11,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 14,
+   "persistentDropped": 13,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.6,
+   "top": [
+    {
+     "lat": 25.14412,
+     "lon": 56.31426,
+     "frp": 1.65,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 09:24Z",
+     "cell": "25.1,56.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.31426,25.14412,11z"
+    }
+   ]
   },
   "gulf_north": {
    "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
@@ -22,23 +32,42 @@
     "gulf",
     "iran"
    ],
-   "points": 44,
-   "persistentDropped": 44,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 64,
+   "persistentDropped": 62,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 6.5,
+   "top": [
+    {
+     "lat": 25.46357,
+     "lon": 50.79379,
+     "frp": 3.52,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 09:24Z",
+     "cell": "25.5,50.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.79379,25.46357,11z"
+    },
+    {
+     "lat": 30.3632,
+     "lon": 49.86372,
+     "frp": 2.98,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 09:26Z",
+     "cell": "30.4,49.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.86372,30.3632,11z"
+    }
+   ]
   },
   "iran_south": {
    "label": "Iran's Gulf coast and Khuzestan",
    "files": [
     "iran"
    ],
-   "points": 20,
-   "persistentDropped": 16,
-   "newPoints": 4,
-   "newCells": 4,
-   "frpNew": 10.7,
+   "points": 38,
+   "persistentDropped": 32,
+   "newPoints": 6,
+   "newCells": 6,
+   "frpNew": 17.7,
    "top": [
     {
      "lat": 30.96141,
@@ -48,6 +77,24 @@
      "time": "2026-12-28 09:45Z",
      "cell": "31.0,48.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.91278,30.96141,11z"
+    },
+    {
+     "lat": 28.32699,
+     "lon": 55.17098,
+     "frp": 3.65,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 09:26Z",
+     "cell": "28.3,55.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.17098,28.32699,11z"
+    },
+    {
+     "lat": 26.3005,
+     "lon": 52.54707,
+     "frp": 3.43,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 09:24Z",
+     "cell": "26.3,52.5",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.54707,26.3005,11z"
     },
     {
      "lat": 29.16951,
@@ -849,7 +896,7 @@
    "new": false
   },
   {
-   "id": "O-72cfc7d0a39e",
+   "id": "O-8bb3e6903479",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -858,14 +905,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Palestinian Martyred, Others Wounded by Israeli Occupation Forces' Attack in Central Gaza Strip",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/palestinian-martyred-others-wounded-by-israeli-occupation-forces-attack-in-central-gaza-strip",
+   "title": "Kuwait Bourse Closes Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/kuwait-bourse-closes-higher",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c31618ea0edb",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Saudi Arabia Will Continue Defending its Security Against attacks, Says Saudi Cabinet",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/saudi-arabia-will-continue-defending-its-security-against-attacks-says-saudi-cabinet",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-83c1ddd31972",
+   "id": "O-31a79fa3f4e2",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -874,14 +937,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "ASBU to Reorganize Arab Song Festival",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/asbu-to-reorganize-arab-song-festival",
+   "title": "Egyptian Foreign Minister, Lebanese Prime Minister Discuss Lebanon Updates",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/egyptian-foreign-minister-lebanese-prime-minister-discuss-lebanon-updates",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-435cdb6efc48",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Taekwondo Squad Completes Tunisia Camp for 2027 Season",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-taekwondo-squad-completes-tunisia-camp-for-2027-season",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-97eb4817985c",
+   "id": "O-11bd2522e441",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -890,43 +969,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "European Stocks Open Slightly Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/european-stocks-open-slightly-higher",
+   "title": "Oil Prices Rise Following Hormuz Shipping Attacks",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/oil-prices-rise-following-hormuz-shipping-attacks",
    "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": true
-  },
-  {
-   "id": "O-957e4b4be2e2",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Private Sector Contributes OMR 12.5B to Oman’s GDP",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/private-sector-contributes-omr-125b-to-omanas-gdp",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a73ae608dfd9",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QSE Index Opens Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qse-index-opens-higher",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-5d507f574970",
@@ -1105,7 +1152,7 @@
    "new": false
   },
   {
-   "id": "O-291c135e33c2",
+   "id": "O-0feff5bf36f8",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1114,14 +1161,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان وتتارستان تبحثان التعاون في القطاع البلدي",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478921/ona",
+   "title": "جلالة السلطان يُصدر مرسومين سلطانيين",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478923/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-4d899689219c",
+   "id": "O-f12ad37fc015",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1130,30 +1177,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إدانات دولية ودعوات للجوء إلى الحوار بعد الهجوم العسكري على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478920/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-6deaffc59d77",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمم المتحدة تحذر من اتساع نطاق النزاع في السودان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478919/ona",
+   "title": "اليونيسف: 203 ملايين طفل سيحتاجون إلى مساعدات إنسانية في 2027",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478927/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-4cb6eccabd7d",
+   "id": "O-bd85b6709ab9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1162,11 +1193,139 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الاحتلال الاسرائيلي يهدم منشآت تجارية ويعتقل فلسطينيين بالضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478918/ona",
+   "title": "مناقشة عدد من المشروعات الاقتصادية بمحافظة شمال الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3397379129c1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية يلتقي رئيس جمهورية تتارستان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478925/ona",
    "published": "",
    "relevant": true,
    "new": true
+  },
+  {
+   "id": "O-5ce1c4c85f32",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.45 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478924/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7a5dcd314832",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "رئيس جمهورية تتارستان يزور جهاز الاستثمار العُماني ويبحث تعزيز التعاون الاستثماري بين البلدين",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478883/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-516f1908bcd3",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "45 مليون ريال عُماني إجمالي قيمة أذون الخزانة الحكومية المخصصة لهذا الأسبوع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478884/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b98c7e7869db",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تباين بورصات الخليج وسط تقييم آفاق الدبلوماسية بين أمريكا وإيران",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478885/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-2b27426ddb20",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة الشرقية تحتفل بافتتاح حرمها الجامعي الجديد بولاية صور",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478886/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ff26fc8399ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق النسخة الأولى من مهرجان الفيلم العُماني بمشاركة 40 فيلمًا",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478887/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-746ca6e94bea",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النادي الثقافي ينظّم ندوة حول التخطيط الحضري ومستقبل المدن في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-3d657522e368",
@@ -1180,102 +1339,6 @@
    "lang": "ar",
    "title": "بعد غدٍ.. بدء امتحانات دبلوم التعليم العام للفصل الدراسي الأول",
    "url": "https://omannews.gov.om/topics/ar/3/show/478917/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ff366727102c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة الشهداء في قطاع غزة إلى 74 ألفًا و999 شهيدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478875/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-e724f9058172",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاحتلالُ الإسرائيلي يعتقل 46 فلسطينيًّا بالضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478876/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-7c2eadd974bd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اللجنة العُمانية لحقوق الإنسان تؤكد إسهام المنظومة الانتخابية الرقمية في توسيع نطاق المشاركة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478878/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-428c09fe5bd3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عدد من أبطال كأس العالم يعلنون اعتزالهم كرة القدم خلال عام 2026",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478879/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5d7aab47aec6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هزات أرضية بقوة 5.2 درجة تضرب قبالة جزيرة كريت اليونانية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478880/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-542d83232cf6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.08 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478881/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1294,7 +1357,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478915/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ca1f9096dbbf",
@@ -1310,7 +1373,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478914/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c57056697e31",
@@ -1361,54 +1424,6 @@
    "new": false
   },
   {
-   "id": "O-a0b38c47ae2d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"فرعية الاجتماعية\" بمجلس الدولة تستضيف رئيس هيئة البيئة لمناقشة مشروع \"القانون البيئي\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478869/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-746ca6e94bea",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "النادي الثقافي ينظّم ندوة حول التخطيط الحضري ومستقبل المدن في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ff26fc8399ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاق النسخة الأولى من مهرجان الفيلم العُماني بمشاركة 40 فيلمًا",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478887/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-153ec7a82dbb",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1441,6 +1456,38 @@
    "new": false
   },
   {
+   "id": "O-77dc868f2705",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جنوب الباطنة تعزز خدمات الكشف المبكر عن سرطان الثدي بافتتاح وحدتين جديدتين",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478922/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-291c135e33c2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وتتارستان تبحثان التعاون في القطاع البلدي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478921/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-f0c4a50f4fa2",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1452,22 +1499,6 @@
    "lang": "ar",
    "title": "المتحف الوطني يفتتح معرض «على درب اللُّبان: مجموعة الصباح الآثارية»",
    "url": "https://omannews.gov.om/topics/ar/115/show/478916/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-2b27426ddb20",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة الشرقية تحتفل بافتتاح حرمها الجامعي الجديد بولاية صور",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478886/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1489,7 +1520,7 @@
    "new": false
   },
   {
-   "id": "O-1d429e2f3055",
+   "id": "O-4d899689219c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1498,11 +1529,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إدارة التجارة والصناعة وترويج الاستثمار بالداخلية تعقد لقاءً مع مراكز سند",
-   "url": "https://omannews.gov.om/topics/ar/119/show/478871/ona",
+   "title": "إدانات دولية ودعوات للجوء إلى الحوار بعد الهجوم العسكري على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478920/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-6deaffc59d77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمم المتحدة تحذر من اتساع نطاق النزاع في السودان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478919/ona",
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-e39af0d2d0c5",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HRH the Crown Prince Chairs Cabinet Session in Riyadh",
+   "url": "https://www.spa.gov.sa/en/N2767400",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-c84d6f319153",
@@ -1647,26 +1710,10 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-4b561f3a276e",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Seasonal Rains Boost Early Green Sorghum Harvest in Jazan Region",
-   "url": "https://www.spa.gov.sa/en/N2765242",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 92 points in watch boxes",
+  "viirs_n20": "ok: 133 points in watch boxes",
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
