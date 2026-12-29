@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:06:05+00:00",
+ "generatedAt": "2026-12-29T15:06:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -190,8 +190,8 @@
     "mideast",
     "syria"
    ],
-   "points": 6,
-   "persistentDropped": 5,
+   "points": 7,
+   "persistentDropped": 6,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 0.8,
@@ -507,7 +507,7 @@
    "lang": "en",
    "title": "No: 262, 28 December 2026, Regarding the Developments in Cuba",
    "url": "http://www.mfa.gov.tr/no_-262_-kuba-da-yasanan-gelismeler-hk.en.mfa",
-   "published": "Mon, 28 Dec 2026 16:17:02 GMT",
+   "published": "Tue, 29 Dec 2026 10:44:42 GMT",
    "relevant": true,
    "new": false
   },
@@ -523,7 +523,7 @@
    "lang": "en",
    "title": "No: 261, 28 December 2026, Regarding the Loss of Lives at a Concert in Cameroon",
    "url": "http://www.mfa.gov.tr/no_-261_-kamerun-da-bir-konserde-meydana-gelen-can-kayiplari-hk.en.mfa",
-   "published": "Mon, 28 Dec 2026 09:18:04 GMT",
+   "published": "Mon, 28 Dec 2026 17:41:32 GMT",
    "relevant": true,
    "new": false
   },
@@ -555,7 +555,7 @@
    "lang": "en",
    "title": "No: 260, 27 December 2026, Regarding the Floods in Paraguay",
    "url": "http://www.mfa.gov.tr/no_-260_-paraguay-da-meydana-gelen-sel-felaketi-hk.en.mfa",
-   "published": "Mon, 28 Dec 2026 08:11:37 GMT",
+   "published": "Mon, 28 Dec 2026 17:39:57 GMT",
    "relevant": true,
    "new": false
   },
@@ -571,7 +571,7 @@
    "lang": "en",
    "title": "No: 259, 26 December 2026, Regarding the Houthi Attack Targeting Saudi Arabia",
    "url": "http://www.mfa.gov.tr/no_-259_-husilerin-suudi-arabistan-a-yonelik-saldirisi-hk.en.mfa",
-   "published": "Mon, 28 Dec 2026 08:03:39 GMT",
+   "published": "Mon, 28 Dec 2026 17:38:32 GMT",
    "relevant": true,
    "new": false
   },
@@ -587,7 +587,7 @@
    "lang": "en",
    "title": "No: 258, 26 December 2026, Regarding the Terrorist Attack in Chad",
    "url": "http://www.mfa.gov.tr/no_-258_-cad-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
-   "published": "Mon, 28 Dec 2026 07:51:54 GMT",
+   "published": "Mon, 28 Dec 2026 17:36:52 GMT",
    "relevant": true,
    "new": false
   },
@@ -603,7 +603,7 @@
    "lang": "en",
    "title": "No: 257, 25 December 2026, Regarding the Floods in the Democratic Republic of the Congo",
    "url": "http://www.mfa.gov.tr/no_-257_-kongo-demokratik-cumhuriyeti-nde-meydana-gelen-sel-felaketi-hk.en.mfa",
-   "published": "Sat, 26 Dec 2026 12:01:59 GMT",
+   "published": "Mon, 28 Dec 2026 17:34:53 GMT",
    "relevant": true,
    "new": false
   },
@@ -795,7 +795,7 @@
    "lang": "en",
    "title": "No: 248, 16 December 2026, Regarding the Terrorist Attack in Pakistan",
    "url": "http://www.mfa.gov.tr/no_-248_-pakistan-da-gerceklestirilen-teror-saldirisi-hk.en.mfa",
-   "published": "Wed, 16 Dec 2026 16:34:14 GMT",
+   "published": "Tue, 29 Dec 2026 10:58:53 GMT",
    "relevant": true,
    "new": false
   },
@@ -811,7 +811,7 @@
    "lang": "en",
    "title": "2026 MIKTA Leaders’ Gathering Statement",
    "url": "http://www.mfa.gov.tr/2026-mikta-liderler-toplantisi-bildirisi.en.mfa",
-   "published": "Tue, 15 Dec 2026 17:02:40 GMT",
+   "published": "Tue, 29 Dec 2026 10:54:01 GMT",
    "relevant": true,
    "new": false
   },
@@ -827,7 +827,7 @@
    "lang": "en",
    "title": "Joint Statement by Türkiye, Saudi Arabia, Egypt, Kuwait, Oman, Pakistan, Somalia and Qatar, 15 December 2026",
    "url": "http://www.mfa.gov.tr/joint-statement-15-december-2026.en.mfa",
-   "published": "Tue, 15 Dec 2026 09:46:59 GMT",
+   "published": "Tue, 29 Dec 2026 10:50:45 GMT",
    "relevant": true,
    "new": false
   },
@@ -843,7 +843,7 @@
    "lang": "en",
    "title": "Joint Statement by the Foreign Ministers of Türkiye, Egypt, Indonesia, Jordan, Pakistan, Qatar, Saudi Arabia and the United Arab Emirates, 13 December 2026",
    "url": "http://www.mfa.gov.tr/joint-statement-by-the-foreign-ministers-13-december-2026.en.mfa",
-   "published": "Sun, 13 Dec 2026 16:19:19 GMT",
+   "published": "Tue, 29 Dec 2026 08:24:03 GMT",
    "relevant": true,
    "new": false
   },
@@ -896,7 +896,7 @@
    "new": false
   },
   {
-   "id": "O-8bb3e6903479",
+   "id": "O-8b4681f6d69c",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -905,14 +905,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Kuwait Bourse Closes Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/kuwait-bourse-closes-higher",
+   "title": "Qatar Participates in Arab League Council's Ministerial Session",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-participates-in-arab-league-councils-ministerial-session",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-c31618ea0edb",
+   "id": "O-bbf2322a2791",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -921,46 +921,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Saudi Arabia Will Continue Defending its Security Against attacks, Says Saudi Cabinet",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/saudi-arabia-will-continue-defending-its-security-against-attacks-says-saudi-cabinet",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-31a79fa3f4e2",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Egyptian Foreign Minister, Lebanese Prime Minister Discuss Lebanon Updates",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/egyptian-foreign-minister-lebanese-prime-minister-discuss-lebanon-updates",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-435cdb6efc48",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Taekwondo Squad Completes Tunisia Camp for 2027 Season",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-taekwondo-squad-completes-tunisia-camp-for-2027-season",
+   "title": "MOPH Launches Health Research Regulation Department's Online Portal",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/moph-launches-health-research-regulation-departments-online-portal",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-11bd2522e441",
+   "id": "O-619bb8128338",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -969,11 +937,43 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Oil Prices Rise Following Hormuz Shipping Attacks",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/oil-prices-rise-following-hormuz-shipping-attacks",
+   "title": "Finland Set to Purchase Anti-Drone Radar System",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/finland-set-to-purchase-anti-drone-radar-system",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-9a1385a35391",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Palestinian Rights Watchdog Puts Int'l Organizations on Notice Over Bitter Conditions in Israeli Cells",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/palestinian-rights-watchdog-puts-intl-organizations-on-notice-over-bitter-conditions-in-israeli-cells",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-b4ccc95d6327",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Prices Rise Ahead of US Federal Reserve Meeting",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/gold-prices-rise-ahead-of-us-federal-reserve-meeting",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-5d507f574970",
@@ -1168,7 +1168,7 @@
    "new": false
   },
   {
-   "id": "O-bd4843167873",
+   "id": "O-4cac3bc765a8",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1177,110 +1177,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس الدولة يناقش عددًا من مشروعات القوانين والاتفاقيات والدراسات",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478929/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-28f769bbbf95",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصين تسجل رقمًا قياسيًّا في المهمات الفضائية لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478928/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f12ad37fc015",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اليونيسف: 203 ملايين طفل سيحتاجون إلى مساعدات إنسانية في 2027",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478927/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bd85b6709ab9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مناقشة عدد من المشروعات الاقتصادية بمحافظة شمال الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7a5dcd314832",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "رئيس جمهورية تتارستان يزور جهاز الاستثمار العُماني ويبحث تعزيز التعاون الاستثماري بين البلدين",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478883/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-516f1908bcd3",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "45 مليون ريال عُماني إجمالي قيمة أذون الخزانة الحكومية المخصصة لهذا الأسبوع",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478884/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b98c7e7869db",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تباين بورصات الخليج وسط تقييم آفاق الدبلوماسية بين أمريكا وإيران",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478885/ona",
+   "title": "مقتل ثلاثة أشخاص في هجوم روسي على منطقة زابوريجيا الأوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478934/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-2b27426ddb20",
+   "id": "O-3e439047672b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1289,11 +1193,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة الشرقية تحتفل بافتتاح حرمها الجامعي الجديد بولاية صور",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478886/ona",
+   "title": "روسيا وأوكرانيا ستجريان عملية تبادل أسرى حرب هذا الأسبوع",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478933/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-06283d9c48d0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478930/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-0bce51bfcd93",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تنفيذ التمرين الوطني \"الدرع الشامل 3 / 2026\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478932/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-ff26fc8399ba",
@@ -1323,6 +1259,102 @@
    "lang": "ar",
    "title": "النادي الثقافي ينظّم ندوة حول التخطيط الحضري ومستقبل المدن في سلطنة عُمان",
    "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f5fe0f436f72",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تراجع الأسهم الأمريكية في بداية تعاملات الأسبوع",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478889/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ee381ebe668f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 4 أشخاص في هجوم بمسيّرات روسية على خاركيف الأوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478890/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a0546f2207f1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية ونظيره الأردني يبحثان مستجدات الأوضاع الإقليمية والدولية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478892/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-fd6ee05a1889",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزير الخارجية ونظيره الإيراني يتبادلان هاتفيًّا الرؤى بشأن تطوّرات المشهد الإقليمي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478896/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-a886a391c5b5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في الندوة الدولية للأمانة العامة لدور وهيئات الإفتاء في العالم بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478931/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-bd4843167873",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الدولة يناقش عددًا من مشروعات القوانين والاتفاقيات والدراسات",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478929/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1408,38 +1440,6 @@
    "new": false
   },
   {
-   "id": "O-b733127da55d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بتكليفٍ سامٍ.. وزيرة التعليم ترعى غدًا حفل تسليم جائزة السلطان قابوس للثقافة والفنون والآداب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478910/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0fd0fc84df93",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إجراء أول عملية لاستئصال العقدة اللمفاوية الحارسة في منطقة الأربية بسلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478882/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-153ec7a82dbb",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1467,6 +1467,22 @@
    "lang": "ar",
    "title": "\"تقويض الاستشراق في الرواية التاريخية\".. إعادة قراءة التاريخ وصورة الشرق",
    "url": "https://omannews.gov.om/topics/ar/6/show/478851/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-bd85b6709ab9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مناقشة عدد من المشروعات الاقتصادية بمحافظة شمال الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1520,7 +1536,7 @@
    "new": false
   },
   {
-   "id": "O-966ff3640fff",
+   "id": "O-2b27426ddb20",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1529,27 +1545,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ملتقى بالمضيبي يستعرض التشريعات المنظمة لقطاع تربية النحل",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478872/ona",
+   "title": "جامعة الشرقية تحتفل بافتتاح حرمها الجامعي الجديد بولاية صور",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478886/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-4d899689219c",
+   "id": "O-25c873a5a6a6",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "إدانات دولية ودعوات للجوء إلى الحوار بعد الهجوم العسكري على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478920/ona",
+   "lang": "en",
+   "title": "Makkah's Historic Bazanat Reflect Centuries of Water Heritage",
+   "url": "https://www.spa.gov.sa/en/N2767470",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-290c4b27daee",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Old Town of Uqlat Al-Suqur Preserves Najdi Architecture and the Legacy of Past Generations",
+   "url": "https://www.spa.gov.sa/en/N2767459",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-e39af0d2d0c5",
@@ -1678,42 +1710,10 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-9ca71ede86df",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Environment Ministry Launches Year of Water 2027 Identity",
-   "url": "https://www.spa.gov.sa/en/N2765276",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e283fb890655",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Tunisia Honors Saudi Arabia's Five-Year ALECSO Executive Council Presidency in First Initiative Since Organization's Founding",
-   "url": "https://www.spa.gov.sa/en/N2765269",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 133 points in watch boxes",
+  "viirs_n20": "ok: 134 points in watch boxes",
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
