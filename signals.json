@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:05:27+00:00",
+ "generatedAt": "2026-12-29T09:05:21+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -849,6 +849,38 @@
    "new": false
   },
   {
+   "id": "O-957e4b4be2e2",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Private Sector Contributes OMR 12.5B to Oman’s GDP",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/private-sector-contributes-omr-125b-to-omanas-gdp",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a73ae608dfd9",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QSE Index Opens Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qse-index-opens-higher",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-00a0964e347f",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -862,7 +894,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/un-escalating-bombing-in-gaza-causes-civilian-casualties-and-damages-un-facilities",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-94c287921362",
@@ -878,7 +910,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-231d705e9e2a",
@@ -894,38 +926,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/musetti-beats-alcaraz-to-reach-six-kings-slam-final",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b85debead9a9",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Palestinian Injured by Israeli Occupation Forces in West Bank",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/palestinian-injured-by-israeli-occupation-forces-in-west-bank",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-81e5f5aa6865",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Russian Defense Ministry Says Forces Seized Two More Settlements in Southeastern Ukraine",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/russian-defense-ministry-says-forces-seized-two-more-settlements-in-southeastern-ukraine",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1105,7 +1105,7 @@
    "new": false
   },
   {
-   "id": "O-d672bad78c09",
+   "id": "O-011c76f6e3de",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1114,14 +1114,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "12.5 مليار ريال عُماني مساهمة المؤسسات الخاصة في الناتج المحلي لسلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478901/ona",
+   "title": "سعر نفط عُمان يرتفع 35 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478913/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-d3f6f4a74330",
+   "id": "O-c57056697e31",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1130,14 +1130,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الصين تحثّ أمريكا على مراعاة المخاوف المتعلقة بتشريعات الرقابة على الصادرات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478900/ona",
+   "title": "الثقافة والرياضة والشباب تتوّج الفائزين في مسابقة \"سراج عُمان\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478912/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-02846d9a1106",
+   "id": "O-f29bca85921d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1146,14 +1146,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الذهب يرتفع مع ترقب محضر اجتماع الاحتياطي الاتحادي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478899/ona",
+   "title": "العامرات ونادي عُمان يتقاسمان الصدارة بدوري الدرجة الأولى لكرة اليد",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478911/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-7a7bbf2f1145",
+   "id": "O-b733127da55d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1162,14 +1162,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "النفط يرتفع مع تزايد المخاوف بشأن الإمدادات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478898/ona",
+   "title": "بتكليفٍ سامٍ.. وزيرة التعليم ترعى غدًا حفل تسليم جائزة السلطان قابوس للثقافة والفنون والآداب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478910/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-696b7b75708a",
+   "id": "O-041c6e795804",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1178,59 +1178,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الرئيس الروسي: خلل تقني وراء سقوط الصاروخ في فنلندا.. والحادث لم يكن متعمدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478897/ona",
+   "title": "مصرع أربعة أشخاص في حادث تحطم طائرة في نيجيريا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478909/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-615f196d0798",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ولاية صور تحتضن النسخة الثامنة من سباق الخيل السنوي",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478853/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ce2e973e360f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء أعمال النسخة الثانية من برنامج \"مواءمة\"",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478854/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-88a9458284e2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 52 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478855/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
   },
   {
    "id": "O-b0e1a3d6ca4d",
@@ -1278,6 +1230,54 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478858/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d138a27446a5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صندوق تقاعد الأجهزة العسكرية والأمنية ينظّم ملتقى «ثراء» للتثقيف المالي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478859/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d7351640971a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انتخابُ عُماني نائبًا لرئيس اللجنة الهيدروغرافية لمنطقة روبمى البحرية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478860/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b635b66435a5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهادُ فلسطيني متأثراً بإصابته بقصف على مخيم جباليا شمال قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478861/ona",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1374,22 +1374,6 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478863/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d7351640971a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انتخابُ عُماني نائبًا لرئيس اللجنة الهيدروغرافية لمنطقة روبمى البحرية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478860/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1500,6 +1484,22 @@
    "lang": "ar",
    "title": "إدارة التجارة والصناعة وترويج الاستثمار بالداخلية تعقد لقاءً مع مراكز سند",
    "url": "https://omannews.gov.om/topics/ar/119/show/478871/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-64e099ca87ef",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المديرية العامة للثقافة والرياضة والشباب بظفار تحتفل بختام أنشطتها وبرامجها لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478864/ona",
    "published": "",
    "relevant": false,
    "new": false
