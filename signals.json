@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:06:15+00:00",
+ "generatedAt": "2026-12-30T11:57:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,12 +9,21 @@
     "iran",
     "gulf"
    ],
-   "points": 5,
+   "points": 6,
    "persistentDropped": 3,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 2.8,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 7.1,
    "top": [
+    {
+     "lat": 26.74065,
+     "lon": 58.28901,
+     "frp": 4.29,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 09:06Z",
+     "cell": "26.7,58.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@58.28901,26.74065,11z"
+    },
     {
      "lat": 25.14412,
      "lon": 56.31426,
@@ -41,8 +50,8 @@
     "gulf",
     "iran"
    ],
-   "points": 238,
-   "persistentDropped": 230,
+   "points": 254,
+   "persistentDropped": 246,
    "newPoints": 8,
    "newCells": 5,
    "frpNew": 45.3,
@@ -126,8 +135,8 @@
    "files": [
     "iran"
    ],
-   "points": 154,
-   "persistentDropped": 152,
+   "points": 159,
+   "persistentDropped": 157,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 5.8,
@@ -1163,71 +1172,71 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-155d40ab9c3b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هيئة الدفاع المدني والإسعاف تحتفل بتخريج عدد من الدورات التخصصية التأسيسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478962/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-de8eb97a3e94",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f1c24510c613",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى حوكمة التشغيل ببدية يوصي بصياغة عقد العمل الرقمي الموحّد",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478960/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-645688a0a191",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
-   "published": "",
-   "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-4814757294ce",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجموعة الصداقة البرلمانية العُمانية البولندية بمجلس الدولة تستعرض برنامج عملها",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478966/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4d68b208aaaa",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا انهيار مبنى سكني في ألمانيا إلى ثمانية أشخاص",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478965/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-06806471736f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يستقر قرب أدنى مستوياته في شهر",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478964/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a0bb5d06e570",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يستقر قرب أعلى مستوياته في 22 شهرًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478963/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-77dc868f2705",
@@ -1326,6 +1335,38 @@
    "new": false
   },
   {
+   "id": "O-155d40ab9c3b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئة الدفاع المدني والإسعاف تحتفل بتخريج عدد من الدورات التخصصية التأسيسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478962/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-645688a0a191",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-1637592636ba",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1385,22 +1426,6 @@
    "lang": "ar",
    "title": "سلطنة عُمان تشارك في الندوة الدولية للأمانة العامة لدور وهيئات الإفتاء في العالم بالقاهرة",
    "url": "https://omannews.gov.om/topics/ar/3/show/478931/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bd4843167873",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الدولة يناقش عددًا من مشروعات القوانين والاتفاقيات والدراسات",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478929/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1470,6 +1495,38 @@
    "new": false
   },
   {
+   "id": "O-de8eb97a3e94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f1c24510c613",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى حوكمة التشغيل ببدية يوصي بصياغة عقد العمل الرقمي الموحّد",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478960/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-72c0036e59f4",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1497,54 +1554,6 @@
    "lang": "ar",
    "title": "المنطقة الاقتصادية الخاصة بالظاهرة تعزز الاستثمار الصناعي واللوجستي وتدعم طموحات الشباب العُماني",
    "url": "https://omannews.gov.om/topics/ar/124/show/478955/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d6763ed91ec9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "توقيع 4 اتفاقيات استثمارية بأكثر من 3.5 مليون ريال عُماني في محافظة جنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478954/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-daf061bf2e3a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة الثقافة والرياضة والشباب تعلن جاهزية المرحلة الأولى من ميدان الفروسية بولاية صور",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478949/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e67bbcfbe202",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تشغيل مشروعين لتحويل الغاز الحيوي الناتج عن المرادم الهندسية إلى طاقة كهربائية",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478948/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1711,7 +1720,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 388 points in watch boxes",
+  "viirs_n20": "ok: 410 points in watch boxes",
   "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
