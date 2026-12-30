@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T19:07:03+00:00",
+ "generatedAt": "2026-12-30T19:37:21+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -913,6 +913,38 @@
    "new": false
   },
   {
+   "id": "O-b8e9ec7c05db",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Forces Raid Southern Syria, Target Farmland",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/israeli-forces-raid-southern-syria-target-farmland",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-35b879cb6b27",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Oil Prices Fall More Than 2 Percent",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/oil-prices-fall-more-than-2-percent",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-590106087f49",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -926,7 +958,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/prime-minister-sends-congratulations-to-ruler-of-sharjah-on-success-of-surgical-procedure",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-ea806ad24f14",
@@ -942,7 +974,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/hh-the-deputy-amir-sends-congratulations-to-ruler-of-sharjah-on-success-of-surgical-procedure",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0f8c05d0ff0c",
@@ -958,39 +990,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/hh-the-amir-sends-congratulations-to-ruler-of-sharjah-on-success-of-surgical-procedure",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4d7d3a89f3e6",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Pakistan Says Six Militants Killed in Security Operations",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/pakistan-says-six-militants-killed-in-security-operations",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-90f9d1db8e14",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Edge Higher at Close",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/european-stocks-edge-higher-at-close",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e634b3af4433",
@@ -1038,7 +1038,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/media-city-qatar-earns-iamt-global-alliance-award-marking-a-year-of-international-recognition",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-8e4fb4bd9ceb",
@@ -1054,7 +1054,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gta-announces-tax-return-filing-period-for-2026-financial-year",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-37bd0d0a7707",
@@ -1086,7 +1086,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qm-winds-down-2026-by-adding-slate-of-global-awards-to-credit",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3ebafd0de342",
@@ -1102,7 +1102,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatar-national-library-unveils-wide-ranging-january-events",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-90ea72a22e37",
@@ -1118,7 +1118,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/coalition-announces-downing-two-cruise-missiles-two-drones-over-saudi-arabia",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-3865703f8198",
@@ -1150,7 +1150,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/german-building-collapse-in-leverkusen-death-toll-rises-to-8",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-98a50c7a1c5b",
@@ -1185,6 +1185,22 @@
    "new": false
   },
   {
+   "id": "O-09428e0ca3db",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبيّة تمدّد سلسلة مكاسبها وتتّجه لأقوى أداء شهري منذ أبريل الماضي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478987/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b534d1937afa",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1198,7 +1214,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478984/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-6b415f0b97ba",
@@ -1214,7 +1230,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478986/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-d84bee4c9c77",
@@ -1230,38 +1246,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478985/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-d26d967b0562",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "موجة هجمات سيبرانية في نهاية العام تدفع البنوك العالمية لتشديد دفاعاتها",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478983/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-06fa01957658",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأوروبيّة تواصل مكاسبها بدعم من الطّاقة والبنوك وسط ترقّب للتوتّرات الجيوسياسيّة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478940/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1345,6 +1329,22 @@
    "new": false
   },
   {
+   "id": "O-7ace3fd126ab",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روسيا.. ابتكار جهاز لإزالة الخلايا السرطانية أثناء العملية الجراحية",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478946/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
    "id": "O-b43fc7a1d5f5",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1358,7 +1358,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-4814757294ce",
