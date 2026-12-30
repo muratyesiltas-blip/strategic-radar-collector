@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:34:40+00:00",
+ "generatedAt": "2026-12-30T11:06:15+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1150,6 +1150,70 @@
    "new": false
   },
   {
+   "id": "O-2faf6ecc48b8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس أمناء جائزة السلطان قابوس للثقافة والفنون والآداب يناقش استعدادات انطلاق الدورة الـ14",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-155d40ab9c3b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئة الدفاع المدني والإسعاف تحتفل بتخريج عدد من الدورات التخصصية التأسيسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478962/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-de8eb97a3e94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f1c24510c613",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى حوكمة التشغيل ببدية يوصي بصياغة عقد العمل الرقمي الموحّد",
+   "url": "https://omannews.gov.om/topics/ar/126/show/478960/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-645688a0a191",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1163,10 +1227,10 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-72c0036e59f4",
+   "id": "O-77dc868f2705",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1175,46 +1239,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جامعة الشرقية ووزارة العمل توقعان مذكرة تعاون في مجال التدريب والتأهيل",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478956/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-3bce37fa1adc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنطقة الاقتصادية الخاصة بالظاهرة تعزز الاستثمار الصناعي واللوجستي وتدعم طموحات الشباب العُماني",
-   "url": "https://omannews.gov.om/topics/ar/124/show/478955/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d6763ed91ec9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "توقيع 4 اتفاقيات استثمارية بأكثر من 3.5 مليون ريال عُماني في محافظة جنوب الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478954/ona",
+   "title": "جنوب الباطنة تعزز خدمات الكشف المبكر عن سرطان الثدي بافتتاح وحدتين جديدتين",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478922/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-0b9c0f9fdd5f",
+   "id": "O-5ce1c4c85f32",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1223,14 +1255,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض دولارين أمريكيين و81 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478953/ona",
+   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.45 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478924/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-977a791c0213",
+   "id": "O-3397379129c1",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1239,62 +1271,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "بدء أعمال ملتقى الذكاء الاصطناعي في العمل الدبلوماسي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478915/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f0c4a50f4fa2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المتحف الوطني يفتتح معرض «على درب اللُّبان: مجموعة الصباح الآثارية»",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478916/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3d657522e368",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بعد غدٍ.. بدء امتحانات دبلوم التعليم العام للفصل الدراسي الأول",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478917/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4cb6eccabd7d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الاحتلال الاسرائيلي يهدم منشآت تجارية ويعتقل فلسطينيين بالضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478918/ona",
+   "title": "وزير الخارجية يلتقي رئيس جمهورية تتارستان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478925/ona",
    "published": "",
    "relevant": true,
    "new": false
   },
   {
-   "id": "O-6deaffc59d77",
+   "id": "O-bd85b6709ab9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1303,14 +1287,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمم المتحدة تحذر من اتساع نطاق النزاع في السودان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478919/ona",
+   "title": "مناقشة عدد من المشروعات الاقتصادية بمحافظة شمال الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-4d899689219c",
+   "id": "O-f12ad37fc015",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1319,10 +1303,26 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "إدانات دولية ودعوات للجوء إلى الحوار بعد الهجوم العسكري على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478920/ona",
+   "title": "اليونيسف: 203 ملايين طفل سيحتاجون إلى مساعدات إنسانية في 2027",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478927/ona",
    "published": "",
-   "relevant": true,
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-28f769bbbf95",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصين تسجل رقمًا قياسيًّا في المهمات الفضائية لعام 2026",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478928/ona",
+   "published": "",
+   "relevant": false,
    "new": false
   },
   {
@@ -1406,22 +1406,6 @@
    "new": false
   },
   {
-   "id": "O-3397379129c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يلتقي رئيس جمهورية تتارستان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478925/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-c1f06d113b1a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1486,6 +1470,54 @@
    "new": false
   },
   {
+   "id": "O-72c0036e59f4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة الشرقية ووزارة العمل توقعان مذكرة تعاون في مجال التدريب والتأهيل",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478956/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3bce37fa1adc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنطقة الاقتصادية الخاصة بالظاهرة تعزز الاستثمار الصناعي واللوجستي وتدعم طموحات الشباب العُماني",
+   "url": "https://omannews.gov.om/topics/ar/124/show/478955/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d6763ed91ec9",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "توقيع 4 اتفاقيات استثمارية بأكثر من 3.5 مليون ريال عُماني في محافظة جنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478954/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-daf061bf2e3a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1513,38 +1545,6 @@
    "lang": "ar",
    "title": "تشغيل مشروعين لتحويل الغاز الحيوي الناتج عن المرادم الهندسية إلى طاقة كهربائية",
    "url": "https://omannews.gov.om/topics/ar/121/show/478948/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bd85b6709ab9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مناقشة عدد من المشروعات الاقتصادية بمحافظة شمال الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-77dc868f2705",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جنوب الباطنة تعزز خدمات الكشف المبكر عن سرطان الثدي بافتتاح وحدتين جديدتين",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478922/ona",
    "published": "",
    "relevant": false,
    "new": false
