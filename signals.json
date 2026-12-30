@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:07:30+00:00",
+ "generatedAt": "2026-12-30T02:48:46+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -41,12 +41,21 @@
     "gulf",
     "iran"
    ],
-   "points": 160,
-   "persistentDropped": 155,
-   "newPoints": 5,
-   "newCells": 5,
-   "frpNew": 13.7,
+   "points": 269,
+   "persistentDropped": 262,
+   "newPoints": 7,
+   "newCells": 4,
+   "frpNew": 22.5,
    "top": [
+    {
+     "lat": 29.6721,
+     "lon": 47.07102,
+     "frp": 5.1,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 23:30Z",
+     "cell": "29.7,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.07102,29.6721,11z"
+    },
     {
      "lat": 24.38732,
      "lon": 49.04858,
@@ -66,13 +75,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.79379,25.46357,11z"
     },
     {
-     "lat": 30.3632,
-     "lon": 49.86372,
-     "frp": 2.98,
+     "lat": 29.6699,
+     "lon": 47.0676,
+     "frp": 3.36,
      "sensor": "viirs_n20",
-     "time": "2026-12-29 09:26Z",
-     "cell": "30.4,49.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.86372,30.3632,11z"
+     "time": "2026-12-29 23:30Z",
+     "cell": "29.7,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.0676,29.6699,11z"
+    },
+    {
+     "lat": 29.66883,
+     "lon": 47.07192,
+     "frp": 3.36,
+     "sensor": "viirs_n20",
+     "time": "2026-12-29 23:30Z",
+     "cell": "29.7,47.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.07192,29.66883,11z"
     },
     {
      "lat": 29.6687,
@@ -99,21 +117,12 @@
    "files": [
     "iran"
    ],
-   "points": 110,
-   "persistentDropped": 103,
-   "newPoints": 7,
-   "newCells": 7,
-   "frpNew": 19.9,
+   "points": 166,
+   "persistentDropped": 164,
+   "newPoints": 2,
+   "newCells": 2,
+   "frpNew": 5.8,
    "top": [
-    {
-     "lat": 30.96141,
-     "lon": 48.91278,
-     "frp": 3.76,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 09:45Z",
-     "cell": "31.0,48.9",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.91278,30.96141,11z"
-    },
     {
      "lat": 28.32699,
      "lon": 55.17098,
@@ -124,33 +133,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.17098,28.32699,11z"
     },
     {
-     "lat": 26.3005,
-     "lon": 52.54707,
-     "frp": 3.43,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 09:24Z",
-     "cell": "26.3,52.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.54707,26.3005,11z"
-    },
-    {
-     "lat": 29.16951,
-     "lon": 54.61853,
-     "frp": 2.74,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 09:43Z",
-     "cell": "29.2,54.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.61853,29.16951,11z"
-    },
-    {
-     "lat": 28.73329,
-     "lon": 54.31306,
-     "frp": 2.43,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 09:43Z",
-     "cell": "28.7,54.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.31306,28.73329,11z"
-    },
-    {
      "lat": 30.5685,
      "lon": 49.49755,
      "frp": 2.15,
@@ -158,15 +140,6 @@
      "time": "2026-12-29 21:50Z",
      "cell": "30.6,49.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.49755,30.5685,11z"
-    },
-    {
-     "lat": 28.91985,
-     "lon": 54.04254,
-     "frp": 1.72,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 09:43Z",
-     "cell": "28.9,54.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@54.04254,28.91985,11z"
     }
    ]
   },
@@ -176,31 +149,12 @@
     "mideast",
     "gulf"
    ],
-   "points": 27,
-   "persistentDropped": 25,
-   "newPoints": 2,
-   "newCells": 1,
-   "frpNew": 5.3,
-   "top": [
-    {
-     "lat": 14.19239,
-     "lon": 43.09442,
-     "frp": 3.31,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 11:21Z",
-     "cell": "14.2,43.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.09442,14.19239,11z"
-    },
-    {
-     "lat": 14.19101,
-     "lon": 43.09147,
-     "frp": 2.0,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 11:21Z",
-     "cell": "14.2,43.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.09147,14.19101,11z"
-    }
-   ]
+   "points": 36,
+   "persistentDropped": 36,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -291,7 +245,7 @@
    "published": "Tue, 29 Dec 2026 23:50:00 GMT",
    "summary": "The Department of War's Office of Strategic Capital announced a $250 million conditional loan commitment with Forge Nano Holdings, Inc., to fund the expansion of its lithium-ion battery cell manufacturing facility in Morrisville, N.C.",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7ba8bd84afa0",
@@ -1741,7 +1695,7 @@
    "new": false
   },
   {
-   "id": "O-0d0664211b59",
+   "id": "O-9ca71ede86df",
    "kind": "official",
    "source": "Saudi Press Agency",
    "domain": "spa.gov.sa",
@@ -1750,15 +1704,15 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Camels Maintain Strong Presence in Qassim's Economic, Cultural Landscape",
-   "url": "https://www.spa.gov.sa/en/N2765981",
+   "title": "Environment Ministry Launches Year of Water 2027 Identity",
+   "url": "https://www.spa.gov.sa/en/N2765276",
    "published": "",
    "relevant": false,
    "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 306 points in watch boxes",
+  "viirs_n20": "ok: 480 points in watch boxes",
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
