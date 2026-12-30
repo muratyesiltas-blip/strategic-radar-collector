@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T05:05:45+00:00",
+ "generatedAt": "2026-12-30T07:05:30+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,8 +9,8 @@
     "iran",
     "gulf"
    ],
-   "points": 16,
-   "persistentDropped": 14,
+   "points": 5,
+   "persistentDropped": 3,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 2.8,
@@ -41,12 +41,21 @@
     "gulf",
     "iran"
    ],
-   "points": 269,
-   "persistentDropped": 262,
-   "newPoints": 7,
-   "newCells": 4,
-   "frpNew": 22.5,
+   "points": 238,
+   "persistentDropped": 230,
+   "newPoints": 8,
+   "newCells": 5,
+   "frpNew": 45.3,
    "top": [
+    {
+     "lat": 29.13675,
+     "lon": 47.98289,
+     "frp": 22.75,
+     "sensor": "modis",
+     "time": "2026-12-30 01:17Z",
+     "cell": "29.1,48.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.98289,29.13675,11z"
+    },
     {
      "lat": 29.6721,
      "lon": 47.07102,
@@ -117,8 +126,8 @@
    "files": [
     "iran"
    ],
-   "points": 166,
-   "persistentDropped": 164,
+   "points": 154,
+   "persistentDropped": 152,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 5.8,
@@ -149,8 +158,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 36,
-   "persistentDropped": 36,
+   "points": 14,
+   "persistentDropped": 14,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -189,22 +198,12 @@
     "mideast",
     "syria"
    ],
-   "points": 7,
-   "persistentDropped": 6,
-   "newPoints": 1,
-   "newCells": 1,
-   "frpNew": 0.8,
-   "top": [
-    {
-     "lat": 33.27021,
-     "lon": 36.32542,
-     "frp": 0.82,
-     "sensor": "viirs_n20",
-     "time": "2026-12-28 23:50Z",
-     "cell": "33.3,36.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@36.32542,33.27021,11z"
-    }
-   ]
+   "points": 1,
+   "persistentDropped": 1,
+   "newPoints": 0,
+   "newCells": 0,
+   "frpNew": 0,
+   "top": []
   },
   "black_sea_crimea": {
    "label": "Crimea, Novorossiysk and the Kerch Strait",
@@ -895,6 +894,54 @@
    "new": false
   },
   {
+   "id": "O-972a66c4a740",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Holds Steady as Markets Await Fed Minutes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gold-holds-steady-as-markets-await-fed-minutes",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c1e14758fcbd",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Trump Says US is Holding ‘Extremely Good Talks’ with Cuba",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/trump-says-us-is-holding-a&#x6A9;extremely-good-talksa-with-cuba",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f5f1efe4eae6",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UN Warns of Worsening Plight of Displaced People in Gaza Due to Floods, Heavy Rainfall",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/un-warns-of-worsening-plight-of-displaced-people-in-gaza-due-to-floods-heavy-rainfall",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b3f6987bf591",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -922,54 +969,6 @@
    "lang": "en",
    "title": "China Hits New Record in 2026 for Space Launches",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/china-hits-new-record-in-2026-for-space-launches",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a97294720a2e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Arab Media Conference to Be Held in Tunisia in January",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/arab-media-conference-to-be-held-in-tunisia-in-january",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-07368ed37ee4",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Oil Prices Fall 1 percent at Settlement",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/oil-prices-fall-1-percent-at-settlement",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7a8bb4df0632",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Longines Hathab Announces Rider, Team Rankings After Ninth Round",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/longines-hathab-announces-rider-team-rankings-after-ninth-round",
    "published": "",
    "relevant": false,
    "new": false
@@ -1180,7 +1179,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478947/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7ace3fd126ab",
@@ -1196,7 +1195,7 @@
    "url": "https://omannews.gov.om/topics/ar/87/show/478946/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-db9e1356ec94",
@@ -1212,7 +1211,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e9c50127a400",
@@ -1226,86 +1225,6 @@
    "lang": "ar",
    "title": "الأسهم اليابانية ترتفع في التعاملات",
    "url": "https://omannews.gov.om/topics/ar/7/show/478944/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-696b7b75708a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيس الروسي: خلل تقني وراء سقوط الصاروخ في فنلندا.. والحادث لم يكن متعمدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478897/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-7a7bbf2f1145",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "النفط يرتفع مع تزايد المخاوف بشأن الإمدادات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478898/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-02846d9a1106",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذهب يرتفع مع ترقب محضر اجتماع الاحتياطي الاتحادي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478899/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d3f6f4a74330",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصين تحثّ أمريكا على مراعاة المخاوف المتعلقة بتشريعات الرقابة على الصادرات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478900/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d672bad78c09",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "12.5 مليار ريال عُماني مساهمة المؤسسات الخاصة في الناتج المحلي لسلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478901/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1324,6 +1243,86 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/478902/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-6d75d59d8d72",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "السيب والشباب في أبرز مواجهات الجولة الثانية عشرة من دوري جندال لكرة القدم",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478903/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-d861898cce78",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بمشاركة 18 ناديًا.. منافسات مثيرة في دوري الدرجتين الأولى والثانية للكرة الطائرة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478904/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7255282099ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "دوري كرة القدم الشاطئية يشهد انطلاقة تهديفية ومنافسة مفتوحة بين 7 أندية",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478905/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-1cff3844025d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع أسواق الأسهم الآسيوية",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478906/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f5fd7ca10e11",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استشهاد فلسطيني برصاص الاحتلال الإسرائيلي في الضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478907/ona",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1712,8 +1711,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 480 points in watch boxes",
-  "modis": "ok: 14 points in watch boxes",
+  "viirs_n20": "ok: 388 points in watch boxes",
+  "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 16 items",
