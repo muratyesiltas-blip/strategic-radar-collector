@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T03:06:05+00:00",
+ "generatedAt": "2026-12-30T05:05:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1167,7 +1167,7 @@
    "new": false
   },
   {
-   "id": "O-c282b63707cd",
+   "id": "O-2fd03d437102",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1176,14 +1176,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "تقييم الفرص الاستثمارية المرتبطة بالذكاء الاصطناعي في أمريكا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478943/ona",
+   "title": "الأمم المتحدة: الأمطار الغزيرة تفاقم معاناة النازحين في غزة",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478947/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-ac9a8dab4352",
+   "id": "O-7ace3fd126ab",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1192,30 +1192,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أنديةُ مصيرة وضنك والحمراء تحقّق الفوز في دوري الدرجة الأولى للكرة الطائرة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478942/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-edcbb560cd4b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"جوجل\" تتصدى لهجوم سيبراني استهدف بيئة اختبار /جيميناي/",
-   "url": "https://omannews.gov.om/topics/ar/86/show/478941/ona",
+   "title": "روسيا.. ابتكار جهاز لإزالة الخلايا السرطانية أثناء العملية الجراحية",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478946/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-06fa01957658",
+   "id": "O-db9e1356ec94",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1224,27 +1208,27 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم الأوروبيّة تواصل مكاسبها بدعم من الطّاقة والبنوك وسط ترقّب للتوتّرات الجيوسياسيّة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478940/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-fd6ee05a1889",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية ونظيره الإيراني يتبادلان هاتفيًّا الرؤى بشأن تطوّرات المشهد الإقليمي",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478896/ona",
+   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-e9c50127a400",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم اليابانية ترتفع في التعاملات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478944/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-696b7b75708a",
@@ -1325,6 +1309,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-90971f410965",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وجهةٌ متناميةٌ لاستضافة البطولات الرياضية الدولية",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478902/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-0bce51bfcd93",
@@ -1663,22 +1663,6 @@
    "new": false
   },
   {
-   "id": "O-3519f3168e17",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Majaheem Camels: A Heritage Breed Distinguished by Its Temperament and Color",
-   "url": "https://www.spa.gov.sa/en/N2766031",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-96e05d0a74de",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1706,6 +1690,22 @@
    "lang": "en",
    "title": "Environment Ministry Launches Year of Water 2027 Identity",
    "url": "https://www.spa.gov.sa/en/N2765276",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e283fb890655",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Tunisia Honors Saudi Arabia's Five-Year ALECSO Executive Council Presidency in First Initiative Since Organization's Founding",
+   "url": "https://www.spa.gov.sa/en/N2765269",
    "published": "",
    "relevant": false,
    "new": false
