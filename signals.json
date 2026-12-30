@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T07:05:30+00:00",
+ "generatedAt": "2026-12-30T09:05:19+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -894,7 +894,7 @@
    "new": false
   },
   {
-   "id": "O-972a66c4a740",
+   "id": "O-ddfb6903298c",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -903,14 +903,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Gold Holds Steady as Markets Await Fed Minutes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gold-holds-steady-as-markets-await-fed-minutes",
+   "title": "QNA 2026/ Qualitative Achievements, Digital Transformation, and Growing International Reach",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qna-2026-qualitative-achievements-digital-transformation-and-growing-international-reach",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c1e14758fcbd",
+   "id": "O-19d34cd8f548",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -919,14 +919,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Trump Says US is Holding ‘Extremely Good Talks’ with Cuba",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/trump-says-us-is-holding-a&#x6A9;extremely-good-talksa-with-cuba",
+   "title": "Dollar Near 22-Month High Before Fed Minutes",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/dollar-near-22-month-high-before-fed-minutes",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-f5f1efe4eae6",
+   "id": "O-94f4206b0ea2",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -935,14 +935,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "UN Warns of Worsening Plight of Displaced People in Gaza Due to Floods, Heavy Rainfall",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/un-warns-of-worsening-plight-of-displaced-people-in-gaza-due-to-floods-heavy-rainfall",
+   "title": "QSE Index Opens Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qse-index-opens-lower",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-b3f6987bf591",
+   "id": "O-da3c97053fad",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -951,14 +951,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Gold Falls More Than 1 Percent",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gold-falls-more-than-1-percent",
+   "title": "AETCGS Director to QNA: 17,000 Personnel Benefited from Training Programs",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/aetcgs-director-to-qna-17000-personnel-benefited-from-training-programs",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-b779a164a5c0",
+   "id": "O-bbb8e07d29a8",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -967,11 +967,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "China Hits New Record in 2026 for Space Launches",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/china-hits-new-record-in-2026-for-space-launches",
+   "title": "4.9-Magnitude Earthquake Strikes Northern Japan",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/49-magnitude-earthquake-strikes-northern-japan",
    "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-fc8d5eeea45e",
@@ -1150,7 +1150,7 @@
    "new": false
   },
   {
-   "id": "O-0feff5bf36f8",
+   "id": "O-d6763ed91ec9",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1159,14 +1159,94 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السلطان يُصدر مرسومين سلطانيين",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478923/ona",
+   "title": "توقيع 4 اتفاقيات استثمارية بأكثر من 3.5 مليون ريال عُماني في محافظة جنوب الباطنة",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478954/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0b9c0f9fdd5f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض دولارين أمريكيين و81 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478953/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-1637592636ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من خادم الحرمين الشريفين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478952/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-64f4138cd35b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إطلاق بوابة وطنية للإسقاطات السكانية والاحتياجات التنموية حتى عام 2040",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478951/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-daf061bf2e3a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب تعلن جاهزية المرحلة الأولى من ميدان الفروسية بولاية صور",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478949/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ca1f9096dbbf",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فريق بحثي بجامعة السلطان قابوس يكتشف ستة أنواع جديدة من الفطريات على مستوى العالم",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478914/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-2fd03d437102",
+   "id": "O-977a791c0213",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1175,14 +1255,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمم المتحدة: الأمطار الغزيرة تفاقم معاناة النازحين في غزة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478947/ona",
+   "title": "بدء أعمال ملتقى الذكاء الاصطناعي في العمل الدبلوماسي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478915/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-7ace3fd126ab",
+   "id": "O-f0c4a50f4fa2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1191,14 +1271,46 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "روسيا.. ابتكار جهاز لإزالة الخلايا السرطانية أثناء العملية الجراحية",
-   "url": "https://omannews.gov.om/topics/ar/87/show/478946/ona",
+   "title": "المتحف الوطني يفتتح معرض «على درب اللُّبان: مجموعة الصباح الآثارية»",
+   "url": "https://omannews.gov.om/topics/ar/115/show/478916/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3d657522e368",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بعد غدٍ.. بدء امتحانات دبلوم التعليم العام للفصل الدراسي الأول",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478917/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4cb6eccabd7d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الاحتلال الاسرائيلي يهدم منشآت تجارية ويعتقل فلسطينيين بالضفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478918/ona",
    "published": "",
    "relevant": true,
    "new": false
   },
   {
-   "id": "O-db9e1356ec94",
+   "id": "O-6deaffc59d77",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1207,30 +1319,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-e9c50127a400",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم اليابانية ترتفع في التعاملات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478944/ona",
+   "title": "الأمم المتحدة تحذر من اتساع نطاق النزاع في السودان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478919/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-90971f410965",
+   "id": "O-a4bafb12c9c4",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1239,90 +1335,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "سلطنة عُمان وجهةٌ متناميةٌ لاستضافة البطولات الرياضية الدولية",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478902/ona",
+   "title": "المجلس العُماني للاختصاصات الطبية يحتفي بمرور 20 عامًا على تأسيسه",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478950/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-6d75d59d8d72",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "السيب والشباب في أبرز مواجهات الجولة الثانية عشرة من دوري جندال لكرة القدم",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478903/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-d861898cce78",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بمشاركة 18 ناديًا.. منافسات مثيرة في دوري الدرجتين الأولى والثانية للكرة الطائرة",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478904/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-7255282099ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "دوري كرة القدم الشاطئية يشهد انطلاقة تهديفية ومنافسة مفتوحة بين 7 أندية",
-   "url": "https://omannews.gov.om/topics/ar/8/show/478905/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-1cff3844025d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع أسواق الأسهم الآسيوية",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478906/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f5fd7ca10e11",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهاد فلسطيني برصاص الاحتلال الإسرائيلي في الضفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478907/ona",
-   "published": "",
-   "relevant": true,
    "new": true
   },
   {
@@ -1390,54 +1406,6 @@
    "new": false
   },
   {
-   "id": "O-3d657522e368",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بعد غدٍ.. بدء امتحانات دبلوم التعليم العام للفصل الدراسي الأول",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478917/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-977a791c0213",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بدء أعمال ملتقى الذكاء الاصطناعي في العمل الدبلوماسي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478915/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ca1f9096dbbf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فريق بحثي بجامعة السلطان قابوس يكتشف ستة أنواع جديدة من الفطريات على مستوى العالم",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478914/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-c1f06d113b1a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1502,6 +1470,22 @@
    "new": false
   },
   {
+   "id": "O-e67bbcfbe202",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تشغيل مشروعين لتحويل الغاز الحيوي الناتج عن المرادم الهندسية إلى طاقة كهربائية",
+   "url": "https://omannews.gov.om/topics/ar/121/show/478948/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-bd85b6709ab9",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1547,6 +1531,22 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/478921/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-db9e1356ec94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
