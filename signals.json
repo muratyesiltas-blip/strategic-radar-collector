@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:57:30+00:00",
+ "generatedAt": "2026-12-30T13:07:02+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1175,6 +1175,166 @@
    "new": false
   },
   {
+   "id": "O-7430732d42a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-789ad3114972",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c301347a51f5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جهاز الاستثمار العُماني يعزّز حضوره في آسيا الوسطى",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478969/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-674fd9bde474",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.57 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478968/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c1f06d113b1a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a886a391c5b5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تشارك في الندوة الدولية للأمانة العامة لدور وهيئات الإفتاء في العالم بالقاهرة",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478931/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0bce51bfcd93",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تنفيذ التمرين الوطني \"الدرع الشامل 3 / 2026\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478932/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3e439047672b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روسيا وأوكرانيا ستجريان عملية تبادل أسرى حرب هذا الأسبوع",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478933/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-4cac3bc765a8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل ثلاثة أشخاص في هجوم روسي على منطقة زابوريجيا الأوكرانية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478934/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-e6eb36a9ff19",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان تدشّن 3 مشروعات للطاقة المتجددة بقدرة إجمالية تبلغ 327 ميجاواط",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478935/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-4814757294ce",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1186,150 +1346,6 @@
    "lang": "ar",
    "title": "مجموعة الصداقة البرلمانية العُمانية البولندية بمجلس الدولة تستعرض برنامج عملها",
    "url": "https://omannews.gov.om/topics/ar/3/show/478966/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4d68b208aaaa",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا انهيار مبنى سكني في ألمانيا إلى ثمانية أشخاص",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478965/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-06806471736f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذهب يستقر قرب أدنى مستوياته في شهر",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478964/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a0bb5d06e570",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار يستقر قرب أعلى مستوياته في 22 شهرًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478963/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-77dc868f2705",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جنوب الباطنة تعزز خدمات الكشف المبكر عن سرطان الثدي بافتتاح وحدتين جديدتين",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478922/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-5ce1c4c85f32",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق منخفضًا بنسبة 0.45 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478924/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3397379129c1",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزير الخارجية يلتقي رئيس جمهورية تتارستان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478925/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bd85b6709ab9",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مناقشة عدد من المشروعات الاقتصادية بمحافظة شمال الباطنة",
-   "url": "https://omannews.gov.om/topics/ar/120/show/478926/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f12ad37fc015",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اليونيسف: 203 ملايين طفل سيحتاجون إلى مساعدات إنسانية في 2027",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478927/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-28f769bbbf95",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الصين تسجل رقمًا قياسيًّا في المهمات الفضائية لعام 2026",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478928/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1399,54 +1415,6 @@
    "new": false
   },
   {
-   "id": "O-0bce51bfcd93",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تنفيذ التمرين الوطني \"الدرع الشامل 3 / 2026\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478932/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a886a391c5b5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في الندوة الدولية للأمانة العامة لدور وهيئات الإفتاء في العالم بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478931/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c1f06d113b1a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-746ca6e94bea",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1493,6 +1461,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-78311482ad20",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
+   "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-de8eb97a3e94",
@@ -1556,6 +1540,22 @@
    "url": "https://omannews.gov.om/topics/ar/124/show/478955/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-db9e1356ec94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
