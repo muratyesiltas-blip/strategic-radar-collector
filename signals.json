@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:06:57+00:00",
+ "generatedAt": "2026-12-30T17:06:49+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -913,7 +913,7 @@
    "new": false
   },
   {
-   "id": "O-9718de3596b5",
+   "id": "O-29b9de143b45",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -922,14 +922,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Muscat Stock Exchange Index Closes Higher",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/muscat-stock-exchange-index-closes-higher",
+   "title": "US Stocks Open Mixed",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/us-stocks-open-mixed",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-98a50c7a1c5b",
+   "id": "O-e634b3af4433",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -938,14 +938,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Switzerland Says Ready to Mediate Between US, Cuba",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/switzerland-says-ready-to-mediate-between-us-cuba",
+   "title": "Qatari Sport in 2026: Exceptional Achievements.. Cementing Doha's Position As Global Sports Capital",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatari-sport-in-2026-exceptional-achievements-cementing-dohas-position-as-global-sports-capital",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-37bd0d0a7707",
+   "id": "O-67b3fb66d83f",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -954,14 +954,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Sheikh Hamad Award for Translation Opens Nominations for 13th Edition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/sheikh-hamad-award-for-translation-opens-nominations-for-13th-edition",
+   "title": "Germany Says Two-State Solution a Must, Demands End to West Bank Settler Violence",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/germany-says-two-state-solution-a-must-demands-end-to-west-bank-settler-violence",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-839078ebac0d",
+   "id": "O-fb5ad0cf1c61",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -970,14 +970,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Ukrainian President Accuses Russia of Attacking Country's Power Infrastructure",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/ukrainian-president-accuses-russia-of-attacking-countrys-power-infrastructure",
+   "title": "Iraqi Security Forces Apprehend Three ISIS Operatives in Northern Iraq",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/iraqi-security-forces-apprehend-three-isis-operatives-in-northern-iraq",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-6f58ac6bf99d",
+   "id": "O-bb34e41a0982",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -986,8 +986,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Russia's LNG Exports Surge 12.5 Percent",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/russias-lng-exports-surge-125-percent",
+   "title": "Russia, Ukraine Exchange 350 POWs Each",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/russia-ukraine-exchange-350-pows-each",
    "published": "",
    "relevant": true,
    "new": true
@@ -1089,22 +1089,6 @@
    "new": false
   },
   {
-   "id": "O-bc50a9995cfa",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatari Anti-Doping Expert Appointed to WADA's Education Committee",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatari-anti-doping-expert-appointed-to-wadas-education-committee",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-3865703f8198",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1169,7 +1153,7 @@
    "new": false
   },
   {
-   "id": "O-2faf6ecc48b8",
+   "id": "O-149bfd91746a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1178,11 +1162,59 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مجلس أمناء جائزة السلطان قابوس للثقافة والفنون والآداب يناقش استعدادات انطلاق الدورة الـ14",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
+   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-3ece2dbbfe8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-270f1b718069",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روسيا وأوكرانيا تتبادلان أسرى الحرب",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478979/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-f93ec6682f61",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل ستة أشخاص جراء انهيار مبنى شرق باكستان",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478978/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-203d973421db",
@@ -1198,86 +1230,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478977/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-3a43b748987f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سويسرا تعرب عن استعدادها للوساطة بين أمريكا وكوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478976/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f52064133157",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنخفض الجوي في قطاع غزة يهدد مئات آلاف الأسر ويلحق أضرارًا جسيمة بمخيمات النزوح",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478975/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-ad4a7598c22c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تركيا تعلن مغادرة منظومة الدفاع الجوي الروسية \"إس-400\" أراضيها",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478974/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-e6eb36a9ff19",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تدشّن 3 مشروعات للطاقة المتجددة بقدرة إجمالية تبلغ 327 ميجاواط",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478935/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-899834ad5b6c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنةُ عُمان تدعو إلى تغليب الحوار والدبلوماسيّة لاحتواء التوتّرات الحدوديّة بين السّودان وإثيوبيا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478936/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1345,6 +1297,38 @@
    "new": false
   },
   {
+   "id": "O-ac9a8dab4352",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أنديةُ مصيرة وضنك والحمراء تحقّق الفوز في دوري الدرجة الأولى للكرة الطائرة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/478942/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c282b63707cd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تقييم الفرص الاستثمارية المرتبطة بالذكاء الاصطناعي في أمريكا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478943/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-4814757294ce",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1372,6 +1356,22 @@
    "lang": "ar",
    "title": "هيئة الدفاع المدني والإسعاف تحتفل بتخريج عدد من الدورات التخصصية التأسيسية",
    "url": "https://omannews.gov.om/topics/ar/3/show/478962/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2faf6ecc48b8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس أمناء جائزة السلطان قابوس للثقافة والفنون والآداب يناقش استعدادات انطلاق الدورة الـ14",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1420,22 +1420,6 @@
    "lang": "ar",
    "title": "المجلس العُماني للاختصاصات الطبية يحتفي بمرور 20 عامًا على تأسيسه",
    "url": "https://omannews.gov.om/topics/ar/3/show/478950/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0bce51bfcd93",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تنفيذ التمرين الوطني \"الدرع الشامل 3 / 2026\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478932/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1569,6 +1553,22 @@
    "new": false
   },
   {
+   "id": "O-10238a345212",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Wadi Fatimah Showcases Centuries of Agriculture and Water Management",
+   "url": "https://www.spa.gov.sa/en/N2768480",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-e482491ef6ac",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1580,22 +1580,6 @@
    "lang": "en",
    "title": "Miqat Dhu Al-Hulayfah Mosque in Madinah Welcomes over 20 Million Visitors in 2026",
    "url": "https://www.spa.gov.sa/en/N2768378",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-6bcd405ec832",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah Season Launches Winter Wonderland with Diverse Entertainment Experiences",
-   "url": "https://www.spa.gov.sa/en/N2767604",
    "published": "",
    "relevant": false,
    "new": false
@@ -1713,7 +1697,7 @@
    "new": false
   },
   {
-   "id": "O-9ca71ede86df",
+   "id": "O-01c959575586",
    "kind": "official",
    "source": "Saudi Press Agency",
    "domain": "spa.gov.sa",
@@ -1722,8 +1706,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Environment Ministry Launches Year of Water 2027 Identity",
-   "url": "https://www.spa.gov.sa/en/N2765276",
+   "title": "From Mexico’s Pyramids to the Eiffel Tower and Samarkand’s Domes: World-Famous Landmarks Come Together at Boulevard World During Riyadh Season",
+   "url": "https://www.spa.gov.sa/en/N2764371",
    "published": "",
    "relevant": false,
    "new": false
@@ -1734,7 +1718,7 @@
   "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
