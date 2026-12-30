@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:04:58+00:00",
+ "generatedAt": "2026-12-30T23:06:43+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -513,6 +513,22 @@
    "new": false
   },
   {
+   "id": "O-a390e2d87073",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 263, 30 December 2026, Regarding the Escalating Terrorist Attacks in the North of Mozambique",
+   "url": "http://www.mfa.gov.tr/no_-263_-mozambik-in-kuzeyinde-artan-teror-saldirilari-hk.en.mfa",
+   "published": "Wed, 30 Dec 2026 20:32:18 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-f9993b86472f",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -897,20 +913,52 @@
    "new": false
   },
   {
-   "id": "O-775e6526c7e4",
+   "id": "O-21c81407bcf5",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "No: 245, 12 December 2026, Regarding the Attack Targeting the Islamic Center in the United States",
-   "url": "http://www.mfa.gov.tr/no_-245_-abd-deki-islam-merkezi-ne-yonelik-saldiri-hk.en.mfa",
-   "published": "Wed, 16 Dec 2026 12:24:04 GMT",
+   "title": "US Stocks Close Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/us-stocks-close-lower",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-481bcf88d3c3",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Lebanese Army Says No Weapons Found in Israeli-Targeted Bus",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/lebanese-army-says-no-weapons-found-in-israeli-targeted-bus",
+   "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-b7ee36648392",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "MECC: Nature Reserves Cover 26.2 Percent of Country's Area",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/mecc-nature-reserves-cover-262-percent-of-countrys-area",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-69ccdae2c668",
@@ -926,7 +974,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/arab-league-calls-for-ramadan-ceasefire-across-region",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e5f32acbc6ee",
@@ -940,54 +988,6 @@
    "lang": "en",
    "title": "Two Palestinians Killed in Israeli Air Strike on Central Gaza",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/two-palestinians-killed-in-israeli-air-strike-on-central-gaza",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-2ee2e79cea65",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "US, Russia Leaders Discuss Ukraine Peace Efforts in Phone Call",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/us-russia-leaders-discuss-ukraine-peace-efforts-in-phone-call",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-f84ec0492b0e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Bayyin Grine Wins Umm Al Zubar Cup as Hamad Al Jehani Lands Treble",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/al-bayyin-grine-wins-umm-al-zubar-cup-as-hamad-al-jehani-lands-treble",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b8e9ec7c05db",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Israeli Forces Raid Southern Syria, Target Farmland",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/israeli-forces-raid-southern-syria-target-farmland",
    "published": "",
    "relevant": true,
    "new": false
@@ -1052,22 +1052,6 @@
    "lang": "en",
    "title": "GTA Announces Tax Return Filing Period for 2026 Financial Year",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gta-announces-tax-return-filing-period-for-2026-financial-year",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-37bd0d0a7707",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Sheikh Hamad Award for Translation Opens Nominations for 13th Edition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/sheikh-hamad-award-for-translation-opens-nominations-for-13th-edition",
    "published": "",
    "relevant": false,
    "new": false
@@ -1198,7 +1182,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/478988/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-09428e0ca3db",
@@ -1665,22 +1649,6 @@
    "new": false
   },
   {
-   "id": "O-c84d6f319153",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jazan's Beaches, Islands Open Prospects for Marine Tourism",
-   "url": "https://www.spa.gov.sa/en/N2766504",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-0ba317e8d963",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1734,9 +1702,9 @@
   "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
-  "spa": "ok: 10 items"
+  "spa": "ok: 9 items"
  }
 }
