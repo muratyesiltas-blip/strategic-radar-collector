@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:06:49+00:00",
+ "generatedAt": "2026-12-30T19:07:03+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -524,7 +524,7 @@
    "lang": "en",
    "title": "No: 262, 28 December 2026, Regarding the Developments in Cuba",
    "url": "http://www.mfa.gov.tr/no_-262_-kuba-da-yasanan-gelismeler-hk.en.mfa",
-   "published": "Tue, 29 Dec 2026 10:44:42 GMT",
+   "published": "Tue, 29 Dec 2026 18:16:21 GMT",
    "relevant": true,
    "new": false
   },
@@ -780,7 +780,7 @@
    "lang": "en",
    "title": "No: 250, 17 December 2026, Regarding the Visit of H.E. Hakan Fidan, Minister of Foreign Affairs of the Republic of Türkiye, to Germany",
    "url": "http://www.mfa.gov.tr/no_-250_-sayin-bakanimizin-almanya-yi-ziyareti-hk.en.mfa",
-   "published": "Fri, 18 Dec 2026 10:42:37 GMT",
+   "published": "Tue, 29 Dec 2026 18:12:58 GMT",
    "relevant": true,
    "new": false
   },
@@ -796,7 +796,7 @@
    "lang": "en",
    "title": "No: 249, 16 December 2026, Regarding Israel’s Attack on an UNDOF Observation Post in Southern Syria",
    "url": "http://www.mfa.gov.tr/no_-249_-israil-in-suriye-nin-guneyindeki-undof-gozlem-noktasini-hedef-alan-saldirisi-hk.en.mfa",
-   "published": "Thu, 17 Dec 2026 08:10:35 GMT",
+   "published": "Tue, 29 Dec 2026 18:08:56 GMT",
    "relevant": true,
    "new": false
   },
@@ -913,7 +913,7 @@
    "new": false
   },
   {
-   "id": "O-29b9de143b45",
+   "id": "O-590106087f49",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -922,8 +922,72 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "US Stocks Open Mixed",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/us-stocks-open-mixed",
+   "title": "Prime Minister Sends Congratulations to Ruler of Sharjah on Success of Surgical Procedure",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/prime-minister-sends-congratulations-to-ruler-of-sharjah-on-success-of-surgical-procedure",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ea806ad24f14",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Deputy Amir Sends Congratulations to Ruler of Sharjah on Success of Surgical Procedure",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/hh-the-deputy-amir-sends-congratulations-to-ruler-of-sharjah-on-success-of-surgical-procedure",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0f8c05d0ff0c",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "HH the Amir Sends Congratulations to Ruler of Sharjah on Success of Surgical Procedure",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/hh-the-amir-sends-congratulations-to-ruler-of-sharjah-on-success-of-surgical-procedure",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4d7d3a89f3e6",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Pakistan Says Six Militants Killed in Security Operations",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/pakistan-says-six-militants-killed-in-security-operations",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-90f9d1db8e14",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "European Stocks Edge Higher at Close",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/european-stocks-edge-higher-at-close",
    "published": "",
    "relevant": false,
    "new": true
@@ -942,10 +1006,10 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatari-sport-in-2026-exceptional-achievements-cementing-dohas-position-as-global-sports-capital",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-67b3fb66d83f",
+   "id": "O-ddfb6903298c",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -954,14 +1018,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Germany Says Two-State Solution a Must, Demands End to West Bank Settler Violence",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/germany-says-two-state-solution-a-must-demands-end-to-west-bank-settler-violence",
+   "title": "QNA 2026/ Qualitative Achievements, Digital Transformation, and Growing International Reach",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qna-2026-qualitative-achievements-digital-transformation-and-growing-international-reach",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b4cb0bc2c1a1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Media City Qatar Earns IAMT Global Alliance Award, Marking a Year of International Recognition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/media-city-qatar-earns-iamt-global-alliance-award-marking-a-year-of-international-recognition",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-fb5ad0cf1c61",
+   "id": "O-8e4fb4bd9ceb",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -970,14 +1050,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Iraqi Security Forces Apprehend Three ISIS Operatives in Northern Iraq",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/iraqi-security-forces-apprehend-three-isis-operatives-in-northern-iraq",
+   "title": "GTA Announces Tax Return Filing Period for 2026 Financial Year",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gta-announces-tax-return-filing-period-for-2026-financial-year",
    "published": "",
-   "relevant": true,
+   "relevant": false,
    "new": true
   },
   {
-   "id": "O-bb34e41a0982",
+   "id": "O-37bd0d0a7707",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -986,14 +1066,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Russia, Ukraine Exchange 350 POWs Each",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/russia-ukraine-exchange-350-pows-each",
+   "title": "Sheikh Hamad Award for Translation Opens Nominations for 13th Edition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/sheikh-hamad-award-for-translation-opens-nominations-for-13th-edition",
    "published": "",
-   "relevant": true,
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7002930cff21",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QM Winds Down 2026 by Adding Slate of Global Awards to Credit",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qm-winds-down-2026-by-adding-slate-of-global-awards-to-credit",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
-   "id": "O-fc8d5eeea45e",
+   "id": "O-3ebafd0de342",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1002,91 +1098,27 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Minister of Interior Meets Commander of Turkiye's Gendarmerie General Command",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/minister-of-interior-meets-commander-of-turkiyes-gendarmerie-general-command",
+   "title": "Qatar National Library Unveils Wide-Ranging January Events",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatar-national-library-unveils-wide-ranging-january-events",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-90ea72a22e37",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Coalition Announces Downing Two Cruise Missiles, Two Drones Over Saudi Arabia",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/coalition-announces-downing-two-cruise-missiles-two-drones-over-saudi-arabia",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-43a5541ef9a5",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Call with Georgia's Deputy Prime Minister, Foreign Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-state-for-foreign-affairs-holds-call-with-georgias-deputy-prime-minister-foreign-minister",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-fb1e87c4456e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of Sports and Youth Honors Winners of Founder Sheikh Jassim bin Mohammed bin Thani Festival for Purebred Arabian Camels",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/minister-of-sports-and-youth-honors-winners-of-founder-sheikh-jassim-bin-mohammed-bin-thani-festival-for-purebred-arabian-camels",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bbf2322a2791",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "MOPH Launches Health Research Regulation Department's Online Portal",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/moph-launches-health-research-regulation-departments-online-portal",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e99dd265a0ed",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Ecuador's Vice President Meets Qatar's Ambassador",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/ecuadors-vice-president-meets-qatars-ambassador",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ab260f159c75",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Post, Ahlibank Sign Agreement to Use Electric Vehicles in Delivery Services to Support Sustainability",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/29/qatar-post-ahlibank-sign-agreement-to-use-electric-vehicles-in-delivery-services-to-support-sustainability",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-3865703f8198",
@@ -1105,7 +1137,7 @@
    "new": false
   },
   {
-   "id": "O-e716d5bfe5be",
+   "id": "O-5f0d835d68e3",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1114,14 +1146,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar Honors Winners of North American International Quran Competition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/qatar-honors-winners-of-north-american-international-quran-competition",
+   "title": "German Building Collapse in Leverkusen Death Toll Rises to 8",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/german-building-collapse-in-leverkusen-death-toll-rises-to-8",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-79f6f6f801a1",
+   "id": "O-98a50c7a1c5b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1130,24 +1162,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatari Camels Win Two Jatha'a Cups at 11th King Abdulaziz Camel Festival",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/26/qatari-camels-win-two-jathaa-cups-at-11th-king-abdulaziz-camel-festival",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0a70dea7f2f0",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Al Sadd, Al Arabi Complete Qatar Men's Basketball League Semis Line-up",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/27/al-sadd-al-arabi-complete-qatar-mens-basketball-league-semis-line-up",
+   "title": "Switzerland Says Ready to Mediate Between US, Cuba",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/switzerland-says-ready-to-mediate-between-us-cuba",
    "published": "",
    "relevant": false,
    "new": false
@@ -1166,10 +1182,10 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-3ece2dbbfe8b",
+   "id": "O-b534d1937afa",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1178,91 +1194,59 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "title": "أرباح تكرير وقود الطائرات بأوروبا تتراجع لمستويات ما قبل الحرب الأمريكية على إيران",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478984/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-6b415f0b97ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الكرملين: محادثات سلام مُحتملة مع أوكرانيا في يناير المقبل",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478986/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-d84bee4c9c77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 15 شخصًا في هجوم أوكراني على منطقة كورسك الروسيّة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478985/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-d26d967b0562",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "موجة هجمات سيبرانية في نهاية العام تدفع البنوك العالمية لتشديد دفاعاتها",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478983/ona",
    "published": "",
    "relevant": false,
    "new": true
-  },
-  {
-   "id": "O-270f1b718069",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا وأوكرانيا تتبادلان أسرى الحرب",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478979/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-f93ec6682f61",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل ستة أشخاص جراء انهيار مبنى شرق باكستان",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478978/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-203d973421db",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استشهاد فلسطيني متأثرًا بإصابته في قصف للاحتلال الإسرائيلي شمال قطاع غزة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478977/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-e8ae612badec",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلسُ الأمن الدولي يناقش الهجوم الأمريكي على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478937/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bf4655a730dd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اعتقالاتٌ واسعةٌ للاحتلال الإسرائيلي تطال 30 فلسطينيًّا في الضّفة الغربية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478939/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
   },
   {
    "id": "O-06fa01957658",
@@ -1327,6 +1311,54 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-e9c50127a400",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم اليابانية ترتفع في التعاملات",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478944/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-db9e1356ec94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-b43fc7a1d5f5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-4814757294ce",
@@ -1409,22 +1441,6 @@
    "new": false
   },
   {
-   "id": "O-a4bafb12c9c4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المجلس العُماني للاختصاصات الطبية يحتفي بمرور 20 عامًا على تأسيسه",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478950/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-c1f06d113b1a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1489,6 +1505,22 @@
    "new": false
   },
   {
+   "id": "O-3ece2dbbfe8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-7430732d42a6",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1537,22 +1569,6 @@
    "new": false
   },
   {
-   "id": "O-de8eb97a3e94",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-10238a345212",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1566,7 +1582,7 @@
    "url": "https://www.spa.gov.sa/en/N2768480",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e482491ef6ac",
@@ -1718,7 +1734,7 @@
   "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
