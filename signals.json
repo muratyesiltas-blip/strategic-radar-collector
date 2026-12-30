@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:07:02+00:00",
+ "generatedAt": "2026-12-30T15:06:57+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -135,8 +135,8 @@
    "files": [
     "iran"
    ],
-   "points": 159,
-   "persistentDropped": 157,
+   "points": 160,
+   "persistentDropped": 158,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 5.8,
@@ -167,12 +167,22 @@
     "mideast",
     "gulf"
    ],
-   "points": 14,
+   "points": 15,
    "persistentDropped": 14,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 5.7,
+   "top": [
+    {
+     "lat": 15.21312,
+     "lon": 44.01028,
+     "frp": 5.7,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 10:45Z",
+     "cell": "15.2,44.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.01028,15.21312,11z"
+    }
+   ]
   },
   "iraq_kurdistan": {
    "label": "Qandil, Duhok and the Iraq-Türkiye border belt",
@@ -207,8 +217,8 @@
     "mideast",
     "syria"
    ],
-   "points": 1,
-   "persistentDropped": 1,
+   "points": 3,
+   "persistentDropped": 3,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -903,7 +913,7 @@
    "new": false
   },
   {
-   "id": "O-ddfb6903298c",
+   "id": "O-9718de3596b5",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -912,14 +922,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QNA 2026/ Qualitative Achievements, Digital Transformation, and Growing International Reach",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qna-2026-qualitative-achievements-digital-transformation-and-growing-international-reach",
+   "title": "Muscat Stock Exchange Index Closes Higher",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/muscat-stock-exchange-index-closes-higher",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-19d34cd8f548",
+   "id": "O-98a50c7a1c5b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -928,14 +938,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Dollar Near 22-Month High Before Fed Minutes",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/dollar-near-22-month-high-before-fed-minutes",
+   "title": "Switzerland Says Ready to Mediate Between US, Cuba",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/switzerland-says-ready-to-mediate-between-us-cuba",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-94f4206b0ea2",
+   "id": "O-37bd0d0a7707",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -944,14 +954,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "QSE Index Opens Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qse-index-opens-lower",
+   "title": "Sheikh Hamad Award for Translation Opens Nominations for 13th Edition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/sheikh-hamad-award-for-translation-opens-nominations-for-13th-edition",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-da3c97053fad",
+   "id": "O-839078ebac0d",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -960,27 +970,27 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "AETCGS Director to QNA: 17,000 Personnel Benefited from Training Programs",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/aetcgs-director-to-qna-17000-personnel-benefited-from-training-programs",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-bbb8e07d29a8",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "4.9-Magnitude Earthquake Strikes Northern Japan",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/49-magnitude-earthquake-strikes-northern-japan",
+   "title": "Ukrainian President Accuses Russia of Attacking Country's Power Infrastructure",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/ukrainian-president-accuses-russia-of-attacking-countrys-power-infrastructure",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-6f58ac6bf99d",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Russia's LNG Exports Surge 12.5 Percent",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/russias-lng-exports-surge-125-percent",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-fc8d5eeea45e",
@@ -1175,7 +1185,7 @@
    "new": false
   },
   {
-   "id": "O-7430732d42a6",
+   "id": "O-203d973421db",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1184,126 +1194,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-789ad3114972",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c301347a51f5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جهاز الاستثمار العُماني يعزّز حضوره في آسيا الوسطى",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478969/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-674fd9bde474",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.57 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478968/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c1f06d113b1a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a886a391c5b5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان تشارك في الندوة الدولية للأمانة العامة لدور وهيئات الإفتاء في العالم بالقاهرة",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478931/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0bce51bfcd93",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تنفيذ التمرين الوطني \"الدرع الشامل 3 / 2026\"",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478932/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3e439047672b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا وأوكرانيا ستجريان عملية تبادل أسرى حرب هذا الأسبوع",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478933/ona",
+   "title": "استشهاد فلسطيني متأثرًا بإصابته في قصف للاحتلال الإسرائيلي شمال قطاع غزة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478977/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-4cac3bc765a8",
+   "id": "O-3a43b748987f",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1312,11 +1210,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مقتل ثلاثة أشخاص في هجوم روسي على منطقة زابوريجيا الأوكرانية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478934/ona",
+   "title": "سويسرا تعرب عن استعدادها للوساطة بين أمريكا وكوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478976/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f52064133157",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنخفض الجوي في قطاع غزة يهدد مئات آلاف الأسر ويلحق أضرارًا جسيمة بمخيمات النزوح",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478975/ona",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-ad4a7598c22c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تركيا تعلن مغادرة منظومة الدفاع الجوي الروسية \"إس-400\" أراضيها",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478974/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-e6eb36a9ff19",
@@ -1332,6 +1262,86 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478935/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-899834ad5b6c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنةُ عُمان تدعو إلى تغليب الحوار والدبلوماسيّة لاحتواء التوتّرات الحدوديّة بين السّودان وإثيوبيا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478936/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e8ae612badec",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلسُ الأمن الدولي يناقش الهجوم الأمريكي على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478937/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-bf4655a730dd",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اعتقالاتٌ واسعةٌ للاحتلال الإسرائيلي تطال 30 فلسطينيًّا في الضّفة الغربية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478939/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-06fa01957658",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبيّة تواصل مكاسبها بدعم من الطّاقة والبنوك وسط ترقّب للتوتّرات الجيوسياسيّة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478940/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-edcbb560cd4b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"جوجل\" تتصدى لهجوم سيبراني استهدف بيئة اختبار /جيميناي/",
+   "url": "https://omannews.gov.om/topics/ar/86/show/478941/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1415,6 +1425,38 @@
    "new": false
   },
   {
+   "id": "O-0bce51bfcd93",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تنفيذ التمرين الوطني \"الدرع الشامل 3 / 2026\"",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478932/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c1f06d113b1a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-746ca6e94bea",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1463,6 +1505,38 @@
    "new": false
   },
   {
+   "id": "O-7430732d42a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-789ad3114972",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-78311482ad20",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1476,7 +1550,7 @@
    "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-de8eb97a3e94",
@@ -1495,68 +1569,20 @@
    "new": false
   },
   {
-   "id": "O-f1c24510c613",
+   "id": "O-e482491ef6ac",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "ملتقى حوكمة التشغيل ببدية يوصي بصياغة عقد العمل الرقمي الموحّد",
-   "url": "https://omannews.gov.om/topics/ar/126/show/478960/ona",
+   "lang": "en",
+   "title": "Miqat Dhu Al-Hulayfah Mosque in Madinah Welcomes over 20 Million Visitors in 2026",
+   "url": "https://www.spa.gov.sa/en/N2768378",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-72c0036e59f4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جامعة الشرقية ووزارة العمل توقعان مذكرة تعاون في مجال التدريب والتأهيل",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478956/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3bce37fa1adc",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنطقة الاقتصادية الخاصة بالظاهرة تعزز الاستثمار الصناعي واللوجستي وتدعم طموحات الشباب العُماني",
-   "url": "https://omannews.gov.om/topics/ar/124/show/478955/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-db9e1356ec94",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
+   "new": true
   },
   {
    "id": "O-6bcd405ec832",
@@ -1701,26 +1727,10 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-e283fb890655",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Tunisia Honors Saudi Arabia's Five-Year ALECSO Executive Council Presidency in First Initiative Since Organization's Founding",
-   "url": "https://www.spa.gov.sa/en/N2765269",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 410 points in watch boxes",
+  "viirs_n20": "ok: 414 points in watch boxes",
   "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
