@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:05:19+00:00",
+ "generatedAt": "2026-12-30T09:34:40+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -907,7 +907,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qna-2026-qualitative-achievements-digital-transformation-and-growing-international-reach",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-19d34cd8f548",
@@ -923,7 +923,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/dollar-near-22-month-high-before-fed-minutes",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-94f4206b0ea2",
@@ -939,7 +939,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qse-index-opens-lower",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-da3c97053fad",
@@ -955,7 +955,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/aetcgs-director-to-qna-17000-personnel-benefited-from-training-programs",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bbb8e07d29a8",
@@ -971,7 +971,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/49-magnitude-earthquake-strikes-northern-japan",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-fc8d5eeea45e",
@@ -1150,6 +1150,54 @@
    "new": false
   },
   {
+   "id": "O-645688a0a191",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-72c0036e59f4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جامعة الشرقية ووزارة العمل توقعان مذكرة تعاون في مجال التدريب والتأهيل",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478956/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3bce37fa1adc",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المنطقة الاقتصادية الخاصة بالظاهرة تعزز الاستثمار الصناعي واللوجستي وتدعم طموحات الشباب العُماني",
+   "url": "https://omannews.gov.om/topics/ar/124/show/478955/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-d6763ed91ec9",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1163,7 +1211,7 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/478954/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0b9c0f9fdd5f",
@@ -1177,70 +1225,6 @@
    "lang": "ar",
    "title": "سعر نفط عُمان ينخفض دولارين أمريكيين و81 سنتًا",
    "url": "https://omannews.gov.om/topics/ar/7/show/478953/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-1637592636ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يتلقى رسالة خطية من خادم الحرمين الشريفين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478952/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-64f4138cd35b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إطلاق بوابة وطنية للإسقاطات السكانية والاحتياجات التنموية حتى عام 2040",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478951/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-daf061bf2e3a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة الثقافة والرياضة والشباب تعلن جاهزية المرحلة الأولى من ميدان الفروسية بولاية صور",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478949/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ca1f9096dbbf",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فريق بحثي بجامعة السلطان قابوس يكتشف ستة أنواع جديدة من الفطريات على مستوى العالم",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478914/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1326,6 +1310,38 @@
    "new": false
   },
   {
+   "id": "O-4d899689219c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إدانات دولية ودعوات للجوء إلى الحوار بعد الهجوم العسكري على كوبا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478920/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-1637592636ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من خادم الحرمين الشريفين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478952/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-a4bafb12c9c4",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1339,7 +1355,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478950/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0bce51bfcd93",
@@ -1470,6 +1486,22 @@
    "new": false
   },
   {
+   "id": "O-daf061bf2e3a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "وزارة الثقافة والرياضة والشباب تعلن جاهزية المرحلة الأولى من ميدان الفروسية بولاية صور",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478949/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-e67bbcfbe202",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1483,7 +1515,7 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/478948/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bd85b6709ab9",
@@ -1515,38 +1547,6 @@
    "url": "https://omannews.gov.om/topics/ar/121/show/478922/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-291c135e33c2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وتتارستان تبحثان التعاون في القطاع البلدي",
-   "url": "https://omannews.gov.om/topics/ar/115/show/478921/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-db9e1356ec94",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
