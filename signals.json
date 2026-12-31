@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:07:31+00:00",
+ "generatedAt": "2026-12-31T15:06:20+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -72,8 +72,8 @@
    "files": [
     "iran"
    ],
-   "points": 61,
-   "persistentDropped": 53,
+   "points": 63,
+   "persistentDropped": 55,
    "newPoints": 8,
    "newCells": 4,
    "frpNew": 88.8,
@@ -970,6 +970,70 @@
    "new": false
   },
   {
+   "id": "O-c525cbba4570",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Financial Analyst to QNA: QSE Index Ends 2026 Lower Despite Rebounding Over 22% from Lowest Level of the Year",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/financial-analyst-to-qna-qse-index-ends-2026-lower-despite-rebounding-over-22-from-lowest-level-of-the-year",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e9d522e8ab44",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar National Library Ranked Third in World and First in Middle East",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-national-library-ranked-third-in-world-and-first-in-middle-east",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-37293216e778",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar in 2026: Ambitious Figures, Indicators Reflect Confident Path Toward Future",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-in-2026-ambitious-figures-indicators-reflect-confident-path-toward-future-report",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f804b6e79231",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Institute of Criminal Studies Conducts 108 Training Courses in 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/institute-of-criminal-studies-conducts-108-training-courses-in-2026",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-626a783e3599",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -983,71 +1047,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qse-index-closes-lower",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-8c6a8b5ccba3",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UDST Earns \"Great Place to Work\" Certification for Fifth Consecutive Year",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/udst-earns-great-place-to-work-certification-for-fifth-consecutive-year",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-22c9d5a34246",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Ministry of Foreign Affairs Organizes Workshop on Electronic Performance Evaluation Mechanism",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/ministry-of-foreign-affairs-organizes-workshop-on-electronic-performance-evaluation-mechanism",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-970ac2741123",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Strongly Condemns Renewed Israeli Attacks on Syria’s Daraa and Quneitra Countryside",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-strongly-condemns-renewed-israeli-attacks-on-syriaas-daraa-and-quneitra-countryside",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-1a201ad306fc",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QatarEnergy Announces Fuel Prices for 2027",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatarenergy-announces-fuel-prices-for-2027",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e634b3af4433",
@@ -1066,7 +1066,7 @@
    "new": false
   },
   {
-   "id": "O-b4cb0bc2c1a1",
+   "id": "O-22c9d5a34246",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1075,14 +1075,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Media City Qatar Earns IAMT Global Alliance Award, Marking a Year of International Recognition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/media-city-qatar-earns-iamt-global-alliance-award-marking-a-year-of-international-recognition",
+   "title": "Ministry of Foreign Affairs Organizes Workshop on Electronic Performance Evaluation Mechanism",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/ministry-of-foreign-affairs-organizes-workshop-on-electronic-performance-evaluation-mechanism",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-8e4fb4bd9ceb",
+   "id": "O-61ba1fc76eb7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1091,40 +1091,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "GTA Announces Tax Return Filing Period for 2026 Financial Year",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gta-announces-tax-return-filing-period-for-2026-financial-year",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b7ee36648392",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "MECC: Nature Reserves Cover 26.2 Percent of Country's Area",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/mecc-nature-reserves-cover-262-percent-of-countrys-area",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7002930cff21",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QM Winds Down 2026 by Adding Slate of Global Awards to Credit",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qm-winds-down-2026-by-adding-slate-of-global-awards-to-credit",
+   "title": "Minister of State for Foreign Affairs Holds Phone Call with Nepal's Foreign Secretary of Ministry of Foreign Affairs",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-nepals-foreign-secretary-of-ministry-of-foreign-affairs",
    "published": "",
    "relevant": false,
    "new": false
@@ -1141,6 +1109,22 @@
    "lang": "en",
    "title": "Qatar National Library Unveils Wide-Ranging January Events",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatar-national-library-unveils-wide-ranging-january-events",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b4cb0bc2c1a1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Media City Qatar Earns IAMT Global Alliance Award, Marking a Year of International Recognition",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/media-city-qatar-earns-iamt-global-alliance-award-marking-a-year-of-international-recognition",
    "published": "",
    "relevant": false,
    "new": false
@@ -1223,10 +1207,10 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/479009/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-3180188cf804",
+   "id": "O-f60829b1b73c",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1235,14 +1219,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "صندوق النقد العربي يتوقع تسارع نمو الاقتصادات العربية إلى 5.6% في 2027",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479012/ona",
+   "title": "فريق ليدز الإنجليزي يعلن تمديد عقد مدربه دانييل فاركه حتى 2029",
+   "url": "https://omannews.gov.om/topics/ar/8/show/479016/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-352bb1cddd44",
+   "id": "O-695cb07f6e0a",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1251,14 +1235,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.23 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479011/ona",
+   "title": "نادي ريال مدريد يكشف تفاصيل إصابة كورتوا وتقارير تحدد مدة غيابه",
+   "url": "https://omannews.gov.om/topics/ar/8/show/479015/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-25ae1ed24a1d",
+   "id": "O-ce1e300b5301",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1267,8 +1251,120 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "فبراير المقبل، بورصة مسقط تخفّض عمولات التداول بنسبة 37 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479010/ona",
+   "title": "ارتفاع أسعار الغاز في بورصات أوروبا بواقع 4%",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479014/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c4b6921424a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا العدوان الإسرائيلي على قطاع غزة إلى 75009 شهداء",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479013/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-149bfd91746a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f93ec6682f61",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل ستة أشخاص جراء انهيار مبنى شرق باكستان",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478978/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-270f1b718069",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "روسيا وأوكرانيا تتبادلان أسرى الحرب",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478979/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-3ece2dbbfe8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b43fc7a1d5f5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-cf43f2cb11be",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عقود المعادن الأساسيّة تنهي ديسمبر دون مستويات بداية العام",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478982/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1290,102 +1386,6 @@
    "new": false
   },
   {
-   "id": "O-149bfd91746a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7430732d42a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3cc8be58e346",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تايوان تسجل 281 وفاة و1125 إصابة شديدة بالإنفلونزا",
-   "url": "https://omannews.gov.om/topics/ar/87/show/478972/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-4bdfb7bee682",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "استقرار أسعار الغاز في أوروبا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478973/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ad4a7598c22c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تركيا تعلن مغادرة منظومة الدفاع الجوي الروسية \"إس-400\" أراضيها",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478974/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-f52064133157",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المنخفض الجوي في قطاع غزة يهدد مئات آلاف الأسر ويلحق أضرارًا جسيمة بمخيمات النزوح",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478975/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-d81f65c513b1",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1397,22 +1397,6 @@
    "lang": "ar",
    "title": "التواصل الحكومي يُطلق التقويم السنوي للقاءات الإعلامية الحكومية في 2027",
    "url": "https://omannews.gov.om/topics/ar/3/show/478998/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b43fc7a1d5f5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1461,22 +1445,6 @@
    "lang": "ar",
    "title": "مجلس أمناء جائزة السلطان قابوس للثقافة والفنون والآداب يناقش استعدادات انطلاق الدورة الـ14",
    "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-645688a0a191",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1562,7 +1530,7 @@
    "new": false
   },
   {
-   "id": "O-3ece2dbbfe8b",
+   "id": "O-7430732d42a6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1571,8 +1539,8 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1610,6 +1578,54 @@
    "new": false
   },
   {
+   "id": "O-31fd71a12960",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قوات الاحتلال الإسرائيلي تعتقل 42 فلسطينيًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479005/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-759ab570c718",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Dhimran Shrub Combines Environmental Value with Al-Baha's Folk Heritage",
+   "url": "https://www.spa.gov.sa/en/N2769239",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-41370e017ddb",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Dewdrops and Mist Transform Al-Baha's Winter Landscape",
+   "url": "https://www.spa.gov.sa/en/N2769182",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-de55307577a7",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1623,7 +1639,7 @@
    "url": "https://www.spa.gov.sa/en/N2769137",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-406f1da69640",
@@ -1639,7 +1655,7 @@
    "url": "https://www.spa.gov.sa/en/N2769067",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-10238a345212",
@@ -1736,46 +1752,14 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-0ba317e8d963",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Jeddah's Waterfronts Offer Scenic Views amid Mild Winter Weather",
-   "url": "https://www.spa.gov.sa/en/N2766078",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-96e05d0a74de",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Traditional Gypsum Craft Reflects Artisans' Creativity, Architectural Heritage of Qassim",
-   "url": "https://www.spa.gov.sa/en/N2765997",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
   "viirs_n20": "ok: 221 points in watch boxes",
-  "modis": "ok: 12 points in watch boxes",
+  "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
