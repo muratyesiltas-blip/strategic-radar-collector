@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:05:47+00:00",
+ "generatedAt": "2026-12-31T17:59:19+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -583,7 +583,7 @@
    "url": "http://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.en.mfa",
    "published": "Thu, 31 Dec 2026 14:54:07 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a390e2d87073",
@@ -970,6 +970,22 @@
    "new": false
   },
   {
+   "id": "O-59e0b6eb7994",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Prime Minister and Minister of Foreign Affairs, Saudi Foreign Minister Hold Phone Call",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-and-minister-of-foreign-affairs-saudi-foreign-minister-hold-phone-call",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-dccd4a39cc0b",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -983,7 +999,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/us-stocks-open-lower",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e7a408cc282b",
@@ -999,7 +1015,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/coalition-says-houthis-deploying-sea-mines-in-southern-red-sea",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e4ea33214da1",
@@ -1015,7 +1031,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-contributes-to-settlement-of-usd-24-billion-in-venezuelas-arrears-to-development-bank-of-latin-america-and-the-caribbean",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c525cbba4570",
@@ -1029,22 +1045,6 @@
    "lang": "en",
    "title": "Financial Analyst to QNA: QSE Index Ends 2026 Lower Despite Rebounding Over 22% from Lowest Level of the Year",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/financial-analyst-to-qna-qse-index-ends-2026-lower-despite-rebounding-over-22-from-lowest-level-of-the-year",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e9d522e8ab44",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar National Library Ranked Third in World and First in Middle East",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-national-library-ranked-third-in-world-and-first-in-middle-east",
    "published": "",
    "relevant": false,
    "new": false
@@ -1242,6 +1242,38 @@
    "new": false
   },
   {
+   "id": "O-b048053435fe",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الإعلان عن بدء فعاليات موسم \"شتاء الطحايم\" بباقة من الأنشطة المتنوعة والمميزة",
+   "url": "https://omannews.gov.om/topics/ar/122/show/479020/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-7743e7e9bff7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"اليوم\" و\" الحُسام الرجل\" يتوجان بجائزتي أفضل فيلمين روائي ووثائقي قصير بمهرجان الفيلم العُماني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/479019/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-a280566de182",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1255,7 +1287,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/479018/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-068d1c14fa59",
@@ -1269,86 +1301,6 @@
    "lang": "ar",
    "title": "الأسهم الأوروبية تختتم 2026 بمكاسب للعام الرابع على التوالي",
    "url": "https://omannews.gov.om/topics/ar/7/show/479017/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f60829b1b73c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فريق ليدز الإنجليزي يعلن تمديد عقد مدربه دانييل فاركه حتى 2029",
-   "url": "https://omannews.gov.om/topics/ar/8/show/479016/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-695cb07f6e0a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نادي ريال مدريد يكشف تفاصيل إصابة كورتوا وتقارير تحدد مدة غيابه",
-   "url": "https://omannews.gov.om/topics/ar/8/show/479015/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b43fc7a1d5f5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-cf43f2cb11be",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "عقود المعادن الأساسيّة تنهي ديسمبر دون مستويات بداية العام",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478982/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d26d967b0562",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "موجة هجمات سيبرانية في نهاية العام تدفع البنوك العالمية لتشديد دفاعاتها",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478983/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1402,6 +1354,54 @@
    "new": false
   },
   {
+   "id": "O-b61c8333b5c5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرع 5 أشخاص جراء العواصف في أمريكا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478990/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52dbdde923b0",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس الأمريكي يوقّع قانونًا يحظر دخول السيارات الصينية إلى السوق الأمريكية حتى عام 2042",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478991/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-52036278e554",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يتجه لأكبر انخفاض سنوي منذ 2013",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478992/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-a39e721b1073",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1429,6 +1429,22 @@
    "lang": "ar",
    "title": "التواصل الحكومي يُطلق التقويم السنوي للقاءات الإعلامية الحكومية في 2027",
    "url": "https://omannews.gov.om/topics/ar/3/show/478998/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b43fc7a1d5f5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1605,22 +1621,6 @@
    "lang": "ar",
    "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
    "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-789ad3114972",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
    "published": "",
    "relevant": false,
    "new": false
