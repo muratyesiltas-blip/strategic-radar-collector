@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:06:47+00:00",
+ "generatedAt": "2026-12-31T23:06:06+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -970,86 +970,6 @@
    "new": false
   },
   {
-   "id": "O-708f02afcf68",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Egyptian, Eritrean FMs Discuss Regional Developments, Bilateral Ties",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/egyptian-eritrean-fms-discuss-regional-developments-bilateral-ties",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c25deb32f92b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HH the Amir Holds Telephone Conversation with US President",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-amir-holds-telephone-conversation-with-us-president",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-1af8f13798a1",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Muslim World League Condemns Israeli Attacks on Syria",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/muslim-world-league-condemns-israeli-attacks-on-syria",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-c5fd4f4555ee",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatari Camels Win General Heils Cup at King Abdulaziz Festival",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatari-camels-win-general-heils-cup-at-king-abdulaziz-festival",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b41f25124797",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Close Mixed",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/european-stocks-close-mixed",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
    "id": "O-37293216e778",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1095,7 +1015,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-bulgarian-deputy-foreign-minister",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-61ba1fc76eb7",
@@ -1143,6 +1063,38 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/trump-signs-aviation-safety-law",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c5fd4f4555ee",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatari Camels Win General Heils Cup at King Abdulaziz Festival",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatari-camels-win-general-heils-cup-at-king-abdulaziz-festival",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1af8f13798a1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Muslim World League Condemns Israeli Attacks on Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/muslim-world-league-condemns-israeli-attacks-on-syria",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
@@ -1223,7 +1175,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/479023/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-bd8d671fa4af",
@@ -1367,7 +1319,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/478994/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a39e721b1073",
@@ -1759,7 +1711,7 @@
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 11 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
