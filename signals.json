@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T03:06:02+00:00",
+ "generatedAt": "2026-12-31T05:05:36+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -60,10 +60,10 @@
     "iran"
    ],
    "points": 343,
-   "persistentDropped": 334,
-   "newPoints": 9,
-   "newCells": 6,
-   "frpNew": 42.5,
+   "persistentDropped": 336,
+   "newPoints": 7,
+   "newCells": 4,
+   "frpNew": 41.8,
    "top": [
     {
      "lat": 29.13675,
@@ -120,22 +120,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.0694,29.6687,11z"
     },
     {
-     "lat": 27.1523,
-     "lon": 49.2199,
-     "frp": 0.44,
+     "lat": 24.03953,
+     "lon": 49.19651,
+     "frp": 0.32,
      "sensor": "viirs_n20",
-     "time": "2026-12-30 23:11Z",
-     "cell": "27.2,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.2199,27.1523,11z"
-    },
-    {
-     "lat": 27.09812,
-     "lon": 49.31379,
-     "frp": 0.34,
-     "sensor": "viirs_n20",
-     "time": "2026-12-30 23:11Z",
-     "cell": "27.1,49.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.31379,27.09812,11z"
+     "time": "2026-12-29 21:52Z",
+     "cell": "24.0,49.2",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.19651,24.03953,11z"
     }
    ]
   },
@@ -1308,70 +1299,6 @@
    "new": false
   },
   {
-   "id": "O-e9c50127a400",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم اليابانية ترتفع في التعاملات",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478944/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-db9e1356ec94",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس الأمن يدعو أمريكا للامتناع عن شن هجوم جديد على كوبا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478945/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-7ace3fd126ab",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا.. ابتكار جهاز لإزالة الخلايا السرطانية أثناء العملية الجراحية",
-   "url": "https://omannews.gov.om/topics/ar/87/show/478946/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-2fd03d437102",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمم المتحدة: الأمطار الغزيرة تفاقم معاناة النازحين في غزة",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478947/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-e67bbcfbe202",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1399,6 +1326,70 @@
    "lang": "ar",
    "title": "وزارة الثقافة والرياضة والشباب تعلن جاهزية المرحلة الأولى من ميدان الفروسية بولاية صور",
    "url": "https://omannews.gov.om/topics/ar/122/show/478949/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a4bafb12c9c4",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "المجلس العُماني للاختصاصات الطبية يحتفي بمرور 20 عامًا على تأسيسه",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478950/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-64f4138cd35b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إطلاق بوابة وطنية للإسقاطات السكانية والاحتياجات التنموية حتى عام 2040",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478951/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-1637592636ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من خادم الحرمين الشريفين",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478952/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-0b9c0f9fdd5f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سعر نفط عُمان ينخفض دولارين أمريكيين و81 سنتًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478953/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1479,22 +1470,6 @@
    "lang": "ar",
    "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
    "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1637592636ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يتلقى رسالة خطية من خادم الحرمين الشريفين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478952/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1623,6 +1598,22 @@
    "lang": "ar",
    "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
    "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-de8eb97a3e94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
    "published": "",
    "relevant": false,
    "new": false
