@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:06:31+00:00",
+ "generatedAt": "2026-12-31T21:06:47+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -970,7 +970,7 @@
    "new": false
   },
   {
-   "id": "O-fc99a06851af",
+   "id": "O-708f02afcf68",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -979,30 +979,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Israeli Forces Make New Incursion into Southern Syria",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/israeli-forces-make-new-incursion-into-southern-syria",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-346d833e3014",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Trump Signs Aviation Safety Law",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/trump-signs-aviation-safety-law",
+   "title": "Egyptian, Eritrean FMs Discuss Regional Developments, Bilateral Ties",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/egyptian-eritrean-fms-discuss-regional-developments-bilateral-ties",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-c085a92ecca8",
+   "id": "O-c25deb32f92b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1011,14 +995,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "18th Qatar International Falcons and Hunting Festival (Marmi 2027) Begins Friday",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/18th-qatar-international-falcons-and-hunting-festival-marmi-2027-begins-friday",
+   "title": "HH the Amir Holds Telephone Conversation with US President",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-amir-holds-telephone-conversation-with-us-president",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-59e0b6eb7994",
+   "id": "O-1af8f13798a1",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1027,11 +1011,43 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Prime Minister and Minister of Foreign Affairs, Saudi Foreign Minister Hold Phone Call",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-and-minister-of-foreign-affairs-saudi-foreign-minister-hold-phone-call",
+   "title": "Muslim World League Condemns Israeli Attacks on Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/muslim-world-league-condemns-israeli-attacks-on-syria",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-c5fd4f4555ee",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatari Camels Win General Heils Cup at King Abdulaziz Festival",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatari-camels-win-general-heils-cup-at-king-abdulaziz-festival",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b41f25124797",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "European Stocks Close Mixed",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/european-stocks-close-mixed",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-37293216e778",
@@ -1066,7 +1082,7 @@
    "new": false
   },
   {
-   "id": "O-22c9d5a34246",
+   "id": "O-a358ae974375",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1075,11 +1091,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Ministry of Foreign Affairs Organizes Workshop on Electronic Performance Evaluation Mechanism",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/ministry-of-foreign-affairs-organizes-workshop-on-electronic-performance-evaluation-mechanism",
+   "title": "Minister of State for Foreign Affairs Holds Phone Call With Bulgarian Deputy Foreign Minister",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-bulgarian-deputy-foreign-minister",
    "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-61ba1fc76eb7",
@@ -1114,7 +1130,7 @@
    "new": false
   },
   {
-   "id": "O-3ebafd0de342",
+   "id": "O-346d833e3014",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1123,14 +1139,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar National Library Unveils Wide-Ranging January Events",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatar-national-library-unveils-wide-ranging-january-events",
+   "title": "Trump Signs Aviation Safety Law",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/trump-signs-aviation-safety-law",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-b4cb0bc2c1a1",
+   "id": "O-c085a92ecca8",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1139,8 +1155,8 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Media City Qatar Earns IAMT Global Alliance Award, Marking a Year of International Recognition",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/media-city-qatar-earns-iamt-global-alliance-award-marking-a-year-of-international-recognition",
+   "title": "18th Qatar International Falcons and Hunting Festival (Marmi 2027) Begins Friday",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/18th-qatar-international-falcons-and-hunting-festival-marmi-2027-begins-friday",
    "published": "",
    "relevant": false,
    "new": false
@@ -1178,38 +1194,6 @@
    "new": false
   },
   {
-   "id": "O-5f0d835d68e3",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "German Building Collapse in Leverkusen Death Toll Rises to 8",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/german-building-collapse-in-leverkusen-death-toll-rises-to-8",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-98a50c7a1c5b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Switzerland Says Ready to Mediate Between US, Cuba",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/switzerland-says-ready-to-mediate-between-us-cuba",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-8257d3353765",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1226,6 +1210,22 @@
    "new": false
   },
   {
+   "id": "O-33ed9a758428",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انتهاء ولاية قوات حفظ السلام في لبنان",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479023/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-bd8d671fa4af",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1239,7 +1239,7 @@
    "url": "https://omannews.gov.om/topics/ar/119/show/479022/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f13201cf1708",
@@ -1255,7 +1255,7 @@
    "url": "https://omannews.gov.om/topics/ar/124/show/479021/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b048053435fe",
@@ -1269,38 +1269,6 @@
    "lang": "ar",
    "title": "الإعلان عن بدء فعاليات موسم \"شتاء الطحايم\" بباقة من الأنشطة المتنوعة والمميزة",
    "url": "https://omannews.gov.om/topics/ar/122/show/479020/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7743e7e9bff7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"اليوم\" و\" الحُسام الرجل\" يتوجان بجائزتي أفضل فيلمين روائي ووثائقي قصير بمهرجان الفيلم العُماني",
-   "url": "https://omannews.gov.om/topics/ar/6/show/479019/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-64662d97eef2",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأمم المتّحدة: 4400 شخص قُتلوا أو فُقدوا جرّاء الهجرة البحريّة غير الشرعيّة عام 2026",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478988/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1383,6 +1351,22 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478993/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c72ebbb2d589",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "إصابة شخص واعتقال اثنين آخرين خلال توغل إسرائيلي جنوب سوريا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478994/ona",
+   "published": "",
+   "relevant": true,
    "new": true
   },
   {
@@ -1498,6 +1482,22 @@
    "new": false
   },
   {
+   "id": "O-7743e7e9bff7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"اليوم\" و\" الحُسام الرجل\" يتوجان بجائزتي أفضل فيلمين روائي ووثائقي قصير بمهرجان الفيلم العُماني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/479019/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-c1f06d113b1a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1541,22 +1541,6 @@
    "lang": "ar",
    "title": "انطلاق النسخة الأولى من مهرجان الفيلم العُماني بمشاركة 40 فيلمًا",
    "url": "https://omannews.gov.om/topics/ar/6/show/478887/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-153ec7a82dbb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ثمانية أصوات عُمانيّة تتنافس على المراكز الثلاثة الأولى في النسخة الـ13 من مهرجان الأغنية العُمانية",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478852/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1619,11 +1603,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Saudi Sports Sector Records Major Milestones in 2026, Advancing Development and Global Readiness",
+   "title": "Saudi Sports Sector Records Major Milestones in 2026, Advances Development and Global Readiness",
    "url": "https://www.spa.gov.sa/en/N2769381",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-759ab570c718",
@@ -1775,7 +1759,7 @@
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 14 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
