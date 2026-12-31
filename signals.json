@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:06:43+00:00",
+ "generatedAt": "2026-12-31T01:06:23+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 6,
-   "persistentDropped": 3,
-   "newPoints": 3,
-   "newCells": 3,
-   "frpNew": 7.1,
+   "points": 27,
+   "persistentDropped": 22,
+   "newPoints": 5,
+   "newCells": 4,
+   "frpNew": 8.6,
    "top": [
     {
      "lat": 26.74065,
@@ -41,6 +41,24 @@
      "time": "2026-12-29 21:52Z",
      "cell": "25.3,55.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.6648,25.33116,11z"
+    },
+    {
+     "lat": 25.47102,
+     "lon": 56.0272,
+     "frp": 0.76,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 21:31Z",
+     "cell": "25.5,56.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.0272,25.47102,11z"
+    },
+    {
+     "lat": 25.47144,
+     "lon": 56.02803,
+     "frp": 0.74,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 21:31Z",
+     "cell": "25.5,56.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@56.02803,25.47144,11z"
     }
    ]
   },
@@ -50,11 +68,11 @@
     "gulf",
     "iran"
    ],
-   "points": 254,
-   "persistentDropped": 246,
-   "newPoints": 8,
-   "newCells": 5,
-   "frpNew": 45.3,
+   "points": 282,
+   "persistentDropped": 272,
+   "newPoints": 10,
+   "newCells": 6,
+   "frpNew": 49.3,
    "top": [
     {
      "lat": 29.13675,
@@ -120,13 +138,13 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.0694,29.6687,11z"
     },
     {
-     "lat": 24.03953,
-     "lon": 49.19651,
-     "frp": 0.32,
+     "lat": 26.24645,
+     "lon": 49.9655,
+     "frp": 2.27,
      "sensor": "viirs_n20",
-     "time": "2026-12-29 21:52Z",
-     "cell": "24.0,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.19651,24.03953,11z"
+     "time": "2026-12-30 21:31Z",
+     "cell": "26.2,50.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.9655,26.24645,11z"
     }
    ]
   },
@@ -135,11 +153,11 @@
    "files": [
     "iran"
    ],
-   "points": 160,
-   "persistentDropped": 158,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 5.8,
+   "points": 195,
+   "persistentDropped": 189,
+   "newPoints": 6,
+   "newCells": 5,
+   "frpNew": 11.3,
    "top": [
     {
      "lat": 28.32699,
@@ -158,6 +176,42 @@
      "time": "2026-12-29 21:50Z",
      "cell": "30.6,49.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.49755,30.5685,11z"
+    },
+    {
+     "lat": 27.44614,
+     "lon": 52.76297,
+     "frp": 1.65,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 21:31Z",
+     "cell": "27.4,52.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.76297,27.44614,11z"
+    },
+    {
+     "lat": 29.99075,
+     "lon": 55.84984,
+     "frp": 1.5,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 21:31Z",
+     "cell": "30.0,55.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.84984,29.99075,11z"
+    },
+    {
+     "lat": 27.44398,
+     "lon": 52.7616,
+     "frp": 1.48,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 21:31Z",
+     "cell": "27.4,52.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.7616,27.44398,11z"
+    },
+    {
+     "lat": 29.13892,
+     "lon": 55.3737,
+     "frp": 0.88,
+     "sensor": "viirs_n20",
+     "time": "2026-12-30 21:31Z",
+     "cell": "29.1,55.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.3737,29.13892,11z"
     }
    ]
   },
@@ -526,7 +580,7 @@
    "url": "http://www.mfa.gov.tr/no_-263_-mozambik-in-kuzeyinde-artan-teror-saldirilari-hk.en.mfa",
    "published": "Wed, 30 Dec 2026 20:32:18 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f9993b86472f",
@@ -926,7 +980,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/us-stocks-close-lower",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-481bcf88d3c3",
@@ -942,7 +996,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/lebanese-army-says-no-weapons-found-in-israeli-targeted-bus",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b7ee36648392",
@@ -958,7 +1012,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/mecc-nature-reserves-cover-262-percent-of-countrys-area",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-69ccdae2c668",
@@ -1698,7 +1752,7 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 414 points in watch boxes",
+  "viirs_n20": "ok: 498 points in watch boxes",
   "modis": "ok: 24 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
