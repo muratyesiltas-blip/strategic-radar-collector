@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:07:06+00:00",
+ "generatedAt": "2026-12-31T09:06:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -925,6 +925,54 @@
    "new": false
   },
   {
+   "id": "O-9147cc58aa24",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar's Real GDP Rises 7.2% in Q3 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatars-real-gdp-rises-72-in-q3-2026",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-32e5b432e16a",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "QSE Index Opens Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qse-index-opens-lower",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-61ba1fc76eb7",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Minister of State for Foreign Affairs Holds Phone Call with Nepal's Foreign Secretary of Ministry of Foreign Affairs",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-nepals-foreign-secretary-of-ministry-of-foreign-affairs",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-f79393409d8b",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -938,7 +986,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-exchanges-new-year-greetings",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-52cff7c4d90e",
@@ -954,55 +1002,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-deputy-amir-exchanges-new-year-greetings",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-21433f9f2eaa",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HH the Amir Exchanges New Year Greetings",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-amir-exchanges-new-year-greetings",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-fd05f766814c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Oil Rises by 4 Percent Amid Reports of Potential New US Strikes on Iran",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/oil-rises-by-4-percent-amid-reports-of-potential-new-us-strikes-on-iran",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-b3e0abcc175f",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "UN: 4,400 People Dead or Missing on Maritime Migration Routes in 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/un-4400-people-dead-or-missing-on-maritime-migration-routes-in-2026",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e634b3af4433",
@@ -1181,406 +1181,6 @@
    "new": false
   },
   {
-   "id": "O-149bfd91746a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-52036278e554",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الذهب يتجه لأكبر انخفاض سنوي منذ 2013",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478992/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-52dbdde923b0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيس الأمريكي يوقّع قانونًا يحظر دخول السيارات الصينية إلى السوق الأمريكية حتى عام 2042",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478991/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b61c8333b5c5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مصرع 5 أشخاص جراء العواصف في أمريكا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478990/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-593fc839e441",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "زلزال بقوة 6.1 درجة يضرب إندونيسيا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478989/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e67bbcfbe202",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تشغيل مشروعين لتحويل الغاز الحيوي الناتج عن المرادم الهندسية إلى طاقة كهربائية",
-   "url": "https://omannews.gov.om/topics/ar/121/show/478948/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-daf061bf2e3a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "وزارة الثقافة والرياضة والشباب تعلن جاهزية المرحلة الأولى من ميدان الفروسية بولاية صور",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478949/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a4bafb12c9c4",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "المجلس العُماني للاختصاصات الطبية يحتفي بمرور 20 عامًا على تأسيسه",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478950/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-64f4138cd35b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إطلاق بوابة وطنية للإسقاطات السكانية والاحتياجات التنموية حتى عام 2040",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478951/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-1637592636ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يتلقى رسالة خطية من خادم الحرمين الشريفين",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478952/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-0b9c0f9fdd5f",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان ينخفض دولارين أمريكيين و81 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478953/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b43fc7a1d5f5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4814757294ce",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجموعة الصداقة البرلمانية العُمانية البولندية بمجلس الدولة تستعرض برنامج عملها",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478966/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-155d40ab9c3b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "هيئة الدفاع المدني والإسعاف تحتفل بتخريج عدد من الدورات التخصصية التأسيسية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478962/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-2faf6ecc48b8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجلس أمناء جائزة السلطان قابوس للثقافة والفنون والآداب يناقش استعدادات انطلاق الدورة الـ14",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-645688a0a191",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c1f06d113b1a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-746ca6e94bea",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "النادي الثقافي ينظّم ندوة حول التخطيط الحضري ومستقبل المدن في سلطنة عُمان",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ff26fc8399ba",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاق النسخة الأولى من مهرجان الفيلم العُماني بمشاركة 40 فيلمًا",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478887/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-153ec7a82dbb",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ثمانية أصوات عُمانيّة تتنافس على المراكز الثلاثة الأولى في النسخة الـ13 من مهرجان الأغنية العُمانية",
-   "url": "https://omannews.gov.om/topics/ar/6/show/478852/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3ece2dbbfe8b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7430732d42a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-789ad3114972",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-78311482ad20",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
-   "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-de8eb97a3e94",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-10238a345212",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1731,7 +1331,7 @@
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 16 items",
-  "ona": "ok: 25 items",
+  "ona": "error: <urlopen error [Errno -3] Temporary failure in name resolution>",
   "ofac": "ok but no items parsed",
   "spa": "ok: 9 items"
  }
