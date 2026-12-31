@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:07:36+00:00",
+ "generatedAt": "2026-12-31T13:07:31+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -50,8 +50,8 @@
     "gulf",
     "iran"
    ],
-   "points": 113,
-   "persistentDropped": 112,
+   "points": 130,
+   "persistentDropped": 129,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 22.8,
@@ -72,12 +72,39 @@
    "files": [
     "iran"
    ],
-   "points": 50,
-   "persistentDropped": 46,
-   "newPoints": 4,
-   "newCells": 3,
-   "frpNew": 4.6,
+   "points": 61,
+   "persistentDropped": 53,
+   "newPoints": 8,
+   "newCells": 4,
+   "frpNew": 88.8,
    "top": [
+    {
+     "lat": 31.06774,
+     "lon": 48.32443,
+     "frp": 42.28,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 10:28Z",
+     "cell": "31.1,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.32443,31.06774,11z"
+    },
+    {
+     "lat": 31.06825,
+     "lon": 48.32976,
+     "frp": 20.28,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 10:28Z",
+     "cell": "31.1,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.32976,31.06825,11z"
+    },
+    {
+     "lat": 31.07279,
+     "lon": 48.3292,
+     "frp": 20.28,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 10:28Z",
+     "cell": "31.1,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.3292,31.07279,11z"
+    },
     {
      "lat": 27.44614,
      "lon": 52.76297,
@@ -95,6 +122,15 @@
      "time": "2026-12-30 21:31Z",
      "cell": "27.4,52.8",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.7616,27.44398,11z"
+    },
+    {
+     "lat": 31.07399,
+     "lon": 48.33176,
+     "frp": 1.42,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 10:28Z",
+     "cell": "31.1,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.33176,31.07399,11z"
     },
     {
      "lat": 29.13892,
@@ -122,11 +158,11 @@
     "mideast",
     "gulf"
    ],
-   "points": 10,
+   "points": 11,
    "persistentDropped": 8,
-   "newPoints": 2,
-   "newCells": 2,
-   "frpNew": 10.1,
+   "newPoints": 3,
+   "newCells": 3,
+   "frpNew": 15.0,
    "top": [
     {
      "lat": 15.21312,
@@ -136,6 +172,15 @@
      "time": "2026-12-30 10:45Z",
      "cell": "15.2,44.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@44.01028,15.21312,11z"
+    },
+    {
+     "lat": 13.36465,
+     "lon": 43.26214,
+     "frp": 4.91,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 10:23Z",
+     "cell": "13.4,43.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.26214,13.36465,11z"
     },
     {
      "lat": 13.57593,
@@ -925,7 +970,7 @@
    "new": false
   },
   {
-   "id": "O-345a65c2f204",
+   "id": "O-626a783e3599",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -934,14 +979,62 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Prime Minister and Minister of Foreign Affairs, Omani Foreign Minister Hold Phone Call",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-and-minister-of-foreign-affairs-omani-foreign-minister-hold-phone-call",
+   "title": "QSE Index Closes Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qse-index-closes-lower",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-8c6a8b5ccba3",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UDST Earns \"Great Place to Work\" Certification for Fifth Consecutive Year",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/udst-earns-great-place-to-work-certification-for-fifth-consecutive-year",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-22c9d5a34246",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Ministry of Foreign Affairs Organizes Workshop on Electronic Performance Evaluation Mechanism",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/ministry-of-foreign-affairs-organizes-workshop-on-electronic-performance-evaluation-mechanism",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-970ac2741123",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Strongly Condemns Renewed Israeli Attacks on Syria’s Daraa and Quneitra Countryside",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-strongly-condemns-renewed-israeli-attacks-on-syriaas-daraa-and-quneitra-countryside",
    "published": "",
    "relevant": true,
    "new": true
   },
   {
-   "id": "O-0bc82ae856d8",
+   "id": "O-1a201ad306fc",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -950,58 +1043,10 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Real Estate Trading Volume Reaches QAR 552.4 Million in Week",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/real-estate-trading-volume-reaches-qar-5524-million-in-week",
+   "title": "QatarEnergy Announces Fuel Prices for 2027",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatarenergy-announces-fuel-prices-for-2027",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f6c35687dc85",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Omani Oil Price Rises",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/omani-oil-price-rises",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-892f44fc34f5",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "European Stocks Open Mixed",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/european-stocks-open-mixed",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-1171adedfed7",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Arab League Condemns Israeli Attacks on Syria, UN Security Council to Assume Responsibilities to Halt Them",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/arab-league-condemns-israeli-attacks-on-syria-un-security-council-to-assume-responsibilities-to-halt-them",
-   "published": "",
-   "relevant": true,
    "new": true
   },
   {
@@ -1016,22 +1061,6 @@
    "lang": "en",
    "title": "Qatari Sport in 2026: Exceptional Achievements.. Cementing Doha's Position As Global Sports Capital",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qatari-sport-in-2026-exceptional-achievements-cementing-dohas-position-as-global-sports-capital",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-ddfb6903298c",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QNA 2026/ Qualitative Achievements, Digital Transformation, and Growing International Reach",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/qna-2026-qualitative-achievements-digital-transformation-and-growing-international-reach",
    "published": "",
    "relevant": false,
    "new": false
@@ -1181,7 +1210,7 @@
    "new": false
   },
   {
-   "id": "O-4d9f8dba16d6",
+   "id": "O-8257d3353765",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1190,8 +1219,56 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السُّلطان يهنّئ رئيس جمهورية كوبا",
-   "url": "https://omannews.gov.om/topics/ar/85/show/478996/ona",
+   "title": "جلالة السُّلطان يستقبل حاكم رأس الخيمة",
+   "url": "https://omannews.gov.om/topics/ar/85/show/479009/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3180188cf804",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صندوق النقد العربي يتوقع تسارع نمو الاقتصادات العربية إلى 5.6% في 2027",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479012/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-352bb1cddd44",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.23 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479011/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-25ae1ed24a1d",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فبراير المقبل، بورصة مسقط تخفّض عمولات التداول بنسبة 37 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479010/ona",
    "published": "",
    "relevant": false,
    "new": true
@@ -1210,55 +1287,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/479008/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-e5305e222d0c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "اليابان ترفع مستوى الإنذار البركاني لجبل موتوشيراني",
-   "url": "https://omannews.gov.om/topics/ar/88/show/479007/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c6a089875cd5",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "7 أشواط في منافسات سباق الهجن بعبري",
-   "url": "https://omannews.gov.om/topics/ar/124/show/479006/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-31fd71a12960",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قوات الاحتلال الإسرائيلي تعتقل 42 فلسطينيًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479005/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-149bfd91746a",
@@ -1277,7 +1306,7 @@
    "new": false
   },
   {
-   "id": "O-a0bb5d06e570",
+   "id": "O-7430732d42a6",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1286,14 +1315,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الدولار يستقر قرب أعلى مستوياته في 22 شهرًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478963/ona",
+   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-06806471736f",
+   "id": "O-3cc8be58e346",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1302,14 +1331,46 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الذهب يستقر قرب أدنى مستوياته في شهر",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478964/ona",
+   "title": "تايوان تسجل 281 وفاة و1125 إصابة شديدة بالإنفلونزا",
+   "url": "https://omannews.gov.om/topics/ar/87/show/478972/ona",
    "published": "",
    "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-4bdfb7bee682",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "استقرار أسعار الغاز في أوروبا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478973/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-ad4a7598c22c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تركيا تعلن مغادرة منظومة الدفاع الجوي الروسية \"إس-400\" أراضيها",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478974/ona",
+   "published": "",
+   "relevant": true,
    "new": false
   },
   {
-   "id": "O-4d68b208aaaa",
+   "id": "O-f52064133157",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1318,42 +1379,10 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا انهيار مبنى سكني في ألمانيا إلى ثمانية أشخاص",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478965/ona",
+   "title": "المنخفض الجوي في قطاع غزة يهدد مئات آلاف الأسر ويلحق أضرارًا جسيمة بمخيمات النزوح",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478975/ona",
    "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-4814757294ce",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مجموعة الصداقة البرلمانية العُمانية البولندية بمجلس الدولة تستعرض برنامج عملها",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478966/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-78311482ad20",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
-   "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
-   "published": "",
-   "relevant": false,
+   "relevant": true,
    "new": false
   },
   {
@@ -1370,7 +1399,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/478998/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b43fc7a1d5f5",
@@ -1384,6 +1413,22 @@
    "lang": "ar",
    "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
    "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4814757294ce",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجموعة الصداقة البرلمانية العُمانية البولندية بمجلس الدولة تستعرض برنامج عملها",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478966/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1501,6 +1546,22 @@
    "new": false
   },
   {
+   "id": "O-c6a089875cd5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "7 أشواط في منافسات سباق الهجن بعبري",
+   "url": "https://omannews.gov.om/topics/ar/124/show/479006/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-3ece2dbbfe8b",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1512,22 +1573,6 @@
    "lang": "ar",
    "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
    "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-7430732d42a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1549,7 +1594,7 @@
    "new": false
   },
   {
-   "id": "O-de8eb97a3e94",
+   "id": "O-78311482ad20",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1558,26 +1603,42 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
-   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
+   "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
+   "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-63680606ca17",
+   "id": "O-de55307577a7",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "سلطنة عُمان وقطر تؤكدان أهمية تكثيف التشاور لترسيخ أمن المنطقة واستقرارها",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479004/ona",
+   "lang": "en",
+   "title": "Saudi Arabia Closes 2026 with Expanded Diplomatic Engagement and Sustained Achievements",
+   "url": "https://www.spa.gov.sa/en/N2769137",
    "published": "",
-   "relevant": true,
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-406f1da69640",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Mountain Beehives in Adham Reflect Local Architectural Heritage",
+   "url": "https://www.spa.gov.sa/en/N2769067",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
@@ -1707,32 +1768,16 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-01c959575586",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "From Mexico’s Pyramids to the Eiffel Tower and Samarkand’s Domes: World-Famous Landmarks Come Together at Boulevard World During Riyadh Season",
-   "url": "https://www.spa.gov.sa/en/N2764371",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 192 points in watch boxes",
+  "viirs_n20": "ok: 221 points in watch boxes",
   "modis": "ok: 12 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
-  "spa": "ok: 9 items"
+  "spa": "ok: 10 items"
  }
 }
