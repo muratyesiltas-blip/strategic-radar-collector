@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:30:46+00:00",
+ "generatedAt": "2026-12-31T11:07:36+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -925,7 +925,7 @@
    "new": false
   },
   {
-   "id": "O-d4c0c017864f",
+   "id": "O-345a65c2f204",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -934,14 +934,30 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Gold Heads for Worst Year Since 2013 as Rate Hikes Dim its Shine",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine",
+   "title": "Prime Minister and Minister of Foreign Affairs, Omani Foreign Minister Hold Phone Call",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-and-minister-of-foreign-affairs-omani-foreign-minister-hold-phone-call",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-0bc82ae856d8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Real Estate Trading Volume Reaches QAR 552.4 Million in Week",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/real-estate-trading-volume-reaches-qar-5524-million-in-week",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-5d7ded14e5d7",
+   "id": "O-f6c35687dc85",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -950,14 +966,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Gold Price in Qatari Market Falls by 1.91% This Week",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/gold-price-in-qatari-market-falls-by-191-this-week",
+   "title": "Omani Oil Price Rises",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/omani-oil-price-rises",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-3b96f33d72d9",
+   "id": "O-892f44fc34f5",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -966,14 +982,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "S. Korea's Consumer Prices Up 2.7% in 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/s-koreas-consumer-prices-up-27-in-2026",
+   "title": "European Stocks Open Mixed",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/european-stocks-open-mixed",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-9147cc58aa24",
+   "id": "O-1171adedfed7",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -982,27 +998,11 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Qatar's Real GDP Rises 7.2% in Q3 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatars-real-gdp-rises-72-in-q3-2026",
+   "title": "Arab League Condemns Israeli Attacks on Syria, UN Security Council to Assume Responsibilities to Halt Them",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/arab-league-condemns-israeli-attacks-on-syria-un-security-council-to-assume-responsibilities-to-halt-them",
    "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-32e5b432e16a",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QSE Index Opens Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qse-index-opens-lower",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "relevant": true,
+   "new": true
   },
   {
    "id": "O-e634b3af4433",
@@ -1181,6 +1181,406 @@
    "new": false
   },
   {
+   "id": "O-4d9f8dba16d6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يهنّئ رئيس جمهورية كوبا",
+   "url": "https://omannews.gov.om/topics/ar/85/show/478996/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a39e721b1073",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الثلاثاء المُقبل.. شرطة عُمان السُّلطانية تحتفل بيومها السنوي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/479008/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e5305e222d0c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "اليابان ترفع مستوى الإنذار البركاني لجبل موتوشيراني",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479007/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c6a089875cd5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "7 أشواط في منافسات سباق الهجن بعبري",
+   "url": "https://omannews.gov.om/topics/ar/124/show/479006/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-31fd71a12960",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "قوات الاحتلال الإسرائيلي تعتقل 42 فلسطينيًا",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479005/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-149bfd91746a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a0bb5d06e570",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار يستقر قرب أعلى مستوياته في 22 شهرًا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478963/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-06806471736f",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الذهب يستقر قرب أدنى مستوياته في شهر",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478964/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4d68b208aaaa",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا انهيار مبنى سكني في ألمانيا إلى ثمانية أشخاص",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478965/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-4814757294ce",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجموعة الصداقة البرلمانية العُمانية البولندية بمجلس الدولة تستعرض برنامج عملها",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478966/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-78311482ad20",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
+   "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d81f65c513b1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "التواصل الحكومي يُطلق التقويم السنوي للقاءات الإعلامية الحكومية في 2027",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478998/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b43fc7a1d5f5",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بتكليفٍ سامٍ.. وزيرةُ التّعليم ترعى حفل تسليم جائزة السُّلطان قابوس للثّقافة والفنون والآداب",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478981/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-155d40ab9c3b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هيئة الدفاع المدني والإسعاف تحتفل بتخريج عدد من الدورات التخصصية التأسيسية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478962/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2faf6ecc48b8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مجلس أمناء جائزة السلطان قابوس للثقافة والفنون والآداب يناقش استعدادات انطلاق الدورة الـ14",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478959/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-645688a0a191",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يتلقى رسالة خطية من رئيس جمهورية طاجيكستان",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478957/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c1f06d113b1a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى روابط الأدب الشعبي في الدول العربية الثاني يعزز التواصل الثقافي والأدبي العربي",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478930/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-746ca6e94bea",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "النادي الثقافي ينظّم ندوة حول التخطيط الحضري ومستقبل المدن في سلطنة عُمان",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478888/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-ff26fc8399ba",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاق النسخة الأولى من مهرجان الفيلم العُماني بمشاركة 40 فيلمًا",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478887/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-153ec7a82dbb",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أصوات عُمانيّة تتنافس على المراكز الثلاثة الأولى في النسخة الـ13 من مهرجان الأغنية العُمانية",
+   "url": "https://omannews.gov.om/topics/ar/6/show/478852/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3ece2dbbfe8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7430732d42a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-789ad3114972",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-de8eb97a3e94",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ملتقى العمل التطوعي بظفار يستعرض آليات تعزيز التكامل المجتمعي واستدامة المبادرات",
+   "url": "https://omannews.gov.om/topics/ar/116/show/478961/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-63680606ca17",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سلطنة عُمان وقطر تؤكدان أهمية تكثيف التشاور لترسيخ أمن المنطقة واستقرارها",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479004/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-10238a345212",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1331,7 +1731,7 @@
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 16 items",
-  "ona": "error: <urlopen error [Errno -3] Temporary failure in name resolution>",
+  "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 9 items"
  }
