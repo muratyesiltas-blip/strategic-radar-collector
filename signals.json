@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:06:45+00:00",
+ "generatedAt": "2026-12-31T09:30:46+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -925,6 +925,54 @@
    "new": false
   },
   {
+   "id": "O-d4c0c017864f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Heads for Worst Year Since 2013 as Rate Hikes Dim its Shine",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-5d7ded14e5d7",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Gold Price in Qatari Market Falls by 1.91% This Week",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/gold-price-in-qatari-market-falls-by-191-this-week",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-3b96f33d72d9",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "S. Korea's Consumer Prices Up 2.7% in 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/s-koreas-consumer-prices-up-27-in-2026",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-9147cc58aa24",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -938,7 +986,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatars-real-gdp-rises-72-in-q3-2026",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-32e5b432e16a",
@@ -952,54 +1000,6 @@
    "lang": "en",
    "title": "QSE Index Opens Lower",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qse-index-opens-lower",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-61ba1fc76eb7",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Phone Call with Nepal's Foreign Secretary of Ministry of Foreign Affairs",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-nepals-foreign-secretary-of-ministry-of-foreign-affairs",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f79393409d8b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Prime Minister Exchanges New Year Greetings",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-exchanges-new-year-greetings",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-52cff7c4d90e",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HH the Deputy Amir Exchanges New Year Greetings",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-deputy-amir-exchanges-new-year-greetings",
    "published": "",
    "relevant": false,
    "new": false
