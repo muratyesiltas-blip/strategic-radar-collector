@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:06:20+00:00",
+ "generatedAt": "2026-12-31T17:05:47+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -570,6 +570,22 @@
    "new": false
   },
   {
+   "id": "O-a3d12e5de9d1",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 264, 31 December 2026, Regarding Israel’s Attacks in Southern Syria",
+   "url": "http://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.en.mfa",
+   "published": "Thu, 31 Dec 2026 14:54:07 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-a390e2d87073",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -954,20 +970,52 @@
    "new": false
   },
   {
-   "id": "O-1283ba81c28c",
+   "id": "O-dccd4a39cc0b",
    "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
    "rel": "A",
    "files": [
-    "turkey"
+    "gulf"
    ],
    "lang": "en",
-   "title": "No: 246, 12 December 2026, Regarding the Explosions in Serbia",
-   "url": "http://www.mfa.gov.tr/no_-246_-sirbistan-da-meydana-gelen-patlamalar-hk.en.mfa",
-   "published": "Mon, 21 Dec 2026 11:25:09 GMT",
+   "title": "US Stocks Open Lower",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/us-stocks-open-lower",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-e7a408cc282b",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Coalition Says Houthis Deploying Sea Mines in Southern Red Sea",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/coalition-says-houthis-deploying-sea-mines-in-southern-red-sea",
+   "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-e4ea33214da1",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Qatar Contributes to Settlement of USD 2.4 Billion in Venezuela’s Arrears to Development Bank of Latin America and the Caribbean",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-contributes-to-settlement-of-usd-24-billion-in-venezuelas-arrears-to-development-bank-of-latin-america-and-the-caribbean",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-c525cbba4570",
@@ -983,7 +1031,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/financial-analyst-to-qna-qse-index-ends-2026-lower-despite-rebounding-over-22-from-lowest-level-of-the-year",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e9d522e8ab44",
@@ -999,7 +1047,7 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-national-library-ranked-third-in-world-and-first-in-middle-east",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-37293216e778",
@@ -1013,38 +1061,6 @@
    "lang": "en",
    "title": "Qatar in 2026: Ambitious Figures, Indicators Reflect Confident Path Toward Future",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-in-2026-ambitious-figures-indicators-reflect-confident-path-toward-future-report",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-f804b6e79231",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Institute of Criminal Studies Conducts 108 Training Courses in 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/institute-of-criminal-studies-conducts-108-training-courses-in-2026",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-626a783e3599",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "QSE Index Closes Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qse-index-closes-lower",
    "published": "",
    "relevant": false,
    "new": false
@@ -1093,6 +1109,22 @@
    "lang": "en",
    "title": "Minister of State for Foreign Affairs Holds Phone Call with Nepal's Foreign Secretary of Ministry of Foreign Affairs",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-nepals-foreign-secretary-of-ministry-of-foreign-affairs",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f804b6e79231",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Institute of Criminal Studies Conducts 108 Training Courses in 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/institute-of-criminal-studies-conducts-108-training-courses-in-2026",
    "published": "",
    "relevant": false,
    "new": false
@@ -1210,6 +1242,38 @@
    "new": false
   },
   {
+   "id": "O-a280566de182",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار الأمريكي يتجه لتحقيق أفضل أداء سنوي منذ 2015",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479018/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-068d1c14fa59",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تختتم 2026 بمكاسب للعام الرابع على التوالي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479017/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-f60829b1b73c",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1223,7 +1287,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/479016/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-695cb07f6e0a",
@@ -1237,102 +1301,6 @@
    "lang": "ar",
    "title": "نادي ريال مدريد يكشف تفاصيل إصابة كورتوا وتقارير تحدد مدة غيابه",
    "url": "https://omannews.gov.om/topics/ar/8/show/479015/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-ce1e300b5301",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع أسعار الغاز في بورصات أوروبا بواقع 4%",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479014/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-c4b6921424a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا العدوان الإسرائيلي على قطاع غزة إلى 75009 شهداء",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479013/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-149bfd91746a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
-   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f93ec6682f61",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل ستة أشخاص جراء انهيار مبنى شرق باكستان",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478978/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-270f1b718069",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "روسيا وأوكرانيا تتبادلان أسرى الحرب",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478979/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-3ece2dbbfe8b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1367,7 +1335,71 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/478982/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
+  },
+  {
+   "id": "O-d26d967b0562",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "موجة هجمات سيبرانية في نهاية العام تدفع البنوك العالمية لتشديد دفاعاتها",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478983/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-d84bee4c9c77",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 15 شخصًا في هجوم أوكراني على منطقة كورسك الروسيّة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/478985/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-64662d97eef2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأمم المتّحدة: 4400 شخص قُتلوا أو فُقدوا جرّاء الهجرة البحريّة غير الشرعيّة عام 2026",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478988/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-593fc839e441",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "زلزال بقوة 6.1 درجة يضرب إندونيسيا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478989/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
   },
   {
    "id": "O-a39e721b1073",
@@ -1397,6 +1429,22 @@
    "lang": "ar",
    "title": "التواصل الحكومي يُطلق التقويم السنوي للقاءات الإعلامية الحكومية في 2027",
    "url": "https://omannews.gov.om/topics/ar/3/show/478998/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-149bfd91746a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "سمو السّيد بلعرب بن هيثم يرعى الحفل الختامي لملتقى مسقط للابتكار والتنمية",
+   "url": "https://omannews.gov.om/topics/ar/3/show/478958/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1530,6 +1578,22 @@
    "new": false
   },
   {
+   "id": "O-3ece2dbbfe8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "انطلاقُ النّسخة الرّابعة من مهرجان \"الشّتاء مسندم\" الترفيهي بولاية دبا",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478980/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-7430732d42a6",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1562,38 +1626,6 @@
    "new": false
   },
   {
-   "id": "O-78311482ad20",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تواصل أعمال صيانة وتطوير شبكة الطرق بولاية محضة",
-   "url": "https://omannews.gov.om/topics/ar/118/show/478967/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-31fd71a12960",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "قوات الاحتلال الإسرائيلي تعتقل 42 فلسطينيًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479005/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-759ab570c718",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1607,7 +1639,7 @@
    "url": "https://www.spa.gov.sa/en/N2769239",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-41370e017ddb",
@@ -1623,7 +1655,7 @@
    "url": "https://www.spa.gov.sa/en/N2769182",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-de55307577a7",
@@ -1759,7 +1791,7 @@
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 14 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
