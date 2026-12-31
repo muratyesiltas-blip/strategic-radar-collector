@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T05:05:36+00:00",
+ "generatedAt": "2026-12-31T07:07:06+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,11 +9,11 @@
     "iran",
     "gulf"
    ],
-   "points": 27,
-   "persistentDropped": 23,
-   "newPoints": 4,
-   "newCells": 3,
-   "frpNew": 6.9,
+   "points": 22,
+   "persistentDropped": 19,
+   "newPoints": 3,
+   "newCells": 2,
+   "frpNew": 5.8,
    "top": [
     {
      "lat": 26.74065,
@@ -23,15 +23,6 @@
      "time": "2026-12-30 09:06Z",
      "cell": "26.7,58.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@58.28901,26.74065,11z"
-    },
-    {
-     "lat": 25.33116,
-     "lon": 55.6648,
-     "frp": 1.12,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 21:52Z",
-     "cell": "25.3,55.7",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.6648,25.33116,11z"
     },
     {
      "lat": 25.47102,
@@ -59,11 +50,11 @@
     "gulf",
     "iran"
    ],
-   "points": 343,
-   "persistentDropped": 336,
-   "newPoints": 7,
-   "newCells": 4,
-   "frpNew": 41.8,
+   "points": 113,
+   "persistentDropped": 112,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 22.8,
    "top": [
     {
      "lat": 29.13675,
@@ -73,60 +64,6 @@
      "time": "2026-12-30 01:17Z",
      "cell": "29.1,48.0",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.98289,29.13675,11z"
-    },
-    {
-     "lat": 29.6721,
-     "lon": 47.07102,
-     "frp": 5.1,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 23:30Z",
-     "cell": "29.7,47.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.07102,29.6721,11z"
-    },
-    {
-     "lat": 24.38732,
-     "lon": 49.04858,
-     "frp": 4.21,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 21:52Z",
-     "cell": "24.4,49.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.04858,24.38732,11z"
-    },
-    {
-     "lat": 29.6699,
-     "lon": 47.0676,
-     "frp": 3.36,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 23:30Z",
-     "cell": "29.7,47.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.0676,29.6699,11z"
-    },
-    {
-     "lat": 29.66883,
-     "lon": 47.07192,
-     "frp": 3.36,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 23:30Z",
-     "cell": "29.7,47.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.07192,29.66883,11z"
-    },
-    {
-     "lat": 29.6687,
-     "lon": 47.0694,
-     "frp": 2.65,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 21:50Z",
-     "cell": "29.7,47.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.0694,29.6687,11z"
-    },
-    {
-     "lat": 24.03953,
-     "lon": 49.19651,
-     "frp": 0.32,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 21:52Z",
-     "cell": "24.0,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.19651,24.03953,11z"
     }
    ]
   },
@@ -135,21 +72,12 @@
    "files": [
     "iran"
    ],
-   "points": 201,
-   "persistentDropped": 196,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 6.7,
+   "points": 50,
+   "persistentDropped": 46,
+   "newPoints": 4,
+   "newCells": 3,
+   "frpNew": 4.6,
    "top": [
-    {
-     "lat": 30.5685,
-     "lon": 49.49755,
-     "frp": 2.15,
-     "sensor": "viirs_n20",
-     "time": "2026-12-29 21:50Z",
-     "cell": "30.6,49.5",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.49755,30.5685,11z"
-    },
     {
      "lat": 27.44614,
      "lon": 52.76297,
@@ -194,8 +122,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 23,
-   "persistentDropped": 21,
+   "points": 10,
+   "persistentDropped": 8,
    "newPoints": 2,
    "newCells": 2,
    "frpNew": 10.1,
@@ -253,8 +181,8 @@
     "mideast",
     "syria"
    ],
-   "points": 6,
-   "persistentDropped": 5,
+   "points": 5,
+   "persistentDropped": 4,
    "newPoints": 1,
    "newCells": 1,
    "frpNew": 1.3,
@@ -275,12 +203,30 @@
    "files": [
     "russia"
    ],
-   "points": 1,
+   "points": 3,
    "persistentDropped": 0,
-   "newPoints": 1,
+   "newPoints": 3,
    "newCells": 1,
-   "frpNew": 0.9,
+   "frpNew": 3.5,
    "top": [
+    {
+     "lat": 44.83857,
+     "lon": 37.67756,
+     "frp": 1.6,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 00:47Z",
+     "cell": "44.8,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.67756,44.83857,11z"
+    },
+    {
+     "lat": 44.83909,
+     "lon": 37.677,
+     "frp": 1.02,
+     "sensor": "viirs_n20",
+     "time": "2026-12-31 00:47Z",
+     "cell": "44.8,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.677,44.83909,11z"
+    },
     {
      "lat": 44.8474,
      "lon": 37.66796,
@@ -979,7 +925,7 @@
    "new": false
   },
   {
-   "id": "O-21c81407bcf5",
+   "id": "O-f79393409d8b",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -988,14 +934,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "US Stocks Close Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/us-stocks-close-lower",
+   "title": "Prime Minister Exchanges New Year Greetings",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-exchanges-new-year-greetings",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-481bcf88d3c3",
+   "id": "O-52cff7c4d90e",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1004,30 +950,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Lebanese Army Says No Weapons Found in Israeli-Targeted Bus",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/lebanese-army-says-no-weapons-found-in-israeli-targeted-bus",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b7ee36648392",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "MECC: Nature Reserves Cover 26.2 Percent of Country's Area",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/mecc-nature-reserves-cover-262-percent-of-countrys-area",
+   "title": "HH the Deputy Amir Exchanges New Year Greetings",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-deputy-amir-exchanges-new-year-greetings",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-69ccdae2c668",
+   "id": "O-21433f9f2eaa",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1036,14 +966,14 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Arab League Calls for Ramadan Ceasefire Across Region",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/arab-league-calls-for-ramadan-ceasefire-across-region",
+   "title": "HH the Amir Exchanges New Year Greetings",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/hh-the-amir-exchanges-new-year-greetings",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
   },
   {
-   "id": "O-e5f32acbc6ee",
+   "id": "O-fd05f766814c",
    "kind": "official",
    "source": "Qatar News Agency",
    "domain": "qna.org.qa",
@@ -1052,11 +982,27 @@
     "gulf"
    ],
    "lang": "en",
-   "title": "Two Palestinians Killed in Israeli Air Strike on Central Gaza",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/two-palestinians-killed-in-israeli-air-strike-on-central-gaza",
+   "title": "Oil Rises by 4 Percent Amid Reports of Potential New US Strikes on Iran",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/oil-rises-by-4-percent-amid-reports-of-potential-new-us-strikes-on-iran",
    "published": "",
    "relevant": true,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-b3e0abcc175f",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "UN: 4,400 People Dead or Missing on Maritime Migration Routes in 2026",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/un-4400-people-dead-or-missing-on-maritime-migration-routes-in-2026",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-e634b3af4433",
@@ -1118,6 +1064,22 @@
    "lang": "en",
    "title": "GTA Announces Tax Return Filing Period for 2026 Financial Year",
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/30/gta-announces-tax-return-filing-period-for-2026-financial-year",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b7ee36648392",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "MECC: Nature Reserves Cover 26.2 Percent of Country's Area",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/mecc-nature-reserves-cover-262-percent-of-countrys-area",
    "published": "",
    "relevant": false,
    "new": false
@@ -1235,7 +1197,7 @@
    "new": false
   },
   {
-   "id": "O-64662d97eef2",
+   "id": "O-52036278e554",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1244,14 +1206,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأمم المتّحدة: 4400 شخص قُتلوا أو فُقدوا جرّاء الهجرة البحريّة غير الشرعيّة عام 2026",
-   "url": "https://omannews.gov.om/topics/ar/88/show/478988/ona",
+   "title": "الذهب يتجه لأكبر انخفاض سنوي منذ 2013",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478992/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-09428e0ca3db",
+   "id": "O-52dbdde923b0",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1260,14 +1222,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الأسهم الأوروبيّة تمدّد سلسلة مكاسبها وتتّجه لأقوى أداء شهري منذ أبريل الماضي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478987/ona",
+   "title": "الرئيس الأمريكي يوقّع قانونًا يحظر دخول السيارات الصينية إلى السوق الأمريكية حتى عام 2042",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478991/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
   },
   {
-   "id": "O-b534d1937afa",
+   "id": "O-b61c8333b5c5",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1276,14 +1238,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "أرباح تكرير وقود الطائرات بأوروبا تتراجع لمستويات ما قبل الحرب الأمريكية على إيران",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478984/ona",
+   "title": "مصرع 5 أشخاص جراء العواصف في أمريكا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478990/ona",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
   },
   {
-   "id": "O-6b415f0b97ba",
+   "id": "O-593fc839e441",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1292,11 +1254,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "الكرملين: محادثات سلام مُحتملة مع أوكرانيا في يناير المقبل",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478986/ona",
+   "title": "زلزال بقوة 6.1 درجة يضرب إندونيسيا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/478989/ona",
    "published": "",
-   "relevant": true,
-   "new": false
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-e67bbcfbe202",
@@ -1764,11 +1726,11 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 578 points in watch boxes",
-  "modis": "ok: 24 points in watch boxes",
+  "viirs_n20": "ok: 192 points in watch boxes",
+  "modis": "ok: 12 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 15 items",
+  "qna": "ok: 16 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 9 items"
