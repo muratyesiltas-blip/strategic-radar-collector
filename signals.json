@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:59:19+00:00",
+ "generatedAt": "2026-12-31T19:06:31+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -970,6 +970,54 @@
    "new": false
   },
   {
+   "id": "O-fc99a06851af",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Israeli Forces Make New Incursion into Southern Syria",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/israeli-forces-make-new-incursion-into-southern-syria",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
+   "id": "O-346d833e3014",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Trump Signs Aviation Safety Law",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/trump-signs-aviation-safety-law",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c085a92ecca8",
+   "kind": "official",
+   "source": "Qatar News Agency",
+   "domain": "qna.org.qa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "18th Qatar International Falcons and Hunting Festival (Marmi 2027) Begins Friday",
+   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/18th-qatar-international-falcons-and-hunting-festival-marmi-2027-begins-friday",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-59e0b6eb7994",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -983,70 +1031,6 @@
    "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/prime-minister-and-minister-of-foreign-affairs-saudi-foreign-minister-hold-phone-call",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-dccd4a39cc0b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "US Stocks Open Lower",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/us-stocks-open-lower",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e7a408cc282b",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Coalition Says Houthis Deploying Sea Mines in Southern Red Sea",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/coalition-says-houthis-deploying-sea-mines-in-southern-red-sea",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-e4ea33214da1",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatar Contributes to Settlement of USD 2.4 Billion in Venezuela’s Arrears to Development Bank of Latin America and the Caribbean",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatar-contributes-to-settlement-of-usd-24-billion-in-venezuelas-arrears-to-development-bank-of-latin-america-and-the-caribbean",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c525cbba4570",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Financial Analyst to QNA: QSE Index Ends 2026 Lower Despite Rebounding Over 22% from Lowest Level of the Year",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/financial-analyst-to-qna-qse-index-ends-2026-lower-despite-rebounding-over-22-from-lowest-level-of-the-year",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1242,6 +1226,38 @@
    "new": false
   },
   {
+   "id": "O-bd8d671fa4af",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أمسية ثقافية وفنية بعنوان \"وشائج\" بمنح",
+   "url": "https://omannews.gov.om/topics/ar/119/show/479022/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f13201cf1708",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء فعاليات مهرجان الظاهرة السياحي الرابع",
+   "url": "https://omannews.gov.om/topics/ar/124/show/479021/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-b048053435fe",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1255,7 +1271,7 @@
    "url": "https://omannews.gov.om/topics/ar/122/show/479020/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7743e7e9bff7",
@@ -1271,54 +1287,6 @@
    "url": "https://omannews.gov.om/topics/ar/6/show/479019/ona",
    "published": "",
    "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a280566de182",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار الأمريكي يتجه لتحقيق أفضل أداء سنوي منذ 2015",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479018/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-068d1c14fa59",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأوروبية تختتم 2026 بمكاسب للعام الرابع على التوالي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479017/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-d84bee4c9c77",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل 15 شخصًا في هجوم أوكراني على منطقة كورسك الروسيّة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478985/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1400,6 +1368,22 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-37aaa47093ed",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أسعار النفط ترتفع بنسبة 4 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/478993/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-a39e721b1073",
@@ -1626,6 +1610,22 @@
    "new": false
   },
   {
+   "id": "O-f900f1d40d08",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Saudi Sports Sector Records Major Milestones in 2026, Advancing Development and Global Readiness",
+   "url": "https://www.spa.gov.sa/en/N2769381",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-759ab570c718",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1768,22 +1768,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-e39af0d2d0c5",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "HRH the Crown Prince Chairs Cabinet Session in Riyadh",
-   "url": "https://www.spa.gov.sa/en/N2767400",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1791,7 +1775,7 @@
   "modis": "ok: 14 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 16 items",
+  "qna": "ok: 15 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
