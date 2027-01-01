@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T09:05:21+00:00",
+ "generatedAt": "2027-01-01T11:06:42+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1131,6 +1131,38 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/479026/ona",
    "published": "",
    "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e1a126d6f408",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "متوسط أسعار الغاز في أوروبا يرتفع بنسبة 63 بالمائة خلال 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479031/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-b1221db22e29",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس الأمريكي يرفع الرسوم الجمركية على السيارات الكندية المستوردة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479030/ona",
+   "published": "",
+   "relevant": false,
    "new": true
   },
   {
@@ -1147,7 +1179,7 @@
    "url": "https://omannews.gov.om/topics/ar/85/show/479027/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-66d4b67518a8",
@@ -1163,10 +1195,10 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/479028/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
-   "id": "O-2dac8c293cff",
+   "id": "O-25ae1ed24a1d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1175,14 +1207,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "ثمانية أشواط في سباق الهجن بميدان القابل بمحافظة شمال الشرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/479025/ona",
+   "title": "فبراير المقبل، بورصة مسقط تخفّض عمولات التداول بنسبة 37 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479010/ona",
    "published": "",
    "relevant": false,
    "new": false
   },
   {
-   "id": "O-2b06c8033a73",
+   "id": "O-352bb1cddd44",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1191,8 +1223,88 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "حظر الغاز المسال الروسي يدخل حيز التنفيذ في الاتحاد الأوروبي",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479024/ona",
+   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.23 بالمائة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479011/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-3180188cf804",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "صندوق النقد العربي يتوقع تسارع نمو الاقتصادات العربية إلى 5.6% في 2027",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479012/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-c4b6921424a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا العدوان الإسرائيلي على قطاع غزة إلى 75009 شهداء",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479013/ona",
+   "published": "",
+   "relevant": true,
+   "new": false
+  },
+  {
+   "id": "O-ce1e300b5301",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع أسعار الغاز في بورصات أوروبا بواقع 4%",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479014/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-695cb07f6e0a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "نادي ريال مدريد يكشف تفاصيل إصابة كورتوا وتقارير تحدد مدة غيابه",
+   "url": "https://omannews.gov.om/topics/ar/8/show/479015/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a39e721b1073",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الثلاثاء المُقبل.. شرطة عُمان السُّلطانية تحتفل بيومها السنوي",
+   "url": "https://omannews.gov.om/topics/ar/3/show/479008/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1209,102 +1321,6 @@
    "lang": "ar",
    "title": "التواصل الحكومي يُطلق التقويم السنوي للقاءات الإعلامية الحكومية في 2027",
    "url": "https://omannews.gov.om/topics/ar/3/show/478998/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-73b1d92b043b",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع أسعار المستهلك في جمهورية كوريا بنسبة 2.7 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478999/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e22da35191bd",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيس الأمريكي يُعلن فرض رسوم جمركية على واردات النحاس المكرر",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479000/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-53250d25aa6a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مقتل 5 أشخاص جراء هجمات على مقاطعة بيلجورود الروسية",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479001/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-14dc6bab2c9c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا انفجارات مصنع للمتفجرات في صربيا إلى 21 شخصًا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/479002/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a2ebb5374b72",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "تسجيل أكثر من 14 ألف إصابة بفيروس إيبولا و7184 وفاة في الكونغو",
-   "url": "https://omannews.gov.om/topics/ar/88/show/479003/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-a39e721b1073",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الثلاثاء المُقبل.. شرطة عُمان السُّلطانية تحتفل بيومها السنوي",
-   "url": "https://omannews.gov.om/topics/ar/3/show/479008/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1454,6 +1470,22 @@
    "new": false
   },
   {
+   "id": "O-2dac8c293cff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في سباق الهجن بميدان القابل بمحافظة شمال الشرقية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/479025/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-c6a089875cd5",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1486,36 +1518,20 @@
    "new": false
   },
   {
-   "id": "O-7430732d42a6",
+   "id": "O-af54a9e2854b",
    "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
    "rel": "A",
    "files": [
     "gulf"
    ],
-   "lang": "ar",
-   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
-   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
+   "lang": "en",
+   "title": "Arabian Oryx Symbolizes Desert Adaptation and Conservation in Saudi Arabia",
+   "url": "https://www.spa.gov.sa/en/N2769713",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-789ad3114972",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
-   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-f900f1d40d08",
@@ -1657,22 +1673,6 @@
    "lang": "en",
    "title": "Old Town of Uqlat Al-Suqur Preserves Najdi Architecture and the Legacy of Past Generations",
    "url": "https://www.spa.gov.sa/en/N2767459",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-01c959575586",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "From Mexico’s Pyramids to the Eiffel Tower and Samarkand’s Domes: World-Famous Landmarks Come Together at Boulevard World During Riyadh Season",
-   "url": "https://www.spa.gov.sa/en/N2764371",
    "published": "",
    "relevant": false,
    "new": false
