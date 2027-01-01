@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:06:45+00:00",
+ "generatedAt": "2027-01-01T16:47:55+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -23,10 +23,10 @@
     "iran"
    ],
    "points": 149,
-   "persistentDropped": 144,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 49.0,
+   "persistentDropped": 145,
+   "newPoints": 4,
+   "newCells": 3,
+   "frpNew": 43.1,
    "top": [
     {
      "lat": 30.35669,
@@ -56,15 +56,6 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.35197,30.36615,11z"
     },
     {
-     "lat": 27.01247,
-     "lon": 50.57695,
-     "frp": 5.88,
-     "sensor": "viirs_n20",
-     "time": "2027-01-01 10:08Z",
-     "cell": "27.0,50.6",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.57695,27.01247,11z"
-    },
-    {
      "lat": 29.97421,
      "lon": 47.89681,
      "frp": 1.27,
@@ -81,10 +72,10 @@
     "iran"
    ],
    "points": 107,
-   "persistentDropped": 94,
-   "newPoints": 13,
-   "newCells": 5,
-   "frpNew": 172.7,
+   "persistentDropped": 99,
+   "newPoints": 8,
+   "newCells": 3,
+   "frpNew": 154.0,
    "top": [
     {
      "lat": 31.06774,
@@ -141,22 +132,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.77036,31.2103,11z"
     },
     {
-     "lat": 30.88185,
-     "lon": 48.26913,
-     "frp": 5.39,
+     "lat": 31.20741,
+     "lon": 48.76953,
+     "frp": 1.83,
      "sensor": "viirs_n20",
-     "time": "2027-01-01 10:10Z",
-     "cell": "30.9,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26913,30.88185,11z"
+     "time": "2026-12-31 22:52Z",
+     "cell": "31.2,48.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.76953,31.20741,11z"
     },
     {
-     "lat": 30.89174,
-     "lon": 48.29057,
-     "frp": 3.67,
+     "lat": 31.07399,
+     "lon": 48.33176,
+     "frp": 1.42,
      "sensor": "viirs_n20",
-     "time": "2027-01-01 10:10Z",
-     "cell": "30.9,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.29057,30.89174,11z"
+     "time": "2026-12-31 10:28Z",
+     "cell": "31.1,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.33176,31.07399,11z"
     }
    ]
   },
@@ -1198,7 +1189,7 @@
    "new": false
   },
   {
-   "id": "O-79e2094e9182",
+   "id": "O-206dcb371dc0",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1207,14 +1198,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "عاصفة شتوية تضرب ولاية كاليفورنيا الأمريكية",
-   "url": "https://omannews.gov.om/topics/ar/88/show/479034/ona",
+   "title": "قريات يتأهل إلى نهائي دوري الدرجة الثانية لكرة اليد ويصعد للدرجة الأولى",
+   "url": "https://omannews.gov.om/topics/ar/8/show/479038/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-f987e5f47bac",
+   "id": "O-e3ebe599aa8b",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1223,14 +1214,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مقتل 6 أشخاص في هجمات روسية وسط تبادل الاتهامات بخرق الهدنة",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479033/ona",
+   "title": "الصين تتولى رسميًّا الرئاسة الدورية لمجموعة بريكس",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479037/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-0e28b7e6f789",
+   "id": "O-308511f4ecc2",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1239,14 +1230,14 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "مصرع 4 أشخاص جراء سيول في إندونيسيا",
-   "url": "https://omannews.gov.om/topics/ar/88/show/479032/ona",
+   "title": "بدء سريان اتفاقي التجارة والاستثمار بين الاتحاد الأوروبي وإندونيسيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479036/ona",
    "published": "",
    "relevant": false,
    "new": true
   },
   {
-   "id": "O-e1a126d6f408",
+   "id": "O-677ed08be02d",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1255,43 +1246,11 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "متوسط أسعار الغاز في أوروبا يرتفع بنسبة 63 بالمائة خلال 2026",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479031/ona",
+   "title": "الثلوج والبرودة تعرقل الإنقاذ بعد انهيار ثلجي في كشمير الهندية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479035/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-068d1c14fa59",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الأسهم الأوروبية تختتم 2026 بمكاسب للعام الرابع على التوالي",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479017/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-a280566de182",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الدولار الأمريكي يتجه لتحقيق أفضل أداء سنوي منذ 2015",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479018/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
+   "new": true
   },
   {
    "id": "O-7743e7e9bff7",
@@ -1353,6 +1312,38 @@
    "lang": "ar",
    "title": "بعد غدٍ.. عقد مؤتمر صحفي للإعلان عن تفاصيل الميزانية العامة للدولة لعام 2027",
    "url": "https://omannews.gov.om/topics/ar/7/show/479028/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-b1221db22e29",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الرئيس الأمريكي يرفع الرسوم الجمركية على السيارات الكندية المستوردة",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479030/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e1a126d6f408",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "متوسط أسعار الغاز في أوروبا يرتفع بنسبة 63 بالمائة خلال 2026",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479031/ona",
    "published": "",
    "relevant": false,
    "new": false
