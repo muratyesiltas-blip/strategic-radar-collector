@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T11:06:42+00:00",
+ "generatedAt": "2027-01-01T13:04:49+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1147,7 +1147,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/479031/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-b1221db22e29",
@@ -1163,7 +1163,7 @@
    "url": "https://omannews.gov.om/topics/ar/7/show/479030/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-eedb0f7f5486",
@@ -1193,54 +1193,6 @@
    "lang": "ar",
    "title": "بعد غدٍ.. عقد مؤتمر صحفي للإعلان عن تفاصيل الميزانية العامة للدولة لعام 2027",
    "url": "https://omannews.gov.om/topics/ar/7/show/479028/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-25ae1ed24a1d",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فبراير المقبل، بورصة مسقط تخفّض عمولات التداول بنسبة 37 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479010/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-352bb1cddd44",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "مؤشر بورصة مسقط يغلق مرتفعًا بنسبة 0.23 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479011/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-3180188cf804",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "صندوق النقد العربي يتوقع تسارع نمو الاقتصادات العربية إلى 5.6% في 2027",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479012/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1289,6 +1241,54 @@
    "lang": "ar",
    "title": "نادي ريال مدريد يكشف تفاصيل إصابة كورتوا وتقارير تحدد مدة غيابه",
    "url": "https://omannews.gov.om/topics/ar/8/show/479015/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-f60829b1b73c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فريق ليدز الإنجليزي يعلن تمديد عقد مدربه دانييل فاركه حتى 2029",
+   "url": "https://omannews.gov.om/topics/ar/8/show/479016/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-068d1c14fa59",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الأسهم الأوروبية تختتم 2026 بمكاسب للعام الرابع على التوالي",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479017/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-a280566de182",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الدولار الأمريكي يتجه لتحقيق أفضل أداء سنوي منذ 2015",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479018/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1518,6 +1518,22 @@
    "new": false
   },
   {
+   "id": "O-22b7c8ef1f8f",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Which Museum in Saudi Arabia Hosts the World's Largest Displayed Copy of the Holy Quran?",
+   "url": "https://www.spa.gov.sa/en/N2769768",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-af54a9e2854b",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1531,7 +1547,7 @@
    "url": "https://www.spa.gov.sa/en/N2769713",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-f900f1d40d08",
@@ -1657,22 +1673,6 @@
    "lang": "en",
    "title": "Wadi Ghunma in Adham Features Historic Forts, Long-Lived Trees, and Fertile Farms",
    "url": "https://www.spa.gov.sa/en/N2767575",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-290c4b27daee",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Old Town of Uqlat Al-Suqur Preserves Najdi Architecture and the Legacy of Past Generations",
-   "url": "https://www.spa.gov.sa/en/N2767459",
    "published": "",
    "relevant": false,
    "new": false
