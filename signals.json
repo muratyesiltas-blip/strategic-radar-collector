@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:06:57+00:00",
+ "generatedAt": "2027-01-01T09:05:21+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1118,7 +1118,7 @@
    "new": false
   },
   {
-   "id": "O-8257d3353765",
+   "id": "O-855f6ae4e891",
    "kind": "official",
    "source": "Oman News Agency",
    "domain": "omannews.gov.om",
@@ -1127,11 +1127,43 @@
     "gulf"
    ],
    "lang": "ar",
-   "title": "جلالة السُّلطان يستقبل حاكم رأس الخيمة",
-   "url": "https://omannews.gov.om/topics/ar/85/show/479009/ona",
+   "title": "مرسوم سلطاني بالتصديق على الميزانية العامة للدولة للسنة المالية 2027م",
+   "url": "https://omannews.gov.om/topics/ar/85/show/479026/ona",
    "published": "",
    "relevant": false,
-   "new": false
+   "new": true
+  },
+  {
+   "id": "O-eedb0f7f5486",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "جلالة السُّلطان يهنئ رئيس الاتحاد السويسري الجديد",
+   "url": "https://omannews.gov.om/topics/ar/85/show/479027/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-66d4b67518a8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بعد غدٍ.. عقد مؤتمر صحفي للإعلان عن تفاصيل الميزانية العامة للدولة لعام 2027",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479028/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-2dac8c293cff",
@@ -1161,86 +1193,6 @@
    "lang": "ar",
    "title": "حظر الغاز المسال الروسي يدخل حيز التنفيذ في الاتحاد الأوروبي",
    "url": "https://omannews.gov.om/topics/ar/5/show/479024/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-33ed9a758428",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "انتهاء ولاية قوات حفظ السلام في لبنان",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479023/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-bd8d671fa4af",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أمسية ثقافية وفنية بعنوان \"وشائج\" بمنح",
-   "url": "https://omannews.gov.om/topics/ar/119/show/479022/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-37aaa47093ed",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "أسعار النفط ترتفع بنسبة 4 بالمائة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478993/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c72ebbb2d589",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "إصابة شخص واعتقال اثنين آخرين خلال توغل إسرائيلي جنوب سوريا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/478994/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-9ddc1a7703b0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "سعر نفط عُمان يرتفع 90 سنتًا",
-   "url": "https://omannews.gov.om/topics/ar/7/show/478997/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1292,6 +1244,54 @@
    "published": "",
    "relevant": false,
    "new": false
+  },
+  {
+   "id": "O-53250d25aa6a",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 5 أشخاص جراء هجمات على مقاطعة بيلجورود الروسية",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479001/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-14dc6bab2c9c",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ارتفاع حصيلة ضحايا انفجارات مصنع للمتفجرات في صربيا إلى 21 شخصًا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479002/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-a2ebb5374b72",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "تسجيل أكثر من 14 ألف إصابة بفيروس إيبولا و7184 وفاة في الكونغو",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479003/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
   },
   {
    "id": "O-a39e721b1073",
