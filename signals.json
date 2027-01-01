@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:06:52+00:00",
+ "generatedAt": "2027-01-01T21:06:11+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -597,6 +597,22 @@
    "new": false
   },
   {
+   "id": "O-e5d8ed80d994",
+   "kind": "official",
+   "source": "Türkiye Ministry of Foreign Affairs",
+   "domain": "mfa.gov.tr",
+   "rel": "A",
+   "files": [
+    "turkey"
+   ],
+   "lang": "en",
+   "title": "No: 1, 1 January 2027, Regarding Israel’s Attacks on Gaza",
+   "url": "http://www.mfa.gov.tr/no_-1_-israil-in-gazze-ye-yonelik-saldirilari-hk.en.mfa",
+   "published": "Fri, 01 Jan 2027 19:31:11 GMT",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-a3d12e5de9d1",
    "kind": "official",
    "source": "Türkiye Ministry of Foreign Affairs",
@@ -981,22 +997,6 @@
    "new": false
   },
   {
-   "id": "O-0be93f904780",
-   "kind": "official",
-   "source": "Türkiye Ministry of Foreign Affairs",
-   "domain": "mfa.gov.tr",
-   "rel": "A",
-   "files": [
-    "turkey"
-   ],
-   "lang": "en",
-   "title": "No: 247, 12 December 2026, Regarding Israel’s Attacks on the Gaza Strip",
-   "url": "http://www.mfa.gov.tr/no_-247_-israil-in-gazze-seridi-ne-yonelik-saldirilari-hk.en.mfa",
-   "published": "Mon, 21 Dec 2026 14:39:15 GMT",
-   "relevant": true,
-   "new": false
-  },
-  {
    "id": "O-37293216e778",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1189,6 +1189,54 @@
    "new": false
   },
   {
+   "id": "O-be6d50ae8e85",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "أندية ضنك والسيب والبشائر تحقق الفوز في دوري الدرجة الأولى للكرة الطائرة",
+   "url": "https://omannews.gov.om/topics/ar/8/show/479048/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-c26adff2744e",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرع 72 شخصًا جراء انهيار ثلجي في الشطر الهندي من كشمير",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479047/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0358d94304ce",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "فرنسا تحذر من فيضانات وانهيارات ثلجية في 68 إقليمًا بسبب العاصفة \"إريك\"",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479046/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-e4e6d4b27ee0",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1202,55 +1250,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/479045/ona",
    "published": "",
    "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-b3eae8328c49",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع عدد ضحايا العدوان الإسرائيلي على قطاع غزة منذ فجر اليوم إلى 20 شهيدًا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479043/ona",
-   "published": "",
-   "relevant": true,
-   "new": true
-  },
-  {
-   "id": "O-77b6b44e03c6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نمو مبيعات السيارات الجديدة في فرنسا بنسبة 6.55%",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479044/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
-  },
-  {
-   "id": "O-b1a9a1dfd04c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الجمعية العامة للأمم المتحدة تعتمد ميزانيتها المخفضة لعام 2027 بقيمة 3.39 مليار دولار",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479042/ona",
-   "published": "",
-   "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-2b06c8033a73",
@@ -1538,7 +1538,7 @@
    "url": "https://omannews.gov.om/topics/ar/115/show/479040/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c6a089875cd5",
