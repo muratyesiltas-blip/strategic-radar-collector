@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:04:49+00:00",
+ "generatedAt": "2027-01-01T15:06:45+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -22,11 +22,11 @@
     "gulf",
     "iran"
    ],
-   "points": 107,
-   "persistentDropped": 104,
-   "newPoints": 3,
-   "newCells": 2,
-   "frpNew": 30.8,
+   "points": 149,
+   "persistentDropped": 144,
+   "newPoints": 5,
+   "newCells": 4,
+   "frpNew": 49.0,
    "top": [
     {
      "lat": 30.35669,
@@ -38,6 +38,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.35039,30.35669,11z"
     },
     {
+     "lat": 25.43764,
+     "lon": 49.36563,
+     "frp": 12.35,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 10:08Z",
+     "cell": "25.4,49.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.36563,25.43764,11z"
+    },
+    {
      "lat": 30.36615,
      "lon": 47.35197,
      "frp": 12.11,
@@ -45,6 +54,15 @@
      "time": "2027-01-01 00:54Z",
      "cell": "30.4,47.4",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.35197,30.36615,11z"
+    },
+    {
+     "lat": 27.01247,
+     "lon": 50.57695,
+     "frp": 5.88,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 10:08Z",
+     "cell": "27.0,50.6",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.57695,27.01247,11z"
     },
     {
      "lat": 29.97421,
@@ -62,11 +80,11 @@
    "files": [
     "iran"
    ],
-   "points": 75,
-   "persistentDropped": 68,
-   "newPoints": 7,
-   "newCells": 2,
-   "frpNew": 129.4,
+   "points": 107,
+   "persistentDropped": 94,
+   "newPoints": 13,
+   "newCells": 5,
+   "frpNew": 172.7,
    "top": [
     {
      "lat": 31.06774,
@@ -85,6 +103,15 @@
      "time": "2026-12-31 22:52Z",
      "cell": "31.2,48.8",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.76865,31.20388,11z"
+    },
+    {
+     "lat": 31.15155,
+     "lon": 48.04843,
+     "frp": 24.56,
+     "sensor": "modis",
+     "time": "2027-01-01 11:51Z",
+     "cell": "31.2,48.0",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.04843,31.15155,11z"
     },
     {
      "lat": 31.06825,
@@ -114,22 +141,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.77036,31.2103,11z"
     },
     {
-     "lat": 31.20741,
-     "lon": 48.76953,
-     "frp": 1.83,
+     "lat": 30.88185,
+     "lon": 48.26913,
+     "frp": 5.39,
      "sensor": "viirs_n20",
-     "time": "2026-12-31 22:52Z",
-     "cell": "31.2,48.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.76953,31.20741,11z"
+     "time": "2027-01-01 10:10Z",
+     "cell": "30.9,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.26913,30.88185,11z"
     },
     {
-     "lat": 31.07399,
-     "lon": 48.33176,
-     "frp": 1.42,
+     "lat": 30.89174,
+     "lon": 48.29057,
+     "frp": 3.67,
      "sensor": "viirs_n20",
-     "time": "2026-12-31 10:28Z",
-     "cell": "31.1,48.3",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.33176,31.07399,11z"
+     "time": "2027-01-01 10:10Z",
+     "cell": "30.9,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.29057,30.89174,11z"
     }
    ]
   },
@@ -162,12 +189,31 @@
     "pkk",
     "mideast"
    ],
-   "points": 0,
-   "persistentDropped": 0,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 4,
+   "persistentDropped": 2,
+   "newPoints": 2,
+   "newCells": 1,
+   "frpNew": 4.4,
+   "top": [
+    {
+     "lat": 36.31301,
+     "lon": 43.75554,
+     "frp": 2.25,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 10:13Z",
+     "cell": "36.3,43.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.75554,36.31301,11z"
+    },
+    {
+     "lat": 36.30974,
+     "lon": 43.7563,
+     "frp": 2.14,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 10:13Z",
+     "cell": "36.3,43.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.7563,36.30974,11z"
+    }
+   ]
   },
   "syria_ne": {
    "label": "Northeast Syria",
@@ -239,11 +285,11 @@
    "files": [
     "russia"
    ],
-   "points": 2,
+   "points": 4,
    "persistentDropped": 0,
-   "newPoints": 2,
+   "newPoints": 4,
    "newCells": 1,
-   "frpNew": 2.6,
+   "frpNew": 4.7,
    "top": [
     {
      "lat": 44.83857,
@@ -255,6 +301,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.67756,44.83857,11z"
     },
     {
+     "lat": 44.84056,
+     "lon": 37.67668,
+     "frp": 1.22,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 00:30Z",
+     "cell": "44.8,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.67668,44.84056,11z"
+    },
+    {
      "lat": 44.83909,
      "lon": 37.677,
      "frp": 1.02,
@@ -262,6 +317,15 @@
      "time": "2026-12-31 00:47Z",
      "cell": "44.8,37.7",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.677,44.83909,11z"
+    },
+    {
+     "lat": 44.84132,
+     "lon": 37.6799,
+     "frp": 0.82,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 00:30Z",
+     "cell": "44.8,37.7",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@37.6799,44.84132,11z"
     }
    ]
   },
@@ -1134,6 +1198,54 @@
    "new": false
   },
   {
+   "id": "O-79e2094e9182",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "عاصفة شتوية تضرب ولاية كاليفورنيا الأمريكية",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479034/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-f987e5f47bac",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مقتل 6 أشخاص في هجمات روسية وسط تبادل الاتهامات بخرق الهدنة",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479033/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
+   "id": "O-0e28b7e6f789",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مصرع 4 أشخاص جراء سيول في إندونيسيا",
+   "url": "https://omannews.gov.om/topics/ar/88/show/479032/ona",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-e1a126d6f408",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1145,118 +1257,6 @@
    "lang": "ar",
    "title": "متوسط أسعار الغاز في أوروبا يرتفع بنسبة 63 بالمائة خلال 2026",
    "url": "https://omannews.gov.om/topics/ar/7/show/479031/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-b1221db22e29",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيس الأمريكي يرفع الرسوم الجمركية على السيارات الكندية المستوردة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479030/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-eedb0f7f5486",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "جلالة السُّلطان يهنئ رئيس الاتحاد السويسري الجديد",
-   "url": "https://omannews.gov.om/topics/ar/85/show/479027/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-66d4b67518a8",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "بعد غدٍ.. عقد مؤتمر صحفي للإعلان عن تفاصيل الميزانية العامة للدولة لعام 2027",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479028/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c4b6921424a6",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع حصيلة ضحايا العدوان الإسرائيلي على قطاع غزة إلى 75009 شهداء",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479013/ona",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-ce1e300b5301",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ارتفاع أسعار الغاز في بورصات أوروبا بواقع 4%",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479014/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-695cb07f6e0a",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "نادي ريال مدريد يكشف تفاصيل إصابة كورتوا وتقارير تحدد مدة غيابه",
-   "url": "https://omannews.gov.om/topics/ar/8/show/479015/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-f60829b1b73c",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "فريق ليدز الإنجليزي يعلن تمديد عقد مدربه دانييل فاركه حتى 2029",
-   "url": "https://omannews.gov.om/topics/ar/8/show/479016/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1289,6 +1289,70 @@
    "lang": "ar",
    "title": "الدولار الأمريكي يتجه لتحقيق أفضل أداء سنوي منذ 2015",
    "url": "https://omannews.gov.om/topics/ar/7/show/479018/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-7743e7e9bff7",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "\"اليوم\" و\" الحُسام الرجل\" يتوجان بجائزتي أفضل فيلمين روائي ووثائقي قصير بمهرجان الفيلم العُماني",
+   "url": "https://omannews.gov.om/topics/ar/6/show/479019/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2b06c8033a73",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "حظر الغاز المسال الروسي يدخل حيز التنفيذ في الاتحاد الأوروبي",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479024/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-2dac8c293cff",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "ثمانية أشواط في سباق الهجن بميدان القابل بمحافظة شمال الشرقية",
+   "url": "https://omannews.gov.om/topics/ar/126/show/479025/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-66d4b67518a8",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بعد غدٍ.. عقد مؤتمر صحفي للإعلان عن تفاصيل الميزانية العامة للدولة لعام 2027",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479028/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1406,22 +1470,6 @@
    "new": false
   },
   {
-   "id": "O-7743e7e9bff7",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "\"اليوم\" و\" الحُسام الرجل\" يتوجان بجائزتي أفضل فيلمين روائي ووثائقي قصير بمهرجان الفيلم العُماني",
-   "url": "https://omannews.gov.om/topics/ar/6/show/479019/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-c1f06d113b1a",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1470,22 +1518,6 @@
    "new": false
   },
   {
-   "id": "O-2dac8c293cff",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "ثمانية أشواط في سباق الهجن بميدان القابل بمحافظة شمال الشرقية",
-   "url": "https://omannews.gov.om/topics/ar/126/show/479025/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-c6a089875cd5",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1518,6 +1550,38 @@
    "new": false
   },
   {
+   "id": "O-7430732d42a6",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "مدينة صور الصناعية تستعرض الفرص الاستثمارية في القطاع البحري",
+   "url": "https://omannews.gov.om/topics/ar/122/show/478971/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-789ad3114972",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "افتتاح أول جزء من طريق السلطان فيصل بن تركي أمام الحركة المرورية بمسندم",
+   "url": "https://omannews.gov.om/topics/ar/117/show/478970/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
    "id": "O-22b7c8ef1f8f",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1531,7 +1595,7 @@
    "url": "https://www.spa.gov.sa/en/N2769768",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-af54a9e2854b",
@@ -1679,8 +1743,8 @@
   }
  ],
  "status": {
-  "viirs_n20": "ok: 171 points in watch boxes",
-  "modis": "ok: 19 points in watch boxes",
+  "viirs_n20": "ok: 240 points in watch boxes",
+  "modis": "ok: 30 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
   "qna": "ok: 11 items",
