@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T21:06:11+00:00",
+ "generatedAt": "2027-01-01T23:06:14+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -610,7 +610,7 @@
    "url": "http://www.mfa.gov.tr/no_-1_-israil-in-gazze-ye-yonelik-saldirilari-hk.en.mfa",
    "published": "Fri, 01 Jan 2027 19:31:11 GMT",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-a3d12e5de9d1",
@@ -1061,54 +1061,6 @@
    "new": false
   },
   {
-   "id": "O-f804b6e79231",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Institute of Criminal Studies Conducts 108 Training Courses in 2026",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/institute-of-criminal-studies-conducts-108-training-courses-in-2026",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-346d833e3014",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Trump Signs Aviation Safety Law",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/trump-signs-aviation-safety-law",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-c5fd4f4555ee",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Qatari Camels Win General Heils Cup at King Abdulaziz Festival",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/qatari-camels-win-general-heils-cup-at-king-abdulaziz-festival",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-1af8f13798a1",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1202,7 +1154,7 @@
    "url": "https://omannews.gov.om/topics/ar/8/show/479048/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-c26adff2744e",
@@ -1218,7 +1170,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/479047/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-0358d94304ce",
@@ -1234,7 +1186,7 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/479046/ona",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-e4e6d4b27ee0",
@@ -1738,7 +1690,7 @@
   "modis": "ok: 30 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 11 items",
+  "qna": "ok: 8 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
