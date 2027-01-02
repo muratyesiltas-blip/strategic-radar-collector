@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T09:09:36+00:00",
+ "generatedAt": "2027-01-02T11:09:41+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -1076,38 +1076,6 @@
    "new": false
   },
   {
-   "id": "O-a358ae974375",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Phone Call With Bulgarian Deputy Foreign Minister",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-bulgarian-deputy-foreign-minister",
-   "published": "",
-   "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-61ba1fc76eb7",
-   "kind": "official",
-   "source": "Qatar News Agency",
-   "domain": "qna.org.qa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Minister of State for Foreign Affairs Holds Phone Call with Nepal's Foreign Secretary of Ministry of Foreign Affairs",
-   "url": "https://qna.org.qa/en/News-Area/News/2026-12/31/minister-of-state-for-foreign-affairs-holds-phone-call-with-nepals-foreign-secretary-of-ministry-of-foreign-affairs",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-1af8f13798a1",
    "kind": "official",
    "source": "Qatar News Agency",
@@ -1201,7 +1169,7 @@
    "url": "https://omannews.gov.om/topics/ar/3/show/479053/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7d65a7acd328",
@@ -1217,7 +1185,7 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/479052/ona",
    "published": "",
    "relevant": true,
-   "new": true
+   "new": false
   },
   {
    "id": "O-7925e199ed67",
@@ -1249,38 +1217,6 @@
    "url": "https://omannews.gov.om/topics/ar/5/show/479049/ona",
    "published": "",
    "relevant": true,
-   "new": false
-  },
-  {
-   "id": "O-b1221db22e29",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "الرئيس الأمريكي يرفع الرسوم الجمركية على السيارات الكندية المستوردة",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479030/ona",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e1a126d6f408",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "متوسط أسعار الغاز في أوروبا يرتفع بنسبة 63 بالمائة خلال 2026",
-   "url": "https://omannews.gov.om/topics/ar/7/show/479031/ona",
-   "published": "",
-   "relevant": false,
    "new": false
   },
   {
@@ -1343,6 +1279,38 @@
    "lang": "ar",
    "title": "الثلوج والبرودة تعرقل الإنقاذ بعد انهيار ثلجي في كشمير الهندية",
    "url": "https://omannews.gov.om/topics/ar/88/show/479035/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-308511f4ecc2",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "بدء سريان اتفاقي التجارة والاستثمار بين الاتحاد الأوروبي وإندونيسيا",
+   "url": "https://omannews.gov.om/topics/ar/7/show/479036/ona",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-e3ebe599aa8b",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "الصين تتولى رسميًّا الرئاسة الدورية لمجموعة بريكس",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479037/ona",
    "published": "",
    "relevant": false,
    "new": false
@@ -1572,6 +1540,22 @@
    "new": false
   },
   {
+   "id": "O-d6f293bd265a",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "Blackberry Farming Opens New Investment Opportunities in Qassim",
+   "url": "https://www.spa.gov.sa/en/N2770311",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-66f4f3b78ea8",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1585,7 +1569,7 @@
    "url": "https://www.spa.gov.sa/en/N2770265",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-22b7c8ef1f8f",
@@ -1714,22 +1698,6 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-290c4b27daee",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Old Town of Uqlat Al-Suqur Preserves Najdi Architecture and the Legacy of Past Generations",
-   "url": "https://www.spa.gov.sa/en/N2767459",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
@@ -1737,7 +1705,7 @@
   "modis": "ok: 46 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
-  "qna": "ok: 6 items",
+  "qna": "ok: 4 items",
   "ona": "ok: 25 items",
   "ofac": "ok but no items parsed",
   "spa": "ok: 10 items"
