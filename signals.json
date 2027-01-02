@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:09:41+00:00",
+ "generatedAt": "2027-01-02T13:10:28+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -9,12 +9,22 @@
     "iran",
     "gulf"
    ],
-   "points": 13,
-   "persistentDropped": 13,
-   "newPoints": 0,
-   "newCells": 0,
-   "frpNew": 0,
-   "top": []
+   "points": 17,
+   "persistentDropped": 16,
+   "newPoints": 1,
+   "newCells": 1,
+   "frpNew": 1.9,
+   "top": [
+    {
+     "lat": 25.1473,
+     "lon": 55.4295,
+     "frp": 1.95,
+     "sensor": "viirs_n20",
+     "time": "2027-01-02 09:49Z",
+     "cell": "25.1,55.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@55.4295,25.1473,11z"
+    }
+   ]
   },
   "gulf_north": {
    "label": "Kuwait, Bahrain, Qatar and the Saudi east coast",
@@ -22,11 +32,11 @@
     "gulf",
     "iran"
    ],
-   "points": 311,
-   "persistentDropped": 300,
-   "newPoints": 11,
-   "newCells": 10,
-   "frpNew": 53.5,
+   "points": 354,
+   "persistentDropped": 342,
+   "newPoints": 12,
+   "newCells": 11,
+   "frpNew": 58.9,
    "top": [
     {
      "lat": 30.35669,
@@ -65,6 +75,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.59254,26.94859,11z"
     },
     {
+     "lat": 30.41506,
+     "lon": 48.09379,
+     "frp": 5.43,
+     "sensor": "viirs_n20",
+     "time": "2027-01-02 09:51Z",
+     "cell": "30.4,48.1",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.09379,30.41506,11z"
+    },
+    {
      "lat": 29.50951,
      "lon": 51.25806,
      "frp": 1.67,
@@ -90,15 +109,6 @@
      "time": "2027-01-01 22:35Z",
      "cell": "25.4,49.3",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.306,25.35985,11z"
-    },
-    {
-     "lat": 25.26571,
-     "lon": 50.80592,
-     "frp": 0.61,
-     "sensor": "viirs_n20",
-     "time": "2027-01-01 22:35Z",
-     "cell": "25.3,50.8",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@50.80592,25.26571,11z"
     }
    ]
   },
@@ -107,11 +117,11 @@
    "files": [
     "iran"
    ],
-   "points": 157,
-   "persistentDropped": 152,
-   "newPoints": 5,
-   "newCells": 4,
-   "frpNew": 45.8,
+   "points": 198,
+   "persistentDropped": 190,
+   "newPoints": 8,
+   "newCells": 6,
+   "frpNew": 54.5,
    "top": [
     {
      "lat": 31.15155,
@@ -132,6 +142,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.77036,31.2103,11z"
     },
     {
+     "lat": 30.93784,
+     "lon": 49.85067,
+     "frp": 5.5,
+     "sensor": "viirs_n20",
+     "time": "2027-01-02 09:51Z",
+     "cell": "30.9,49.9",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.85067,30.93784,11z"
+    },
+    {
      "lat": 31.2064,
      "lon": 48.76897,
      "frp": 3.17,
@@ -150,6 +169,24 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.65148,27.49664,11z"
     },
     {
+     "lat": 31.2029,
+     "lon": 48.76911,
+     "frp": 1.68,
+     "sensor": "viirs_n20",
+     "time": "2027-01-02 09:51Z",
+     "cell": "31.2,48.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.76911,31.2029,11z"
+    },
+    {
+     "lat": 31.07644,
+     "lon": 49.36389,
+     "frp": 1.49,
+     "sensor": "viirs_n20",
+     "time": "2027-01-02 09:51Z",
+     "cell": "31.1,49.4",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.36389,31.07644,11z"
+    },
+    {
      "lat": 27.82617,
      "lon": 52.87027,
      "frp": 1.04,
@@ -166,8 +203,8 @@
     "mideast",
     "gulf"
    ],
-   "points": 4,
-   "persistentDropped": 4,
+   "points": 6,
+   "persistentDropped": 6,
    "newPoints": 0,
    "newCells": 0,
    "frpNew": 0,
@@ -179,11 +216,11 @@
     "pkk",
     "mideast"
    ],
-   "points": 38,
+   "points": 39,
    "persistentDropped": 8,
-   "newPoints": 30,
+   "newPoints": 31,
    "newCells": 10,
-   "frpNew": 74.3,
+   "frpNew": 78.7,
    "top": [
     {
      "lat": 36.77483,
@@ -222,6 +259,15 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.48692,36.87208,11z"
     },
     {
+     "lat": 36.31101,
+     "lon": 43.75592,
+     "frp": 4.38,
+     "sensor": "viirs_n20",
+     "time": "2027-01-02 09:51Z",
+     "cell": "36.3,43.8",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.75592,36.31101,11z"
+    },
+    {
      "lat": 36.89255,
      "lon": 43.43161,
      "frp": 4.16,
@@ -247,15 +293,6 @@
      "time": "2027-01-02 00:11Z",
      "cell": "36.9,43.5",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.48769,36.86673,11z"
-    },
-    {
-     "lat": 36.90499,
-     "lon": 43.39272,
-     "frp": 3.34,
-     "sensor": "viirs_n20",
-     "time": "2027-01-02 00:11Z",
-     "cell": "36.9,43.4",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@43.39272,36.90499,11z"
     }
    ]
   },
@@ -1540,6 +1577,22 @@
    "new": false
   },
   {
+   "id": "O-45dc0d10210c",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "'Crocodile Island' Captivates Visitors to the Farasan Islands",
+   "url": "https://www.spa.gov.sa/en/N2770428",
+   "published": "",
+   "relevant": false,
+   "new": true
+  },
+  {
    "id": "O-d6f293bd265a",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1553,7 +1606,7 @@
    "url": "https://www.spa.gov.sa/en/N2770311",
    "published": "",
    "relevant": false,
-   "new": true
+   "new": false
   },
   {
    "id": "O-66f4f3b78ea8",
@@ -1682,26 +1735,10 @@
    "published": "",
    "relevant": false,
    "new": false
-  },
-  {
-   "id": "O-e50c1452f1a0",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Wadi Ghunma in Adham Features Historic Forts, Long-Lived Trees, and Fertile Farms",
-   "url": "https://www.spa.gov.sa/en/N2767575",
-   "published": "",
-   "relevant": false,
-   "new": false
   }
  ],
  "status": {
-  "viirs_n20": "ok: 493 points in watch boxes",
+  "viirs_n20": "ok: 584 points in watch boxes",
   "modis": "ok: 46 points in watch boxes",
   "defense_rss": "ok: 20 items, 0 relevant",
   "mfa_tr": "ok: 25 items",
