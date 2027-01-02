@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:08:02+00:00",
+ "generatedAt": "2027-01-02T05:07:06+00:00",
  "version": 1,
  "note": "Machine-collected signals. Thermal anomalies are heat sources seen from orbit, not confirmed strikes; persistent cells (seen on at least 3 of the last 7 days) are dropped as flares or industry.",
  "thermal": {
@@ -23,10 +23,10 @@
     "iran"
    ],
    "points": 404,
-   "persistentDropped": 385,
-   "newPoints": 19,
-   "newCells": 17,
-   "frpNew": 60.1,
+   "persistentDropped": 392,
+   "newPoints": 12,
+   "newCells": 11,
+   "frpNew": 54.7,
    "top": [
     {
      "lat": 30.35669,
@@ -83,22 +83,22 @@
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@47.89681,29.97421,11z"
     },
     {
-     "lat": 25.91791,
-     "lon": 49.95264,
-     "frp": 1.25,
-     "sensor": "viirs_n20",
-     "time": "2027-01-01 22:35Z",
-     "cell": "25.9,50.0",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.95264,25.91791,11z"
-    },
-    {
-     "lat": 29.06352,
-     "lon": 48.13122,
-     "frp": 0.91,
+     "lat": 28.72432,
+     "lon": 48.33072,
+     "frp": 0.85,
      "sensor": "viirs_n20",
      "time": "2027-01-01 22:33Z",
-     "cell": "29.1,48.1",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.13122,29.06352,11z"
+     "cell": "28.7,48.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@48.33072,28.72432,11z"
+    },
+    {
+     "lat": 25.35985,
+     "lon": 49.306,
+     "frp": 0.7,
+     "sensor": "viirs_n20",
+     "time": "2027-01-01 22:35Z",
+     "cell": "25.4,49.3",
+     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.306,25.35985,11z"
     }
    ]
   },
@@ -108,10 +108,10 @@
     "iran"
    ],
    "points": 211,
-   "persistentDropped": 201,
-   "newPoints": 10,
-   "newCells": 7,
-   "frpNew": 78.0,
+   "persistentDropped": 204,
+   "newPoints": 7,
+   "newCells": 4,
+   "frpNew": 75.7,
    "top": [
     {
      "lat": 31.20388,
@@ -175,15 +175,6 @@
      "time": "2027-01-01 22:33Z",
      "cell": "27.8,52.9",
      "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@52.87027,27.82617,11z"
-    },
-    {
-     "lat": 31.25195,
-     "lon": 49.1711,
-     "frp": 0.87,
-     "sensor": "viirs_n20",
-     "time": "2027-01-01 22:33Z",
-     "cell": "31.3,49.2",
-     "map": "https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@49.1711,31.25195,11z"
     }
    ]
   },
@@ -703,7 +694,7 @@
    "lang": "en",
    "title": "No: 264, 31 December 2026, Regarding Israel’s Attacks in Southern Syria",
    "url": "http://www.mfa.gov.tr/no_-264_-israil-in-suriye-nin-guneyindeki-saldirilari-hk.en.mfa",
-   "published": "Thu, 31 Dec 2026 20:15:50 GMT",
+   "published": "Fri, 01 Jan 2027 20:12:44 GMT",
    "relevant": true,
    "new": false
   },
@@ -1220,6 +1211,22 @@
    "new": false
   },
   {
+   "id": "O-2fbe58a03ea1",
+   "kind": "official",
+   "source": "Oman News Agency",
+   "domain": "omannews.gov.om",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "ar",
+   "title": "هجمات أمريكية إسرائيلية على إيران",
+   "url": "https://omannews.gov.om/topics/ar/5/show/479049/ona",
+   "published": "",
+   "relevant": true,
+   "new": true
+  },
+  {
    "id": "O-be6d50ae8e85",
    "kind": "official",
    "source": "Oman News Agency",
@@ -1265,22 +1272,6 @@
    "url": "https://omannews.gov.om/topics/ar/88/show/479046/ona",
    "published": "",
    "relevant": false,
-   "new": false
-  },
-  {
-   "id": "O-e4e6d4b27ee0",
-   "kind": "official",
-   "source": "Oman News Agency",
-   "domain": "omannews.gov.om",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "ar",
-   "title": "البرتغال تتولى رئاسة مجلس الأمن الدولي لشهر يناير خلفًا لليبيريا",
-   "url": "https://omannews.gov.om/topics/ar/5/show/479045/ona",
-   "published": "",
-   "relevant": true,
    "new": false
   },
   {
@@ -1716,22 +1707,6 @@
    "new": false
   },
   {
-   "id": "O-10238a345212",
-   "kind": "official",
-   "source": "Saudi Press Agency",
-   "domain": "spa.gov.sa",
-   "rel": "A",
-   "files": [
-    "gulf"
-   ],
-   "lang": "en",
-   "title": "Wadi Fatimah Showcases Centuries of Agriculture and Water Management",
-   "url": "https://www.spa.gov.sa/en/N2768480",
-   "published": "",
-   "relevant": false,
-   "new": false
-  },
-  {
    "id": "O-e50c1452f1a0",
    "kind": "official",
    "source": "Saudi Press Agency",
@@ -1759,6 +1734,22 @@
    "lang": "en",
    "title": "Old Town of Uqlat Al-Suqur Preserves Najdi Architecture and the Legacy of Past Generations",
    "url": "https://www.spa.gov.sa/en/N2767459",
+   "published": "",
+   "relevant": false,
+   "new": false
+  },
+  {
+   "id": "O-01c959575586",
+   "kind": "official",
+   "source": "Saudi Press Agency",
+   "domain": "spa.gov.sa",
+   "rel": "A",
+   "files": [
+    "gulf"
+   ],
+   "lang": "en",
+   "title": "From Mexico’s Pyramids to the Eiffel Tower and Samarkand’s Domes: World-Famous Landmarks Come Together at Boulevard World During Riyadh Season",
+   "url": "https://www.spa.gov.sa/en/N2764371",
    "published": "",
    "relevant": false,
    "new": false
